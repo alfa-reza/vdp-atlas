@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **49 external directory references** collected automatically from HackerOne (last synced `2026-12-12`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **49 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 - [Z8Games](https://hackerone.com/z8games)
 - [Za Rulem](https://hackerone.com/za_rulem)

@@ -3,12 +3,13 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **121 public programs** synced from Intigriti (last synced `2026-12-28`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **124 public programs** synced from Intigriti (last synced `2026-12-30`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
 
 - <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> Monetary bounty
+- <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> Safe harbor: stated/partial (as stated, not verified)
 
 *Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
 
@@ -18,173 +19,176 @@
 
 <a id="letter-other"></a>
 
-- [1Password Bug Bounty Program](https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [1Password Bug Bounty Program](https://www.intigriti.com/programs/onepassword/1passwordbugbountyprogram/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-a"></a>
 
-- [ADAC Vulnerability Disclosure Program](https://www.intigriti.com/programs/adac/adacvulnerabilitydisclosureprogram/detail)
-- [Aikido Security: Bug Bounty Program](https://www.intigriti.com/programs/aikido/aikido/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [ADAC Vulnerability Disclosure Program](https://www.intigriti.com/programs/adac/adacvulnerabilitydisclosureprogram/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Aikido Security: Bug Bounty Program](https://www.intigriti.com/programs/aikido/aikido/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 - [Algemeen Dagblad](https://www.intigriti.com/programs/dpgm/algemeendagblad/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Altera](https://www.intigriti.com/programs/altera/altera/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Arbonia VDP program](https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail)
-- [Aspira VDP](https://www.intigriti.com/programs/aspira/aspiravdp/detail)
+- [Arbonia VDP program](https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Aspira VDP](https://www.intigriti.com/programs/aspira/aspiravdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 - [Atolls Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/atolls/atollsvdp/detail)
-- [Attentia VDP](https://www.intigriti.com/programs/attentia/attentiavdp/detail)
-- [Axel Springer National Media & Tech](https://www.intigriti.com/programs/axelspringerse/nmt/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Attentia VDP](https://www.intigriti.com/programs/attentia/attentiavdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Axel Springer National Media & Tech](https://www.intigriti.com/programs/axelspringerse/nmt/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 - [Axel Springer SE Vulnerability Disclosure Program](https://www.intigriti.com/programs/axelspringerse/axelspringersevulnerabilitydisclosureprogram/detail)
 <a id="letter-b"></a>
 
-- [Bitvavo VDP](https://www.intigriti.com/programs/bitvavo/bitvavovdp/detail)
-- [BMW Group](https://www.intigriti.com/programs/bmw/bmwgroup/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [BMW Group Automotive](https://www.intigriti.com/programs/bmw/bmwgroup-automotive/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [BorgWarner Vulnerability Disclosure Program](https://www.intigriti.com/programs/borgwarner/borgwarnervdp/detail)
-- [Bpost](https://www.intigriti.com/programs/bpost/dummy/detail)
-- [Business Insider](https://www.intigriti.com/programs/axelspringerse/insiderinc/detail)
-- [Bühler Group VDP](https://www.intigriti.com/programs/buhlergroup/buhlergroupvdp/detail)
+- [Bitvavo VDP](https://www.intigriti.com/programs/bitvavo/bitvavovdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [BMW Group](https://www.intigriti.com/programs/bmw/bmwgroup/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [BMW Group Automotive](https://www.intigriti.com/programs/bmw/bmwgroup-automotive/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [BorgWarner Vulnerability Disclosure Program](https://www.intigriti.com/programs/borgwarner/borgwarnervdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Bpost](https://www.intigriti.com/programs/bpost/dummy/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Business Insider](https://www.intigriti.com/programs/axelspringerse/insiderinc/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Bühler Group VDP](https://www.intigriti.com/programs/buhlergroup/buhlergroupvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-c"></a>
 
-- [Canada Post - Responsible Disclosure Program](https://www.intigriti.com/programs/innovapost/innovapost/detail)
-- [Capital.com](https://www.intigriti.com/programs/capitalcom/capitalcom/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Citymesh Responsible Vulnerability Disclosure Program](https://www.intigriti.com/programs/citymesh/responsiblevulnerabilitydisclosureprogram/detail)
-- [CM.com](https://www.intigriti.com/programs/cmcom/cmcom/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Coke One North America](https://www.intigriti.com/programs/tccc/cokeonenorthamerica/detail)
-- [Cross Border Fines](https://www.intigriti.com/programs/bpost/crossborderfines/detail)
+- [Canada Post - Responsible Disclosure Program](https://www.intigriti.com/programs/innovapost/innovapost/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Capital.com](https://www.intigriti.com/programs/capitalcom/capitalcom/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Citymesh Responsible Vulnerability Disclosure Program](https://www.intigriti.com/programs/citymesh/responsiblevulnerabilitydisclosureprogram/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [CM.com](https://www.intigriti.com/programs/cmcom/cmcom/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Coke One North America](https://www.intigriti.com/programs/tccc/cokeonenorthamerica/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Cross Border Fines](https://www.intigriti.com/programs/bpost/crossborderfines/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-d"></a>
 
-- [Dashlane Vulnerability Disclosure Program](https://www.intigriti.com/programs/dashlane/dashlanevulnerabilitydisclosureprogram/detail)
-- [De Morgen](https://www.intigriti.com/programs/dpgm/demorgen/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [De Volkskrant](https://www.intigriti.com/programs/dpgm/devolkskrant/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Delen Private Bank](https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [DHL Group Vulnerability Disclosure Program](https://www.intigriti.com/programs/dhlgroup/dhlvdp/detail)
-- [DIGI Responsible Disclosure Program](https://www.intigriti.com/programs/digi/digi-vdp/detail)
-- [Donorbox Vulnerability Disclosure Project](https://www.intigriti.com/programs/donorbox/donorboxvdp/detail)
-- [DPG Media](https://www.intigriti.com/programs/dpgm/dpgmedia/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Driessen Vulnerability Disclosure Program](https://www.intigriti.com/programs/driessengroep/driessenvdp/detail)
-- [Dropbox Bug Bounty](https://www.intigriti.com/programs/dropbox/dropbox/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Dropbox Vulnerability Disclosure Program](https://www.intigriti.com/programs/dropbox/dropbox-vdp/detail)
-- [Dstny](https://www.intigriti.com/programs/dstny/dstnybugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Dutch Lottery VDP](https://www.intigriti.com/programs/nederlandseloterij/dutchlotteryvdp/detail)
+- [Dashlane Vulnerability Disclosure Program](https://www.intigriti.com/programs/dashlane/dashlanevulnerabilitydisclosureprogram/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [De Morgen](https://www.intigriti.com/programs/dpgm/demorgen/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Delen Private Bank](https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [DHL Group Vulnerability Disclosure Program](https://www.intigriti.com/programs/dhlgroup/dhlvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [DIGI Responsible Disclosure Program](https://www.intigriti.com/programs/digi/digi-vdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Donorbox Vulnerability Disclosure Project](https://www.intigriti.com/programs/donorbox/donorboxvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [DPG Media](https://www.intigriti.com/programs/dpgm/dpgmedia/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Driessen Vulnerability Disclosure Program](https://www.intigriti.com/programs/driessengroep/driessenvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Dropbox Bug Bounty](https://www.intigriti.com/programs/dropbox/dropbox/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Dropbox Vulnerability Disclosure Program](https://www.intigriti.com/programs/dropbox/dropbox-vdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Dstny](https://www.intigriti.com/programs/dstny/dstnybugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Dutch Lottery VDP](https://www.intigriti.com/programs/nederlandseloterij/dutchlotteryvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-e"></a>
 
-- [e-tracker](https://www.intigriti.com/programs/bpost/e-tracker/detail)
-- [eHealth Hub VZN KUL](https://www.intigriti.com/programs/uz%20leuven/ehealthhub&meta-hubvznkul/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [EURid](https://www.intigriti.com/programs/eurid/eurid/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [European Space Agency (ESA) VDP](https://www.intigriti.com/programs/europeanspaceagency/europeanspaceagencyvdp/detail)
-- [Exact Vulnerability Disclosure Program](https://www.intigriti.com/programs/exact/exactvulnerabilitydisclosureprogram/detail)
-- [Exoscale Bug Bounty](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [e-tracker](https://www.intigriti.com/programs/bpost/e-tracker/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [eHealth Hub VZN KUL](https://www.intigriti.com/programs/uz%20leuven/ehealthhub&meta-hubvznkul/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [EURid](https://www.intigriti.com/programs/eurid/eurid/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [European Space Agency (ESA) VDP](https://www.intigriti.com/programs/europeanspaceagency/europeanspaceagencyvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Exact Vulnerability Disclosure Program](https://www.intigriti.com/programs/exact/exactvulnerabilitydisclosureprogram/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Exoscale Bug Bounty](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-f"></a>
 
-- [Fluvius](https://www.intigriti.com/programs/fluvius/fluvius/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Flywire Vulnerability Disclose Program](https://www.intigriti.com/programs/flywire/flywirevulnerabilitydiscloseprogram/detail)
+- [Fluvius](https://www.intigriti.com/programs/fluvius/fluvius/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Flywire Vulnerability Disclose Program](https://www.intigriti.com/programs/flywire/flywirevulnerabilitydiscloseprogram/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-g"></a>
 
-- [Grafana Labs - Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail)
+- [Grafana Labs - Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/grafanalabs/grafanalabsvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-h"></a>
 
-- [Het Parool](https://www.intigriti.com/programs/dpgm/hetparool/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Hex Vulnerability Disclosure Program](https://www.intigriti.com/programs/hex/hex/detail)
-- [House of HR Vulnerability Disclosure Program](https://www.intigriti.com/programs/houseofhr/houseofhrvulnerabilitydisclosureprogram/detail)
-- [Housing Application (huisvestingsapp) Bug Bounty Program](https://www.intigriti.com/programs/kuleuven/huisvesting/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [HRS Group VDP](https://www.intigriti.com/programs/hrsgroup/hrsgroupvdp/detail)
-- [Humo](https://www.intigriti.com/programs/dpgm/humo/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Here Technologies](https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Het Laatste Nieuws](https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Het Parool](https://www.intigriti.com/programs/dpgm/hetparool/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Hex Vulnerability Disclosure Program](https://www.intigriti.com/programs/hex/hex/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [House of HR Vulnerability Disclosure Program](https://www.intigriti.com/programs/houseofhr/houseofhrvulnerabilitydisclosureprogram/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Housing Application (huisvestingsapp) Bug Bounty Program](https://www.intigriti.com/programs/kuleuven/huisvesting/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [HRS Group VDP](https://www.intigriti.com/programs/hrsgroup/hrsgroupvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Humo](https://www.intigriti.com/programs/dpgm/humo/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-i"></a>
 
-- [ICI PARIS XL](https://www.intigriti.com/programs/aswatson/iciparisxl/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [ING Responsible Disclosure](https://www.intigriti.com/programs/ing/ing-responsible-disclosure/detail)
-- [InnoGames](https://www.intigriti.com/programs/innogames/innogames/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Intel® Vulnerability Disclosure Program](https://www.intigriti.com/programs/intel/intelvulnerabilitydisclosureprogram/detail)
-- [Intergamma](https://www.intigriti.com/programs/intergamma/intergamma/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [intigriti](https://www.intigriti.com/programs/intigriti/intigriti/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Ivo: AI VDP](https://www.intigriti.com/programs/ivoai/ivovulnerabilitydisclosureprogram/detail)
+- [ICI PARIS XL](https://www.intigriti.com/programs/aswatson/iciparisxl/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [ING Responsible Disclosure](https://www.intigriti.com/programs/ing/ing-responsible-disclosure/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [InnoGames](https://www.intigriti.com/programs/innogames/innogames/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Intel® Vulnerability Disclosure Program](https://www.intigriti.com/programs/intel/intelvulnerabilitydisclosureprogram/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Intergamma](https://www.intigriti.com/programs/intergamma/intergamma/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [intigriti](https://www.intigriti.com/programs/intigriti/intigriti/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Ivo: AI VDP](https://www.intigriti.com/programs/ivoai/ivovulnerabilitydisclosureprogram/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-k"></a>
 
-- [KiloCode Vulnerability Disclosure Program](https://www.intigriti.com/programs/anacondainc/kilocodevulnerabilitydisclosureprogram/detail)
-- [Kiwa Vulnerability Disclosure Program](https://www.intigriti.com/programs/kiwa/kiwavdp/detail)
-- [Kruidvat](https://www.intigriti.com/programs/aswatson/kruidvat/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [KU Leuven Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/kuleuven/kuleuvenrdp/detail)
+- [KiloCode Vulnerability Disclosure Program](https://www.intigriti.com/programs/anacondainc/kilocodevulnerabilitydisclosureprogram/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Kiwa Vulnerability Disclosure Program](https://www.intigriti.com/programs/kiwa/kiwavdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Kruidvat](https://www.intigriti.com/programs/aswatson/kruidvat/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [KU Leuven Vulnerability Disclosure Program (VDP)](https://www.intigriti.com/programs/kuleuven/kuleuvenrdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-l"></a>
 
-- [Liferay VDP](https://www.intigriti.com/programs/liferay/liferay-vdp/detail)
-- [Lightspark Public Bug Bounty](https://www.intigriti.com/programs/lightspark/lightsparkpublicbugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Liferay VDP](https://www.intigriti.com/programs/liferay/liferay-vdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Lightspark Public Bug Bounty](https://www.intigriti.com/programs/lightspark/lightsparkpublicbugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-m"></a>
 
-- [MAGNIFIC VDP](https://www.intigriti.com/programs/freepik/freepikcompany/detail)
-- [Marionnaud](https://www.intigriti.com/programs/aswatson/marionnaud/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Mateco VDP](https://www.intigriti.com/programs/mateco/matecovdp/detail)
-- [Mobile Vikings](https://www.intigriti.com/programs/mv/mobilevikings/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [MAGNIFIC VDP](https://www.intigriti.com/programs/freepik/freepikcompany/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Marionnaud](https://www.intigriti.com/programs/aswatson/marionnaud/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Mateco VDP](https://www.intigriti.com/programs/mateco/matecovdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Mobile Vikings](https://www.intigriti.com/programs/mv/mobilevikings/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Monzo Public Bug Bounty Program](https://www.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-n"></a>
 
-- [Nestlé VDP](https://www.intigriti.com/programs/nestl%C3%A9/nestl%C3%A9vdp/detail)
-- [Nexo](https://www.intigriti.com/programs/nexo/nexo/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Nexuzhealth VDP](https://www.intigriti.com/programs/nexuzhealth/nexuzhealthvdp/detail)
-- [Nexuzhealth Web PACS](https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [NVIDIA Vulnerability Disclosure Program](https://www.intigriti.com/programs/nvidia/nvidiavdp/detail)
-- [NxtPort VDP](https://www.intigriti.com/programs/portofantwerp/nxtportvdp/detail)
+- [Nestlé VDP](https://www.intigriti.com/programs/nestl%C3%A9/nestl%C3%A9vdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Nexo](https://www.intigriti.com/programs/nexo/nexo/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Nexuzhealth VDP](https://www.intigriti.com/programs/nexuzhealth/nexuzhealthvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Nexuzhealth Web PACS](https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [NVIDIA Vulnerability Disclosure Program](https://www.intigriti.com/programs/nvidia/nvidiavdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [NxtPort VDP](https://www.intigriti.com/programs/portofantwerp/nxtportvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-o"></a>
 
-- [Online enrollment for students Bug Bounty Program](https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Orbia Responsible Disclosure](https://www.intigriti.com/programs/orbia/orbiavdp/detail)
+- [Online enrollment for students Bug Bounty Program](https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Orbia Responsible Disclosure](https://www.intigriti.com/programs/orbia/orbiavdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 - [OURA Vulnerability Disclosure Program](https://www.intigriti.com/programs/ourahealthoy/ouravulnerabilitydisclosureprogram/detail)
 <a id="letter-p"></a>
 
-- [Personio](https://www.intigriti.com/programs/personio/personio/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Port of Antwerp-Bruges](https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Posten Bring Responsible Disclosure](https://www.intigriti.com/programs/postenbringas/vdp/detail)
-- [Posti Bug Bounty](https://www.intigriti.com/programs/posti/postibugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Proof.com VDP](https://www.intigriti.com/programs/proof/proofvdp/detail)
+- [Port of Antwerp-Bruges](https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Posten Bring Responsible Disclosure](https://www.intigriti.com/programs/postenbringas/vdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Posti Bug Bounty](https://www.intigriti.com/programs/posti/postibugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Proof.com VDP](https://www.intigriti.com/programs/proof/proofvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-q"></a>
 
-- [QC VDP](https://www.intigriti.com/programs/quadcode/qcvdp/detail)
-- [Qualified Responsible Disclosure Program](https://www.intigriti.com/programs/qualified/qualifiedresponsibledisclosureprogram/detail)
+- [QC VDP](https://www.intigriti.com/programs/quadcode/qcvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Qualified Responsible Disclosure Program](https://www.intigriti.com/programs/qualified/qualifiedresponsibledisclosureprogram/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-r"></a>
 
-- [Red Bull](https://www.intigriti.com/programs/redbull/redbull/detail)
-- [Revolut VDP](https://www.intigriti.com/programs/revolut/revolutvdp/detail)
-- [RGF BE - VDP](https://www.intigriti.com/programs/rgfstaffing/rgfbe-vdp/detail)
-- [RIPE NCC](https://www.intigriti.com/programs/ripencc/ripencc/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Red Bull](https://www.intigriti.com/programs/redbull/redbull/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Revolut VDP](https://www.intigriti.com/programs/revolut/revolutvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [RGF BE - VDP](https://www.intigriti.com/programs/rgfstaffing/rgfbe-vdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [RIPE NCC](https://www.intigriti.com/programs/ripencc/ripencc/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 - [Rivian Bug Bounty](https://www.intigriti.com/programs/rivian/rivianbugbounty/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Rivian Vulnerability Disclosure Program](https://www.intigriti.com/programs/rivian/rivianvdp/detail)
 <a id="letter-s"></a>
 
-- [Salto Vulnerability Disclosure](https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail)
-- [SBB - Swiss Federal Railways](https://www.intigriti.com/programs/sbb/sbbglobal/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Signicat Responsible Disclosure](https://www.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail)
-- [Social Deal](https://www.intigriti.com/programs/socialdeal/socialdeal/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [SolarWinds VDP](https://www.intigriti.com/programs/solarwinds/solarwindsvdp/detail)
-- [Spacelift VDP](https://www.intigriti.com/programs/spacelift/spaceliftvdp/detail)
-- [Speakap Responsible Disclosure](https://www.intigriti.com/programs/speakap/speakapresponsibledisclosure/detail)
-- [Storebrand Responsible Disclosure](https://www.intigriti.com/programs/spp-storebrand/storebrand-rd/detail)
-- [Superdrug](https://www.intigriti.com/programs/aswatson/superdrug/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Salto Vulnerability Disclosure](https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [SBB - Swiss Federal Railways](https://www.intigriti.com/programs/sbb/sbbglobal/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Signicat Responsible Disclosure](https://www.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Social Deal](https://www.intigriti.com/programs/socialdeal/socialdeal/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [SolarWinds VDP](https://www.intigriti.com/programs/solarwinds/solarwindsvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Spacelift VDP](https://www.intigriti.com/programs/spacelift/spaceliftvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Speakap Responsible Disclosure](https://www.intigriti.com/programs/speakap/speakapresponsibledisclosure/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Storebrand Responsible Disclosure](https://www.intigriti.com/programs/spp-storebrand/storebrand-rd/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Superdrug](https://www.intigriti.com/programs/aswatson/superdrug/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-t"></a>
 
-- [Tekion VDP](https://www.intigriti.com/programs/tekion/tekionvdp/detail)
-- [The Coca-Cola Company Vulnerability Disclosure Program](https://www.intigriti.com/programs/tccc/coca-cola/detail)
-- [The Perfume Shop](https://www.intigriti.com/programs/aswatson/theperfumeshop/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Tekion VDP](https://www.intigriti.com/programs/tekion/tekionvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [The Coca-Cola Company Vulnerability Disclosure Program](https://www.intigriti.com/programs/tccc/coca-cola/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [The Perfume Shop](https://www.intigriti.com/programs/aswatson/theperfumeshop/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 - [The Telegraph VDP](https://www.intigriti.com/programs/axelspringerse/thetelegraphvdp/detail)
-- [Toast VDP](https://www.intigriti.com/programs/toast/toastvdp/detail)
-- [Tomorrowland](https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Torfs](https://www.intigriti.com/programs/torfs/torfs/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Trouw](https://www.intigriti.com/programs/dpgm/trouw/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [TrueLayer VDP](https://www.intigriti.com/programs/truelayer/truelayervdp/detail)
-- [Tweakers](https://www.intigriti.com/programs/dpgm/tweakers/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Toast VDP](https://www.intigriti.com/programs/toast/toastvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Tomorrowland](https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Torfs](https://www.intigriti.com/programs/torfs/torfs/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Trouw](https://www.intigriti.com/programs/dpgm/trouw/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [TrueLayer VDP](https://www.intigriti.com/programs/truelayer/truelayervdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Tweakers](https://www.intigriti.com/programs/dpgm/tweakers/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-u"></a>
 
-- [Ubisoft Responsible Disclosure Program](https://www.intigriti.com/programs/ubisoft/ubisoftvdp/detail)
-- [Universitätsspital Zürich VDP](https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail)
+- [Ubisoft Responsible Disclosure Program](https://www.intigriti.com/programs/ubisoft/ubisoftvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Universitätsspital Zürich VDP](https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-v"></a>
 
-- [VDP](https://www.intigriti.com/programs/showpad/vdp/detail)
-- [Visma Responsible Disclosure](https://www.intigriti.com/programs/visma/VismaResponsibleDisclosure/detail)
-- [Vlerick Business School](https://www.intigriti.com/programs/vlerickbusinessschool/vlerickbusinessschool/detail)
-- [Voi Vulnerability Disclosure Program](https://www.intigriti.com/programs/voi/voivulnerabilitydisclosureprogram/detail)
+- [VDP](https://www.intigriti.com/programs/showpad/vdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Visma Responsible Disclosure](https://www.intigriti.com/programs/visma/VismaResponsibleDisclosure/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Vlerick Business School](https://www.intigriti.com/programs/vlerickbusinessschool/vlerickbusinessschool/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Voi Vulnerability Disclosure Program](https://www.intigriti.com/programs/voi/voivulnerabilitydisclosureprogram/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [VTM GO](https://www.intigriti.com/programs/dpgm/vtmgo/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-w"></a>
 
-- [Water-Link VDP](https://www.intigriti.com/programs/waterlink/water-linkvdp/detail)
-- [Watsons](https://www.intigriti.com/programs/aswatson/watsons/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [WP Engine VDP](https://www.intigriti.com/programs/wpengine/wpengine/detail)
-- [Wärtsilä Vulnerability Disclosure Program](https://www.intigriti.com/programs/wartsila/wartsila-vdp/detail)
+- [Water-Link](https://www.intigriti.com/programs/waterlink/water-link/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Water-Link VDP](https://www.intigriti.com/programs/waterlink/water-linkvdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Watsons](https://www.intigriti.com/programs/aswatson/watsons/detail) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [WP Engine VDP](https://www.intigriti.com/programs/wpengine/wpengine/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
+- [Wärtsilä Vulnerability Disclosure Program](https://www.intigriti.com/programs/wartsila/wartsila-vdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 <a id="letter-z"></a>
 
-- [Zabka Group Vulnerability Disclosure Program](https://www.intigriti.com/programs/zabkapolska/zabkagroup-vdp/detail)
+- [Zabka Group Vulnerability Disclosure Program](https://www.intigriti.com/programs/zabkapolska/zabkagroup-vdp/detail) <img src="../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)">
 
 ---
-*Auto-generated from [`data/platforms/intigriti.json`](../../data/platforms/intigriti.json) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/intigriti.json`](../../data/platforms/intigriti.json) (scopes: [`data/platforms/scopes/intigriti.json`](../../data/platforms/scopes/intigriti.json)) via `vdp-atlas-scraper`. Do not edit manually.*

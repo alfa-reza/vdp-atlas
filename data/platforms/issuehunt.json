@@ -1,6 +1,7 @@
 {
+  "schema_version": 2,
   "platform": "issuehunt",
-  "synced_at": "2026-12-13",
+  "synced_at": "2026-12-30",
   "programs": [
     {
       "id": "issuehunt-0058d64d-f29d-419c-8dae-c8600a3a3d5b",
@@ -19,7 +20,81 @@
       "scope_in_count": 3,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "0058d64d-f29d-419c-8dae-c8600a3a3d5b",
+        "native_id": "0058d64d-f29d-419c-8dae-c8600a3a3d5b",
+        "organization_id": "d147e730-d50e-44d1-a82b-3eae099920c0",
+        "organization_name": "BitTrade Inc.",
+        "organization_bounty_approved": true,
+        "organization_icon": "https://api.issuehunt.io/organizations/d147e730-d50e-44d1-a82b-3eae099920c0/avatar",
+        "languages": [
+          "en",
+          "jp"
+        ],
+        "test_forms": [],
+        "program_type": "bounty",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": "2026-01-22T09:08:14Z",
+        "cvss_version": "v4",
+        "reply_speed": 1728000,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": {
+          "criticality_rewards": {
+            "informational": {
+              "from": 0,
+              "to": 5000
+            },
+            "critical": {
+              "from": 100000,
+              "to": 300000
+            },
+            "high": {
+              "from": 30000,
+              "to": 100000
+            },
+            "medium": {
+              "from": 10000,
+              "to": 30000
+            },
+            "low": {
+              "from": 5000,
+              "to": 10000
+            }
+          },
+          "vrts": []
+        },
+        "scope_groups": [
+          {
+            "id": "c6ca2e76-9184-4e12-accd-ccc81920ebab",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "www.bittrade.co.jp, m.bittrade.co.jp, api-cloud.bittrade.co.jp",
+            "scopes": [
+              {
+                "id": "149af886-fe70-4666-bb90-b20e2c39fa4a",
+                "criticality": "critical",
+                "vrt_id": "server_side_injection|sql_injection"
+              },
+              {
+                "id": "dae63482-106c-4b34-8bef-d754e4f4189e",
+                "criticality": "critical",
+                "vrt_id": "broken_authentication_and_session_management|authentication_bypass"
+              },
+              {
+                "id": "1145d71e-e300-4002-ab28-2020af529557",
+                "criticality": "critical",
+                "vrt_id": "server_side_injection|remote_code_execution_rce"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-0b2da017-af6e-4c1d-a58f-e0ecc8c70478",
@@ -38,7 +113,240 @@
       "scope_in_count": 12,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "bitFlyer",
+        "native_id": "0b2da017-af6e-4c1d-a58f-e0ecc8c70478",
+        "organization_id": "8137b057-f10a-415b-999d-1479c78d0898",
+        "organization_name": "bitFlyer",
+        "organization_bounty_approved": true,
+        "organization_icon": "https://api.issuehunt.io/organizations/8137b057-f10a-415b-999d-1479c78d0898/avatar",
+        "languages": [
+          "jp",
+          "en"
+        ],
+        "test_forms": [],
+        "program_type": "bounty",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": "2026-04-10T07:02:23Z",
+        "cvss_version": "v4",
+        "reply_speed": 1728000,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": {
+          "criticality_rewards": {
+            "informational": {
+              "from": 0,
+              "to": 5000
+            },
+            "critical": {
+              "from": 500000,
+              "to": 5000000
+            },
+            "high": {
+              "from": 100000,
+              "to": 500000
+            },
+            "medium": {
+              "from": 10000,
+              "to": 100000
+            },
+            "low": {
+              "from": 5000,
+              "to": 10000
+            }
+          },
+          "vrts": []
+        },
+        "scope_groups": [
+          {
+            "id": "e45dc28c-e6e8-4dc9-9533-2a2fa0db2383",
+            "description": null,
+            "types": [
+              "api"
+            ],
+            "identifier": "analytics.bitflyer.com",
+            "scopes": [
+              {
+                "id": "6a19241a-b373-4aeb-a9cc-310a667cc3bc",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "1e6bdb72-f84f-486b-9e62-aa60865328e4",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "lightchart.bitflyer.com",
+            "scopes": [
+              {
+                "id": "d3778a25-5345-4d1c-9e21-4deaddb6ba04",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "33a11bc3-06ad-41ae-8507-58b298d9a88b",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "io.lightstream.bitflyer.com",
+            "scopes": [
+              {
+                "id": "46210dc8-11e0-4313-a9bf-62f8052f1da6",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "e85716b8-9f06-4110-9253-e3ca5be17651",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "chainflyer.bitflyer.com",
+            "scopes": [
+              {
+                "id": "0bb0d43d-6fb9-4958-955a-8be1e15bf3c0",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "da031230-3d6a-47e7-a2ae-2e471bbfaa65",
+            "description": null,
+            "types": [
+              "domain",
+              "api"
+            ],
+            "identifier": "bitflyer.com",
+            "scopes": [
+              {
+                "id": "f3fc6f0b-f6d5-41f4-96fc-150322e76bd3",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "e7785b77-1c3f-4417-926a-5f2f4997df5e",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "ws.lightstream.bitflyer.com",
+            "scopes": [
+              {
+                "id": "6815d3a7-fa85-4c19-89eb-0290771056f7",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "5ca0900a-4d53-4a06-acff-bab883cb8de2",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "signal.bitflyer.com",
+            "scopes": [
+              {
+                "id": "1735daaa-5094-44ef-864d-f734be4e712d",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "243beefd-8b9f-4363-bf62-0215af570705",
+            "description": null,
+            "types": [
+              "android"
+            ],
+            "identifier": "https://play.google.com/store/apps/details?id=com.bitflyer.android.bfwallet&hl=en_US",
+            "scopes": [
+              {
+                "id": "836d461e-229d-4496-93fe-39f3c69914b8",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "41424b1a-1f8c-40ee-8d01-054d9aeca25c",
+            "description": null,
+            "types": [
+              "domain",
+              "api"
+            ],
+            "identifier": "lightning.bitflyer.com",
+            "scopes": [
+              {
+                "id": "188c7718-26e0-4239-824a-c2681abe4b4f",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "613204bd-4583-487e-939a-b878b9432b81",
+            "description": null,
+            "types": [
+              "domain",
+              "api"
+            ],
+            "identifier": "*.custodiem.com",
+            "scopes": [
+              {
+                "id": "79e90922-6eb9-480e-8de2-1ed78753832e",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "76f8e2f9-76b0-474f-94d3-bd2f83231317",
+            "description": null,
+            "types": [
+              "domain",
+              "api"
+            ],
+            "identifier": "*.custodiem.dev",
+            "scopes": [
+              {
+                "id": "00bbfc58-2d6f-4c69-9a2c-98aeea06a5a6",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "6fe2f8b2-7061-4817-b99c-3d90d0a5c548",
+            "description": null,
+            "types": [
+              "ios"
+            ],
+            "identifier": "https://apps.apple.com/us/developer/bitflyer-inc/id849472648",
+            "scopes": [
+              {
+                "id": "616f58cf-aab4-4bff-a2c3-a8c98c61e8b7",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-16803ecd-f361-494c-98eb-c7931bafad18",
@@ -57,7 +365,73 @@
       "scope_in_count": 6,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "16803ecd-f361-494c-98eb-c7931bafad18",
+        "native_id": "16803ecd-f361-494c-98eb-c7931bafad18",
+        "organization_id": "087538b3-fe75-4e5c-9e48-1e6900fcbab1",
+        "organization_name": "SORACOM, Inc.",
+        "organization_bounty_approved": false,
+        "organization_icon": "https://api.issuehunt.io/organizations/087538b3-fe75-4e5c-9e48-1e6900fcbab1/avatar",
+        "languages": [
+          "en",
+          "jp"
+        ],
+        "test_forms": [],
+        "program_type": "bounty",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": "2024-03-11T01:36:34Z",
+        "cvss_version": "v4",
+        "reply_speed": 864000,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": {
+          "criticality_rewards": {
+            "informational": {
+              "from": 0,
+              "to": 5000
+            },
+            "critical": {
+              "from": 100000,
+              "to": 300000
+            },
+            "high": {
+              "from": 30000,
+              "to": 100000
+            },
+            "medium": {
+              "from": 10000,
+              "to": 30000
+            },
+            "low": {
+              "from": 5000,
+              "to": 10000
+            }
+          },
+          "vrts": []
+        },
+        "scope_groups": [
+          {
+            "id": "3826da26-1c70-4750-898e-06a8a0329251",
+            "description": "(日本語版は後半に記載しています。)\n\n**The Program will only accept Reports relating to the following services:**\n\n- SORACOM API on Platform SORACOM\n    - [Soracom API Usage Guide](https://developers.soracom.io/en/docs/tools/api-reference/)\n    - [API Reference](https://developers.soracom.io/en/api/)\n- SORACOM User Console ([https://console.soracom.io](https://console.soracom.io/) )\n- SORACOM Lagoon Console (https://g-v3.lagoon.soracom.io/login, https://jp-v3.lagoon.soracom.io/login )\n\n**The following items are considered out of scope:**\n\n## Configuration and Implementation Errors\n- Clickjacking on pages without sensitive actions\n- Open redirects, except when an additional security impact beyond simple redirection is demonstrated (e.g., reports citing only phishing risks are excluded)\n- Broken link hijacking, except when an additional security impact beyond simple redirection is demonstrated\n- Missing or misconfigured security headers without a provided practical attack vector (Proof of Concept, PoC)\n- Host header injection, unless a base-level risk is demonstrated\n- Improper TLS/SSL settings or expired certificates\n- Non-session cookies without HttpOnly or Secure flags set\n- CSRF vulnerabilities without sensitive actions\n- Low-security impact issues related to Cookie attributes or SSL/TLS settings\n- Misuse of HTTP methods\n- Tab-nabbing\n- Autocomplete enabled\n\n## Information Disclosure and Error Handling\n- Libraries containing known vulnerabilities without a provided practical attack vector (Proof of Concept, PoC)\n- Disclosure of software version information (unless an additional risk is demonstrated): Revealing server or application version details is excluded unless an additional clear security risk is proven.\n- Information gathering from error messages or server banner information\n- Incorrect setup of SPF records, DMARC, or DKIM (Lack of Email best practices)\n\n## Vulnerabilities Related to Service Interruption\n- Actions that could lead to service downtime (e.g., DoS attacks, DDoS attacks)\n\n## Vulnerability Exploration and Attack Techniques\n- Theoretical vulnerabilities without actual attack code provided\n- Vulnerabilities to brute force attacks\n- Absence of CSRF tokens or missing security headers\n    - Lack of Cross-Site Request Forgery protection tokens or missing security headers (e.g., X-Content-Type-Options).\n- Vulnerabilities outside the target domain or issues stemming from outdated browsers/platforms\n- Social engineering-focused scenarios requiring \"highly unnatural cooperation\" or \"excessive user error\" for the attack to succeed\n\n## Miscellaneous\n- Self-XSS (Self-Cross-Site Scripting)\n- Issues predicated on man-in-the-middle attacks\n- Account takeover (squatting)\n- Findings derived primarily from third-party breach notification services or leaked credential databases\n- CSV (Comma Separated Values) injection without demonstrable vulnerability\n- Content spoofing or text injection without proven additional security risk\n- Inadequate email validation or password policy issues\n- Publishing API keys and bugs that do not impact security\n- Submitting reports from automated scanners or tools\n- Vulnerability reports after the official patch release will be judged individually for reward eligibility\n- Unlimited file upload without a clear security risk\n- Theoretical issues lacking practical severity\n- Reports that only address usability issues, request feature changes, or do not directly lead to actual security harm (e.g., data leaks, unauthorized data modification, full account takeover)\n- Client-side risks resulting from user negligence or misconfigurations within the user's device/browser settings\n\n---\n\n**このプログラムは次のサービスに対するレポートのみ有効です。**\n\n- プラットフォームSORACOM 上で利用される SORACOM API\n    - [SORACOM API 利用ガイド](https://users.soracom.io/ja-jp/tools/api/)\n    - [SORACOM API リファレンス](https://users.soracom.io/ja-jp/tools/api/reference/)\n- SORACOM User Console ([https://console.soracom.io](https://console.soracom.io/) )\n- SORACOM Lagoon Console (https://g-v3.lagoon.soracom.io/login, https://jp-v3.lagoon.soracom.io/login )\n\n\n**以下に列挙した項目はスコープ対象外とします。**\n\n## 設定の不備や実装ミス\n\n- センシティブな操作を伴わないページのクリックジャッキング\n- オープンリダイレクト：単純なリダイレクトの悪用を超えるセキュリティ上の影響（例：トークン漏洩やXSS）が証明できる場合を除く（※フィッシング誘導のみを影響とする報告は対象外）\n- 無効リンクのハイジャック：単純なリダイレクトの悪用を超えるセキュリティ上の影響が証明できる場合を除く\n- 実用的な攻撃方法（PoC）が提供されていないセキュリティヘッダの欠如または誤設定\n- ホストヘッダのインジェクション：基点としたリスクが証明されない限り対象外\n- 不適切なTLS/SSL設定や期限切れの証明書\n- HTTPOnlyやSecureフラグが設定されていない非セッションCookie\n- センシティブな操作を伴わないCSRF脆弱性\n- セキュリティ影響が低いCookieの属性やSSL/TLS設定の問題\n- 不適切なHTTPメソッドの使用可能性\n- Tab-nabbing（タブナビング）が可能であること\n- 自動補完（Autocomplete）が有効になっていること\n\n## 情報開示やエラー処理\n\n- 実用的な攻撃方法（PoC）が提供されていない既知の脆弱性を含むライブラリ\n- ソフトウェアバージョン情報の露呈（追加リスク未証明時）：サーバーやアプリケーションのバージョン情報開示。追加のセキュリティリスクが明確に証明されない限り除外\n- エラーメッセージからの情報収集やサーバーのバナー情報\n- SPFレコード、DMARC、DKIMの設定不備（Emailのベストプラクティスの欠如）\n\n## サービスの中断に関連する脆弱性\n\n- サービスの停止を引き起こす可能性のある行為（DoS攻撃、DDoS攻撃など）\n\n## 攻撃手法や脆弱性の探索\n\n- 実際の攻撃コードが提供されていない、理論上の脆弱性\n- ブルートフォース攻撃の脆弱性\n- CSRFトークンの不在やセキュリティヘッダの欠如\n    - Cross-Site Request Forgery対策トークンの不足や、セキュリティヘッダ（例：X-Content-Type-Options）の欠如。\n- 対象ドメイン以外の脆弱性や古いブラウザ/プラットフォームに起因する問題\n- 攻撃の成立に、ユーザー側の『極めて不自然な協力』や『過度な誤操作』を必要とするソーシャルエンジニアリング主体のシナリオ\n\n## その他\n\n- 自己XSS（Self-XSS）\n- 中間者攻撃が前提となる問題\n- アカウントの不正利用（スクワッティング）\n- サードパーティの漏洩通知サービスや漏洩資格情報データベースに端を発する発見\n- 脆弱性が証明されていないCSV（Comma Separated Values）インジェクション\n- 追加のセキュリティリスクが証明されないコンテンツスプーフィングやテキストインジェクション\n- Eメールの検証不備やパスワードポリシーに関する問題\n- セキュリティに影響を与えないAPIキーの公開や不具合\n- 自動化されたスキャナーやツールから生成された報告レポートを提出する行為または実際の影響が未確認の報告\n- 公式パッチリリース後の脆弱性報告は、謝礼の支払い可否を個別に判断します\n- 明確なセキュリティリスクを伴わない無制限のファイルアップロード\n- 実用的な重大度に欠ける理論上の問題\n- 実害（データの漏洩、改ざん、アカウントの完全な乗っ取りなど）に直結しない、使い勝手の悪さや、仕様変更の要望に留まる報告\n- ユーザー自身の不注意、または端末・ブラウザの設定不備によって生じるクライアントサイドのリスク",
+            "types": [
+              "api",
+              "domain",
+              "spa"
+            ],
+            "identifier": "https://g.api.soracom.io, https://api.soracom.io, https://jp.api.soracom.io, https://console.soracom.io, https://g-v3.lagoon.soracom.io/login, https://jp-v3.lagoon.soracom.io/login",
+            "scopes": [
+              {
+                "id": "38102cc1-dd0e-49b6-9b41-fca71fa2d074",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-2143ce01-58cb-436b-822f-5071260c5b8a",
@@ -76,7 +450,167 @@
       "scope_in_count": 9,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "2143ce01-58cb-436b-822f-5071260c5b8a",
+        "native_id": "2143ce01-58cb-436b-822f-5071260c5b8a",
+        "organization_id": "d46476bd-72c7-44e7-a6a7-6e557261f33a",
+        "organization_name": "Nulab Inc.",
+        "organization_bounty_approved": true,
+        "organization_icon": "https://api.issuehunt.io/files/Y2NkOTY2YTgtYzg5OS00MTBlLWI3NGQtODdmZDQ2ZDUxYzY1.TnVsYWJfaWNvbi5wbmctODU5ZDg5MGMtMjZkNC00YTg5LWFlZGYtMDdhNzdhNTNmMjc3",
+        "languages": [
+          "en",
+          "jp"
+        ],
+        "test_forms": [],
+        "program_type": "vdp",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": "2023-06-08T04:47:54Z",
+        "cvss_version": "v4",
+        "reply_speed": 864000,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": null,
+        "scope_groups": [
+          {
+            "id": "bc442f87-54ea-4fdf-9157-d929c756f84d",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "Backlog (*.backlog.jp)",
+            "scopes": [
+              {
+                "id": "13f1c2cd-6d0d-496f-b5d8-49dc2acbe656",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "eeede928-065c-4c00-865b-5b1c7c43915f",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "Nulab Website (nulab.com)",
+            "scopes": [
+              {
+                "id": "d8b1dfc2-435f-4daf-ac99-5c31120ffbea",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "79a635ed-7bfc-4df0-959d-0d2b18466322",
+            "description": null,
+            "types": [
+              "other"
+            ],
+            "identifier": "Other Services presented by Nulab Inc.",
+            "scopes": [
+              {
+                "id": "e1a06b19-faf8-465f-a710-f55f38bc92e2",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "033f9bf0-0483-424c-a45a-d03b95b7ebc5",
+            "description": null,
+            "types": [
+              "android"
+            ],
+            "identifier": "Backlog (https://play.google.com/store/apps/details?id=backlog.android)",
+            "scopes": [
+              {
+                "id": "8545120e-5fe9-4351-84fc-947d3ab229d2",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "8071ef4b-ee0e-4608-af03-19b2db0b1dcd",
+            "description": null,
+            "types": [
+              "ios"
+            ],
+            "identifier": "Backlog (https://apps.apple.com/app/id863872037)",
+            "scopes": [
+              {
+                "id": "3b53f95d-7fe4-42ca-bea1-91bacf8ac490",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "c724feaa-5e06-47b4-92ec-0160c014309e",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "Cacoo (cacoo.com)",
+            "scopes": [
+              {
+                "id": "2f00686b-c2cc-4b80-84d4-2f86e461f7ad",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "dc8d7776-97cf-4db3-803b-7009f933a6c1",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "Nulab Apps (apps.nulab.com)",
+            "scopes": [
+              {
+                "id": "f117d143-9453-44e3-95ad-e5450511c622",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "46ff28f7-4e09-4f56-9212-5407ee535a99",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "Backlog (*.backlog.com)",
+            "scopes": [
+              {
+                "id": "46e2e539-ef7a-44f0-96c8-86ce803fe885",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "d372570b-a24a-4b21-a8d6-385b7098f6d1",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "Backlog (*.backlogtool.com)",
+            "scopes": [
+              {
+                "id": "6cc662a9-8eb7-4378-b94f-b711efa158c6",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-382ed642-bbb5-46fa-ab76-7f1b5633ac7b",
@@ -95,7 +629,216 @@
       "scope_in_count": 1,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "382ed642-bbb5-46fa-ab76-7f1b5633ac7b",
+        "native_id": "382ed642-bbb5-46fa-ab76-7f1b5633ac7b",
+        "organization_id": "08cc2873-685b-4143-8123-b66e39c7ec51",
+        "organization_name": "株式会社シンクロ・フード",
+        "organization_bounty_approved": true,
+        "organization_icon": "https://api.issuehunt.io/organizations/08cc2873-685b-4143-8123-b66e39c7ec51/avatar",
+        "languages": [
+          "en",
+          "jp"
+        ],
+        "test_forms": [],
+        "program_type": "bounty",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": "2024-06-20T12:44:48Z",
+        "cvss_version": "v4",
+        "reply_speed": 432000,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": {
+          "criticality_rewards": {
+            "informational": {
+              "from": 0,
+              "to": 5000
+            },
+            "low": {
+              "from": 5000,
+              "to": 10000
+            },
+            "medium": {
+              "from": 10000,
+              "to": 30000
+            },
+            "high": {
+              "from": 30000,
+              "to": 100000
+            },
+            "critical": {
+              "from": 100000,
+              "to": 300000
+            }
+          },
+          "vrts": []
+        },
+        "scope_groups": [
+          {
+            "id": "68893e81-961f-4f94-8606-fe14f8c78ecc",
+            "description": "This site will be a job site specializing in restaurants.\n\nWhen searching for vulnerabilities in the bug bounty program, please do not apply for jobs posted on the site.\nIf you apply, restaurants using our services will become suspicious.\nIf that situation persists, we will have to terminate the bug bounty program.\n\nAlso, do not receive scout settings!\n\nIf you would like to check the interaction after applying for a job, please use the following test account.\n\n・UserID\nbug-bounty@synchro-food.co.jp\n\n・Password\n*v,hnsl?7QZ0\n\nIf you have changed your scout receipt setting to \"Receive\", please change it to \"Do not receive\" before logging out.",
+            "types": [
+              "domain"
+            ],
+            "identifier": "https://job.inshokuten.com/",
+            "scopes": [
+              {
+                "id": "3129593d-0215-4733-9491-7c784c62f98b",
+                "criticality": "low",
+                "vrt_id": "server_side_injection|content_spoofing|email_html_injection"
+              },
+              {
+                "id": "bf5bf484-5693-4b13-ac5b-9561145cd421",
+                "criticality": "critical",
+                "vrt_id": "server_security_misconfiguration|using_default_credentials"
+              },
+              {
+                "id": "5b3f8854-1665-459a-a495-139fc867a1df",
+                "criticality": "medium",
+                "vrt_id": "server_security_misconfiguration|misconfigured_dns|basic_subdomain_takeover"
+              },
+              {
+                "id": "1bcd198f-4415-4245-9ba7-f0dd06b5ad3c",
+                "criticality": "high",
+                "vrt_id": "server_security_misconfiguration|misconfigured_dns|high_impact_subdomain_takeover"
+              },
+              {
+                "id": "4f344949-7648-44bd-a5e2-4856ee27ff7c",
+                "criticality": "low",
+                "vrt_id": "server_security_misconfiguration|misconfigured_dns|zone_transfer"
+              },
+              {
+                "id": "9ed599ba-df27-4b35-865b-4f60e56140d5",
+                "criticality": "informational",
+                "vrt_id": "server_security_misconfiguration|misconfigured_dns|missing_caa_record"
+              },
+              {
+                "id": "03b50255-50d6-4b4a-80a1-116b2722d03b",
+                "criticality": "medium",
+                "vrt_id": "server_security_misconfiguration|mail_server_misconfiguration|no_spoofing_protection_on_email_domain"
+              },
+              {
+                "id": "c807d5bf-79f7-40a9-a0aa-7c5de2825bbe",
+                "criticality": "informational",
+                "vrt_id": "server_security_misconfiguration|mail_server_misconfiguration|email_spoofing_to_spam_folder"
+              },
+              {
+                "id": "1b427d98-3bf7-4870-ac41-4ebaf837ca08",
+                "criticality": "informational",
+                "vrt_id": "server_security_misconfiguration|mail_server_misconfiguration|missing_or_misconfigured_spf_and_or_dkim"
+              },
+              {
+                "id": "11521760-e47e-4978-a65f-09e5410ee42a",
+                "criticality": "informational",
+                "vrt_id": "server_security_misconfiguration|mail_server_misconfiguration|email_spoofing_on_non_email_domain"
+              },
+              {
+                "id": "642e9453-bef5-4721-a7e5-2adb07d856c7",
+                "criticality": "low",
+                "vrt_id": "server_security_misconfiguration|dbms_misconfiguration|excessively_privileged_user_dba"
+              },
+              {
+                "id": "765496c5-d951-4901-892b-2f5f03ccf4f1",
+                "criticality": "low",
+                "vrt_id": "server_security_misconfiguration|lack_of_security_headers|cache_control_for_a_sensitive_page"
+              },
+              {
+                "id": "bf4bc484-c66f-4774-9989-492f3a1a9331",
+                "criticality": "low",
+                "vrt_id": "server_security_misconfiguration|waf_bypass|direct_server_access"
+              },
+              {
+                "id": "daa6e8d6-ad04-4081-a924-ca1030e9e3c3",
+                "criticality": "critical",
+                "vrt_id": "server_side_injection|file_inclusion|local"
+              },
+              {
+                "id": "d4aec534-fa78-42c5-a7a9-ac20980342bf",
+                "criticality": "critical",
+                "vrt_id": "server_side_injection|remote_code_execution_rce"
+              },
+              {
+                "id": "14c2cdc8-2906-4da0-963a-acd5df7b1bad",
+                "criticality": "critical",
+                "vrt_id": "server_side_injection|sql_injection"
+              },
+              {
+                "id": "c46a1f7d-e2c5-4fa3-9e78-af69961401db",
+                "criticality": "critical",
+                "vrt_id": "server_side_injection|xml_external_entity_injection_xxe"
+              },
+              {
+                "id": "80f1a1d1-ec56-48b9-bbbc-e096b0ed276e",
+                "criticality": "medium",
+                "vrt_id": "server_side_injection|http_response_manipulation|response_splitting_crlf"
+              },
+              {
+                "id": "ccd53643-c4df-4aa7-a382-0bc81e8c5af9",
+                "criticality": "medium",
+                "vrt_id": "server_side_injection|content_spoofing|iframe_injection"
+              },
+              {
+                "id": "ee21c1ec-fc6b-4368-8b0a-f0f84de60724",
+                "criticality": "low",
+                "vrt_id": "server_side_injection|content_spoofing|impersonation_via_broken_link_hijacking"
+              },
+              {
+                "id": "c3c05824-3c25-4efa-b7b1-b4addbdf91ee",
+                "criticality": "low",
+                "vrt_id": "server_side_injection|content_spoofing|external_authentication_injection"
+              },
+              {
+                "id": "186de54f-0dde-4a8c-943d-b0c2088dc3f1",
+                "criticality": "informational",
+                "vrt_id": "server_side_injection|content_spoofing|flash_based_external_authentication_injection"
+              },
+              {
+                "id": "4e9352d0-79aa-4646-b499-e2b839c1aff9",
+                "criticality": "informational",
+                "vrt_id": "server_side_injection|content_spoofing|email_hyperlink_injection_based_on_email_provider"
+              },
+              {
+                "id": "6d85a57e-7313-496c-9e0f-75aa2900766b",
+                "criticality": "informational",
+                "vrt_id": "server_side_injection|content_spoofing|text_injection"
+              },
+              {
+                "id": "dff027d0-17d8-4670-b14c-532f556e7093",
+                "criticality": "informational",
+                "vrt_id": "server_side_injection|content_spoofing|homograph_idn_based"
+              },
+              {
+                "id": "bee3f082-874c-4903-96ee-d104433cfb1a",
+                "criticality": "informational",
+                "vrt_id": "server_side_injection|content_spoofing|rtlo"
+              },
+              {
+                "id": "20124e5b-49e6-42d3-af91-40d2d6c6d1a7",
+                "criticality": "high",
+                "vrt_id": "broken_access_control|server_side_request_forgery_ssrf|internal_high_impact"
+              },
+              {
+                "id": "d4235b46-0bf4-4344-926c-7de5e0369e3e",
+                "criticality": "medium",
+                "vrt_id": "broken_access_control|server_side_request_forgery_ssrf|internal_scan_and_or_medium_impact"
+              },
+              {
+                "id": "84ce1682-3c82-4570-9cd1-e6a0d0d1655d",
+                "criticality": "low",
+                "vrt_id": "broken_access_control|server_side_request_forgery_ssrf|external"
+              },
+              {
+                "id": "b94467fa-9fa7-4403-9cda-caf094eed4ba",
+                "criticality": "critical",
+                "vrt_id": "insecure_os_firmware|command_injection"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-4111b261-0d45-4e9b-ac9f-36cfbc47c630",
@@ -114,7 +857,47 @@
       "scope_in_count": 1,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "techtouch-vdp",
+        "native_id": "4111b261-0d45-4e9b-ac9f-36cfbc47c630",
+        "organization_id": "8eb6c0a0-c515-4456-88d1-759bce0a77c0",
+        "organization_name": "Techtouch, Inc.",
+        "organization_bounty_approved": false,
+        "organization_icon": "https://api.issuehunt.io/organizations/8eb6c0a0-c515-4456-88d1-759bce0a77c0/avatar",
+        "languages": [
+          "en",
+          "jp"
+        ],
+        "test_forms": [],
+        "program_type": "vdp",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": null,
+        "cvss_version": "v4",
+        "reply_speed": 259200,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": null,
+        "scope_groups": [
+          {
+            "id": "7969aa0e-8f30-4b10-b587-c46fdc9b6bc8",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "*.techtouch.jp",
+            "scopes": [
+              {
+                "id": "5482f9cb-eb7e-4c6e-b0d4-056b863df05b",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-51518951-c3aa-48b9-b117-8a612e5a3d0e",
@@ -133,7 +916,47 @@
       "scope_in_count": 1,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "51518951-c3aa-48b9-b117-8a612e5a3d0e",
+        "native_id": "51518951-c3aa-48b9-b117-8a612e5a3d0e",
+        "organization_id": "0f6a2e1c-fad0-411c-bd61-853f8e3e8c3a",
+        "organization_name": "enigmo",
+        "organization_bounty_approved": false,
+        "organization_icon": "https://api.issuehunt.io/organizations/0f6a2e1c-fad0-411c-bd61-853f8e3e8c3a/avatar",
+        "languages": [
+          "en",
+          "jp"
+        ],
+        "test_forms": [],
+        "program_type": "vdp",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": "2023-07-06T08:47:16Z",
+        "cvss_version": "v3.1",
+        "reply_speed": 86400,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": null,
+        "scope_groups": [
+          {
+            "id": "6aef84d5-d839-456c-9243-e96f3206ac8b",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "buyma.com",
+            "scopes": [
+              {
+                "id": "6863244f-18f1-4898-9ace-8c637d95fa28",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-75563b98-3a9c-4ca3-956d-07b30d5d3962",
@@ -152,7 +975,117 @@
       "scope_in_count": 9,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "75563b98-3a9c-4ca3-956d-07b30d5d3962",
+        "native_id": "75563b98-3a9c-4ca3-956d-07b30d5d3962",
+        "organization_id": "79001730-5da3-49e5-8f1d-de00ff64dca2",
+        "organization_name": "CyberAgent, Inc.",
+        "organization_bounty_approved": true,
+        "organization_icon": "https://api.issuehunt.io/organizations/79001730-5da3-49e5-8f1d-de00ff64dca2/avatar",
+        "languages": [
+          "en",
+          "jp"
+        ],
+        "test_forms": [],
+        "program_type": "bounty",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": "2025-02-13T09:08:29Z",
+        "cvss_version": "v4",
+        "reply_speed": 432000,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": {
+          "criticality_rewards": {
+            "critical": {
+              "from": 100000,
+              "to": 300000
+            },
+            "low": {
+              "from": 10000,
+              "to": 10000
+            },
+            "medium": {
+              "from": 30000,
+              "to": 30000
+            },
+            "high": {
+              "from": 100000,
+              "to": 100000
+            },
+            "informational": {
+              "from": 0,
+              "to": 0
+            }
+          },
+          "vrts": []
+        },
+        "scope_groups": [
+          {
+            "id": "b09de76f-f431-41be-b9f9-087401ced9e4",
+            "description": null,
+            "types": [
+              "ios"
+            ],
+            "identifier": "https://apps.apple.com/jp/app/id1074866833",
+            "scopes": [
+              {
+                "id": "143a90e2-e7b6-4da4-a039-6b6ae5530bad",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "17b3de10-ce29-4c1a-bdf5-8cbfda4db93c",
+            "description": null,
+            "types": [
+              "domain",
+              "api"
+            ],
+            "identifier": "*.abema.io, *.abem.io, *.abema-tv.com, *.abema-tv.org",
+            "scopes": [
+              {
+                "id": "3b9c09cf-7ac8-4938-bba2-274b1b1ff5b9",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "63499aa4-5502-408f-b45c-96921d8dee50",
+            "description": null,
+            "types": [
+              "android"
+            ],
+            "identifier": "https://play.google.com/store/apps/dev?id=6759178670051565700&hl=ja",
+            "scopes": [
+              {
+                "id": "f4834b0d-cc29-4ce4-81b3-79e7e7b96069",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "e9a3ff22-5da3-423b-8922-cc1360445aa4",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "abema.tv, *.abema.tv, contents-abema.com",
+            "scopes": [
+              {
+                "id": "96f927fe-40be-4ba7-8556-eece447a1517",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-8a0a4ce9-1bdd-4b37-a848-1dff7640c813",
@@ -171,7 +1104,47 @@
       "scope_in_count": 1,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "8a0a4ce9-1bdd-4b37-a848-1dff7640c813",
+        "native_id": "8a0a4ce9-1bdd-4b37-a848-1dff7640c813",
+        "organization_id": "850fb7ab-cc02-48af-9aad-ba1bd03a2a99",
+        "organization_name": "CodeHarborHub",
+        "organization_bounty_approved": false,
+        "organization_icon": "https://api.issuehunt.io/organizations/850fb7ab-cc02-48af-9aad-ba1bd03a2a99/avatar",
+        "languages": [
+          "jp",
+          "en"
+        ],
+        "test_forms": [],
+        "program_type": "vdp",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": null,
+        "cvss_version": "v4",
+        "reply_speed": null,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": null,
+        "scope_groups": [
+          {
+            "id": "26512ea5-0d09-49f3-ac7e-cdaffdd106f0",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "https://ajay-dhangar.github.io/code-harbor-hub/",
+            "scopes": [
+              {
+                "id": "a06f42ea-62eb-4be3-ba14-c131523bdfaf",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-934464b6-8494-487f-8d7c-dc5d00df8c76",
@@ -190,7 +1163,211 @@
       "scope_in_count": 1,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "934464b6-8494-487f-8d7c-dc5d00df8c76",
+        "native_id": "934464b6-8494-487f-8d7c-dc5d00df8c76",
+        "organization_id": "7cd69410-127d-4a87-b71f-88bda599dc0f",
+        "organization_name": "オフィスコム株式会社",
+        "organization_bounty_approved": true,
+        "organization_icon": "https://api.issuehunt.io/organizations/7cd69410-127d-4a87-b71f-88bda599dc0f/avatar",
+        "languages": [
+          "jp",
+          "en"
+        ],
+        "test_forms": [
+          {
+            "id": "8e3a5453-1c09-44d4-a7e2-54fa873c9d84",
+            "title": "Testing Guidelines for User Accounts & Orders"
+          }
+        ],
+        "program_type": "bounty",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": "2025-09-08T01:11:02Z",
+        "cvss_version": "v4",
+        "reply_speed": null,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": {
+          "criticality_rewards": {
+            "low": {
+              "from": 0,
+              "to": 0
+            },
+            "informational": {
+              "from": 0,
+              "to": 0
+            },
+            "medium": {
+              "from": 0,
+              "to": 10000
+            },
+            "high": {
+              "from": 5000,
+              "to": 30000
+            },
+            "critical": {
+              "from": 10000,
+              "to": 50000
+            }
+          },
+          "vrts": []
+        },
+        "scope_groups": [
+          {
+            "id": "65502ac0-4f8d-4398-be7b-8812c212ffb4",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "https://www.office-com.jp/",
+            "scopes": [
+              {
+                "id": "9ab4d2e3-1059-4bf5-8e58-319186e47ac8",
+                "criticality": "critical",
+                "vrt_id": "server_side_injection|sql_injection"
+              },
+              {
+                "id": "c460ed24-4cb7-4d67-8104-4269965b954b",
+                "criticality": "critical",
+                "vrt_id": "server_side_injection|file_inclusion|local"
+              },
+              {
+                "id": "1ad9e63d-ba0a-4a39-aa0d-152bafa1fd81",
+                "criticality": "critical",
+                "vrt_id": "server_side_injection|remote_code_execution_rce"
+              },
+              {
+                "id": "e63a3ff0-1655-41d6-9daa-8e5616d5afed",
+                "criticality": "critical",
+                "vrt_id": "server_security_misconfiguration|using_default_credentials"
+              },
+              {
+                "id": "ee155e7e-3bb9-4d46-92ff-57099629f613",
+                "criticality": "informational",
+                "vrt_id": "using_components_with_known_vulnerabilities|captcha_bypass|ocr_optical_character_recognition"
+              },
+              {
+                "id": "f20ff4ec-aa86-4faf-bb32-a745e1dfdf66",
+                "criticality": "high",
+                "vrt_id": "sensitive_data_exposure|weak_password_reset_implementation|token_leakage_via_host_header_poisoning"
+              },
+              {
+                "id": "6021859d-646f-49e3-9f87-eb4a251f03ef",
+                "criticality": "medium",
+                "vrt_id": "broken_authentication_and_session_management|session_fixation|remote_attack_vector"
+              },
+              {
+                "id": "aa26f918-c625-4f27-bbe4-90ca364a58d9",
+                "criticality": "critical",
+                "vrt_id": "sensitive_data_exposure|disclosure_of_secrets|for_publicly_accessible_asset"
+              },
+              {
+                "id": "50193773-c235-4a08-b669-bf7ab4c1f39f",
+                "criticality": "medium",
+                "vrt_id": "sensitive_data_exposure|exif_geolocation_data_not_stripped_from_uploaded_images|automatic_user_enumeration"
+              },
+              {
+                "id": "8b66edf7-d8b2-46fb-be87-4aab779b930a",
+                "criticality": "critical",
+                "vrt_id": "broken_cryptography|cryptographic_flaw|incorrect_usage"
+              },
+              {
+                "id": "7c49b41b-4935-4f80-99f4-056d73b8503a",
+                "criticality": "high",
+                "vrt_id": "insecure_os_firmware|hardcoded_password|non_privileged_user"
+              },
+              {
+                "id": "2fcd52e5-4a5f-4575-8c9a-5e6e0ccbd203",
+                "criticality": "medium",
+                "vrt_id": "broken_authentication_and_session_management|two_fa_bypass"
+              },
+              {
+                "id": "4dc0dea7-0f3f-4459-a219-47deb6d2afb4",
+                "criticality": "critical",
+                "vrt_id": "broken_authentication_and_session_management|authentication_bypass"
+              },
+              {
+                "id": "5bcedba9-328d-4d24-a728-98e4d5b4cc15",
+                "criticality": "medium",
+                "vrt_id": "server_side_injection|content_spoofing|iframe_injection"
+              },
+              {
+                "id": "22e9a914-d426-4283-a5c4-98ae8f376f6a",
+                "criticality": "medium",
+                "vrt_id": "server_side_injection|http_response_manipulation|response_splitting_crlf"
+              },
+              {
+                "id": "788b5dee-0033-4506-8614-95c520682d5b",
+                "criticality": "critical",
+                "vrt_id": "server_side_injection|xml_external_entity_injection_xxe"
+              },
+              {
+                "id": "f9c3729f-7e17-4499-9682-ac03f8968822",
+                "criticality": "medium",
+                "vrt_id": "application_level_denial_of_service_dos|high_impact_and_or_medium_difficulty"
+              },
+              {
+                "id": "8b08e816-0dfa-49b5-8090-e5720a3b0ef9",
+                "criticality": "high",
+                "vrt_id": "cross_site_scripting_xss|stored|non_admin_to_anyone"
+              },
+              {
+                "id": "f5e8341b-69a5-4c1c-93e7-f450dded98bd",
+                "criticality": "medium",
+                "vrt_id": "cross_site_scripting_xss|reflected|non_self"
+              },
+              {
+                "id": "6c57d9e6-8793-406e-a718-370ac4a116e0",
+                "criticality": "medium",
+                "vrt_id": "cross_site_scripting_xss|stored|url_based"
+              },
+              {
+                "id": "d6d4f530-c298-4f7a-832e-f5fd047263ce",
+                "criticality": "high",
+                "vrt_id": "broken_access_control|server_side_request_forgery_ssrf|internal_high_impact"
+              },
+              {
+                "id": "e6383ca3-9254-47ba-a299-b68be639f636",
+                "criticality": "medium",
+                "vrt_id": "cross_site_scripting_xss|stored|privileged_user_to_privilege_elevation"
+              },
+              {
+                "id": "405ac897-a7de-4695-abfa-431e1f95d425",
+                "criticality": "medium",
+                "vrt_id": "sensitive_data_exposure|disclosure_of_secrets|for_internal_asset"
+              },
+              {
+                "id": "ac918a21-7d9d-4c30-a4ca-8b2c530f7550",
+                "criticality": "medium",
+                "vrt_id": "broken_access_control|server_side_request_forgery_ssrf|internal_scan_and_or_medium_impact"
+              },
+              {
+                "id": "9e8bbadc-5312-4114-9241-8785ed9f7d62",
+                "criticality": "high",
+                "vrt_id": "cross_site_request_forgery_csrf|application_wide"
+              },
+              {
+                "id": "50c006a5-42d4-48c9-b373-c6cb864439dd",
+                "criticality": "high",
+                "vrt_id": "application_level_denial_of_service_dos|critical_impact_and_or_easy_difficulty"
+              },
+              {
+                "id": "a73dfd9b-a688-4db0-b1cc-5f7573728b6e",
+                "criticality": "critical",
+                "vrt_id": "insecure_os_firmware|hardcoded_password|privileged_user"
+              },
+              {
+                "id": "c34ce0ca-53ca-4000-a43e-c3c682ddab27",
+                "criticality": "critical",
+                "vrt_id": "insecure_os_firmware|command_injection"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-938e2130-1df6-46e6-ba68-214c6afdc088",
@@ -209,7 +1386,55 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "938e2130-1df6-46e6-ba68-214c6afdc088",
+        "native_id": "938e2130-1df6-46e6-ba68-214c6afdc088",
+        "organization_id": "9c2cd8e0-f40e-4e58-8423-4badb7acca32",
+        "organization_name": "エコナビスタ株式会社",
+        "organization_bounty_approved": true,
+        "organization_icon": "https://api.issuehunt.io/organizations/9c2cd8e0-f40e-4e58-8423-4badb7acca32/avatar",
+        "languages": [
+          "en",
+          "jp"
+        ],
+        "test_forms": [],
+        "program_type": "bounty",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": "2026-04-27T01:37:11Z",
+        "cvss_version": "v4",
+        "reply_speed": 864000,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": {
+          "criticality_rewards": {
+            "informational": {
+              "from": 0,
+              "to": 5000
+            },
+            "low": {
+              "from": 5000,
+              "to": 10000
+            },
+            "medium": {
+              "from": 10000,
+              "to": 30000
+            },
+            "high": {
+              "from": 30000,
+              "to": 100000
+            },
+            "critical": {
+              "from": 100000,
+              "to": 300000
+            }
+          },
+          "vrts": []
+        },
+        "scope_groups": []
+      }
     },
     {
       "id": "issuehunt-a331fa90-426e-40e4-949a-6ba745b6d800",
@@ -228,7 +1453,96 @@
       "scope_in_count": 1,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "a331fa90-426e-40e4-949a-6ba745b6d800",
+        "native_id": "a331fa90-426e-40e4-949a-6ba745b6d800",
+        "organization_id": "ced6cb58-6a15-4c4b-b8d5-50d53f3bc85a",
+        "organization_name": "Coincheck,Inc.",
+        "organization_bounty_approved": true,
+        "organization_icon": "https://api.issuehunt.io/files/ODQxZDUzODYtZGQ1Yy00YmMxLTg1MTktZWE3OGU3NWMwMTUw.cHJpbWFyeTMucG5nLThkOWIzYjEwLTM2YTQtNGE3Yi05MWQ5LWEwMzdmZWMxN2ZkZA==",
+        "languages": [
+          "en",
+          "jp"
+        ],
+        "test_forms": [],
+        "program_type": "bounty",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": "2023-09-22T10:13:09Z",
+        "cvss_version": "v4",
+        "reply_speed": 432000,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": {
+          "criticality_rewards": {
+            "informational": {
+              "from": 0,
+              "to": 5000
+            },
+            "low": {
+              "from": 5000,
+              "to": 10000
+            },
+            "medium": {
+              "from": 10000,
+              "to": 30000
+            },
+            "high": {
+              "from": 30000,
+              "to": 100000
+            },
+            "critical": {
+              "from": 100000,
+              "to": 300000
+            }
+          },
+          "vrts": []
+        },
+        "scope_groups": [
+          {
+            "id": "fb35f00f-89c1-4151-8e3c-21e33d009153",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "https://coincheck.com/",
+            "scopes": [
+              {
+                "id": "28dd5a8d-390a-4bc7-9227-4f18031b51e1",
+                "criticality": "critical",
+                "vrt_id": "server_side_injection|sql_injection"
+              },
+              {
+                "id": "811af44a-6507-4d21-92fa-07e1354b9754",
+                "criticality": "critical",
+                "vrt_id": "broken_authentication_and_session_management|authentication_bypass"
+              },
+              {
+                "id": "671dcfbc-590b-4176-8627-773c92659630",
+                "criticality": "flex",
+                "vrt_id": "cross_site_request_forgery_csrf|action_specific|unauthenticated_action"
+              },
+              {
+                "id": "1d36e87b-5782-4455-8e8e-96554fb3494e",
+                "criticality": "informational",
+                "vrt_id": "cross_site_request_forgery_csrf|action_specific|logout"
+              },
+              {
+                "id": "509a5fee-13e4-4877-a7b2-2e8e2269b1d6",
+                "criticality": "flex",
+                "vrt_id": "cross_site_request_forgery_csrf|action_specific|authenticated_action"
+              },
+              {
+                "id": "b643633b-a059-42b2-ae23-637c3d663d0f",
+                "criticality": "critical",
+                "vrt_id": "server_side_injection|remote_code_execution_rce"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-ae6dfbc8-7019-48bf-bf96-1a6880f779a8",
@@ -247,7 +1561,28 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "invite_only",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "ae6dfbc8-7019-48bf-bf96-1a6880f779a8",
+        "native_id": "ae6dfbc8-7019-48bf-bf96-1a6880f779a8",
+        "organization_id": "c7acdeea-2a73-422b-818d-a827477b224a",
+        "organization_name": "Finatext Holdings Ltd.",
+        "organization_bounty_approved": true,
+        "organization_icon": "https://api.issuehunt.io/files/YTFhOTY0NDgtZTVmOS00MTA4LWE2NzEtZTA0OWYzMDU4YTEw.ZmluYXRleHRfaWNvbi5wbmctNzZmN2M1OGQtZjdhOC00MDllLTk0NmYtYTAyNGYxZTRiOTkz",
+        "languages": [],
+        "test_forms": [],
+        "program_type": "bounty",
+        "visibility": "application",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": null,
+        "cvss_version": "v4",
+        "reply_speed": 0,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": null,
+        "scope_groups": []
+      }
     },
     {
       "id": "issuehunt-af9b92c0-f1cd-4e89-b5f4-e7b6f9bfd57a",
@@ -266,7 +1601,47 @@
       "scope_in_count": 1,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "af9b92c0-f1cd-4e89-b5f4-e7b6f9bfd57a",
+        "native_id": "af9b92c0-f1cd-4e89-b5f4-e7b6f9bfd57a",
+        "organization_id": "6e2b8579-12cd-4777-997b-9850be8ab6d2",
+        "organization_name": "Huckleberry, Inc.",
+        "organization_bounty_approved": false,
+        "organization_icon": "https://api.issuehunt.io/organizations/6e2b8579-12cd-4777-997b-9850be8ab6d2/avatar",
+        "languages": [
+          "jp",
+          "en"
+        ],
+        "test_forms": [],
+        "program_type": "vdp",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": null,
+        "cvss_version": "v4",
+        "reply_speed": 259200,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": null,
+        "scope_groups": [
+          {
+            "id": "8ee09d1a-fafa-431b-98d4-7043c26c0c22",
+            "description": null,
+            "types": [
+              "spa"
+            ],
+            "identifier": "https://comm-chat-app-vdp-store-st.web.app/",
+            "scopes": [
+              {
+                "id": "77579cfb-70cc-4153-aa8a-f635952bce1b",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-ba49004c-6364-40ce-913f-0d4691d4d1f4",
@@ -285,7 +1660,257 @@
       "scope_in_count": 13,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "hennge-vdp",
+        "native_id": "ba49004c-6364-40ce-913f-0d4691d4d1f4",
+        "organization_id": "ee1d3feb-6c1f-4261-923e-fb558b6d6976",
+        "organization_name": "HENNGE",
+        "organization_bounty_approved": true,
+        "organization_icon": "https://api.issuehunt.io/organizations/ee1d3feb-6c1f-4261-923e-fb558b6d6976/avatar",
+        "languages": [
+          "jp",
+          "en"
+        ],
+        "test_forms": [],
+        "program_type": "vdp",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": null,
+        "cvss_version": "v4",
+        "reply_speed": 432000,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": null,
+        "scope_groups": [
+          {
+            "id": "0aef4f69-4c8b-4f9a-bd46-a232e41f263e",
+            "description": "HENNGE Access Control",
+            "types": [
+              "domain"
+            ],
+            "identifier": "ap.ssso.hdems.com, admin.auth.hennge.com",
+            "scopes": [
+              {
+                "id": "c8a532cc-ddc5-4a52-9516-41668a862dab",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "0bf17b74-12ac-4376-a56f-b2425235fe60",
+            "description": "HENNGE Email DLP",
+            "types": [
+              "domain"
+            ],
+            "identifier": "console.mo.hdems.com",
+            "scopes": [
+              {
+                "id": "c1ac9c3c-e3a3-4f0e-a3cd-e6c2fe401b94",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "c097abd8-3520-430b-b349-723b7ba0ad98",
+            "description": "HENNGE Email Archive",
+            "types": [
+              "domain"
+            ],
+            "identifier": "console.hdems.com",
+            "scopes": [
+              {
+                "id": "0c483aea-371a-4192-a336-81185b0d62c4",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "83bf84b3-f3a2-4a0e-90b6-769b0acb5392",
+            "description": "Tadrill",
+            "types": [
+              "domain"
+            ],
+            "identifier": "console.tadrill.com",
+            "scopes": [
+              {
+                "id": "29f54767-04b5-46ea-ae03-c1d234ba0a07",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "4cfb75c2-ec22-442b-a894-8892e0f35f68",
+            "description": "HENNGE File DLP",
+            "types": [
+              "domain"
+            ],
+            "identifier": "*.saascore.app",
+            "scopes": [
+              {
+                "id": "242de6fb-8c38-47d2-a1fa-1f7afd616bc0",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "da984971-6d74-4197-a3d9-e9a8091576e9",
+            "description": "HENNGE Secure Transfer",
+            "types": [
+              "domain"
+            ],
+            "identifier": "*.transfer.hennge.com",
+            "scopes": [
+              {
+                "id": "395cf831-49ea-4edf-9ad0-399f5f80fb0a",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "3a64312c-a30b-412a-a273-c18d5927df71",
+            "description": null,
+            "types": [
+              "ios"
+            ],
+            "identifier": "HENNGE Secure Browser",
+            "scopes": [
+              {
+                "id": "f376df64-ad34-4cb3-ac8c-f7414ac6581d",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "8e565c84-6cf8-4a5f-8ba7-dcede052ce7b",
+            "description": null,
+            "types": [
+              "android"
+            ],
+            "identifier": "HENNGE Secure Browser",
+            "scopes": [
+              {
+                "id": "6998648d-445d-451f-b059-c7c8d964957f",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "2c869e9a-d3d8-4bfb-a86f-780325622bb5",
+            "description": null,
+            "types": [
+              "executable"
+            ],
+            "identifier": "HENNGE Secure Browser",
+            "scopes": [
+              {
+                "id": "246575ab-8c14-427a-9003-c4d9d3347eb6",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "21bdb0b9-f431-44f5-a4bb-03711877b2c4",
+            "description": null,
+            "types": [
+              "ios"
+            ],
+            "identifier": "HENNGE Lock",
+            "scopes": [
+              {
+                "id": "ae3a6564-abbf-45fc-ba6c-015fa8fbad09",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "c1fc372d-9856-4aa2-9b78-54131560fb76",
+            "description": null,
+            "types": [
+              "android"
+            ],
+            "identifier": "HENNGE Lock",
+            "scopes": [
+              {
+                "id": "bbe7a22c-1484-47e2-b2b9-6d928b61dd74",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "14d4049c-1ed1-4900-afc3-a92588702155",
+            "description": "Homepage",
+            "types": [
+              "other"
+            ],
+            "identifier": "hennge.com",
+            "scopes": [
+              {
+                "id": "2781c3b5-885e-442d-9f2b-f9e7be9a8db7",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "4117a016-9754-487a-988b-0fb4143f94c2",
+            "description": "HENNGE Access Control API",
+            "types": [
+              "api"
+            ],
+            "identifier": "api.auth.hennge.com",
+            "scopes": [
+              {
+                "id": "b09758c7-ff2f-4972-855b-15fdfb1b9cf6",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "2adc39b7-09e5-4ca1-a14f-f23331b57dc4",
+            "description": "HENNGE Engineer Admission Challenge",
+            "types": [
+              "domain"
+            ],
+            "identifier": "challenge.hennge.com",
+            "scopes": [
+              {
+                "id": "ce83d39e-3ef6-4a02-a608-c68e9e7218f0",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "36657026-f4d3-4456-ba3a-b1cf230b993c",
+            "description": "Customers Mail Cloud",
+            "types": [
+              "domain"
+            ],
+            "identifier": "smtps.jp",
+            "scopes": [
+              {
+                "id": "3f466258-e80c-4704-b1ca-598fe46ca5a3",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-c8ad439f-d66a-4e0b-96a1-03399f07b7f2",
@@ -304,7 +1929,62 @@
       "scope_in_count": 6,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "c8ad439f-d66a-4e0b-96a1-03399f07b7f2",
+        "native_id": "c8ad439f-d66a-4e0b-96a1-03399f07b7f2",
+        "organization_id": "21be2e14-ef63-4906-82c4-2a7ff58d02d2",
+        "organization_name": "株式会社SUBARU",
+        "organization_bounty_approved": false,
+        "organization_icon": "https://api.issuehunt.io/organizations/21be2e14-ef63-4906-82c4-2a7ff58d02d2/avatar",
+        "languages": [
+          "jp",
+          "en"
+        ],
+        "test_forms": [],
+        "program_type": "vdp",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": null,
+        "cvss_version": "v4",
+        "reply_speed": 432000,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": null,
+        "scope_groups": [
+          {
+            "id": "98abc382-1c08-47e2-8e20-30e1f0859adc",
+            "description": "除外事項：本プログラムから除外される脆弱性は以下の通りです。\n　　　　（SUBARUは、報告がプログラム要件を満たしているか除外するかを判断する裁量を有しています。）\n　　　　\n　　　　・セキュリティへの影響が低いまたは悪用可能性が低い脆弱性\n　　　　・SUBARUの管理範囲外にある脆弱性（例： SUBARU純正品以外のアクセサリ用品部品など）\n　　　　・物理的破壊や不正な改造を必要とするもの\n　　　　・現行ではない車両ソフトウェア\n　　　　・SUBARUがすでに把握し、修復プロセスを開始しているもの",
+            "types": [
+              "other"
+            ],
+            "identifier": "SUBARUの車両",
+            "scopes": [
+              {
+                "id": "6cdc141e-ca43-4a55-9c45-884fc518f717",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "3d2e3183-e8ab-436c-818e-8429cee2de44",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "*subaru.co.jp *subaru.jp *subaru.com *subaru-sia.com *subaru.ca",
+            "scopes": [
+              {
+                "id": "9dbde9b3-9a79-4436-93b0-19d854591b05",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-d219fa72-0aec-4e5b-9130-73d1e22192d9",
@@ -323,7 +2003,71 @@
       "scope_in_count": 1,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "d219fa72-0aec-4e5b-9130-73d1e22192d9",
+        "native_id": "d219fa72-0aec-4e5b-9130-73d1e22192d9",
+        "organization_id": "bff51d11-43b7-44d5-a1c8-379a2c680894",
+        "organization_name": "New Innovations Inc",
+        "organization_bounty_approved": true,
+        "organization_icon": null,
+        "languages": [
+          "jp",
+          "en"
+        ],
+        "test_forms": [],
+        "program_type": "bounty",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": "2023-06-27T08:09:05Z",
+        "cvss_version": "v3.1",
+        "reply_speed": 86400,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": {
+          "criticality_rewards": {
+            "informational": {
+              "from": 0,
+              "to": 5000
+            },
+            "low": {
+              "from": 5000,
+              "to": 10000
+            },
+            "medium": {
+              "from": 10000,
+              "to": 30000
+            },
+            "high": {
+              "from": 30000,
+              "to": 100000
+            },
+            "critical": {
+              "from": 100000,
+              "to": 300000
+            }
+          },
+          "vrts": []
+        },
+        "scope_groups": [
+          {
+            "id": "bf531469-9f7f-4b1a-9e55-e7498880b34a",
+            "description": "### Japanese\nこのAPIは下記のアプリで利用されています。\nこのアプリでは、AIカフェロボットroot Cのコーヒーの注文や、AIによるコーヒーのパーソナライズ診断を行うことが出来ます。\n\n- iOS: https://apps.apple.com/app/id1499337677?mt=8\n- Android: https://play.google.com/store/apps/details?id=cafe.rootc&referrer=adjust_reftag%3DcRPbEQUWrmSFH%26utm_source%3Droot%2BC%2BLP%2B%2528begin%2B2020autumn%2529%26utm_campaign%3D2020autumn%26utm_content%3DrootCsite\n\n### English\nThis API is utilized in the apps listed below. In these apps, you can order coffee from the AI cafe robot \"root C\", and also make use of AI for personalized coffee diagnostics.\n\n- iOS: https://apps.apple.com/app/id1499337677?mt=8\n- Android: https://play.google.com/store/apps/details?id=cafe.rootc&referrer=adjust_reftag%3DcRPbEQUWrmSFH%26utm_source%3Droot%2BC%2BLP%2B%2528begin%2B2020autumn%2529%26utm_campaign%3D2020autumn%26utm_content%3DrootCsite",
+            "types": [
+              "api"
+            ],
+            "identifier": "https://api.rootc.cafe/front",
+            "scopes": [
+              {
+                "id": "8f7e8643-caa9-4f91-882f-8fe858e5cb6f",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-d7c3def6-9500-469d-b114-e5dd71d39621",
@@ -342,7 +2086,88 @@
       "scope_in_count": 2,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "d7c3def6-9500-469d-b114-e5dd71d39621",
+        "native_id": "d7c3def6-9500-469d-b114-e5dd71d39621",
+        "organization_id": "b395a666-f278-421d-a32c-c59240a172eb",
+        "organization_name": "LINE WORKS",
+        "organization_bounty_approved": true,
+        "organization_icon": "https://api.issuehunt.io/organizations/b395a666-f278-421d-a32c-c59240a172eb/avatar",
+        "languages": [
+          "en",
+          "jp"
+        ],
+        "test_forms": [],
+        "program_type": "bounty",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": "2024-03-29T10:08:14Z",
+        "cvss_version": "v4",
+        "reply_speed": 259200,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": {
+          "criticality_rewards": {
+            "informational": {
+              "from": 0,
+              "to": 5000
+            },
+            "critical": {
+              "from": 100000,
+              "to": 300000
+            },
+            "high": {
+              "from": 30000,
+              "to": 100000
+            },
+            "medium": {
+              "from": 10000,
+              "to": 30000
+            },
+            "low": {
+              "from": 5000,
+              "to": 10000
+            }
+          },
+          "vrts": []
+        },
+        "scope_groups": [
+          {
+            "id": "ae9787f2-29ad-446f-9cc5-46989cac2b02",
+            "description": "*.line-works.com",
+            "types": [
+              "domain"
+            ],
+            "identifier": "line-works.com",
+            "scopes": [
+              {
+                "id": "f3634ffe-268a-4ccf-a297-c1b24cc1fd91",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "53a14d5e-86f4-4ff9-93cb-bfbdf41d45f8",
+            "description": "LINE WORKS iOS Version\nLINE WORKS Android Version\nLINE WORKS Windows Version\nLINE WORKS MacOS Version",
+            "types": [
+              "ios",
+              "android",
+              "executable"
+            ],
+            "identifier": "https://line-works.com/download/",
+            "scopes": [
+              {
+                "id": "4fcd6751-67ae-43de-a120-e5a65e9747a1",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-db5804cf-1391-483c-84ac-6d398dbce725",
@@ -361,7 +2186,86 @@
       "scope_in_count": 2,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "db5804cf-1391-483c-84ac-6d398dbce725",
+        "native_id": "db5804cf-1391-483c-84ac-6d398dbce725",
+        "organization_id": "627dd2d5-753d-4466-84e4-f070e8606076",
+        "organization_name": "株式会社KECAK",
+        "organization_bounty_approved": true,
+        "organization_icon": null,
+        "languages": [
+          "en",
+          "jp"
+        ],
+        "test_forms": [],
+        "program_type": "bounty",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": "2025-07-10T04:53:01Z",
+        "cvss_version": "v4",
+        "reply_speed": 86400,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": {
+          "criticality_rewards": {
+            "informational": {
+              "from": 0,
+              "to": 5000
+            },
+            "medium": {
+              "from": 10000,
+              "to": 30000
+            },
+            "critical": {
+              "from": 100000,
+              "to": 300000
+            },
+            "high": {
+              "from": 30000,
+              "to": 100000
+            },
+            "low": {
+              "from": 5000,
+              "to": 10000
+            }
+          },
+          "vrts": []
+        },
+        "scope_groups": [
+          {
+            "id": "60b58203-285a-434d-8c86-830efd215f36",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "https://oripaone.jp/",
+            "scopes": [
+              {
+                "id": "f2b323fa-2d89-4c52-9a67-fc7a208dde19",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "7e03771d-f9ef-4639-85ed-cd900d675148",
+            "description": null,
+            "types": [
+              "api"
+            ],
+            "identifier": "https://api.oripaone.jp/",
+            "scopes": [
+              {
+                "id": "444bc3d7-82a5-445e-a33d-810791d90d1e",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-e06d7467-780c-497e-ad7c-1309d591c785",
@@ -380,7 +2284,161 @@
       "scope_in_count": 7,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "e06d7467-780c-497e-ad7c-1309d591c785",
+        "native_id": "e06d7467-780c-497e-ad7c-1309d591c785",
+        "organization_id": "8d48f4a5-a367-4bad-8d0f-31beafe4da97",
+        "organization_name": "株式会社GMW",
+        "organization_bounty_approved": true,
+        "organization_icon": "https://api.issuehunt.io/organizations/8d48f4a5-a367-4bad-8d0f-31beafe4da97/avatar",
+        "languages": [
+          "en",
+          "jp"
+        ],
+        "test_forms": [],
+        "program_type": "bounty",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": "2025-05-08T04:00:23Z",
+        "cvss_version": "v4",
+        "reply_speed": null,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": {
+          "criticality_rewards": {
+            "high": {
+              "from": 5000,
+              "to": 10000
+            },
+            "low": {
+              "from": 0,
+              "to": 1000
+            },
+            "medium": {
+              "from": 1000,
+              "to": 5000
+            },
+            "critical": {
+              "from": 10000,
+              "to": 10000
+            },
+            "informational": {
+              "from": 0,
+              "to": 500
+            }
+          },
+          "vrts": []
+        },
+        "scope_groups": [
+          {
+            "id": "2fca00ca-1d43-47bd-80a4-c24b82ec58c8",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "pictsquare.net",
+            "scopes": [
+              {
+                "id": "2acc3151-a0ed-4ac8-9a32-f9fdb2d17b5d",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "acd41624-b979-4a0e-87fd-03be3117e984",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "https://convhub.cloud/forms/index2",
+            "scopes": [
+              {
+                "id": "235da167-e26d-4aff-a03b-d6a73ef041bc",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "e12b42b0-2a71-404a-98d1-128780118300",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "opnet.site",
+            "scopes": [
+              {
+                "id": "5b64cc59-a46a-4f5c-b9f6-12e6b292a4fb",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "2f7c3eef-b011-49b5-9c74-3e4aac3431f6",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "pictbland.net",
+            "scopes": [
+              {
+                "id": "735d7d5a-61ae-4973-b05f-76bf0120168a",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "1b900e13-abb9-456d-a969-6ece8ddc7ca0",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "mxentry.net",
+            "scopes": [
+              {
+                "id": "db7706f2-9572-4d72-bbb6-3b6b9bd803be",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "66658dab-6f93-4d58-ac5c-2ebf896613db",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "kawasemi.cloud",
+            "scopes": [
+              {
+                "id": "e11a8b1a-8030-422a-9771-74e034480cc3",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "aabc2dec-96a4-447c-a560-433004e72f61",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "pictspace.net",
+            "scopes": [
+              {
+                "id": "438efbd3-cc55-478a-bcae-b9f5381f53cb",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-e903e850-32ea-476b-b941-d05149052abe",
@@ -399,7 +2457,47 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "e903e850-32ea-476b-b941-d05149052abe",
+        "native_id": "e903e850-32ea-476b-b941-d05149052abe",
+        "organization_id": "2775b003-f1fb-432e-a347-d9b254d87e08",
+        "organization_name": "SEGASammy Holdings",
+        "organization_bounty_approved": true,
+        "organization_icon": null,
+        "languages": [
+          "jp",
+          "en"
+        ],
+        "test_forms": [],
+        "program_type": "vdp",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": null,
+        "cvss_version": "v4",
+        "reply_speed": 86400,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": null,
+        "scope_groups": [
+          {
+            "id": "f4faa96e-234f-4e5c-9307-6710e7374ba5",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": null,
+            "scopes": [
+              {
+                "id": "d102a336-7519-4f43-83c7-c1049549a4cc",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-f2eab25e-6a83-4a6c-bc26-409316a40a55",
@@ -418,7 +2516,47 @@
       "scope_in_count": 1,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "f2eab25e-6a83-4a6c-bc26-409316a40a55",
+        "native_id": "f2eab25e-6a83-4a6c-bc26-409316a40a55",
+        "organization_id": "81f070f2-eb70-484a-83d8-36c3afd23c70",
+        "organization_name": "IssueHunt",
+        "organization_bounty_approved": true,
+        "organization_icon": "https://api.issuehunt.io/files/OGRjODMwZGMtMjBlMy00MDNlLWIwNGItMTU4MTYzMDMwNWFj.aXNzdWVodW50LWxvZ28tdjEucG5nLTViMGY5NDg5LThkNjEtNDdlNi05OGMwLWI4NjJiZTQzZDE3Zg==",
+        "languages": [
+          "jp",
+          "en"
+        ],
+        "test_forms": [],
+        "program_type": "vdp",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": "2023-06-08T04:47:54Z",
+        "cvss_version": "v3.1",
+        "reply_speed": 432000,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": null,
+        "scope_groups": [
+          {
+            "id": "1d79c7d1-6e08-48db-bbfa-bb8b5dde73d9",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "issuehunt.io",
+            "scopes": [
+              {
+                "id": "1e864471-5b19-4e8e-933e-ec95c3aa2f8d",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-f45d56d8-0f90-4e82-996a-8e9b63c13ed7",
@@ -437,7 +2575,47 @@
       "scope_in_count": 1,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "bandai-VDP",
+        "native_id": "f45d56d8-0f90-4e82-996a-8e9b63c13ed7",
+        "organization_id": "eca57eec-1260-42f0-8fc9-1a2fa9cf8cd5",
+        "organization_name": "BANDAI.co.ltd",
+        "organization_bounty_approved": false,
+        "organization_icon": "https://api.issuehunt.io/organizations/eca57eec-1260-42f0-8fc9-1a2fa9cf8cd5/avatar",
+        "languages": [
+          "en",
+          "jp"
+        ],
+        "test_forms": [],
+        "program_type": "vdp",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": null,
+        "cvss_version": "v4",
+        "reply_speed": 432000,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": null,
+        "scope_groups": [
+          {
+            "id": "2047973c-173d-44fb-91ce-1896d416e6d1",
+            "description": null,
+            "types": [
+              "other"
+            ],
+            "identifier": "Internet/network-connectable products and related services by BANDAI CO., LTD.",
+            "scopes": [
+              {
+                "id": "1e6d3c0b-a3fe-48c5-a576-7ed9c22c0079",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-f7cde24a-0640-4815-b59d-acc24d43e0bd",
@@ -456,7 +2634,47 @@
       "scope_in_count": 1,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "f7cde24a-0640-4815-b59d-acc24d43e0bd",
+        "native_id": "f7cde24a-0640-4815-b59d-acc24d43e0bd",
+        "organization_id": "b719ea2c-e61c-4d45-9a03-56701e26dabd",
+        "organization_name": "株式会社ワンキャリア",
+        "organization_bounty_approved": true,
+        "organization_icon": null,
+        "languages": [
+          "jp",
+          "en"
+        ],
+        "test_forms": [],
+        "program_type": "vdp",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": null,
+        "cvss_version": "v4",
+        "reply_speed": 432000,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": null,
+        "scope_groups": [
+          {
+            "id": "63733158-f5d9-46fb-9336-cd66db68b0da",
+            "description": "はじめてのキャリアを選ぶ、就活サイト「ONE CAREER」は、新卒入社までの最初のキャリア選択をサポートするサービスです。企業の採用活動に関する50万件（※1）を超える就職活動の体験情報を集め、1万社（※2）を超える企業のキャリアデータを蓄積しています。\n※1,2：2022年3月末時点 ワンキャリア調べ",
+            "types": [
+              "domain"
+            ],
+            "identifier": "https://www.onecareer.jp/",
+            "scopes": [
+              {
+                "id": "02cdfaac-e001-418a-bf84-8ef937980588",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-fbf932b9-9969-499b-ae11-2e607dca3649",
@@ -475,7 +2693,62 @@
       "scope_in_count": 2,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "fbf932b9-9969-499b-ae11-2e607dca3649",
+        "native_id": "fbf932b9-9969-499b-ae11-2e607dca3649",
+        "organization_id": "dcabcc63-c162-4212-94c3-eb58936e2b9c",
+        "organization_name": "KINTO Technologies Corporation",
+        "organization_bounty_approved": true,
+        "organization_icon": "https://api.issuehunt.io/organizations/dcabcc63-c162-4212-94c3-eb58936e2b9c/avatar",
+        "languages": [
+          "jp",
+          "en"
+        ],
+        "test_forms": [],
+        "program_type": "vdp",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": null,
+        "cvss_version": "v4",
+        "reply_speed": 432000,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": null,
+        "scope_groups": [
+          {
+            "id": "c12e077c-cfd9-43fc-a986-833dc58ae8b8",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "*.kinto-jp.com",
+            "scopes": [
+              {
+                "id": "3a7770b9-eab5-44c8-87dd-3e689f57d776",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          },
+          {
+            "id": "87356bec-47b0-410a-ac82-30f4984d8a71",
+            "description": null,
+            "types": [
+              "domain"
+            ],
+            "identifier": "*.kinto-technologies.com",
+            "scopes": [
+              {
+                "id": "9e296552-d1a2-4aaa-b080-c7d3ac2b64fa",
+                "criticality": "flex",
+                "vrt_id": null
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "issuehunt-ff1efa2d-4f57-4a8b-95b9-19f0a3f40d75",
@@ -494,7 +2767,92 @@
       "scope_in_count": 3,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "slug": "ff1efa2d-4f57-4a8b-95b9-19f0a3f40d75",
+        "native_id": "ff1efa2d-4f57-4a8b-95b9-19f0a3f40d75",
+        "organization_id": "d0db2672-fb8a-4bde-bf12-b95119725de3",
+        "organization_name": "bitbank,inc.",
+        "organization_bounty_approved": true,
+        "organization_icon": "https://api.issuehunt.io/files/MTcwYmMzMDctYTRjMi00NTVlLThhY2YtMDU4YjY5YmFkMjc4.Yml0YmFua19tYXJrX2NvbG9yLnBuZy04NDdjYWFmYy0wOTNlLTRiODktYjMyZi01NmEwYjVmNjg3NDI=",
+        "languages": [
+          "en",
+          "jp"
+        ],
+        "test_forms": [],
+        "program_type": "bounty",
+        "visibility": "public",
+        "activated": true,
+        "frozen": false,
+        "first_activated_at": "2023-06-08T04:47:54Z",
+        "cvss_version": "v3.1",
+        "reply_speed": null,
+        "new_reports_count": 0,
+        "credit_system": null,
+        "rewards": {
+          "criticality_rewards": {
+            "low": {
+              "from": 5000,
+              "to": 10000
+            },
+            "critical": {
+              "from": 300000,
+              "to": 5000000
+            },
+            "high": {
+              "from": 100000,
+              "to": 300000
+            },
+            "medium": {
+              "from": 10000,
+              "to": 100000
+            }
+          },
+          "vrts": []
+        },
+        "scope_groups": [
+          {
+            "id": "5f698ca0-1bb0-4221-b9c8-e0a4c2785ed6",
+            "description": "URL : https://bitbank.cc　　　\nReward Range : 〜5,000,000円",
+            "types": [
+              "domain"
+            ],
+            "identifier": "bitbank.cc, app.bitbank.cc, api.bitbank.cc",
+            "scopes": [
+              {
+                "id": "1f6e8cdf-6cf4-45d1-ac00-e6288b9daa00",
+                "criticality": "critical",
+                "vrt_id": "broken_authentication_and_session_management|authentication_bypass"
+              },
+              {
+                "id": "9d16e4d0-3e0c-4a81-82dc-32fd8a549693",
+                "criticality": "critical",
+                "vrt_id": "server_side_injection|remote_code_execution_rce"
+              },
+              {
+                "id": "bbd87c31-14fd-4c89-8774-66c0393f7437",
+                "criticality": "critical",
+                "vrt_id": "server_side_injection|sql_injection"
+              },
+              {
+                "id": "bb4f6ac6-acd5-4a0d-bfba-0e4400cdccf3",
+                "criticality": "flex",
+                "vrt_id": "cross_site_request_forgery_csrf|action_specific|unauthenticated_action"
+              },
+              {
+                "id": "28845e43-9e22-4960-9488-6e8314249b4e",
+                "criticality": "flex",
+                "vrt_id": "cross_site_request_forgery_csrf|action_specific|authenticated_action"
+              },
+              {
+                "id": "62b9e125-ce0f-48df-9684-83ce7a2360c8",
+                "criticality": "informational",
+                "vrt_id": "cross_site_request_forgery_csrf|action_specific|logout"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 }

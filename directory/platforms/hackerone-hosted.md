@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **590 public programs** synced from HackerOne (Hosted) (last synced `2026-12-28`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **590 public programs** synced from HackerOne (Hosted) (last synced `2026-12-30`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -275,7 +275,7 @@
 - [hostinger](https://hackerone.com/hostinger) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Hotmart (VDP)](https://hackerone.com/hotmartvdp)
 - [HPE VDP](https://hackerone.com/hpe_vdp)
-- [HubSpot](https://hackerone.com/hubspot) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [HubSpot](https://hackerone.com/hubspot) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Hud App](https://hackerone.com/hudapp) (paused)
 - [Hy-Vee](https://hackerone.com/hy-vee)
 - [Hyatt Hotels](https://hackerone.com/hyatt) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -358,7 +358,7 @@
 - [Malwarebytes](https://hackerone.com/malwarebytes) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [Mapbox](https://hackerone.com/mapbox) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [MapsMarker.com e.U.](https://hackerone.com/mapsmarker_com_e_u) (paused)
-- [MariaDB](https://hackerone.com/mariadb) (paused)
+- [MariaDB](https://hackerone.com/mariadb)
 - [Marriott Bug Bounty Program](https://hackerone.com/marriott) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Mars](https://hackerone.com/mars)
 - [Matomo](https://hackerone.com/matomo) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
@@ -662,4 +662,4 @@
 - [Zurich Insurance](https://hackerone.com/zurich-insurance)
 
 ---
-*Auto-generated from [`data/platforms/hackerone-hosted.json`](../../data/platforms/hackerone-hosted.json) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/hackerone-hosted.json`](../../data/platforms/hackerone-hosted.json) (scopes: [`data/platforms/scopes/hackerone-hosted.json`](../../data/platforms/scopes/hackerone-hosted.json)) via `vdp-atlas-scraper`. Do not edit manually.*

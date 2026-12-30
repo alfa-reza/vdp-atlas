@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **28 public programs** synced from GoBugFree (last synced `2026-12-22`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **29 public programs** synced from GoBugFree (last synced `2026-12-30`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -14,6 +14,7 @@
 
 </details>
 
+- [Abacus Research](https://app.gobugfree.com/public/engagements/abacus/abacus-research) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty"> (paused)
 - [advact AG VDP](https://app.gobugfree.com/public/engagements/advact-ch-ml8nua/advact-ag-vdp-yl-30w)
 - [Aequivalent (Vulnerability Disclosure Program)](https://app.gobugfree.com/public/engagements/aequivalent/aequivalent-vdp-eqht2f0ueamoia)
 - [Banque Cantonale Neuchâtel (Vulnerability Disclosure Program)](https://app.gobugfree.com/public/engagements/bcn/bcn-vdp)
@@ -44,4 +45,4 @@
 - [ylah (Vulnerability Disclosure Program)](https://app.gobugfree.com/public/engagements/ylah/ylah-vdp)
 
 ---
-*Auto-generated from [`data/platforms/gobugfree.json`](../../data/platforms/gobugfree.json) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/gobugfree.json`](../../data/platforms/gobugfree.json) (scopes: [`data/platforms/scopes/gobugfree.json`](../../data/platforms/scopes/gobugfree.json)) via `vdp-atlas-scraper`. Do not edit manually.*

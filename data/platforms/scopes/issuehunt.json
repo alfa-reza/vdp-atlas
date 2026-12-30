@@ -1,0 +1,547 @@
+{
+  "schema_version": 2,
+  "platform": "issuehunt",
+  "synced_at": "2026-12-30",
+  "scopes": {
+    "issuehunt-0058d64d-f29d-419c-8dae-c8600a3a3d5b": {
+      "in_scope": [
+        {
+          "target": "api-cloud.bittrade.co.jp",
+          "type": "domain",
+          "scope_group_id": "c6ca2e76-9184-4e12-accd-ccc81920ebab"
+        },
+        {
+          "target": "m.bittrade.co.jp",
+          "type": "domain",
+          "scope_group_id": "c6ca2e76-9184-4e12-accd-ccc81920ebab"
+        },
+        {
+          "target": "www.bittrade.co.jp",
+          "type": "domain",
+          "scope_group_id": "c6ca2e76-9184-4e12-accd-ccc81920ebab"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-0b2da017-af6e-4c1d-a58f-e0ecc8c70478": {
+      "in_scope": [
+        {
+          "target": "*.custodiem.com",
+          "type": "domain",
+          "scope_group_id": "613204bd-4583-487e-939a-b878b9432b81"
+        },
+        {
+          "target": "*.custodiem.dev",
+          "type": "domain",
+          "scope_group_id": "76f8e2f9-76b0-474f-94d3-bd2f83231317"
+        },
+        {
+          "target": "analytics.bitflyer.com",
+          "type": "api",
+          "scope_group_id": "e45dc28c-e6e8-4dc9-9533-2a2fa0db2383"
+        },
+        {
+          "target": "bitflyer.com",
+          "type": "domain",
+          "scope_group_id": "da031230-3d6a-47e7-a2ae-2e471bbfaa65"
+        },
+        {
+          "target": "chainflyer.bitflyer.com",
+          "type": "domain",
+          "scope_group_id": "e85716b8-9f06-4110-9253-e3ca5be17651"
+        },
+        {
+          "target": "https://apps.apple.com/us/developer/bitflyer-inc/id849472648",
+          "type": "ios",
+          "scope_group_id": "6fe2f8b2-7061-4817-b99c-3d90d0a5c548"
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=com.bitflyer.android.bfwallet&hl=en_US",
+          "type": "android",
+          "scope_group_id": "243beefd-8b9f-4363-bf62-0215af570705"
+        },
+        {
+          "target": "io.lightstream.bitflyer.com",
+          "type": "domain",
+          "scope_group_id": "33a11bc3-06ad-41ae-8507-58b298d9a88b"
+        },
+        {
+          "target": "lightchart.bitflyer.com",
+          "type": "domain",
+          "scope_group_id": "1e6bdb72-f84f-486b-9e62-aa60865328e4"
+        },
+        {
+          "target": "lightning.bitflyer.com",
+          "type": "domain",
+          "scope_group_id": "41424b1a-1f8c-40ee-8d01-054d9aeca25c"
+        },
+        {
+          "target": "signal.bitflyer.com",
+          "type": "domain",
+          "scope_group_id": "5ca0900a-4d53-4a06-acff-bab883cb8de2"
+        },
+        {
+          "target": "ws.lightstream.bitflyer.com",
+          "type": "domain",
+          "scope_group_id": "e7785b77-1c3f-4417-926a-5f2f4997df5e"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-16803ecd-f361-494c-98eb-c7931bafad18": {
+      "in_scope": [
+        {
+          "target": "https://api.soracom.io",
+          "type": "api",
+          "scope_group_id": "3826da26-1c70-4750-898e-06a8a0329251"
+        },
+        {
+          "target": "https://console.soracom.io",
+          "type": "api",
+          "scope_group_id": "3826da26-1c70-4750-898e-06a8a0329251"
+        },
+        {
+          "target": "https://g-v3.lagoon.soracom.io/login",
+          "type": "api",
+          "scope_group_id": "3826da26-1c70-4750-898e-06a8a0329251"
+        },
+        {
+          "target": "https://g.api.soracom.io",
+          "type": "api",
+          "scope_group_id": "3826da26-1c70-4750-898e-06a8a0329251"
+        },
+        {
+          "target": "https://jp-v3.lagoon.soracom.io/login",
+          "type": "api",
+          "scope_group_id": "3826da26-1c70-4750-898e-06a8a0329251"
+        },
+        {
+          "target": "https://jp.api.soracom.io",
+          "type": "api",
+          "scope_group_id": "3826da26-1c70-4750-898e-06a8a0329251"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-2143ce01-58cb-436b-822f-5071260c5b8a": {
+      "in_scope": [
+        {
+          "target": "Backlog (*.backlog.com)",
+          "type": "domain",
+          "scope_group_id": "46ff28f7-4e09-4f56-9212-5407ee535a99"
+        },
+        {
+          "target": "Backlog (*.backlog.jp)",
+          "type": "domain",
+          "scope_group_id": "bc442f87-54ea-4fdf-9157-d929c756f84d"
+        },
+        {
+          "target": "Backlog (*.backlogtool.com)",
+          "type": "domain",
+          "scope_group_id": "d372570b-a24a-4b21-a8d6-385b7098f6d1"
+        },
+        {
+          "target": "Backlog (https://apps.apple.com/app/id863872037)",
+          "type": "ios",
+          "scope_group_id": "8071ef4b-ee0e-4608-af03-19b2db0b1dcd"
+        },
+        {
+          "target": "Backlog (https://play.google.com/store/apps/details?id=backlog.android)",
+          "type": "android",
+          "scope_group_id": "033f9bf0-0483-424c-a45a-d03b95b7ebc5"
+        },
+        {
+          "target": "Cacoo (cacoo.com)",
+          "type": "domain",
+          "scope_group_id": "c724feaa-5e06-47b4-92ec-0160c014309e"
+        },
+        {
+          "target": "Nulab Apps (apps.nulab.com)",
+          "type": "domain",
+          "scope_group_id": "dc8d7776-97cf-4db3-803b-7009f933a6c1"
+        },
+        {
+          "target": "Nulab Website (nulab.com)",
+          "type": "domain",
+          "scope_group_id": "eeede928-065c-4c00-865b-5b1c7c43915f"
+        },
+        {
+          "target": "Other Services presented by Nulab Inc.",
+          "type": "other",
+          "scope_group_id": "79a635ed-7bfc-4df0-959d-0d2b18466322"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-382ed642-bbb5-46fa-ab76-7f1b5633ac7b": {
+      "in_scope": [
+        {
+          "target": "https://job.inshokuten.com/",
+          "type": "domain",
+          "scope_group_id": "68893e81-961f-4f94-8606-fe14f8c78ecc"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-4111b261-0d45-4e9b-ac9f-36cfbc47c630": {
+      "in_scope": [
+        {
+          "target": "*.techtouch.jp",
+          "type": "domain",
+          "scope_group_id": "7969aa0e-8f30-4b10-b587-c46fdc9b6bc8"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-51518951-c3aa-48b9-b117-8a612e5a3d0e": {
+      "in_scope": [
+        {
+          "target": "buyma.com",
+          "type": "domain",
+          "scope_group_id": "6aef84d5-d839-456c-9243-e96f3206ac8b"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-75563b98-3a9c-4ca3-956d-07b30d5d3962": {
+      "in_scope": [
+        {
+          "target": "*.abem.io",
+          "type": "domain",
+          "scope_group_id": "17b3de10-ce29-4c1a-bdf5-8cbfda4db93c"
+        },
+        {
+          "target": "*.abema-tv.com",
+          "type": "domain",
+          "scope_group_id": "17b3de10-ce29-4c1a-bdf5-8cbfda4db93c"
+        },
+        {
+          "target": "*.abema-tv.org",
+          "type": "domain",
+          "scope_group_id": "17b3de10-ce29-4c1a-bdf5-8cbfda4db93c"
+        },
+        {
+          "target": "*.abema.io",
+          "type": "domain",
+          "scope_group_id": "17b3de10-ce29-4c1a-bdf5-8cbfda4db93c"
+        },
+        {
+          "target": "*.abema.tv",
+          "type": "domain",
+          "scope_group_id": "e9a3ff22-5da3-423b-8922-cc1360445aa4"
+        },
+        {
+          "target": "abema.tv",
+          "type": "domain",
+          "scope_group_id": "e9a3ff22-5da3-423b-8922-cc1360445aa4"
+        },
+        {
+          "target": "contents-abema.com",
+          "type": "domain",
+          "scope_group_id": "e9a3ff22-5da3-423b-8922-cc1360445aa4"
+        },
+        {
+          "target": "https://apps.apple.com/jp/app/id1074866833",
+          "type": "ios",
+          "scope_group_id": "b09de76f-f431-41be-b9f9-087401ced9e4"
+        },
+        {
+          "target": "https://play.google.com/store/apps/dev?id=6759178670051565700&hl=ja",
+          "type": "android",
+          "scope_group_id": "63499aa4-5502-408f-b45c-96921d8dee50"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-8a0a4ce9-1bdd-4b37-a848-1dff7640c813": {
+      "in_scope": [
+        {
+          "target": "https://ajay-dhangar.github.io/code-harbor-hub/",
+          "type": "domain",
+          "scope_group_id": "26512ea5-0d09-49f3-ac7e-cdaffdd106f0"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-934464b6-8494-487f-8d7c-dc5d00df8c76": {
+      "in_scope": [
+        {
+          "target": "https://www.office-com.jp/",
+          "type": "domain",
+          "scope_group_id": "65502ac0-4f8d-4398-be7b-8812c212ffb4"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-a331fa90-426e-40e4-949a-6ba745b6d800": {
+      "in_scope": [
+        {
+          "target": "https://coincheck.com/",
+          "type": "domain",
+          "scope_group_id": "fb35f00f-89c1-4151-8e3c-21e33d009153"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-af9b92c0-f1cd-4e89-b5f4-e7b6f9bfd57a": {
+      "in_scope": [
+        {
+          "target": "https://comm-chat-app-vdp-store-st.web.app/",
+          "type": "spa",
+          "scope_group_id": "8ee09d1a-fafa-431b-98d4-7043c26c0c22"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-ba49004c-6364-40ce-913f-0d4691d4d1f4": {
+      "in_scope": [
+        {
+          "target": "*.saascore.app",
+          "type": "domain",
+          "scope_group_id": "4cfb75c2-ec22-442b-a894-8892e0f35f68"
+        },
+        {
+          "target": "*.transfer.hennge.com",
+          "type": "domain",
+          "scope_group_id": "da984971-6d74-4197-a3d9-e9a8091576e9"
+        },
+        {
+          "target": "HENNGE Lock",
+          "type": "ios",
+          "scope_group_id": "21bdb0b9-f431-44f5-a4bb-03711877b2c4"
+        },
+        {
+          "target": "HENNGE Secure Browser",
+          "type": "ios",
+          "scope_group_id": "3a64312c-a30b-412a-a273-c18d5927df71"
+        },
+        {
+          "target": "admin.auth.hennge.com",
+          "type": "domain",
+          "scope_group_id": "0aef4f69-4c8b-4f9a-bd46-a232e41f263e"
+        },
+        {
+          "target": "ap.ssso.hdems.com",
+          "type": "domain",
+          "scope_group_id": "0aef4f69-4c8b-4f9a-bd46-a232e41f263e"
+        },
+        {
+          "target": "api.auth.hennge.com",
+          "type": "api",
+          "scope_group_id": "4117a016-9754-487a-988b-0fb4143f94c2"
+        },
+        {
+          "target": "challenge.hennge.com",
+          "type": "domain",
+          "scope_group_id": "2adc39b7-09e5-4ca1-a14f-f23331b57dc4"
+        },
+        {
+          "target": "console.hdems.com",
+          "type": "domain",
+          "scope_group_id": "c097abd8-3520-430b-b349-723b7ba0ad98"
+        },
+        {
+          "target": "console.mo.hdems.com",
+          "type": "domain",
+          "scope_group_id": "0bf17b74-12ac-4376-a56f-b2425235fe60"
+        },
+        {
+          "target": "console.tadrill.com",
+          "type": "domain",
+          "scope_group_id": "83bf84b3-f3a2-4a0e-90b6-769b0acb5392"
+        },
+        {
+          "target": "hennge.com",
+          "type": "other",
+          "scope_group_id": "14d4049c-1ed1-4900-afc3-a92588702155"
+        },
+        {
+          "target": "smtps.jp",
+          "type": "domain",
+          "scope_group_id": "36657026-f4d3-4456-ba3a-b1cf230b993c"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-c8ad439f-d66a-4e0b-96a1-03399f07b7f2": {
+      "in_scope": [
+        {
+          "target": "*subaru-sia.com",
+          "type": "domain",
+          "scope_group_id": "3d2e3183-e8ab-436c-818e-8429cee2de44"
+        },
+        {
+          "target": "*subaru.ca",
+          "type": "domain",
+          "scope_group_id": "3d2e3183-e8ab-436c-818e-8429cee2de44"
+        },
+        {
+          "target": "*subaru.co.jp",
+          "type": "domain",
+          "scope_group_id": "3d2e3183-e8ab-436c-818e-8429cee2de44"
+        },
+        {
+          "target": "*subaru.com",
+          "type": "domain",
+          "scope_group_id": "3d2e3183-e8ab-436c-818e-8429cee2de44"
+        },
+        {
+          "target": "*subaru.jp",
+          "type": "domain",
+          "scope_group_id": "3d2e3183-e8ab-436c-818e-8429cee2de44"
+        },
+        {
+          "target": "SUBARUの車両",
+          "type": "other",
+          "scope_group_id": "98abc382-1c08-47e2-8e20-30e1f0859adc"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-d219fa72-0aec-4e5b-9130-73d1e22192d9": {
+      "in_scope": [
+        {
+          "target": "https://api.rootc.cafe/front",
+          "type": "api",
+          "scope_group_id": "bf531469-9f7f-4b1a-9e55-e7498880b34a"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-d7c3def6-9500-469d-b114-e5dd71d39621": {
+      "in_scope": [
+        {
+          "target": "https://line-works.com/download/",
+          "type": "ios",
+          "scope_group_id": "53a14d5e-86f4-4ff9-93cb-bfbdf41d45f8"
+        },
+        {
+          "target": "line-works.com",
+          "type": "domain",
+          "scope_group_id": "ae9787f2-29ad-446f-9cc5-46989cac2b02"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-db5804cf-1391-483c-84ac-6d398dbce725": {
+      "in_scope": [
+        {
+          "target": "https://api.oripaone.jp/",
+          "type": "api",
+          "scope_group_id": "7e03771d-f9ef-4639-85ed-cd900d675148"
+        },
+        {
+          "target": "https://oripaone.jp/",
+          "type": "domain",
+          "scope_group_id": "60b58203-285a-434d-8c86-830efd215f36"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-e06d7467-780c-497e-ad7c-1309d591c785": {
+      "in_scope": [
+        {
+          "target": "https://convhub.cloud/forms/index2",
+          "type": "domain",
+          "scope_group_id": "acd41624-b979-4a0e-87fd-03be3117e984"
+        },
+        {
+          "target": "kawasemi.cloud",
+          "type": "domain",
+          "scope_group_id": "66658dab-6f93-4d58-ac5c-2ebf896613db"
+        },
+        {
+          "target": "mxentry.net",
+          "type": "domain",
+          "scope_group_id": "1b900e13-abb9-456d-a969-6ece8ddc7ca0"
+        },
+        {
+          "target": "opnet.site",
+          "type": "domain",
+          "scope_group_id": "e12b42b0-2a71-404a-98d1-128780118300"
+        },
+        {
+          "target": "pictbland.net",
+          "type": "domain",
+          "scope_group_id": "2f7c3eef-b011-49b5-9c74-3e4aac3431f6"
+        },
+        {
+          "target": "pictspace.net",
+          "type": "domain",
+          "scope_group_id": "aabc2dec-96a4-447c-a560-433004e72f61"
+        },
+        {
+          "target": "pictsquare.net",
+          "type": "domain",
+          "scope_group_id": "2fca00ca-1d43-47bd-80a4-c24b82ec58c8"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-f2eab25e-6a83-4a6c-bc26-409316a40a55": {
+      "in_scope": [
+        {
+          "target": "issuehunt.io",
+          "type": "domain",
+          "scope_group_id": "1d79c7d1-6e08-48db-bbfa-bb8b5dde73d9"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-f45d56d8-0f90-4e82-996a-8e9b63c13ed7": {
+      "in_scope": [
+        {
+          "target": "Internet/network-connectable products and related services by BANDAI CO., LTD.",
+          "type": "other",
+          "scope_group_id": "2047973c-173d-44fb-91ce-1896d416e6d1"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-f7cde24a-0640-4815-b59d-acc24d43e0bd": {
+      "in_scope": [
+        {
+          "target": "https://www.onecareer.jp/",
+          "type": "domain",
+          "scope_group_id": "63733158-f5d9-46fb-9336-cd66db68b0da"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-fbf932b9-9969-499b-ae11-2e607dca3649": {
+      "in_scope": [
+        {
+          "target": "*.kinto-jp.com",
+          "type": "domain",
+          "scope_group_id": "c12e077c-cfd9-43fc-a986-833dc58ae8b8"
+        },
+        {
+          "target": "*.kinto-technologies.com",
+          "type": "domain",
+          "scope_group_id": "87356bec-47b0-410a-ac82-30f4984d8a71"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "issuehunt-ff1efa2d-4f57-4a8b-95b9-19f0a3f40d75": {
+      "in_scope": [
+        {
+          "target": "api.bitbank.cc",
+          "type": "domain",
+          "scope_group_id": "5f698ca0-1bb0-4221-b9c8-e0a4c2785ed6"
+        },
+        {
+          "target": "app.bitbank.cc",
+          "type": "domain",
+          "scope_group_id": "5f698ca0-1bb0-4221-b9c8-e0a4c2785ed6"
+        },
+        {
+          "target": "bitbank.cc",
+          "type": "domain",
+          "scope_group_id": "5f698ca0-1bb0-4221-b9c8-e0a4c2785ed6"
+        }
+      ],
+      "out_of_scope": []
+    }
+  }
+}

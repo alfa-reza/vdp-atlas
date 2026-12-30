@@ -1,0 +1,352 @@
+{
+  "schema_version": 2,
+  "platform": "bugbop",
+  "synced_at": "2026-12-30",
+  "scopes": {
+    "bugbop-1a81a23b-23b2-4112-b37e-741ba53d5424": {
+      "in_scope": [
+        {
+          "target": "Website / dashboard.belvo.co : Introduction to Belvo",
+          "type": "web"
+        },
+        {
+          "target": "API / api.belvo.com: Introduction to Belvo",
+          "type": "web"
+        },
+        {
+          "target": "Website / belvo.com:",
+          "type": "web"
+        },
+        {
+          "target": "API / sandbox.belvo.com: Introduction to Belvo",
+          "type": "web"
+        },
+        {
+          "target": "API / identity.belvo.com: Belvo's Authentication Service",
+          "type": "web"
+        },
+        {
+          "target": "Website / portal.sandbox.directdebit.belvo.com: Belvo's Payments Service",
+          "type": "web"
+        },
+        {
+          "target": "API / api.sandbox.directdebit.belvo.com: Belvo's Payments Service",
+          "type": "web"
+        },
+        {
+          "target": "MCP / https://crosshair-mcp.belvo.com/mcp: Public-api MCP server",
+          "type": "web"
+        },
+        {
+          "target": "MCP / https://panorama-mcp.belvo.com/mcp: Public Belvo MCP server",
+          "type": "web"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "https://developers.belvo.com",
+          "type": "web"
+        },
+        {
+          "target": "https://status.belvo.com",
+          "type": "web"
+        },
+        {
+          "target": "https://support.belvo.com",
+          "type": "web"
+        },
+        {
+          "target": "https://institutions.belvo.com",
+          "type": "web"
+        },
+        {
+          "target": "Any services hosted by third parties, unless they directly impact the security of our primary assets.",
+          "type": "other"
+        },
+        {
+          "target": "Physical offices and infrastructure.",
+          "type": "other"
+        },
+        {
+          "target": "Employee social media accounts.",
+          "type": "other"
+        }
+      ]
+    },
+    "bugbop-213748e1-3919-4da1-9249-c694e533324b": {
+      "in_scope": [
+        {
+          "target": "kurodyne.com and mcp.kurodyne.com, with their APIs and sign-in",
+          "type": "web"
+        },
+        {
+          "target": "Kurodyne's Supabase project at kurodyne.supabase.co, gyltbaeuaqxhmcyevlbc.supabase.co, and gyltbaeuaqxhmcyevlbc.storage.supabase.co",
+          "type": "web"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "bugbop-69b2fd6f-1308-41e7-994e-274263bb373d": {
+      "in_scope": [
+        {
+          "target": "Main Web Application: https://app.unifygtm.com",
+          "type": "web"
+        },
+        {
+          "target": "Unify Chrome Extension: https://chromewebstore.google.com/detail/unify/badmdkkfomlfkcbjegcfjaoeegifdbmm?pli=1",
+          "type": "web"
+        },
+        {
+          "target": "APIs: https://docs.unifygtm.com/developers/introduction",
+          "type": "web"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Any services hosted by third parties, unless they impact the security of our primary assets.",
+          "type": "other"
+        },
+        {
+          "target": "Marketing pages (e.g., blog, landing pages).",
+          "type": "web"
+        },
+        {
+          "target": "Physical offices and infrastructure.",
+          "type": "other"
+        },
+        {
+          "target": "Employee social media accounts.",
+          "type": "other"
+        },
+        {
+          "target": "Support chat bot and interface",
+          "type": "other"
+        }
+      ]
+    },
+    "bugbop-6cd18c88-7066-431b-a595-0d9ec9c94bf4": {
+      "in_scope": [
+        {
+          "target": "Public Website: https://nowsecure.com",
+          "type": "web"
+        },
+        {
+          "target": "Publicly Accessible Subdomains: *.nowsecure.com",
+          "type": "web"
+        },
+        {
+          "target": "Domains/IPs owned by NowSecure",
+          "type": "other"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Any services hosted by third parties, unless they impact the security of our primary assets",
+          "type": "other"
+        },
+        {
+          "target": "Physical offices and infrastructure",
+          "type": "other"
+        },
+        {
+          "target": "Employee social media accounts",
+          "type": "other"
+        }
+      ]
+    },
+    "bugbop-72c99729-4525-4fff-8c1d-3b6690df77d6": {
+      "in_scope": [
+        {
+          "target": "Websites: acquireglobal.com, acquire.co.nz, and acquireit.com.au.",
+          "type": "web"
+        },
+        {
+          "target": "API: api.acquireglobal.com.",
+          "type": "web"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Any services hosted by third parties, unless they impact the security of our primary assets.",
+          "type": "other"
+        },
+        {
+          "target": "Marketing pages (e.g., blog, landing pages).",
+          "type": "web"
+        },
+        {
+          "target": "Physical offices and infrastructure.",
+          "type": "other"
+        },
+        {
+          "target": "Employee social media accounts.",
+          "type": "other"
+        }
+      ]
+    },
+    "bugbop-7cd5f471-e6ea-4700-ba1f-ab591b9c2595": {
+      "in_scope": [
+        {
+          "target": "Main Web Application: https://getleda.com",
+          "type": "web"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Any services hosted by third parties, unless they impact the security of our primary assets.",
+          "type": "other"
+        },
+        {
+          "target": "Physical offices and infrastructure.",
+          "type": "other"
+        },
+        {
+          "target": "Employee social media accounts.",
+          "type": "other"
+        }
+      ]
+    },
+    "bugbop-7da3ca9e-300c-4bae-a287-d5fdeb3f727b": {
+      "in_scope": [
+        {
+          "target": "bugbop-272jbm.tappr.life — Northbay admin at /admin and consumer product passports",
+          "type": "web"
+        },
+        {
+          "target": "bugbop-272jbm.api.tappr.life — Northbay REST API",
+          "type": "web"
+        },
+        {
+          "target": "cdn.tappr.life/tenants/bugbop-272jbm/ — CDN objects within this path only",
+          "type": "web"
+        },
+        {
+          "target": "*.onetappr.comIf you find vulnerabilities in our shitty vibe coded apps without sensitive data, we probably reject... The AI assistants running there are actually relevant.",
+          "type": "web"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Every Tappr tenant and host other than the assets explicitly authorized above",
+          "type": "other"
+        },
+        {
+          "target": "All other *.tappr.life hosts, including API hosts, which may serve real customers",
+          "type": "web"
+        },
+        {
+          "target": "*.int.usetappr.com",
+          "type": "web"
+        },
+        {
+          "target": "The usetappr.com marketing site, blogs, and landing pages",
+          "type": "web"
+        },
+        {
+          "target": "Any content on cdn.tappr.life outside /tenants/bugbop-272jbm/",
+          "type": "web"
+        },
+        {
+          "target": "Employee devices, personal or social accounts, and physical infrastructure",
+          "type": "other"
+        }
+      ]
+    },
+    "bugbop-867e047f-c918-4f35-9d6c-09cce96d053a": {
+      "in_scope": [
+        {
+          "target": "Main Web Application: https://bugbop.com",
+          "type": "web"
+        },
+        {
+          "target": "Publicly Accessible Subdomains: *.bugbop.com",
+          "type": "web"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Third-party services, unless they affect bugbop.com.",
+          "type": "web"
+        }
+      ]
+    },
+    "bugbop-b5f2f20e-fe4d-466b-a474-6db65b4d2bb3": {
+      "in_scope": [
+        {
+          "target": "Source code: https://github.com/fleetdm/fleet",
+          "type": "web"
+        },
+        {
+          "target": "API docs: https://fleetdm.com/docs/rest-api/rest-api",
+          "type": "web"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Any services hosted by third parties, unless they impact the security of our primary assets.",
+          "type": "other"
+        },
+        {
+          "target": "Marketing pages (e.g., blog, landing pages).",
+          "type": "web"
+        },
+        {
+          "target": "Physical offices and infrastructure.",
+          "type": "other"
+        },
+        {
+          "target": "Employee social media accounts.",
+          "type": "other"
+        }
+      ]
+    },
+    "bugbop-d0caf5ea-eead-4794-9d3c-f161c4793212": {
+      "in_scope": [
+        {
+          "target": "staging.tuple.app: the staging website and API.",
+          "type": "web"
+        },
+        {
+          "target": "Tuple’s native clients: macOS, Windows, and Linux. Testing a client requires the corresponding platform.",
+          "type": "other"
+        },
+        {
+          "target": "Tuple CLI.",
+          "type": "other"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Do not test production systems. This includes the web app and API at production.tuple.app and the marketing site at tuple.app. Reports from these systems are not eligible for a bounty. Using accounts you own does not make production testing authorized.",
+          "type": "web"
+        },
+        {
+          "target": "Accessory and optional add-on code is out of scope, including the community-triggers repository and user-installed trigger scripts. A flaw in an in-scope client or API can still qualify if you discover it through a trigger; the exclusion applies to the accessory code itself.",
+          "type": "other"
+        },
+        {
+          "target": "Discontinued software and related artifacts, including the legacy Linux client, are also out of scope.",
+          "type": "other"
+        }
+      ]
+    },
+    "bugbop-d5bd18a3-fd0e-45d6-8eb8-99ebb3c6222d": {
+      "in_scope": [
+        {
+          "target": "The SyncEzy integration platform : https://integrations.syncezy.com (our SaaS application and its APIs). Genuine security vulnerabilities in the platform itself: authentication, authorisation, data exposure, injection, access control.",
+          "type": "web"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "SyncEzy.com Completely out of scope !!!!! (it is a WordPress site) and all standard WordPress vulnerabilities.",
+          "type": "web"
+        },
+        {
+          "target": "Non-critical subdomains.",
+          "type": "other"
+        }
+      ]
+    }
+  }
+}

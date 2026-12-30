@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **150 public programs** synced from Immunefi (last synced `2026-12-28`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **150 public programs** synced from Immunefi (last synced `2026-12-30`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -217,4 +217,4 @@
 - [ZKsync OS](https://immunefi.com/bug-bounty/zksync-os/information/) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 
 ---
-*Auto-generated from [`data/platforms/immunefi.json`](../../data/platforms/immunefi.json) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/immunefi.json`](../../data/platforms/immunefi.json) (scopes: [`data/platforms/scopes/immunefi.json`](../../data/platforms/scopes/immunefi.json)) via `vdp-atlas-scraper`. Do not edit manually.*

@@ -1,13 +1,88 @@
 {
+  "schema_version": 2,
   "platform": "gobugfree",
-  "synced_at": "2026-12-22",
+  "synced_at": "2026-12-30",
   "programs": [
+    {
+      "id": "gbf-abacus-abacus-research",
+      "platform": "gobugfree",
+      "name": "Abacus Research",
+      "program_url": "https://app.gobugfree.com/public/engagements/abacus/abacus-research",
+      "website": null,
+      "country_code": "CH",
+      "country_basis": "platform",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": 50,
+      "reward_max": 5000,
+      "reward_currency": "CHF",
+      "safe_harbor": "unknown",
+      "scope_in_count": 6,
+      "scope_out_count": 0,
+      "submission_state": "paused",
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "abacus/abacus-research",
+        "company_slug": "abacus",
+        "program_slug": "abacus-research",
+        "company_name": "Abacus Research AG",
+        "status": "Paused",
+        "program_type": "Bug Bounty",
+        "visibility": "Public",
+        "verification_level": "identity",
+        "verification_label": "Requires: ID verification",
+        "assets_in_scope_stat": 6,
+        "max_bounty_label": "CHF 5,000",
+        "bounty_currency": "CHF",
+        "bounty_table": [
+          {
+            "severity": "Critical",
+            "cvss_range": "9.0 – 10.0",
+            "reward_min": 2400,
+            "reward_max": 5000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 2,400 – 5,000"
+          },
+          {
+            "severity": "High",
+            "cvss_range": "7.0 – 8.9",
+            "reward_min": 800,
+            "reward_max": 2100,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 800 – 2,100"
+          },
+          {
+            "severity": "Medium",
+            "cvss_range": "4.0 – 6.9",
+            "reward_min": 300,
+            "reward_max": 600,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 300 – 600"
+          },
+          {
+            "severity": "Low",
+            "cvss_range": "0.1 – 3.9",
+            "reward_min": 50,
+            "reward_max": 150,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 50 – 150"
+          }
+        ],
+        "scope_groups": [
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 6
+          }
+        ]
+      }
+    },
     {
       "id": "gbf-advact-ch-ml8nua-advact-ag-vdp-yl-30w",
       "platform": "gobugfree",
       "name": "advact AG VDP",
       "program_url": "https://app.gobugfree.com/public/engagements/advact-ch-ml8nua/advact-ag-vdp-yl-30w",
-      "website": "https://www.microsoft.com",
+      "website": "https://advact.ch",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -16,17 +91,39 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 10,
+      "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "advact-ch-ml8nua/advact-ag-vdp-yl-30w",
+        "company_slug": "advact-ch-ml8nua",
+        "program_slug": "advact-ag-vdp-yl-30w",
+        "company_name": "advact AG",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": "identity",
+        "verification_label": "Requires: ID verification",
+        "assets_in_scope_stat": 1,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 1
+          }
+        ]
+      }
     },
     {
       "id": "gbf-aequivalent-aequivalent-vdp-eqht2f0ueamoia",
       "platform": "gobugfree",
       "name": "Aequivalent (Vulnerability Disclosure Program)",
       "program_url": "https://app.gobugfree.com/public/engagements/aequivalent/aequivalent-vdp-eqht2f0ueamoia",
-      "website": null,
+      "website": "https://www.aequivalent.ch",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -35,10 +132,37 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 8,
-      "scope_out_count": 0,
+      "scope_in_count": 4,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "aequivalent/aequivalent-vdp-eqht2f0ueamoia",
+        "company_slug": "aequivalent",
+        "program_slug": "aequivalent-vdp-eqht2f0ueamoia",
+        "company_name": "Aequivalent SA",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 4,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 4
+          }
+        ]
+      }
     },
     {
       "id": "gbf-bcn-bcn-vdp",
@@ -54,36 +178,113 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 5,
+      "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "bcn/bcn-vdp",
+        "company_slug": "bcn",
+        "program_slug": "bcn-vdp",
+        "company_name": "Banque Cantonale Neuchâtel",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 1,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 1
+          }
+        ]
+      }
     },
     {
       "id": "gbf-bdo-bdo",
       "platform": "gobugfree",
       "name": "BDO Switzerland",
       "program_url": "https://app.gobugfree.com/public/engagements/bdo/bdo",
-      "website": null,
+      "website": "https://igm-portal.bdo.ch",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
-      "reward_min": null,
+      "reward_min": 100,
       "reward_max": 3000,
       "reward_currency": "CHF",
       "safe_harbor": "unknown",
-      "scope_in_count": 10,
+      "scope_in_count": 6,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "bdo/bdo",
+        "company_slug": "bdo",
+        "program_slug": "bdo",
+        "company_name": "BDO",
+        "status": "Active",
+        "program_type": "Bug Bounty",
+        "visibility": "Public",
+        "verification_level": "identity",
+        "verification_label": "Requires: ID verification",
+        "assets_in_scope_stat": 6,
+        "max_bounty_label": "CHF 3,000",
+        "bounty_currency": "CHF",
+        "bounty_table": [
+          {
+            "severity": "Critical",
+            "cvss_range": "9.0 – 10.0",
+            "reward_min": 2000,
+            "reward_max": 3000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 2,000 – 3,000"
+          },
+          {
+            "severity": "High",
+            "cvss_range": "7.0 – 8.9",
+            "reward_min": 1000,
+            "reward_max": 2000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 1,000 – 2,000"
+          },
+          {
+            "severity": "Medium",
+            "cvss_range": "4.0 – 6.9",
+            "reward_min": 500,
+            "reward_max": 1000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 500 – 1,000"
+          },
+          {
+            "severity": "Low",
+            "cvss_range": "0.1 – 3.9",
+            "reward_min": 100,
+            "reward_max": 500,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 100 – 500"
+          }
+        ],
+        "scope_groups": [
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 6
+          }
+        ]
+      }
     },
     {
       "id": "gbf-calenso-calenso-vdp",
       "platform": "gobugfree",
       "name": "Calenso (Vulnerability Disclosure Program)",
       "program_url": "https://app.gobugfree.com/public/engagements/calenso/calenso-vdp",
-      "website": null,
+      "website": "https://calenso.com",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -92,17 +293,44 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_in_count": 1,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "calenso/calenso-vdp",
+        "company_slug": "calenso",
+        "program_slug": "calenso-vdp",
+        "company_name": "Calenso AG",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 1,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 1
+          }
+        ]
+      }
     },
     {
       "id": "gbf-cyberunity-ag-cyberunity-vdp",
       "platform": "gobugfree",
       "name": "Cyberunity (Vulnerability Disclosure Program)",
       "program_url": "https://app.gobugfree.com/public/engagements/cyberunity-ag/cyberunity-vdp",
-      "website": null,
+      "website": "https://cyberunity.io",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -111,17 +339,44 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_in_count": 1,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "cyberunity-ag/cyberunity-vdp",
+        "company_slug": "cyberunity-ag",
+        "program_slug": "cyberunity-vdp",
+        "company_name": "cyberunity AG",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 1,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 1
+          }
+        ]
+      }
     },
     {
       "id": "gbf-fhnw-org-fhnw-vdp",
       "platform": "gobugfree",
       "name": "Fachhochschule Nordwestschweiz (Vulnerability Disclosure Program)",
       "program_url": "https://app.gobugfree.com/public/engagements/fhnw-org/fhnw-vdp",
-      "website": null,
+      "website": "https://fhnw.ch",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -130,10 +385,37 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_in_count": 1,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "fhnw-org/fhnw-vdp",
+        "company_slug": "fhnw-org",
+        "program_slug": "fhnw-vdp",
+        "company_name": "Fachhochschule Nordwestschweiz",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 1,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 1
+          }
+        ]
+      }
     },
     {
       "id": "gbf-fidentity-org-fidentity",
@@ -145,21 +427,81 @@
       "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
-      "reward_min": null,
+      "reward_min": 100,
       "reward_max": 2500,
       "reward_currency": "CHF",
       "safe_harbor": "unknown",
-      "scope_in_count": 5,
-      "scope_out_count": 0,
+      "scope_in_count": 3,
+      "scope_out_count": 2,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "fidentity-org/fidentity",
+        "company_slug": "fidentity-org",
+        "program_slug": "fidentity",
+        "company_name": "Fidentity",
+        "status": "Active",
+        "program_type": "Bug Bounty",
+        "visibility": "Public",
+        "verification_level": "identity",
+        "verification_label": "Requires: ID verification",
+        "assets_in_scope_stat": 3,
+        "max_bounty_label": "CHF 2,500",
+        "bounty_currency": "CHF",
+        "bounty_table": [
+          {
+            "severity": "Critical",
+            "cvss_range": "9.0 – 10.0",
+            "reward_min": 1500,
+            "reward_max": 2500,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 1,500 – 2,500"
+          },
+          {
+            "severity": "High",
+            "cvss_range": "7.0 – 8.9",
+            "reward_min": 800,
+            "reward_max": 1500,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 800 – 1,500"
+          },
+          {
+            "severity": "Medium",
+            "cvss_range": "4.0 – 6.9",
+            "reward_min": 300,
+            "reward_max": 800,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 300 – 800"
+          },
+          {
+            "severity": "Low",
+            "cvss_range": "0.1 – 3.9",
+            "reward_min": 100,
+            "reward_max": 300,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 100 – 300"
+          }
+        ],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 2
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 3
+          }
+        ]
+      }
     },
     {
       "id": "gbf-fortit-org-fortcontrol-vdp",
       "platform": "gobugfree",
       "name": "fortControl (Vulnerability Disclosure Program)",
       "program_url": "https://app.gobugfree.com/public/engagements/fortit-org/fortcontrol-vdp",
-      "website": null,
+      "website": "https://forthub.io",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -168,10 +510,37 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 5,
-      "scope_out_count": 0,
+      "scope_in_count": 1,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "fortit-org/fortcontrol-vdp",
+        "company_slug": "fortit-org",
+        "program_slug": "fortcontrol-vdp",
+        "company_name": "FortIT",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 1,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 1
+          }
+        ]
+      }
     },
     {
       "id": "gbf-gobugfree-org-bbh",
@@ -183,21 +552,81 @@
       "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
-      "reward_min": null,
+      "reward_min": 100,
       "reward_max": 3000,
       "reward_currency": "CHF",
       "safe_harbor": "unknown",
-      "scope_in_count": 7,
-      "scope_out_count": 0,
+      "scope_in_count": 3,
+      "scope_out_count": 3,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "gobugfree-org/bbh",
+        "company_slug": "gobugfree-org",
+        "program_slug": "bbh",
+        "company_name": "GObugfree",
+        "status": "Active",
+        "program_type": "Bug Bounty",
+        "visibility": "Public",
+        "verification_level": "identity",
+        "verification_label": "Requires: ID verification",
+        "assets_in_scope_stat": 3,
+        "max_bounty_label": "CHF 3,000",
+        "bounty_currency": "CHF",
+        "bounty_table": [
+          {
+            "severity": "Critical",
+            "cvss_range": "9.0 – 10.0",
+            "reward_min": 2000,
+            "reward_max": 3000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 2,000 – 3,000"
+          },
+          {
+            "severity": "High",
+            "cvss_range": "7.0 – 8.9",
+            "reward_min": 1000,
+            "reward_max": 2000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 1,000 – 2,000"
+          },
+          {
+            "severity": "Medium",
+            "cvss_range": "4.0 – 6.9",
+            "reward_min": 500,
+            "reward_max": 1000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 500 – 1,000"
+          },
+          {
+            "severity": "Low",
+            "cvss_range": "0.1 – 3.9",
+            "reward_min": 100,
+            "reward_max": 500,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 100 – 500"
+          }
+        ],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 3
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 3
+          }
+        ]
+      }
     },
     {
       "id": "gbf-gobugfree-org-gobugfree-vdp",
       "platform": "gobugfree",
       "name": "GObugfree (Vulnerability Disclosure Program)",
       "program_url": "https://app.gobugfree.com/public/engagements/gobugfree-org/gobugfree-vdp",
-      "website": null,
+      "website": "https://gobugfree.com",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -206,17 +635,44 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_in_count": 3,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "gobugfree-org/gobugfree-vdp",
+        "company_slug": "gobugfree-org",
+        "program_slug": "gobugfree-vdp",
+        "company_name": "GObugfree",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 3,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 3
+          }
+        ]
+      }
     },
     {
       "id": "gbf-health-info-net-health-info-net-vdp",
       "platform": "gobugfree",
       "name": "Health Info Net (Vulnerability Disclosure Program)",
       "program_url": "https://app.gobugfree.com/public/engagements/health-info-net/health-info-net-vdp",
-      "website": null,
+      "website": "https://hin.ch",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -225,17 +681,44 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_in_count": 1,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "health-info-net/health-info-net-vdp",
+        "company_slug": "health-info-net",
+        "program_slug": "health-info-net-vdp",
+        "company_name": "Health Info Net AG",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 1,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 1
+          }
+        ]
+      }
     },
     {
       "id": "gbf-hypotheke-hypotheke-ch-vdp",
       "platform": "gobugfree",
       "name": "Hypotheke.ch (Vulnerability Disclosure Program)",
       "program_url": "https://app.gobugfree.com/public/engagements/hypotheke/hypotheke-ch-vdp",
-      "website": null,
+      "website": "https://hypotheke.ch",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -244,17 +727,44 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 5,
-      "scope_out_count": 0,
+      "scope_in_count": 1,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "hypotheke/hypotheke-ch-vdp",
+        "company_slug": "hypotheke",
+        "program_slug": "hypotheke-ch-vdp",
+        "company_name": "HYPOTHEKE.ch",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 1,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 1
+          }
+        ]
+      }
     },
     {
       "id": "gbf-llb-llb-vdp",
       "platform": "gobugfree",
       "name": "Liechtensteinische Landesbank AG - Vulnerability Disclosure Program",
       "program_url": "https://app.gobugfree.com/public/engagements/llb/llb-vdp",
-      "website": null,
+      "website": "https://llb.li",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -264,28 +774,115 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "llb/llb-vdp",
+        "company_slug": "llb",
+        "program_slug": "llb-vdp",
+        "company_name": "Liechtensteinische Landesbank AG",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 4,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 4
+          }
+        ]
+      }
     },
     {
       "id": "gbf-llv-llv-pub",
       "platform": "gobugfree",
       "name": "Liechtenstein National Administration (LLV) - Public",
       "program_url": "https://app.gobugfree.com/public/engagements/llv/llv-pub",
-      "website": null,
-      "country_code": "CH",
-      "country_basis": "platform",
+      "website": "https://eid.li",
+      "country_code": "LI",
+      "country_basis": "domain",
       "org_type": "unknown",
       "offers_bounties": true,
-      "reward_min": null,
+      "reward_min": 50,
       "reward_max": 10000,
       "reward_currency": "CHF",
       "safe_harbor": "unknown",
-      "scope_in_count": 7,
-      "scope_out_count": 0,
+      "scope_in_count": 2,
+      "scope_out_count": 5,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "llv/llv-pub",
+        "company_slug": "llv",
+        "program_slug": "llv-pub",
+        "company_name": "LLV",
+        "status": "Active",
+        "program_type": "Bug Bounty",
+        "visibility": "Public",
+        "verification_level": "identity",
+        "verification_label": "Requires: ID verification",
+        "assets_in_scope_stat": 2,
+        "max_bounty_label": "CHF 10,000",
+        "bounty_currency": "CHF",
+        "bounty_table": [
+          {
+            "severity": "Critical",
+            "cvss_range": "9.0 – 10.0",
+            "reward_min": 2000,
+            "reward_max": 10000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 2,000 – 10,000"
+          },
+          {
+            "severity": "High",
+            "cvss_range": "7.0 – 8.9",
+            "reward_min": 1000,
+            "reward_max": 2000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 1,000 – 2,000"
+          },
+          {
+            "severity": "Medium",
+            "cvss_range": "4.0 – 6.9",
+            "reward_min": 200,
+            "reward_max": 1000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 200 – 1,000"
+          },
+          {
+            "severity": "Low",
+            "cvss_range": "0.1 – 3.9",
+            "reward_min": 50,
+            "reward_max": 200,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 50 – 200"
+          }
+        ],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 5
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 2
+          }
+        ]
+      }
     },
     {
       "id": "gbf-llv-llv-vdp",
@@ -301,36 +898,123 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 6,
-      "scope_out_count": 0,
+      "scope_in_count": 1,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "llv/llv-vdp",
+        "company_slug": "llv",
+        "program_slug": "llv-vdp",
+        "company_name": "LLV",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 1,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 1
+          }
+        ]
+      }
     },
     {
       "id": "gbf-netplus-ch-sa-org-netplus",
       "platform": "gobugfree",
       "name": "netplus.ch SA",
       "program_url": "https://app.gobugfree.com/public/engagements/netplus-ch-sa-org/netplus",
-      "website": null,
+      "website": "https://my.dev.netplus.ch",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
-      "reward_min": null,
+      "reward_min": 75,
       "reward_max": 6000,
       "reward_currency": "CHF",
       "safe_harbor": "unknown",
-      "scope_in_count": 6,
-      "scope_out_count": 0,
+      "scope_in_count": 4,
+      "scope_out_count": 2,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "netplus-ch-sa-org/netplus",
+        "company_slug": "netplus-ch-sa-org",
+        "program_slug": "netplus",
+        "company_name": "netplus.ch SA",
+        "status": "Active",
+        "program_type": "Bug Bounty",
+        "visibility": "Public",
+        "verification_level": "identity",
+        "verification_label": "Requires: ID verification",
+        "assets_in_scope_stat": 4,
+        "max_bounty_label": "CHF 6,000",
+        "bounty_currency": "CHF",
+        "bounty_table": [
+          {
+            "severity": "Critical",
+            "cvss_range": "9.0 – 10.0",
+            "reward_min": 5000,
+            "reward_max": 6000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 5,000 – 6,000"
+          },
+          {
+            "severity": "High",
+            "cvss_range": "7.0 – 8.9",
+            "reward_min": 2000,
+            "reward_max": 4000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 2,000 – 4,000"
+          },
+          {
+            "severity": "Medium",
+            "cvss_range": "4.0 – 6.9",
+            "reward_min": 300,
+            "reward_max": 1500,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 300 – 1,500"
+          },
+          {
+            "severity": "Low",
+            "cvss_range": "0.1 – 3.9",
+            "reward_min": 75,
+            "reward_max": 300,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 75 – 300"
+          }
+        ],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 2
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 4
+          }
+        ]
+      }
     },
     {
       "id": "gbf-placeb-ag-org-placeb-vdp",
       "platform": "gobugfree",
       "name": "placeB (Vulnerability Disclosure Program)",
       "program_url": "https://app.gobugfree.com/public/engagements/placeb-ag-org/placeb-vdp",
-      "website": null,
+      "website": "https://socket.prod.placeb.ch",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -339,10 +1023,37 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 12,
-      "scope_out_count": 0,
+      "scope_in_count": 5,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "placeb-ag-org/placeb-vdp",
+        "company_slug": "placeb-ag-org",
+        "program_slug": "placeb-vdp",
+        "company_name": "PlaceB AG",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 5,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 5
+          }
+        ]
+      }
     },
     {
       "id": "gbf-raiffeisen-org-raiffeisen-vdp",
@@ -358,36 +1069,39 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
+      "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "raiffeisen-org/raiffeisen-vdp",
+        "company_slug": "raiffeisen-org",
+        "program_slug": "raiffeisen-vdp",
+        "company_name": "Raiffeisen Schweiz",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 1,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 1
+          }
+        ]
+      }
     },
     {
       "id": "gbf-raisenow-raise-now-vdp-agardpstze8uiq",
       "platform": "gobugfree",
       "name": "RaiseNow (Vulnerability Disclosure Program)",
       "program_url": "https://app.gobugfree.com/public/engagements/raisenow/raise-now-vdp-agardpstze8uiq",
-      "website": null,
-      "country_code": "CH",
-      "country_basis": "platform",
-      "org_type": "unknown",
-      "offers_bounties": false,
-      "reward_min": null,
-      "reward_max": null,
-      "reward_currency": null,
-      "safe_harbor": "unknown",
-      "scope_in_count": 6,
-      "scope_out_count": 0,
-      "submission_state": "open",
-      "managed": true
-    },
-    {
-      "id": "gbf-rieter-rieter-vdp",
-      "platform": "gobugfree",
-      "name": "Rieter (Vulnerability Disclosure Program)",
-      "program_url": "https://app.gobugfree.com/public/engagements/rieter/rieter-vdp",
-      "website": null,
+      "website": "https://tamaro.raisenow.com",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -397,35 +1111,163 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 1,
+      "scope_out_count": 1,
+      "submission_state": "open",
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "raisenow/raise-now-vdp-agardpstze8uiq",
+        "company_slug": "raisenow",
+        "program_slug": "raise-now-vdp-agardpstze8uiq",
+        "company_name": "RaiseNow",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 1,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "gbf-rieter-rieter-vdp",
+      "platform": "gobugfree",
+      "name": "Rieter (Vulnerability Disclosure Program)",
+      "program_url": "https://app.gobugfree.com/public/engagements/rieter/rieter-vdp",
+      "website": "https://rieter.com",
+      "country_code": "CH",
+      "country_basis": "platform",
+      "org_type": "unknown",
+      "offers_bounties": false,
+      "reward_min": null,
+      "reward_max": null,
+      "reward_currency": null,
+      "safe_harbor": "unknown",
+      "scope_in_count": 9,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "rieter/rieter-vdp",
+        "company_slug": "rieter",
+        "program_slug": "rieter-vdp",
+        "company_name": "Rieter AG",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 9,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 9
+          }
+        ]
+      }
     },
     {
       "id": "gbf-swissb-org-swissb",
       "platform": "gobugfree",
       "name": "Swiss Bankers",
       "program_url": "https://app.gobugfree.com/public/engagements/swissb-org/swissb",
-      "website": null,
+      "website": "https://ch.swissbankers.mycard",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
-      "reward_min": null,
+      "reward_min": 50,
       "reward_max": 7500,
       "reward_currency": "CHF",
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
-      "scope_out_count": 0,
+      "scope_in_count": 6,
+      "scope_out_count": 12,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "swissb-org/swissb",
+        "company_slug": "swissb-org",
+        "program_slug": "swissb",
+        "company_name": "Swiss Bankers",
+        "status": "Active",
+        "program_type": "Bug Bounty",
+        "visibility": "Public",
+        "verification_level": "identity",
+        "verification_label": "Requires: ID verification",
+        "assets_in_scope_stat": 6,
+        "max_bounty_label": "CHF 7,500",
+        "bounty_currency": "CHF",
+        "bounty_table": [
+          {
+            "severity": "Critical",
+            "cvss_range": "9.0 – 10.0",
+            "reward_min": 3000,
+            "reward_max": 7500,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 3,000 – 7,500"
+          },
+          {
+            "severity": "High",
+            "cvss_range": "7.0 – 8.9",
+            "reward_min": 1500,
+            "reward_max": 3000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 1,500 – 3,000"
+          },
+          {
+            "severity": "Medium",
+            "cvss_range": "4.0 – 6.9",
+            "reward_min": 200,
+            "reward_max": 1000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 200 – 1,000"
+          },
+          {
+            "severity": "Low",
+            "cvss_range": "0.1 – 3.9",
+            "reward_min": 50,
+            "reward_max": 200,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 50 – 200"
+          }
+        ],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 12
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 6
+          }
+        ]
+      }
     },
     {
       "id": "gbf-synedra-synedra-vdp",
       "platform": "gobugfree",
       "name": "synedra (Vulnerability Disclosure Program)",
       "program_url": "https://app.gobugfree.com/public/engagements/synedra/synedra-vdp",
-      "website": null,
+      "website": "https://synedra.com",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -434,36 +1276,123 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 5,
-      "scope_out_count": 0,
+      "scope_in_count": 4,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "synedra/synedra-vdp",
+        "company_slug": "synedra",
+        "program_slug": "synedra-vdp",
+        "company_name": "synedra information technologies GmbH",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 4,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 4
+          }
+        ]
+      }
     },
     {
       "id": "gbf-threema-org-threema",
       "platform": "gobugfree",
       "name": "Threema",
       "program_url": "https://app.gobugfree.com/public/engagements/threema-org/threema",
-      "website": null,
+      "website": "https://gateway.threema.ch",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
       "offers_bounties": true,
-      "reward_min": null,
+      "reward_min": 50,
       "reward_max": 10000,
       "reward_currency": "CHF",
       "safe_harbor": "unknown",
-      "scope_in_count": 16,
-      "scope_out_count": 0,
+      "scope_in_count": 13,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "threema-org/threema",
+        "company_slug": "threema-org",
+        "program_slug": "threema",
+        "company_name": "Threema",
+        "status": "Active",
+        "program_type": "Bug Bounty",
+        "visibility": "Public",
+        "verification_level": "identity",
+        "verification_label": "Requires: ID verification",
+        "assets_in_scope_stat": 13,
+        "max_bounty_label": "CHF 10,000",
+        "bounty_currency": "CHF",
+        "bounty_table": [
+          {
+            "severity": "Critical",
+            "cvss_range": "9.0 – 10.0",
+            "reward_min": 2000,
+            "reward_max": 10000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 2,000 – 10,000"
+          },
+          {
+            "severity": "High",
+            "cvss_range": "7.0 – 8.9",
+            "reward_min": 1000,
+            "reward_max": 2000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 1,000 – 2,000"
+          },
+          {
+            "severity": "Medium",
+            "cvss_range": "4.0 – 6.9",
+            "reward_min": 200,
+            "reward_max": 1000,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 200 – 1,000"
+          },
+          {
+            "severity": "Low",
+            "cvss_range": "0.1 – 3.9",
+            "reward_min": 50,
+            "reward_max": 200,
+            "reward_currency": "CHF",
+            "reward_label": "CHF 50 – 200"
+          }
+        ],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 13
+          }
+        ]
+      }
     },
     {
       "id": "gbf-threema-org-threema-vdp-kmszpichxhd9",
       "platform": "gobugfree",
       "name": "Threema (Vulnerability Disclosure Program)",
       "program_url": "https://app.gobugfree.com/public/engagements/threema-org/threema-vdp-kmszpichxhd9",
-      "website": null,
+      "website": "https://threema.ch",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -472,10 +1401,37 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 5,
-      "scope_out_count": 0,
+      "scope_in_count": 1,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "threema-org/threema-vdp-kmszpichxhd9",
+        "company_slug": "threema-org",
+        "program_slug": "threema-vdp-kmszpichxhd9",
+        "company_name": "Threema",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 1,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 1
+          }
+        ]
+      }
     },
     {
       "id": "gbf-thurgauer-kantonalbank-thurgauer-kantonalbank-vdp",
@@ -491,17 +1447,44 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 4,
-      "scope_out_count": 0,
+      "scope_in_count": 1,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "thurgauer-kantonalbank/thurgauer-kantonalbank-vdp",
+        "company_slug": "thurgauer-kantonalbank",
+        "program_slug": "thurgauer-kantonalbank-vdp",
+        "company_name": "Thurgauer Kantonalbank",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 1,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 1
+          }
+        ]
+      }
     },
     {
       "id": "gbf-univote-univote-vdp",
       "platform": "gobugfree",
       "name": "univote (Vulnerability Disclosure Program)",
       "program_url": "https://app.gobugfree.com/public/engagements/univote/univote-vdp",
-      "website": null,
+      "website": "https://univote.ch",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -510,17 +1493,44 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 5,
-      "scope_out_count": 0,
+      "scope_in_count": 1,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "univote/univote-vdp",
+        "company_slug": "univote",
+        "program_slug": "univote-vdp",
+        "company_name": "univote",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 1,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 1
+          }
+        ]
+      }
     },
     {
       "id": "gbf-ylah-ylah-vdp",
       "platform": "gobugfree",
       "name": "ylah (Vulnerability Disclosure Program)",
       "program_url": "https://app.gobugfree.com/public/engagements/ylah/ylah-vdp",
-      "website": null,
+      "website": "https://ylah.ch",
       "country_code": "CH",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -529,10 +1539,37 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 5,
-      "scope_out_count": 0,
+      "scope_in_count": 1,
+      "scope_out_count": 1,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "engagement_path": "ylah/ylah-vdp",
+        "company_slug": "ylah",
+        "program_slug": "ylah-vdp",
+        "company_name": "ylah",
+        "status": "Active",
+        "program_type": "VDP",
+        "visibility": "Public",
+        "verification_level": null,
+        "verification_label": null,
+        "assets_in_scope_stat": 1,
+        "max_bounty_label": null,
+        "bounty_currency": null,
+        "bounty_table": [],
+        "scope_groups": [
+          {
+            "name": "Not in scope",
+            "is_in_scope": false,
+            "asset_count": 1
+          },
+          {
+            "name": "In Scope",
+            "is_in_scope": true,
+            "asset_count": 1
+          }
+        ]
+      }
     }
   ]
 }

@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **47 public programs** synced from YesWeHack (last synced `2026-12-24`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **47 public programs** synced from YesWeHack (last synced `2026-12-30`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -20,6 +20,7 @@
 - [BoursoBank Bug Bounty Program](https://yeswehack.com/programs/boursobank-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Bug Bounty Program - BlaBlaCar](https://yeswehack.com/programs/bug-bounty-program-blablacar) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [CyberGhost - Bug Bounty Program](https://yeswehack.com/programs/cyberghost-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
+- [Cybermalveillance.gouv.fr  - sensibilization, prevention and support in terms of cybersecurity](https://yeswehack.com/programs/cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [DANA Bug Bounty Program](https://yeswehack.com/programs/dana-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [DataDome Bot Bounty](https://yeswehack.com/programs/datadome-bot-bounty) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [DataDome Bug Bounty](https://yeswehack.com/programs/datadome-bug-bounty) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -36,7 +37,6 @@
 - [IMOU Public Bug Bounty Program](https://yeswehack.com/programs/imou-public-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Infomaniak Bug Bounty program](https://yeswehack.com/programs/infomaniak-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Kiteworks Public Bug Bounty Program](https://yeswehack.com/programs/kiteworks-public-bug-bounty-program-1) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
-- [Louis Vuitton Malletier - Public Bug Bounty Program](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Maya - Public Bug Bounty Program](https://yeswehack.com/programs/maya-public-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [MediaMarktSaturn Bug Bounty Program](https://yeswehack.com/programs/mediamarktsaturn-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 - [Mon Espace Santé (MES)](https://yeswehack.com/programs/mon-espace-sante-mes) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
@@ -63,4 +63,4 @@
 - [ZECIBLE PUBLIC BUG BOUNTY PROGRAM](https://yeswehack.com/programs/zecible-public-bug-bounty-program) <img src="../../assets/icons/coins.svg" width="16" height="16" alt="Monetary bounty" title="Monetary bounty">
 
 ---
-*Auto-generated from [`data/platforms/yeswehack.json`](../../data/platforms/yeswehack.json) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/yeswehack.json`](../../data/platforms/yeswehack.json) (scopes: [`data/platforms/scopes/yeswehack.json`](../../data/platforms/scopes/yeswehack.json)) via `vdp-atlas-scraper`. Do not edit manually.*

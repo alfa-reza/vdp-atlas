@@ -3,7 +3,7 @@
 [Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **10 public programs** synced from WhiteHub (last synced `2026-12-13`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
+> **10 public programs** synced from WhiteHub (last synced `2026-12-30`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Hosted listings are not counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.
 
 <details>
 <summary><strong>Icon legend</strong></summary>
@@ -26,4 +26,4 @@
 - [Vulnerability Disclosure](https://whitehub.net/programs/vdp)
 
 ---
-*Auto-generated from [`data/platforms/whitehub.json`](../../data/platforms/whitehub.json) via `vdp-atlas-scraper`. Do not edit manually.*
+*Auto-generated from [`data/platforms/whitehub.json`](../../data/platforms/whitehub.json) (scopes: [`data/platforms/scopes/whitehub.json`](../../data/platforms/scopes/whitehub.json)) via `vdp-atlas-scraper`. Do not edit manually.*

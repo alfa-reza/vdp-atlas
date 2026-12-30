@@ -1,6 +1,7 @@
 {
+  "schema_version": 2,
   "platform": "secuna",
-  "synced_at": "2026-12-13",
+  "synced_at": "2026-12-30",
   "programs": [
     {
       "id": "sec-012de047",
@@ -19,7 +20,30 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "012de047-cf7b-4cea-8ba2-04bcd3e3139c",
+        "status": "Active",
+        "program_type_badge": "Secuna Response",
+        "visibility": "Public Program",
+        "protected": false,
+        "access_label": "Open to All",
+        "launched_at": "2024-06-10",
+        "launched_at_raw": "Jun 10, 2024 2:24 PM",
+        "last_updated_at": "2024-06-10",
+        "bounty_range_label": null,
+        "asset_types": [
+          "Custom Web App",
+          "Android",
+          "iOS",
+          "CMS",
+          "Web"
+        ],
+        "total_reports_resolved": 0,
+        "hunters_joined": 261,
+        "hunters_participating": 10,
+        "reward_tiers": []
+      }
     },
     {
       "id": "sec-12bb3f0e",
@@ -38,7 +62,24 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "invite_only",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "12bb3f0e-4ab2-418e-873e-ea479ebf51f1",
+        "status": "Active",
+        "program_type_badge": "Secuna Hunt",
+        "visibility": "Protected Program",
+        "protected": true,
+        "access_label": "Eligibility Rules Apply",
+        "launched_at": "2024-02-05",
+        "launched_at_raw": "Feb 5, 2024 3:13 PM",
+        "last_updated_at": null,
+        "bounty_range_label": "$50 - $200",
+        "asset_types": [],
+        "total_reports_resolved": null,
+        "hunters_joined": null,
+        "hunters_participating": null,
+        "reward_tiers": []
+      }
     },
     {
       "id": "sec-2e0268bb",
@@ -57,7 +98,59 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "2e0268bb-33c6-4fca-968c-06eec165e372",
+        "status": "Active",
+        "program_type_badge": "Secuna Hunt",
+        "visibility": "Public Program",
+        "protected": false,
+        "access_label": "Open to All",
+        "launched_at": "2025-08-14",
+        "launched_at_raw": "Aug 14, 2025 12:00 AM",
+        "last_updated_at": null,
+        "bounty_range_label": "$10 - $5000",
+        "asset_types": [
+          "Custom Web App",
+          "Android",
+          "iOS"
+        ],
+        "total_reports_resolved": 4,
+        "hunters_joined": 334,
+        "hunters_participating": 29,
+        "reward_tiers": [
+          {
+            "severity": "None",
+            "cvss_range": "0.0",
+            "reward_amount": 0,
+            "currency": "USD"
+          },
+          {
+            "severity": "Low",
+            "cvss_range": "0.1 - 3.9",
+            "reward_amount": 10,
+            "currency": "USD"
+          },
+          {
+            "severity": "Medium",
+            "cvss_range": "4.0 - 6.9",
+            "reward_amount": 500,
+            "currency": "USD"
+          },
+          {
+            "severity": "High",
+            "cvss_range": "7.0 - 8.9",
+            "reward_amount": 1000,
+            "currency": "USD"
+          },
+          {
+            "severity": "Critical",
+            "cvss_range": "9.0 - 10.0",
+            "reward_amount": 5000,
+            "currency": "USD"
+          }
+        ]
+      }
     },
     {
       "id": "sec-58212c24",
@@ -76,7 +169,24 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "invite_only",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "58212c24-ad8f-4132-bb80-00a991df7537",
+        "status": "Active",
+        "program_type_badge": "Secuna Response",
+        "visibility": "Protected Program",
+        "protected": true,
+        "access_label": "Eligibility Rules Apply",
+        "launched_at": "2024-09-27",
+        "launched_at_raw": "Sep 27, 2024 8:16 AM",
+        "last_updated_at": null,
+        "bounty_range_label": null,
+        "asset_types": [],
+        "total_reports_resolved": null,
+        "hunters_joined": null,
+        "hunters_participating": null,
+        "reward_tiers": []
+      }
     }
   ]
 }

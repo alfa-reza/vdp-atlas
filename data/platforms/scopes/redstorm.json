@@ -1,0 +1,16 @@
+{
+  "schema_version": 2,
+  "platform": "redstorm",
+  "synced_at": "2026-12-30",
+  "scopes": {
+    "rs-rswebapppltf": {
+      "in_scope": [
+        {
+          "target": "https://www.redstorm.io",
+          "type": "web"
+        }
+      ],
+      "out_of_scope": []
+    }
+  }
+}

@@ -1,0 +1,3557 @@
+{
+  "schema_version": 2,
+  "platform": "standoff365",
+  "synced_at": "2026-12-30",
+  "scopes": {
+    "standoff365-1": {
+      "in_scope": [
+        {
+          "target": "*.maxpatrol.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 35,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.maxpatrol.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1554,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.phdays.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 21,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.phdays.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 23,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.ptsecurity.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.ptsecurity.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-106": {
+      "in_scope": [
+        {
+          "target": "\"АТИ Грузы и Транспорт\" версии 221 (2.17.0) и позднее",
+          "type": "iOS: App Store",
+          "severity": "critical",
+          "id": 1501,
+          "app_type_id": 3
+        },
+        {
+          "target": "about.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "academy.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "adv.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "api.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "billing.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "chat.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "d.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "faq.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "files.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "help.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "id.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "job.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "loads.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "news.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "r1.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "tenders.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "tm.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "trace.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "trucks.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "userdata.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        },
+        {
+          "target": "zen.ati.su",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1500,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-111": {
+      "in_scope": [
+        {
+          "target": "api.hh.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 296,
+          "app_type_id": 2
+        },
+        {
+          "target": "dev.hh.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 297,
+          "app_type_id": 2
+        },
+        {
+          "target": "hh.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 295,
+          "app_type_id": 2
+        },
+        {
+          "target": "talantix.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1249,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-12": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "critical",
+          "id": 20,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-138": {
+      "in_scope": [
+        {
+          "target": "*.ptcloud.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 531,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://storage.ptsecurity.com/d/2218864b743d4b85a905/",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1952,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://test-ui-megahiddensuffix.ptcloud.ru/",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1953,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-141": {
+      "in_scope": [
+        {
+          "target": "https://apps.apple.com/ru/app/%D0%BC%D0%B0%D0%B3%D0%BD%D0%B8%D1%82-%D0%B0%D0%BA%D1%86%D0%B8%D0%B8-%D0%B8-%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0/id881463973",
+          "type": "iOS: App Store",
+          "severity": "high",
+          "id": 1530,
+          "app_type_id": 3
+        },
+        {
+          "target": "https://hi.tander.ru/",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1531,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=ru.tander.magnit&hl=ru",
+          "type": "Android: Play Store",
+          "severity": "high",
+          "id": 1529,
+          "app_type_id": 6
+        },
+        {
+          "target": "id.magnit.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 582,
+          "app_type_id": 2
+        },
+        {
+          "target": "magnit.ru",
+          "type": "Domain",
+          "severity": "high",
+          "id": 1713,
+          "app_type_id": 2
+        },
+        {
+          "target": "middle-api.magnit.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 583,
+          "app_type_id": 2
+        },
+        {
+          "target": "my.magnit.ru",
+          "type": "Domain",
+          "severity": "high",
+          "id": 588,
+          "app_type_id": 2
+        },
+        {
+          "target": "promo-images.prod.ya.magnit.ru",
+          "type": "Domain",
+          "severity": "medium",
+          "id": 584,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-146": {
+      "in_scope": [
+        {
+          "target": "*.finance.ozon.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 550,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.o3.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 774,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.o3t.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 777,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.o3team.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 775,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.ozon-dostavka.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 776,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.ozon.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 773,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.ozonpartners.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 778,
+          "app_type_id": 2
+        },
+        {
+          "target": "chatzone.o3team.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 601,
+          "app_type_id": 2
+        },
+        {
+          "target": "dev.ozon.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 603,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://apps.apple.com/ru/app/chatzone/id1627731495 - корпоративный мессенджер для iOS",
+          "type": "iOS: App Store",
+          "severity": "critical",
+          "id": 605,
+          "app_type_id": 3
+        },
+        {
+          "target": "https://apps.apple.com/ru/app/id1535791151 - мобильное приложение сотрудника ПВЗ для iOS",
+          "type": "iOS: App Store",
+          "severity": "critical",
+          "id": 604,
+          "app_type_id": 3
+        },
+        {
+          "target": "https://apps.apple.com/ru/app/ozon-seller/id1501167158 - мобильное приложение продавца OZON для iOS",
+          "type": "iOS: App Store",
+          "severity": "critical",
+          "id": 563,
+          "app_type_id": 3
+        },
+        {
+          "target": "https://apps.apple.com/us/app/id1629869891 - мобильное приложение Ozon Банк",
+          "type": "iOS: App Store",
+          "severity": "critical",
+          "id": 565,
+          "app_type_id": 3
+        },
+        {
+          "target": "https://apps.apple.com/us/app/id407804998 - мобильное приложение покупателя OZON для iOS",
+          "type": "iOS: App Store",
+          "severity": "critical",
+          "id": 554,
+          "app_type_id": 3
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=ru.ozon.app.android - мобильное приложение покупателя OZON для Android",
+          "type": "Android: Play Store",
+          "severity": "critical",
+          "id": 555,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=ru.ozon.chatzone&hl=ru&gl=US - корпоративный мессенджер для Android",
+          "type": "Android: Play Store",
+          "severity": "critical",
+          "id": 606,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=ru.ozon.fintech.finance - мобильное приложение Ozon Банк",
+          "type": "Android: Play Store",
+          "severity": "critical",
+          "id": 566,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=ru.ozon.ozon_pvz&hl=ru&gl=US - мобильное приложение сотрудника ПВЗ для Android",
+          "type": "Android: Play Store",
+          "severity": "critical",
+          "id": 607,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=ru.ozon.seller_app - мобильное приложение продавца OZON для Android",
+          "type": "Android: Play Store",
+          "severity": "critical",
+          "id": 564,
+          "app_type_id": 6
+        },
+        {
+          "target": "job-api.ozon.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 552,
+          "app_type_id": 2
+        },
+        {
+          "target": "job.ozon.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 551,
+          "app_type_id": 2
+        },
+        {
+          "target": "pvz.ozon-dostavka.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 600,
+          "app_type_id": 2
+        },
+        {
+          "target": "www.ozon.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 548,
+          "app_type_id": 2
+        },
+        {
+          "target": "Все приложения разработчика [Internet Solutions LLC](https://play.google.com/store/apps/dev?id=6341061843515923110) в Google Play",
+          "type": "Android: Play Store",
+          "severity": "critical",
+          "id": 1928,
+          "app_type_id": 6
+        },
+        {
+          "target": "Все приложения разработчика [OZON.ru](https://apps.apple.com/ru/developer/ozon-ru/id407805001) в App Store",
+          "type": "iOS: App Store",
+          "severity": "critical",
+          "id": 1929,
+          "app_type_id": 3
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-157": {
+      "in_scope": [
+        {
+          "target": "*.samokat.io",
+          "type": "Domain",
+          "severity": "none",
+          "id": 700,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.samokat.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 701,
+          "app_type_id": 2
+        },
+        {
+          "target": "api-web.samokat.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 676,
+          "app_type_id": 2
+        },
+        {
+          "target": "api.samokat.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 675,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://apps.apple.com/ru/app/%D1%81%D0%B0%D0%BC%D0%BE%D0%BA%D0%B0%D1%82-%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0-%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2/id1401500803",
+          "type": "iOS: App Store",
+          "severity": "none",
+          "id": 699,
+          "app_type_id": 3
+        },
+        {
+          "target": "https://btl-promoter.samokat.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 679,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://darkstore.samokat.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 678,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://fix.samokat.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 694,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://hiring.samokat.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 689,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://ls-booking-frontend.samokat.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 677,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://opencloud.samokat.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 681,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=ru.sbcs.store&hl=ru",
+          "type": "Android: Play Store",
+          "severity": "none",
+          "id": 1333,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://ref.samokat.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 683,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://rocketchat.samokat.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 690,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://samokat.tech",
+          "type": "Domain",
+          "severity": "none",
+          "id": 695,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://selfcare.samokat.io",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 687,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://smena.samokat.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 685,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://tech.samokat.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 692,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://vacancy.samokat.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 696,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://www.rustore.ru/catalog/app/ru.sbcs.store",
+          "type": "Android: Play Store",
+          "severity": "none",
+          "id": 1334,
+          "app_type_id": 6
+        },
+        {
+          "target": "samokat.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 682,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-174": {
+      "in_scope": [
+        {
+          "target": "*.okko.sport",
+          "type": "Domain",
+          "severity": "medium",
+          "id": 731,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.okko.tv",
+          "type": "Domain",
+          "severity": "medium",
+          "id": 732,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.playfamily.ru",
+          "type": "Domain",
+          "severity": "medium",
+          "id": 733,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.tvgateway.ru",
+          "type": "Domain",
+          "severity": "medium",
+          "id": 734,
+          "app_type_id": 2
+        },
+        {
+          "target": "api.okko.sport",
+          "type": "Domain",
+          "severity": "high",
+          "id": 2270,
+          "app_type_id": 2
+        },
+        {
+          "target": "api.okko.tv",
+          "type": "Domain",
+          "severity": "high",
+          "id": 702,
+          "app_type_id": 2
+        },
+        {
+          "target": "auth.okko.sport",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 703,
+          "app_type_id": 2
+        },
+        {
+          "target": "auth.okko.tv",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 704,
+          "app_type_id": 2
+        },
+        {
+          "target": "auth.playfamily.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 705,
+          "app_type_id": 2
+        },
+        {
+          "target": "auth2.playfamily.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 707,
+          "app_type_id": 2
+        },
+        {
+          "target": "cabinet-rus.okko.tv",
+          "type": "Domain",
+          "severity": "medium",
+          "id": 1016,
+          "app_type_id": 2
+        },
+        {
+          "target": "cabinet.okko.tv",
+          "type": "Domain",
+          "severity": "medium",
+          "id": 1015,
+          "app_type_id": 2
+        },
+        {
+          "target": "cdp.okko.tv",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2271,
+          "app_type_id": 2
+        },
+        {
+          "target": "cdp.playfamily.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 708,
+          "app_type_id": 2
+        },
+        {
+          "target": "config.tvgateway.ru",
+          "type": "Domain",
+          "severity": "high",
+          "id": 709,
+          "app_type_id": 2
+        },
+        {
+          "target": "ctx.playfamily.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 710,
+          "app_type_id": 2
+        },
+        {
+          "target": "drm.playfamily.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 712,
+          "app_type_id": 2
+        },
+        {
+          "target": "eden.okko.sport",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2273,
+          "app_type_id": 2
+        },
+        {
+          "target": "eden.okko.tv",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2272,
+          "app_type_id": 2
+        },
+        {
+          "target": "game.okko.tv",
+          "type": "Domain",
+          "severity": "high",
+          "id": 1017,
+          "app_type_id": 2
+        },
+        {
+          "target": "mimimi.okko.team",
+          "type": "Domain",
+          "severity": "high",
+          "id": 735,
+          "app_type_id": 2
+        },
+        {
+          "target": "nex.okko.team",
+          "type": "Domain",
+          "severity": "high",
+          "id": 737,
+          "app_type_id": 2
+        },
+        {
+          "target": "okko.ru",
+          "type": "Domain",
+          "severity": "high",
+          "id": 1022,
+          "app_type_id": 2
+        },
+        {
+          "target": "okko.sport",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 714,
+          "app_type_id": 2
+        },
+        {
+          "target": "okko.tv",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 715,
+          "app_type_id": 2
+        },
+        {
+          "target": "ovpn.okko.team",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 716,
+          "app_type_id": 2
+        },
+        {
+          "target": "payments.playfamily.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 717,
+          "app_type_id": 2
+        },
+        {
+          "target": "plato.okko.team",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1025,
+          "app_type_id": 2
+        },
+        {
+          "target": "plato1.okko.team",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1026,
+          "app_type_id": 2
+        },
+        {
+          "target": "plato2.okko.team",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1027,
+          "app_type_id": 2
+        },
+        {
+          "target": "player.okko.tv",
+          "type": "Domain",
+          "severity": "high",
+          "id": 719,
+          "app_type_id": 2
+        },
+        {
+          "target": "secrets.okko.team",
+          "type": "Domain",
+          "severity": "high",
+          "id": 1030,
+          "app_type_id": 2
+        },
+        {
+          "target": "static.okko.tv",
+          "type": "Domain",
+          "severity": "high",
+          "id": 2274,
+          "app_type_id": 2
+        },
+        {
+          "target": "tts.okko.tv",
+          "type": "Domain",
+          "severity": "high",
+          "id": 2275,
+          "app_type_id": 2
+        },
+        {
+          "target": "tvgateway.ru",
+          "type": "Domain",
+          "severity": "high",
+          "id": 725,
+          "app_type_id": 2
+        },
+        {
+          "target": "tvxx-server.okko.tv",
+          "type": "Domain",
+          "severity": "high",
+          "id": 1031,
+          "app_type_id": 2
+        },
+        {
+          "target": "ws.okko.sport",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2277,
+          "app_type_id": 2
+        },
+        {
+          "target": "ws.okko.tv",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2276,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-193": {
+      "in_scope": [
+        {
+          "target": "davmedia.gtp.tech-mail.ru",
+          "type": "Domain",
+          "severity": "high",
+          "id": 772,
+          "app_type_id": 2
+        },
+        {
+          "target": "education.vk.company",
+          "type": "Domain",
+          "severity": "high",
+          "id": 771,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-205": {
+      "in_scope": [
+        {
+          "target": "*.rambler.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 986,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-207": {
+      "in_scope": [
+        {
+          "target": "*.afisha.ru",
+          "type": "Domain",
+          "severity": null,
+          "id": 996,
+          "app_type_id": 2
+        },
+        {
+          "target": "daily.afisha.ru",
+          "type": "Domain",
+          "severity": null,
+          "id": 1036,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-208": {
+      "in_scope": [
+        {
+          "target": "www.livejournal.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 997,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-214": {
+      "in_scope": [
+        {
+          "target": "*.tochka-tech.com",
+          "type": "Wildcard",
+          "severity": "low",
+          "id": 1504,
+          "app_type_id": 14
+        },
+        {
+          "target": "auth.tochka-tech.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1505,
+          "app_type_id": 2
+        },
+        {
+          "target": "check.tochka.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2161,
+          "app_type_id": 2
+        },
+        {
+          "target": "id.tochka.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2163,
+          "app_type_id": 2
+        },
+        {
+          "target": "predprinimatel.ru",
+          "type": "Domain",
+          "severity": "high",
+          "id": 2164,
+          "app_type_id": 2
+        },
+        {
+          "target": "reklama.tochka.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2159,
+          "app_type_id": 2
+        },
+        {
+          "target": "store.tochka.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2162,
+          "app_type_id": 2
+        },
+        {
+          "target": "tochka.com",
+          "type": "Domain",
+          "severity": "medium",
+          "id": 1011,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-217": {
+      "in_scope": [
+        {
+          "target": "*.championat.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1038,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-22": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "critical",
+          "id": 14,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-231": {
+      "in_scope": [
+        {
+          "target": "[api-mail.timeweb.com](https://api-mail.timeweb.com)",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1235,
+          "app_type_id": 2
+        },
+        {
+          "target": "[api.timeweb.ru](https://api.timeweb.ru)",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1101,
+          "app_type_id": 2
+        },
+        {
+          "target": "[community.timeweb.com](https://community.timeweb.com)",
+          "type": "Domain",
+          "severity": "low",
+          "id": 1107,
+          "app_type_id": 2
+        },
+        {
+          "target": "[hosting.timeweb.ru](https://hosting.timeweb.ru)",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1456,
+          "app_type_id": 2
+        },
+        {
+          "target": "[mail.timeweb.com](https://mail.timeweb.com)",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1235,
+          "app_type_id": 2
+        },
+        {
+          "target": "[timeweb.com/ru/community](https://timeweb.com/ru/community)",
+          "type": "Domain",
+          "severity": "low",
+          "id": 1107,
+          "app_type_id": 2
+        },
+        {
+          "target": "[timeweb.com](https://timeweb.com)",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1101,
+          "app_type_id": 2
+        },
+        {
+          "target": "[timeweb.name](https://timeweb.name)",
+          "type": "Domain",
+          "severity": "low",
+          "id": 1457,
+          "app_type_id": 2
+        },
+        {
+          "target": "[wm.timeweb.ru](https://wm.timeweb.ru)",
+          "type": "Domain",
+          "severity": "medium",
+          "id": 1105,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-234": {
+      "in_scope": [
+        {
+          "target": "*.sberlogistics.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1132,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.sblogistica.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1133,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.zappstore.pro",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1134,
+          "app_type_id": 2
+        },
+        {
+          "target": "adss.sblogistica.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1121,
+          "app_type_id": 2
+        },
+        {
+          "target": "beautyapp.sblogistica.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1119,
+          "app_type_id": 2
+        },
+        {
+          "target": "cfapi.sberlogistics.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1128,
+          "app_type_id": 2
+        },
+        {
+          "target": "cfweb.sberlogistics.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1129,
+          "app_type_id": 2
+        },
+        {
+          "target": "chat.sblogistica.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1120,
+          "app_type_id": 2
+        },
+        {
+          "target": "ftpsmm.sblogistica.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1122,
+          "app_type_id": 2
+        },
+        {
+          "target": "insales.sblogistica.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1124,
+          "app_type_id": 2
+        },
+        {
+          "target": "lisa.sblogistica.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1113,
+          "app_type_id": 2
+        },
+        {
+          "target": "lk.sblogistica.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1109,
+          "app_type_id": 2
+        },
+        {
+          "target": "otrs.sblogistica.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1117,
+          "app_type_id": 2
+        },
+        {
+          "target": "retailcrm.sberlogistics.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1110,
+          "app_type_id": 2
+        },
+        {
+          "target": "sberlogistics.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1108,
+          "app_type_id": 2
+        },
+        {
+          "target": "sogo.sblogistica.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1116,
+          "app_type_id": 2
+        },
+        {
+          "target": "sorting.sblogistica.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1114,
+          "app_type_id": 2
+        },
+        {
+          "target": "sso.sblogistica.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1115,
+          "app_type_id": 2
+        },
+        {
+          "target": "steersman.sblogistica.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1123,
+          "app_type_id": 2
+        },
+        {
+          "target": "ui-rps.sblogistica.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1118,
+          "app_type_id": 2
+        },
+        {
+          "target": "zappstore.pro",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1112,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-236": {
+      "in_scope": [
+        {
+          "target": "**Tier1:**",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1152,
+          "app_type_id": 2
+        },
+        {
+          "target": "**Tier2:**",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1152,
+          "app_type_id": 2
+        },
+        {
+          "target": "live.vkvideo.ru, api.live.vkvideo.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1152,
+          "app_type_id": 2
+        },
+        {
+          "target": "vkvideo.ru, m.vkvideo.ru, api.vkvideo.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1152,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-242": {
+      "in_scope": [
+        {
+          "target": "*.kuper.ru (за исключением cpa.kuper.ru (является сторонним решением);",
+          "type": "Domain",
+          "severity": "medium",
+          "id": 1158,
+          "app_type_id": 2
+        },
+        {
+          "target": "api.kuper.ru",
+          "type": "API",
+          "severity": "critical",
+          "id": 1153,
+          "app_type_id": 16
+        },
+        {
+          "target": "business.kuper.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1156,
+          "app_type_id": 2
+        },
+        {
+          "target": "business.kuper.ru/api/*",
+          "type": "API",
+          "severity": "critical",
+          "id": 1157,
+          "app_type_id": 16
+        },
+        {
+          "target": "https://apps.apple.com/app/id6505025679",
+          "type": "iOS: App Store",
+          "severity": "critical",
+          "id": 1154,
+          "app_type_id": 3
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=ru.instamart",
+          "type": "Android: Play Store",
+          "severity": "critical",
+          "id": 1155,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=ru.sbmt.rte",
+          "type": "Android: Play Store",
+          "severity": "medium",
+          "id": 1164,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=ru.sbmt.shopper",
+          "type": "Android: Play Store",
+          "severity": "medium",
+          "id": 1614,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://www.rustore.ru/catalog/app/ru.instamart?mt_click_id=mt-x0zyp9-1734620878-1558981569",
+          "type": "Other",
+          "severity": "critical",
+          "id": 1179,
+          "app_type_id": 12
+        },
+        {
+          "target": "kuper.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1150,
+          "app_type_id": 2
+        },
+        {
+          "target": "kuper.ru/api/*",
+          "type": "API",
+          "severity": "critical",
+          "id": 1151,
+          "app_type_id": 16
+        },
+        {
+          "target": "restaurants.kuper.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1160,
+          "app_type_id": 2
+        },
+        {
+          "target": "restaurants.restnproducts.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1159,
+          "app_type_id": 2
+        },
+        {
+          "target": "retailers-gw.restnproducts.ru/retailer-office/*",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1163,
+          "app_type_id": 2
+        },
+        {
+          "target": "retailers-gw.sbermarket.ru/retailer-office/*",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1178,
+          "app_type_id": 2
+        },
+        {
+          "target": "retailers.kuper.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1161,
+          "app_type_id": 2
+        },
+        {
+          "target": "shp-gw.restnproducts.ru",
+          "type": "Domain",
+          "severity": "medium",
+          "id": 1615,
+          "app_type_id": 2
+        },
+        {
+          "target": "уязвимости на *.kuper.ru/l/ принимаются только с уровнем \"Критичный\", которые напрямую влияют на инфраструктуру или пользователей Купера",
+          "type": "Domain",
+          "severity": "medium",
+          "id": 1158,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-25": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "critical",
+          "id": 22,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-27": {
+      "in_scope": [
+        {
+          "target": "*.Ferra.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1061,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.Gazeta.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1058,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.Lenta.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1057,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.Letidor.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1064,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.Moslenta.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1059,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.Motor.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1063,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.Passion.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1066,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.Quto.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1062,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.Secretmag.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1060,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.Wmj.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1065,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-28": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "critical",
+          "id": 34,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-29": {
+      "in_scope": [
+        {
+          "target": "vkdoc.mail.ru, vkdoc-batch{1,2,3}.smailru.net, vkdoc-front{1,2}.smailru.net",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 36,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-298": {
+      "in_scope": [
+        {
+          "target": "*jet.su, *jetinfosystems.com, *jetinfo.ru, *jetinfo.com, *jetinfo.su, *jetcybercamp.ru, *cybercamp.su, *jetcsirt.su, *jetcsirt.ru, *csirt.ru, *csirt.su, *it-elements.ru, *it-elements.com, *itelements.events",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1203,
+          "app_type_id": 2
+        },
+        {
+          "target": "193.203.100.0/23",
+          "type": "CIDR",
+          "severity": "none",
+          "id": 1188,
+          "app_type_id": 1
+        },
+        {
+          "target": "csirt.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1198,
+          "app_type_id": 2
+        },
+        {
+          "target": "csirt.su",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1199,
+          "app_type_id": 2
+        },
+        {
+          "target": "cybercamp.su",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1195,
+          "app_type_id": 2
+        },
+        {
+          "target": "it-elements.com",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1201,
+          "app_type_id": 2
+        },
+        {
+          "target": "it-elements.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1200,
+          "app_type_id": 2
+        },
+        {
+          "target": "itelements.events",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1202,
+          "app_type_id": 2
+        },
+        {
+          "target": "jet.su",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1189,
+          "app_type_id": 2
+        },
+        {
+          "target": "jetcsirt.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1197,
+          "app_type_id": 2
+        },
+        {
+          "target": "jetcsirt.su",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1196,
+          "app_type_id": 2
+        },
+        {
+          "target": "jetcybercamp.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1194,
+          "app_type_id": 2
+        },
+        {
+          "target": "jetinfo.com",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1192,
+          "app_type_id": 2
+        },
+        {
+          "target": "jetinfo.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1191,
+          "app_type_id": 2
+        },
+        {
+          "target": "jetinfo.su",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1193,
+          "app_type_id": 2
+        },
+        {
+          "target": "jetinfosystems.com",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1190,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-3": {
+      "in_scope": [
+        {
+          "target": "*.av.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 4,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.azbukavkusa.ru",
+          "type": "Domain",
+          "severity": "high",
+          "id": 5,
+          "app_type_id": 2
+        },
+        {
+          "target": "178.216.100.0/25",
+          "type": "CIDR",
+          "severity": "critical",
+          "id": 3,
+          "app_type_id": 1
+        },
+        {
+          "target": "195.19.210.0/24",
+          "type": "CIDR",
+          "severity": "critical",
+          "id": 3,
+          "app_type_id": 1
+        },
+        {
+          "target": "Мобильное приложение Android",
+          "type": "Android: Play Store",
+          "severity": "critical",
+          "id": 1450,
+          "app_type_id": 6
+        },
+        {
+          "target": "Мобильное приложение iOS",
+          "type": "iOS: App Store",
+          "severity": "critical",
+          "id": 1451,
+          "app_type_id": 3
+        },
+        {
+          "target": "Сервисы, доступные в беспроводных сетях Компании и сами беспроводные сети, принадлежащие Азбуке Вкуса.",
+          "type": "Other",
+          "severity": "high",
+          "id": 6,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-336": {
+      "in_scope": [
+        {
+          "target": "timeweb.tech",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1211,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-337": {
+      "in_scope": [
+        {
+          "target": "timeweb.cloud",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1212,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-338": {
+      "in_scope": [
+        {
+          "target": "craftum.com",
+          "type": "Domain",
+          "severity": "low",
+          "id": 1213,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-348": {
+      "in_scope": [
+        {
+          "target": "*.yoobusiness.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1243,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.yookassa.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1242,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.yoomoney.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1241,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://promo.yookassa.ru/app",
+          "type": "Android: Play Store",
+          "severity": "high",
+          "id": 1245,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://promo.yoomoney.ru/app",
+          "type": "Android: Play Store",
+          "severity": "high",
+          "id": 1244,
+          "app_type_id": 6
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-357": {
+      "in_scope": [
+        {
+          "target": "*.max.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1274,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.oneme.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1274,
+          "app_type_id": 2
+        },
+        {
+          "target": "Десктопные приложения",
+          "type": "Other",
+          "severity": "medium",
+          "id": 1275,
+          "app_type_id": 12
+        },
+        {
+          "target": "Мобильные приложения - Android, iOS",
+          "type": "Other",
+          "severity": "high",
+          "id": 1273,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-374": {
+      "in_scope": [
+        {
+          "target": "hero.gov74.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1496,
+          "app_type_id": 2
+        },
+        {
+          "target": "ipriem.gov74.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1496,
+          "app_type_id": 2
+        },
+        {
+          "target": "portalipra.gov74.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1496,
+          "app_type_id": 2
+        },
+        {
+          "target": "svo.gov74.ru ﻿",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1496,
+          "app_type_id": 2
+        },
+        {
+          "target": "﻿digital-archive.gov74.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1496,
+          "app_type_id": 2
+        },
+        {
+          "target": "﻿mon-pmo.gov74.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1496,
+          "app_type_id": 2
+        },
+        {
+          "target": "﻿tr.gov74.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1496,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-39": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "critical",
+          "id": 42,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-391": {
+      "in_scope": [
+        {
+          "target": "*.bcs-bank.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1408,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://bcs-bank.ru/",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1406,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://lk.bcs-bank.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1407,
+          "app_type_id": 2
+        },
+        {
+          "target": "последняя стабильная версия с https://bcs-bank.ru/",
+          "type": "Android: Play Store",
+          "severity": "none",
+          "id": 1409,
+          "app_type_id": 6
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-395": {
+      "in_scope": [
+        {
+          "target": "*.bcs.ru (за исключением lkbank.bcs.ru)",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1403,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://*.broker.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1696,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://bcs.ru/",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1401,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://lk.bcs.ru/",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1402,
+          "app_type_id": 2
+        },
+        {
+          "target": "последняя стабильная версия с https://bcs.ru/",
+          "type": "Android: Play Store",
+          "severity": "none",
+          "id": 1404,
+          "app_type_id": 6
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-40": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "critical",
+          "id": 43,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-414": {
+      "in_scope": [
+        {
+          "target": "api-email.flowwow.com",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1466,
+          "app_type_id": 2
+        },
+        {
+          "target": "api-shop.flowwow.com",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1466,
+          "app_type_id": 2
+        },
+        {
+          "target": "api2.flowwow.com",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1466,
+          "app_type_id": 2
+        },
+        {
+          "target": "apis.flowwow.com",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1466,
+          "app_type_id": 2
+        },
+        {
+          "target": "envio.flowwow.com",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1466,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://apps.apple.com/ru/app/hoog-система-учета/id1670351411",
+          "type": "iOS: App Store",
+          "severity": "none",
+          "id": 1468,
+          "app_type_id": 3
+        },
+        {
+          "target": "https://apps.apple.com/us/app/flowwow-flowers-gifts/id1201155481",
+          "type": "iOS: App Store",
+          "severity": "none",
+          "id": 1468,
+          "app_type_id": 3
+        },
+        {
+          "target": "https://flowwow.com/",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1466,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=com.flowwow&hl=ru&pli=1",
+          "type": "Android: Play Store",
+          "severity": "none",
+          "id": 1467,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=com.fwapp&hl=ru",
+          "type": "Android: Play Store",
+          "severity": "none",
+          "id": 1467,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=com.fwdelivery&hl=ru",
+          "type": "Android: Play Store",
+          "severity": "none",
+          "id": 1467,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=com.hoog.prod",
+          "type": "Android: Play Store",
+          "severity": "none",
+          "id": 1467,
+          "app_type_id": 6
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-44": {
+      "in_scope": [
+        {
+          "target": "*.konsol.team",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 310,
+          "app_type_id": 2
+        },
+        {
+          "target": "api.konsol.pro",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 45,
+          "app_type_id": 2
+        },
+        {
+          "target": "app.konsol.pro",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 46,
+          "app_type_id": 2
+        },
+        {
+          "target": "com.konsolpro.konsolpro",
+          "type": "Android: Play Store",
+          "severity": "critical",
+          "id": 214,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://apps.apple.com/ru/app/%D0%BA%D0%BE%D0%BD%D1%81%D0%BE%D0%BB%D1%8C/id1566105228",
+          "type": "iOS: App Store",
+          "severity": "critical",
+          "id": 215,
+          "app_type_id": 3
+        },
+        {
+          "target": "konsol.pro",
+          "type": "Domain",
+          "severity": "low",
+          "id": 308,
+          "app_type_id": 2
+        },
+        {
+          "target": "konsol.team",
+          "type": "Domain",
+          "severity": "none",
+          "id": 311,
+          "app_type_id": 2
+        },
+        {
+          "target": "vpn.konsol.pro",
+          "type": "Domain",
+          "severity": "low",
+          "id": 309,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-459": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "none",
+          "id": 1553,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-460": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "none",
+          "id": 1541,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-461": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "none",
+          "id": 1542,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-468": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "none",
+          "id": 1540,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-469": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "none",
+          "id": 1545,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-471": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "none",
+          "id": 1543,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-475": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "none",
+          "id": 1547,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-476": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "none",
+          "id": 1544,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-477": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "none",
+          "id": 1546,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-479": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "none",
+          "id": 1550,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-481": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "none",
+          "id": 1549,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-482": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "none",
+          "id": 1551,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-483": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "none",
+          "id": 1552,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-484": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "none",
+          "id": 1548,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-49": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "critical",
+          "id": 52,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-534": {
+      "in_scope": [
+        {
+          "target": "*sbercloud.tech",
+          "type": "Wildcard",
+          "severity": "high",
+          "id": 1699,
+          "app_type_id": 14
+        },
+        {
+          "target": "https://*.api.cloud.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1697,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://cloud.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1700,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://console.cloud.ru/*",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1697,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://iam.api.cloud.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1701,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://id.cloud.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1701,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://id.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1698,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-54": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "critical",
+          "id": 53,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-567": {
+      "in_scope": [
+        {
+          "target": "- *.myreviews.dev",
+          "type": "Domain",
+          "severity": "medium",
+          "id": 1854,
+          "app_type_id": 2
+        },
+        {
+          "target": "- myreviews.dev",
+          "type": "Domain",
+          "severity": "medium",
+          "id": 1854,
+          "app_type_id": 2
+        },
+        {
+          "target": "- myreviews.ru",
+          "type": "Domain",
+          "severity": "medium",
+          "id": 1854,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-594": {
+      "in_scope": [
+        {
+          "target": "api.setka.ru",
+          "type": "API",
+          "severity": "critical",
+          "id": 1890,
+          "app_type_id": 16
+        },
+        {
+          "target": "setka.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1889,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-6": {
+      "in_scope": [
+        {
+          "target": "mail.ru (без поддоменов), e.mail.ru, touch.mail.ru, m.mail.ru, tel.mail.ru, light.mail.ru, octavius.mail.ru, smtp.mail.ru, mxs.mail.ru, pop.mail.ru, imap.mail.ru, cloud.mail.ru,  calendar.mail.ru, wallet.mail.ru, vk.mail.ru, auth.mail.ru, o2.mail.ru, account.mail.ru, swa.mail.ru, id.mail.ru, contacts.mail.ru, notes.mail.ru, doc.mail.ru, board.vk.com, за исключением делегированных и размещенных на внешнем хостинге доменов и фирменных партнерских сервисов.",
+          "type": "Other",
+          "severity": "critical",
+          "id": 9,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-605": {
+      "in_scope": [
+        {
+          "target": "account.tbki.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1899,
+          "app_type_id": 2
+        },
+        {
+          "target": "tbki.ru",
+          "type": "Domain",
+          "severity": "high",
+          "id": 1898,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-606": {
+      "in_scope": [
+        {
+          "target": "*.culab.ru",
+          "type": "Wildcard",
+          "severity": "high",
+          "id": 2154,
+          "app_type_id": 14
+        },
+        {
+          "target": "cu.ru",
+          "type": "Domain",
+          "severity": "high",
+          "id": 1900,
+          "app_type_id": 2
+        },
+        {
+          "target": "id.centraluniversity.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1901,
+          "app_type_id": 2
+        },
+        {
+          "target": "my.centraluniversity.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 1902,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-638": {
+      "in_scope": [
+        {
+          "target": "*.diginetica.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2094,
+          "app_type_id": 2
+        },
+        {
+          "target": "*.diginetica.net",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2093,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "anyplatform.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 2095,
+          "app_type_id": 2
+        }
+      ]
+    },
+    "standoff365-646": {
+      "in_scope": [
+        {
+          "target": "\\*-rowi.tbank.ru",
+          "type": "Wildcard",
+          "severity": "high",
+          "id": 2147,
+          "app_type_id": 14
+        },
+        {
+          "target": "\\*.rowi.com",
+          "type": "Wildcard",
+          "severity": "high",
+          "id": 2147,
+          "app_type_id": 14
+        },
+        {
+          "target": "agent.rowi.com",
+          "type": "Domain",
+          "severity": "high",
+          "id": 2148,
+          "app_type_id": 2
+        },
+        {
+          "target": "bnpl.rowi.com",
+          "type": "Domain",
+          "severity": "high",
+          "id": 2148,
+          "app_type_id": 2
+        },
+        {
+          "target": "credit.rowi.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2149,
+          "app_type_id": 2
+        },
+        {
+          "target": "debtor.rowi.com",
+          "type": "Domain",
+          "severity": "high",
+          "id": 2148,
+          "app_type_id": 2
+        },
+        {
+          "target": "factoring.rowi.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2149,
+          "app_type_id": 2
+        },
+        {
+          "target": "garant.rowi.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2149,
+          "app_type_id": 2
+        },
+        {
+          "target": "my.rowi.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2149,
+          "app_type_id": 2
+        },
+        {
+          "target": "my.sellplus.ru",
+          "type": "Domain",
+          "severity": "high",
+          "id": 2148,
+          "app_type_id": 2
+        },
+        {
+          "target": "rowi-\\*.tbank.ru",
+          "type": "Wildcard",
+          "severity": "high",
+          "id": 2147,
+          "app_type_id": 14
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-652": {
+      "in_scope": [
+        {
+          "target": "appeals-free.primorsky.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2132,
+          "app_type_id": 2
+        },
+        {
+          "target": "appeals.primorsky.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2131,
+          "app_type_id": 2
+        },
+        {
+          "target": "esia-mizo.primorsky.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2125,
+          "app_type_id": 2
+        },
+        {
+          "target": "esia.prim-edu.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2122,
+          "app_type_id": 2
+        },
+        {
+          "target": "garnet.primorsky.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2127,
+          "app_type_id": 2
+        },
+        {
+          "target": "geoportal.primorsky.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2128,
+          "app_type_id": 2
+        },
+        {
+          "target": "gosuslugi.primorsky.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2133,
+          "app_type_id": 2
+        },
+        {
+          "target": "gradpotential.primorsky.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2119,
+          "app_type_id": 2
+        },
+        {
+          "target": "imoks-isogd.primorsky.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2130,
+          "app_type_id": 2
+        },
+        {
+          "target": "isogd.primorsky.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2129,
+          "app_type_id": 2
+        },
+        {
+          "target": "lka-mizo.primorsky.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2123,
+          "app_type_id": 2
+        },
+        {
+          "target": "lkb-mizo.primorsky.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2124,
+          "app_type_id": 2
+        },
+        {
+          "target": "poo.prim-edu.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2121,
+          "app_type_id": 2
+        },
+        {
+          "target": "primorsky.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2118,
+          "app_type_id": 2
+        },
+        {
+          "target": "reestr-mizo.primorsky.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2126,
+          "app_type_id": 2
+        },
+        {
+          "target": "sgo.prim-edu.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2120,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-658": {
+      "in_scope": [
+        {
+          "target": "https://esphere.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2152,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://uc-ca.esphere.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2153,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-668": {
+      "in_scope": [
+        {
+          "target": "*.t-crypto.by",
+          "type": "Wildcard",
+          "severity": "critical",
+          "id": 2165,
+          "app_type_id": 14
+        },
+        {
+          "target": "api-invest-gw.lb.tbank.ru (/invest-individual-fiat-withdraw/api/v1/, /invest-individual-crypto-deposit/api/v1/, /invest-individual-fiat-deposit/api/v1/,  /invest-individual-crypto-withdraw/api/v1/)",
+          "type": "API",
+          "severity": "critical",
+          "id": 2166,
+          "app_type_id": 16
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-670": {
+      "in_scope": [
+        {
+          "target": "lms.informatics.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 2169,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-691": {
+      "in_scope": [
+        {
+          "target": "*.apiauto.ru",
+          "type": "Wildcard",
+          "severity": "high",
+          "id": 2229,
+          "app_type_id": 14
+        },
+        {
+          "target": "*.auto.ru",
+          "type": "Wildcard",
+          "severity": "high",
+          "id": 2229,
+          "app_type_id": 14
+        },
+        {
+          "target": "*.avto.ru",
+          "type": "Wildcard",
+          "severity": "medium",
+          "id": 2232,
+          "app_type_id": 14
+        },
+        {
+          "target": "*.cm.expert",
+          "type": "Wildcard",
+          "severity": "medium",
+          "id": 2232,
+          "app_type_id": 14
+        },
+        {
+          "target": "*.e-credit.one",
+          "type": "Wildcard",
+          "severity": "critical",
+          "id": 2226,
+          "app_type_id": 14
+        },
+        {
+          "target": "*.ecredit.dev",
+          "type": "Wildcard",
+          "severity": "high",
+          "id": 2227,
+          "app_type_id": 14
+        },
+        {
+          "target": "*.ecredit.one",
+          "type": "Wildcard",
+          "severity": "critical",
+          "id": 2226,
+          "app_type_id": 14
+        },
+        {
+          "target": "102km.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "116auto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "116avto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "124km.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "161auto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "161avto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "161vipavto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "178auto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "178avto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "33auto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "34auto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "34avto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "55auto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "55avto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "72auto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "72avto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "86avto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "89avto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "93avto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "api-int.bankbus.ru",
+          "type": "Wildcard",
+          "severity": "critical",
+          "id": 2226,
+          "app_type_id": 14
+        },
+        {
+          "target": "api.bankbus.ru",
+          "type": "Wildcard",
+          "severity": "critical",
+          "id": 2226,
+          "app_type_id": 14
+        },
+        {
+          "target": "apiold-int.bankbus.ru",
+          "type": "Wildcard",
+          "severity": "critical",
+          "id": 2226,
+          "app_type_id": 14
+        },
+        {
+          "target": "auto29.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "autoi.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "autonn.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "autorost.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "autoru-leasing.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "autoru.dog",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "autoru.me",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "autoru.tv",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "avto59.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "avtonet.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "avtoru.tv",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "bankbus.ru",
+          "type": "Wildcard",
+          "severity": "critical",
+          "id": 2226,
+          "app_type_id": 14
+        },
+        {
+          "target": "bde.bankbus.ru",
+          "type": "Wildcard",
+          "severity": "critical",
+          "id": 2226,
+          "app_type_id": 14
+        },
+        {
+          "target": "business.auto.ru",
+          "type": "Wildcard",
+          "severity": "high",
+          "id": 2229,
+          "app_type_id": 14
+        },
+        {
+          "target": "car-fin.com",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2231,
+          "app_type_id": 2
+        },
+        {
+          "target": "carmarket.expert",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2231,
+          "app_type_id": 2
+        },
+        {
+          "target": "carmarketexpert.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2231,
+          "app_type_id": 2
+        },
+        {
+          "target": "cm.academy",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2231,
+          "app_type_id": 2
+        },
+        {
+          "target": "cm.finance",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2231,
+          "app_type_id": 2
+        },
+        {
+          "target": "cmexpert.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2231,
+          "app_type_id": 2
+        },
+        {
+          "target": "creditit.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2231,
+          "app_type_id": 2
+        },
+        {
+          "target": "doroga63.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "hrefli.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2231,
+          "app_type_id": 2
+        },
+        {
+          "target": "mbb.bankbus.ru",
+          "type": "Wildcard",
+          "severity": "critical",
+          "id": 2226,
+          "app_type_id": 14
+        },
+        {
+          "target": "omauto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "omavto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "vip161auto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "vip161avto.ru",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "автору.рф",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "ауто.рф",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        },
+        {
+          "target": "аутору.рф",
+          "type": "Domain",
+          "severity": "low",
+          "id": 2230,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-693": {
+      "in_scope": [
+        {
+          "target": "- Инвестиционное мошенничество - от 10 000 р. до 1 000 000 р.",
+          "type": "Other",
+          "severity": "critical",
+          "id": 2266,
+          "app_type_id": 12
+        },
+        {
+          "target": "- Кредитное мошенничество - от 50 000 р. до 1 000 000 р.",
+          "type": "Other",
+          "severity": "critical",
+          "id": 2266,
+          "app_type_id": 12
+        },
+        {
+          "target": "- Мошенничество с обходом ограничений на переводы и вывод средств  - от 10 000 р. до 300 000 р.",
+          "type": "Other",
+          "severity": "critical",
+          "id": 2266,
+          "app_type_id": 12
+        },
+        {
+          "target": "- Схемы получения клиентами необоснованной выгоды за счёт Банка - от 10 000 р. до 300 000 р.",
+          "type": "Other",
+          "severity": "critical",
+          "id": 2266,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-7": {
+      "in_scope": [
+        {
+          "target": "WEB",
+          "type": "Other",
+          "severity": "critical",
+          "id": 11,
+          "app_type_id": 12
+        },
+        {
+          "target": "Мобильные приложения",
+          "type": "Other",
+          "severity": "high",
+          "id": 1247,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-79": {
+      "in_scope": [
+        {
+          "target": "api.standoff365.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 217,
+          "app_type_id": 2
+        },
+        {
+          "target": "auth.standoff365.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 218,
+          "app_type_id": 2
+        },
+        {
+          "target": "bugbounty.standoff365.com",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 216,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-8": {
+      "in_scope": [
+        {
+          "target": "WEB",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 12,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-86": {
+      "in_scope": [
+        {
+          "target": "*.tbank.ru *.tinkoff.ru *.tcsbank.ru *.tinkoffinsurance.ru (Уменьшенные выплаты)",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 243,
+          "app_type_id": 2
+        },
+        {
+          "target": "AI ассистенты, Чат-бот, Толк-бот, Умная камера, T-Fusion, VoiceKit",
+          "type": "Other",
+          "severity": "critical",
+          "id": 1056,
+          "app_type_id": 12
+        },
+        {
+          "target": "acdn.tinkoff.ru/static/documents/",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1555,
+          "app_type_id": 2
+        },
+        {
+          "target": "api-invest.tbank.ru www.tbank.ru (/invest/*, /invest-terminal/*, /terminal/*, /api/trading/*, /api/invest-gw/*, /api/invest/*)",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 233,
+          "app_type_id": 2
+        },
+        {
+          "target": "api-travel.tbank.ru www.tbank.ru (/travel/*, /api/travel/*)",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 241,
+          "app_type_id": 2
+        },
+        {
+          "target": "api.tinkoff.ru api-common.tinkoff.ru www.tbank.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 220,
+          "app_type_id": 2
+        },
+        {
+          "target": "api.tinkoffinsurance.ru broker-api.tinkofinsurance.ru www.tinkoffinsurance.ru www.tbank.ru (/insurance/*) Secondary domains: partner.tinkoffinsurance.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 238,
+          "app_type_id": 2
+        },
+        {
+          "target": "business.tinkoff.ru www.tinkoff.ru (/business/*, /api/business/*, /api/openapi/*)",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 234,
+          "app_type_id": 2
+        },
+        {
+          "target": "cdn.t-capital-funds.ru/static/documents/",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1555,
+          "app_type_id": 2
+        },
+        {
+          "target": "cdn.tbank.ru/static/documents/",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1555,
+          "app_type_id": 2
+        },
+        {
+          "target": "ctf.tinkoff.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 244,
+          "app_type_id": 2
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=com.idamob.tinkoff.android&hl=ru&gl=US",
+          "type": "Android: Play Store",
+          "severity": "critical",
+          "id": 245,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=ru.tinkoff.invest.course https://play.google.com/store/apps/details?id=com.tjuraniaapp",
+          "type": "Android: Play Store",
+          "severity": "high",
+          "id": 249,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=ru.tinkoff.investing&hl=ru&gl=US",
+          "type": "Android: Play Store",
+          "severity": "critical",
+          "id": 246,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=ru.tinkoff.mvno&hl=ru&gl=US",
+          "type": "Android: Play Store",
+          "severity": "critical",
+          "id": 248,
+          "app_type_id": 6
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=ru.tinkoff.sme&hl=ru&gl=US https://play.google.com/store/apps/details?id=ru.tinkoff.accounting&hl=ru&gl=US",
+          "type": "Android: Play Store",
+          "severity": "critical",
+          "id": 247,
+          "app_type_id": 6
+        },
+        {
+          "target": "id.tinkoff.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 235,
+          "app_type_id": 2
+        },
+        {
+          "target": "journal.tinkoff.ru *.journal.tinkoff.ru j.tinkoff.ru *.tinkoffjournal.ru (Уменьшенные выплаты)",
+          "type": "Domain",
+          "severity": "high",
+          "id": 242,
+          "app_type_id": 2
+        },
+        {
+          "target": "karmic-help.tinkoff.ru",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1893,
+          "app_type_id": 2
+        },
+        {
+          "target": "opis-cdn.tinkoffjournal.ru/mercury/",
+          "type": "Domain",
+          "severity": "none",
+          "id": 1555,
+          "app_type_id": 2
+        },
+        {
+          "target": "securepay.tinkoff.ru secure.tinkoff.ru idcm.tinkoff.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 236,
+          "app_type_id": 2
+        },
+        {
+          "target": "tapi.tinkoff.ru files-tapi.tinkoff.ru www.tinkoff.ru (/mobile-operator/*, /api/mobile-operator/*, /api/mobile-operator-files/*)",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 237,
+          "app_type_id": 2
+        },
+        {
+          "target": "tmsg.tbank.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 240,
+          "app_type_id": 2
+        },
+        {
+          "target": "twork.tinkoff.ru tcrm-api-wo-fks.tinkoff.ru weboffice.tinkoff.ru tcrm-api-wo.tinkoff.ru tcrm-app-wo.tinkoff.ru crmp.tinkoff.ru crm-sme-service-wo.tinkoff.ru crm-tm-service-wo.tinkoff.ru crmv-wo.tinkoff.ru tcrm-ins-wo.tinkoff.ru tcrm-queue-admin.tinkoff.ru Secondary domains: rabota.tinkoff.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 239,
+          "app_type_id": 2
+        },
+        {
+          "target": "unidraw.io",
+          "type": "Domain",
+          "severity": "medium",
+          "id": 949,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "\\*-rowi.tbank.ru",
+          "type": "Wildcard",
+          "severity": "none",
+          "id": 2150,
+          "app_type_id": 14
+        },
+        {
+          "target": "api-invest-gw.lb.tbank.ru (/invest-individual-fiat-withdraw/api/v1/, /invest-individual-crypto-deposit/api/v1/, /invest-individual-fiat-deposit/api/v1/, /invest-individual-crypto-withdraw/api/v1/)",
+          "type": "API",
+          "severity": "none",
+          "id": 2167,
+          "app_type_id": 16
+        },
+        {
+          "target": "rowi-\\*.tbank.ru",
+          "type": "Wildcard",
+          "severity": "none",
+          "id": 2150,
+          "app_type_id": 14
+        },
+        {
+          "target": "принимаем репорты тут - https://bugbounty.standoff365.com/programs/rowi",
+          "type": "Wildcard",
+          "severity": "none",
+          "id": 2150,
+          "app_type_id": 14
+        }
+      ]
+    },
+    "standoff365-87": {
+      "in_scope": [
+        {
+          "target": "*.wildberries.ru",
+          "type": "Domain",
+          "severity": "critical",
+          "id": 223,
+          "app_type_id": 2
+        }
+      ],
+      "out_of_scope": []
+    },
+    "standoff365-9": {
+      "in_scope": [
+        {
+          "target": "-",
+          "type": "Other",
+          "severity": "critical",
+          "id": 13,
+          "app_type_id": 12
+        }
+      ],
+      "out_of_scope": []
+    }
+  }
+}

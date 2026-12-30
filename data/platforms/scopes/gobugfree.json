@@ -1,0 +1,949 @@
+{
+  "schema_version": 2,
+  "platform": "gobugfree",
+  "synced_at": "2026-12-30",
+  "scopes": {
+    "gbf-abacus-abacus-research": {
+      "in_scope": [
+        {
+          "target": "Abacus-ERP",
+          "type": "web",
+          "label": "Web",
+          "description": "The abacus software can be launched via a client software or directly in the browser. Those are called different environments \"Abacus-ERP\" and \"Abacus-ERP Browser Edition\". The functionalities are segregated into smaller \"programs\" that can be started through the AbaMenu. All programs have a Letter + Number combination (e.g. A11, Q908, J6311 etc.) The Abacus ERP has a enormous amount of functionality with over 500 different \"programs\". To start the ULC Abacus program you need the client software \"abaclient\". It can be installed for free. https://downloads.abacus.ch/downloads/abaclient Launch URL - https://bug-bounty1-1.shop.abanet.io/"
+        },
+        {
+          "target": "Abacus-ERP Browser Edition",
+          "type": "web",
+          "label": "Web",
+          "description": "Abacus-ERP Browser Edition contains around 10% of all programs and does not need the abaclient software. It will be the future and is in active development. It is based on the same technology as the myAbacus Portal solution, Vaadin. Launch URL - https://bug-bounty1-1.shop.abanet.io/"
+        },
+        {
+          "target": "MyAbacus Portal",
+          "type": "web",
+          "label": "Web",
+          "description": "Server: https://bug-bounty1-1.shop.abanet.io:443 Mandant: 9999 The below outlines each portal contained within the MyAbacus Portal environment. HR Portal The HR portal is intended for employees of the company. Employees can manage their work time, expenses, personal data, holidays and a lot more. Multiple views all about the employee and their position in the company. • Worktime Management • Holiday • Personal Information • Company News • Recruitment • etc. Depending on the position of the employee, different views are visible. The HR Lead can see more details about other employees as the normal workforce. Finance Portal Allows employees access to the financial overview for the company. It hosts reports to look into the past or make budgets for the future. Multiple Views about the finances of the company. Only MyAbacus2 and MyAbacus3 have access. CRM Portal The CRM portal allows employees access to the addresses of customer or partners. Further is home of the Activity / Lead Management. Multiple views about Customer Relation Management. • Addresses • Activities • Leads • Company Calendar All employees have access to the addresses, activities and leads of the company. Portal SCM Multiple views about the infrastructure of the company and their order and service management. Service technicians can process fault and maintenance orders and view service object information. Multiple views can be seen by MyAbacus2 and MyAbacus3. Service Orders are already created and can be commented. There is a PDF Sketch Application where you can overlay Comments in a PDF File. ORDE Portal Allows users to create and manage quotations as well as sales orders. It also supports the further processing of these documents throughout the sales workflow. Multiple views about the order management of the company. Note : HTML injection reports are not eligible for bounty rewards. The ability to inject HTML is an intended feature of our web portals and is used to support dynamic content rendering. Reports solely based on HTML injection without demonstrating a security impact such as cross-site scripting (XSS), privilege escalation, or data leakage will not be considered valid under this program."
+        },
+        {
+          "target": "Abacus API",
+          "type": "web",
+          "label": "Web",
+          "description": "Scope Insights (API) The following points outline technical areas of interest and potential vectors for investigation during the bug bounty program. Participants are encouraged to explore the topics below during their assessment: 1. API Version Differences Two major API versions are in use: v1 and v2 . Differences in responses, available filters, and data handling between these versions are of particular interest. 2. OData Query Parameters OData parameters such as $filter , $expand , and $select are supported and may be entry points for injection-related vulnerabilities. Testing unexpected input patterns is encouraged. 3. Resource Access and Authorization Access to specific resources is restricted based on user permissions. However, it is recommended to test whether API calls from other collections can improperly access protected resources. 4. AbaReport Functionality The AbaReport feature allows report generation in XML, JSON, and TXT formats. Testing for possible manipulation of report contents, inclusion of unintended data, and abuse of the report generation process is encouraged. 5. \"Other Endpoints\" Collection The REST APIs listed under the \"Other Endpoints\" collection are not part of the defined bug bounty scope. However, if these endpoints are accessible with the existing user roles, it may indicate gaps in authorization enforcement. 6. OData Protocol Version The application is using OData v4.0 , whereas the latest version is v4.1 . Investigating the protocol differences may uncover exploitable limitations or legacy behavior in the older version. Odata API Abacus API on the OData 4.0 Specification, core datasets to allow customers and 3rd Parties to simply integrate into Abacus ERP. https://apihub.abacus.ch/odata C:H I:H A:H for this asset only Other API’s A collection of various API endpoints with different use cases from service health checks to full mandant provisioning. The Confidentiality, Integrity and Availability is vastly different from API to API because some are only used in hosting environments available in secure networks and not by customers. https://apihub.abacus.ch/endpoints/notodata"
+        },
+        {
+          "target": "Not in Scope",
+          "type": "web",
+          "label": "Web",
+          "description": "All (sub) domains and services that are not explicitly listed, are not in scope. Attacker controlled server and AbaClient Attack chains that rely on the fact that a user connects to attacker-controlled servers are out of scope. If the user accepts the connection to a new unknown server and the hosting company did not prohibit the connection to unknown servers as described in the best practices, all protection mechanism would eventually fail. Subsequently all findings that improve the security of that process are out of scope. Everything that is not mentioned under https://apihub.abacus.ch/rest, for example ODBC Interfaces or AbaConnect, are out of Scope. Further out of Scope, are all endpoints that are not starting with \"/api/*\", if not explicitly mentioned in the parts \"Odata Endpoints\" or \"Other Endpoints\" Any connected 3rd Party System to the myAbacus Portal. The following incomplete list of services are out of scope: • DeepBox • DeepMail • DeepV • DeepID • DeepSign • AbaSky"
+        },
+        {
+          "target": "Source Code",
+          "type": "web",
+          "label": "Web",
+          "description": "Source code is available at https://downloads.abacus.ch/downloads/servicepacks/version-2025 Shared Space Warning This is a shared environment with a limited number of distinctive users. Please be aware to not interfere with other bug bounty hunters. Only delete or write data if needed. Important Note Where there is a finding on the MyAbacus scope and if this is also present on the BDO Implementation, it will be only rewarded by Abacus. Should the issue be on BDO's implementation and not Abacus's it will be awarded by BDO only. Should you submit the same finding on both programs one submission will be marked as informative and closed. If you have any questions please get in touch: [email protected]"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "gbf-advact-ch-ml8nua-advact-ag-vdp-yl-30w": {
+      "in_scope": [
+        {
+          "target": "https://advact.ch/",
+          "type": "web",
+          "label": "Web",
+          "description": "advact AG website, including all subdomains (*.advact.ch). Hosted on Microsoft Azure. Testing is allowed without prior notification, but only in compliance with the Microsoft Security Testing Rules of Engagement: https://www.microsoft.com/en-us/msrc/pentest-rules-of-engagement Out of scope: the Microsoft Azure platform itself (underlying infrastructure, shared services, management interfaces) and resources of other Azure customers."
+        }
+      ],
+      "out_of_scope": []
+    },
+    "gbf-aequivalent-aequivalent-vdp-eqht2f0ueamoia": {
+      "in_scope": [
+        {
+          "target": "https://www.aequivalent.ch/",
+          "type": "web",
+          "label": "Web",
+          "description": "Website"
+        },
+        {
+          "target": "https://app.aequivalent.ch/",
+          "type": "web",
+          "label": "Web",
+          "description": "Portal"
+        },
+        {
+          "target": "https://app.aequivalent.swiss/",
+          "type": "web",
+          "label": "Web",
+          "description": "Beta version"
+        },
+        {
+          "target": "https://backoffice.aequivalent.swiss/",
+          "type": "web",
+          "label": "Web",
+          "description": "Beta version"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ": All (sub) domains and services that are not explicitly listed, are not in scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-bcn-bcn-vdp": {
+      "in_scope": [
+        {
+          "target": "Public facing applications and systems of BCN",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "gbf-bdo-bdo": {
+      "in_scope": [
+        {
+          "target": "https://igm-portal.bdo.ch/FundwarePortal",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "https://pmt.bdo.ch",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "https://protime.bdo.ch",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "https://rm-digital.bdo.ch",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "https://ababdo.bdo.ch",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "https://ababdo-test.bdo.ch",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "gbf-calenso-calenso-vdp": {
+      "in_scope": [
+        {
+          "target": "*.calenso.com",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ": All (sub) domains and services that are not explicitly listed, are not in scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-cyberunity-ag-cyberunity-vdp": {
+      "in_scope": [
+        {
+          "target": "*.cyberunity.io",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ": All (sub) domains and services that are not explicitly listed, are not in scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-fhnw-org-fhnw-vdp": {
+      "in_scope": [
+        {
+          "target": "*.fhnw.ch",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ": All (sub) domains and services that are not explicitly listed, are not in scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-fidentity-org-fidentity": {
+      "in_scope": [
+        {
+          "target": "Verification process API",
+          "type": "web",
+          "label": "Web",
+          "description": "API-Doku: https://demo.fidentity.ch/docs API clientId / clientSecret : (check credentials section) Quickstart Process: Get Token with POST https://demo.fidentity.ch/api/v1/authenticate Create Process with POST https://demo.fidentity.ch/api/v1/fidentity with sample data: { \"customer\": {}, \"customer\": {}, \"documentUris\": [], \"extId\": \"{{$guid}}\", \"noValidation\": true, \"processSteps\": [{\"type\": \"DocumentRegistration\", \"subtype\": \"main\"}, {\"type\": \"Selfie\"}], \"systemUrls\": [] } Take processUrl from response and start Identification in Browser API key: intended use The API key is provided only so you can create processes and test the resulting end-user flow. It represents a trusted customer integration: in production, only our customers hold API keys, and they control the parameters they send. Use the API key to: Create processes with valid, realistic parameters Obtain process links and test everything an end user or unauthenticated attacker can reach from there Out of scope: Findings that depend on malicious or invalid input passed via the API key (e.g. harmful redirect URLs, manipulated callback parameters), since a customer would only harm themselves or their own users Load or abuse testing of the process creation endpoint Reports based on out-of-scope use will be closed as not applicable. Repeated misuse may lead to the API key being revoked."
+        },
+        {
+          "target": "https://demo.fidentity.ch/dashboard",
+          "type": "web",
+          "label": "Web",
+          "description": "Dashboard for the verifiaction api (no demo accounts provided)"
+        },
+        {
+          "target": "https://simplesign.fidentity.ch",
+          "type": "web",
+          "label": "Web",
+          "description": "Sign contracts with passports or id cards"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "The following services and applications may be tested. All other targets and third party services not listed here are not in scope.",
+          "type": "other",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "Especially MAIL, Wordpress and other 3rd party software not in scope.",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-fortit-org-fortcontrol-vdp": {
+      "in_scope": [
+        {
+          "target": "*.forthub.io",
+          "type": "web",
+          "label": "Web",
+          "description": "fortControl cloud platfrom"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ": All (sub) domains and services that are not explicitly listed, are not in scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-gobugfree-org-bbh": {
+      "in_scope": [
+        {
+          "target": "Website: gobugfree.com",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "IAM: id.gobugfree.com (only misconfigurations are in scope)",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "CMS: cms.gobugfree.com (only misconfigurations are in scope)",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Third-party services and products such as Fidentity (ID verification) and Gmail etc.",
+          "type": "other",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "id.gobugfree.com: Missing ratelimit on forms, known issues from Keycloak Issues and Security Advisories",
+          "type": "other",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "cms.gobugfree.com: Known issues from Strapi Issues and Security Advisories",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-gobugfree-org-gobugfree-vdp": {
+      "in_scope": [
+        {
+          "target": "*.gobugfree.com",
+          "type": "web",
+          "label": "Web",
+          "description": "This is the main domain. If you want to report any findings, please make sure that they are not eligible for our Bug Bounty Program ."
+        },
+        {
+          "target": "*.gbf.dev",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "*.gobugfree.io",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ": All (sub) domains and services that are not explicitly listed, are not in scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-health-info-net-health-info-net-vdp": {
+      "in_scope": [
+        {
+          "target": "*.hin.ch",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ": All (sub) domains and services that are not explicitly listed, are not in scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-hypotheke-hypotheke-ch-vdp": {
+      "in_scope": [
+        {
+          "target": "*.hypotheke.ch",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ": All (sub) domains and services that are not explicitly listed, are not in scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-llb-llb-vdp": {
+      "in_scope": [
+        {
+          "target": "*.llb.li",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "*.llb.ch",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "*.llb.at",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "*.willbe-invest.com",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ": All (sub) domains and services that are not explicitly listed, are not in scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-llv-llv-pub": {
+      "in_scope": [
+        {
+          "target": "https://eid.li",
+          "type": "web",
+          "label": "Web",
+          "description": "The eID is the official digital identity of the Principality of Liechtenstein, providing secure electronic identification and authentication for government portals and private online services."
+        },
+        {
+          "target": "eID App (Android / iOS)",
+          "type": "mobile",
+          "label": "Mobile",
+          "description": "The eID is the official digital identity of the Principality of Liechtenstein, providing secure electronic identification and authentication for government portals and private online services."
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "https://www.vergabeportal.li",
+          "type": "web",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "https://*.geo.llv.li",
+          "type": "web",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "https://oereblex.llv.li",
+          "type": "web",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "https://grundbuch.llv.li",
+          "type": "web",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "https://etab.llv.li",
+          "type": "web",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-llv-llv-vdp": {
+      "in_scope": [
+        {
+          "target": "All publicly available digital content owned by the Liechtenstein State Administration",
+          "type": "web",
+          "label": "Web",
+          "description": "All publicly available digital content owned by the Liechtenstein State Administration, or operated or maintained by it (this also includes the eID.li app for iOS and Android, which is available in the Apple App Store and Google Play)."
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "Please note that we use services from other companies and/or organizations for some parts of our systems and infrastructure.",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-netplus-ch-sa-org-netplus": {
+      "in_scope": [
+        {
+          "target": "my.dev.netplus.ch: Portal",
+          "type": "web",
+          "label": "Web",
+          "description": "Customer’s selfcare portal Note the following endpoint is out of scope: https://my.dev.netplus.ch/hsi/sms/*"
+        },
+        {
+          "target": "dev.netplus.tv: Portal",
+          "type": "web",
+          "label": "Web",
+          "description": "Web TV portal"
+        },
+        {
+          "target": "caius.dev.netplus.ch: API",
+          "type": "web",
+          "label": "Web",
+          "description": "Online order library (API)"
+        },
+        {
+          "target": "my.sweez.ch: Portal",
+          "type": "web",
+          "label": "Web",
+          "description": "Sweez customer's selfcare portal."
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "All other domains and subdomains (as e.g. webmail). The parental control mechanism is out of scope, as not designed to be hacker proof.",
+          "type": "other",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "Following endpoints are out of scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-placeb-ag-org-placeb-vdp": {
+      "in_scope": [
+        {
+          "target": "socket.prod.placeB.ch",
+          "type": "web",
+          "label": "Web",
+          "description": "IOT Gateway Server"
+        },
+        {
+          "target": "Android App",
+          "type": "mobile",
+          "label": "Mobile",
+          "description": "Android App to manage bookings, account and accessing the storage room. Google Play Store"
+        },
+        {
+          "target": "iOS App",
+          "type": "mobile",
+          "label": "Mobile",
+          "description": "iOS App to manage bookings, account and accessing the storage room. App Store"
+        },
+        {
+          "target": "www.placeb.ch",
+          "type": "web",
+          "label": "Web",
+          "description": "Website with booking, checkout and payment process. Friendly hackers are allowed to create new users or book a storage room for testing (in compliance with the rules of section \"Rules - Creating users and booking a storage room\")"
+        },
+        {
+          "target": "api.placeb.ch",
+          "type": "api",
+          "label": "API",
+          "description": "Backend server (in compliance with the rules of section \"Rules - Physical Part\" )"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ": All (sub) domains and services that are not explicitly listed, are not in scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-raiffeisen-org-raiffeisen-vdp": {
+      "in_scope": [
+        {
+          "target": "Public facing applications and systems of Raiffeisen",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "gbf-raisenow-raise-now-vdp-agardpstze8uiq": {
+      "in_scope": [
+        {
+          "target": "https://tamaro.raisenow.com",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ": All (sub-) domains and services that are not explicitly listed, are not in scope.",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-rieter-rieter-vdp": {
+      "in_scope": [
+        {
+          "target": "rieter.com",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "accotex.com",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "bracker.ch",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "graf-companies.com",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "novibra.com",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "ssm.ch",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "suessen.com",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "temco.de",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "barmag.com",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "gbf-swissb-org-swissb": {
+      "in_scope": [
+        {
+          "target": "Main",
+          "type": "web",
+          "label": "Web",
+          "description": "*.swissbankers.ch (without www.) 193.134.38.32/27 194.209.51.176/29 195.65.247.128/28"
+        },
+        {
+          "target": "Partnerhub",
+          "type": "web",
+          "label": "Web",
+          "description": "partnerhub.swissbankers.ch"
+        },
+        {
+          "target": "ch.swissbankers.mycard: Android App",
+          "type": "mobile",
+          "label": "Mobile",
+          "description": "Android app (customer portal) and all other called URLs in scope."
+        },
+        {
+          "target": "swiss-bankers/id655514846: Apple app",
+          "type": "web",
+          "label": "Web",
+          "description": "Apple app (customer portal) and all other called URLs in scope."
+        },
+        {
+          "target": "OpenTech Backend Services",
+          "type": "web",
+          "label": "Web",
+          "description": "OpenTech URLs and services needed for the Customer Portal and Mobile Apps: cf.openpay010.opentech.com/swissbankers openpay010.opentech.com/swissbankers www.securepayment-swissbankers.ch secure.swissbankers.ch auth.secure.swissbankers.ch storeidentifier.openpay.swissbankers.ch sbpsadminportal.opentech.com openpay011.opentech.com/swissbankers api010.opentech.com/PNMWS api012.opentech.com/PNMREST api012.opentech.com/PNMWSING/public/REST/ack acs.opentech.com/3ds/SBPS pubmauthapi.acs.opentech.com/3ds/console/SBPS api.acs.opentech.com/3ds/SBPS emv.acs.opentech.com/3ds/SBPS/areq api.emv.acs.opentech.com/3ds/SBPS openpay010.opentech.com/SBPSChallengeManager openpay010.opentech.com/SBPSAuthenticator"
+        },
+        {
+          "target": "Integration Hub",
+          "type": "web",
+          "label": "Web",
+          "description": "https://pro.mpe-to-otsc.opentech.com"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ":",
+          "type": "other",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "All",
+          "type": "other",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "(sub) domains and services that are not explicitly listed, are not in scope as",
+          "type": "other",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "e.g.",
+          "type": "other",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "www.swissbankers.ch (159.100.246.236, 159.100.248.24)",
+          "type": "other",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "extranet.swissbankers.ch",
+          "type": "domain",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "events.swissbankers.ch",
+          "type": "domain",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "The identity verification (Intrum/IDNow) in the app is not in scope, however it’s allowed to follow this process to setup an account in the app.",
+          "type": "other",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "In scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "See list of allowed URLs / targets. Please get in touch in advance if you think there should be another URL in scope to test the services.",
+          "type": "other",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "If you require additional test accounts, please contact us directly via email at",
+          "type": "other",
+          "label": null,
+          "description": null
+        },
+        {
+          "target": "[email protected]",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-synedra-synedra-vdp": {
+      "in_scope": [
+        {
+          "target": "*.synedra.com",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "*.synedra.cloud",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "*.synedra.net",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        },
+        {
+          "target": "Products/Services",
+          "type": "web",
+          "label": "Web",
+          "description": "Public facing applications and systems of synedra (synedra Web, synedra Web Patient, ..)"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ": All (sub) domains and services that are not explicitly listed, are not in scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-threema-org-threema": {
+      "in_scope": [
+        {
+          "target": "gateway.threema.ch",
+          "type": "web",
+          "label": "Web",
+          "description": "Gateway Cockpit & Backend"
+        },
+        {
+          "target": "shop.threema.ch",
+          "type": "web",
+          "label": "Web",
+          "description": "Threema Shop"
+        },
+        {
+          "target": "billing.threema.ch",
+          "type": "web",
+          "label": "Web",
+          "description": "Billing-System"
+        },
+        {
+          "target": "Android",
+          "type": "mobile",
+          "label": "Mobile",
+          "description": "Source Code"
+        },
+        {
+          "target": "iOS App",
+          "type": "mobile",
+          "label": "Mobile",
+          "description": "Source Code"
+        },
+        {
+          "target": "Desktop 2.x App",
+          "type": "web",
+          "label": "Web",
+          "description": "Source Code: https://github.com/threema-ch/threema-desktop"
+        },
+        {
+          "target": "g-*.0.threema.ch",
+          "type": "web",
+          "label": "Web",
+          "description": "Chat services"
+        },
+        {
+          "target": "mediator-*.threema.ch",
+          "type": "web",
+          "label": "Web",
+          "description": "Multi-Device Synchronization Server"
+        },
+        {
+          "target": "rendezvous-*.threema.ch",
+          "type": "web",
+          "label": "Web",
+          "description": "Multi-Device Linking Server"
+        },
+        {
+          "target": "apip.threema.ch",
+          "type": "web",
+          "label": "Web",
+          "description": "Directory Server / ID Service"
+        },
+        {
+          "target": "safe-*.threema.ch",
+          "type": "web",
+          "label": "Web",
+          "description": "Backup Service"
+        },
+        {
+          "target": "work.threema.ch",
+          "type": "web",
+          "label": "Web",
+          "description": "Work Cockpit & Backend"
+        },
+        {
+          "target": "broadcast.threema.ch",
+          "type": "web",
+          "label": "Web",
+          "description": "Broadcast Cockpit & Backend"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "The following services and applications may be tested. All other targets and third party services not listed here are not in scope.",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-threema-org-threema-vdp-kmszpichxhd9": {
+      "in_scope": [
+        {
+          "target": "*.threema.ch",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ": All (sub) domains and services that are not explicitly listed, are not in scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-thurgauer-kantonalbank-thurgauer-kantonalbank-vdp": {
+      "in_scope": [
+        {
+          "target": "Public facing applications and systems of Thurgauer Kantonalbank",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ": All (sub) domains and services that are not explicitly listed, are not in scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-univote-univote-vdp": {
+      "in_scope": [
+        {
+          "target": "*.univote.ch",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ": All (sub) domains and services that are not explicitly listed, are not in scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    },
+    "gbf-ylah-ylah-vdp": {
+      "in_scope": [
+        {
+          "target": "*.ylah.ch",
+          "type": "web",
+          "label": "Web",
+          "description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": ": All (sub) domains and services that are not explicitly listed, are not in scope",
+          "type": "other",
+          "label": null,
+          "description": null
+        }
+      ]
+    }
+  }
+}

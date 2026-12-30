@@ -1,13 +1,14 @@
 {
+  "schema_version": 2,
   "platform": "bugbase",
-  "synced_at": "2026-12-13",
+  "synced_at": "2026-12-30",
   "programs": [
     {
       "id": "bb-airmeet",
       "platform": "bugbase",
       "name": "Airmeet",
       "program_url": "https://bugbase.ai/programs/airmeet",
-      "website": null,
+      "website": "https://www.airmeet.com/",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -16,17 +17,139 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
-      "scope_out_count": 5,
+      "scope_in_count": 1,
+      "scope_out_count": 8,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "63240bc298693a81ea3ad0eb",
+        "username": "airmeet",
+        "program_type": "vdp",
+        "is_private": false,
+        "is_managed": false,
+        "is_visible": true,
+        "is_accepting_bugs": true,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": true,
+        "campaign_active": false,
+        "labels": [
+          "self-managed"
+        ],
+        "created_at": "2022-09-16T05:38:10Z",
+        "public_currency": "USD",
+        "min_bounty": 0,
+        "max_bounty": 0,
+        "avg_bounty": 0,
+        "bounty_vals": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 0
+        },
+        "additional_data": {
+          "researcherActivities": [
+            "Website Testing",
+            "API Testing",
+            "Mobile Application Testing"
+          ],
+          "assetEnvironments": [
+            "AWS",
+            "Firebase",
+            "iOS",
+            "Android",
+            "Web"
+          ],
+          "languageFrameworks": [
+            "JavaScript",
+            "Java",
+            "Node.js",
+            "MongoDB"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "637dbb5e8ebb5a6ab850560f",
+            "group_name": "Inscope",
+            "is_in_scope": true,
+            "group_labels": [],
+            "rewards": [
+              "swag"
+            ],
+            "display": "value",
+            "asset_count": 3,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          },
+          {
+            "id": "637dbb5e8ebb5a6ab8505610",
+            "group_name": "Out of Scope",
+            "is_in_scope": false,
+            "group_labels": [],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 8,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/v1/programs/airmeet-412/3260cf81ba3fce4d88510cbc5e572168e0ec975e/profile/airmeet-logo.png"
+      }
     },
     {
       "id": "bb-axionray",
       "platform": "bugbase",
       "name": "Axion Ray VDP",
       "program_url": "https://bugbase.ai/programs/axionray",
-      "website": null,
+      "website": "https://www.axionray.com",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -38,14 +161,116 @@
       "scope_in_count": 2,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "67177a6a87192e44324bb925",
+        "username": "axionray",
+        "program_type": "vdp",
+        "is_private": false,
+        "is_managed": false,
+        "is_visible": true,
+        "is_accepting_bugs": true,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": true,
+        "campaign_active": false,
+        "labels": [
+          "self-managed"
+        ],
+        "created_at": "2024-10-22T10:11:54Z",
+        "public_currency": "USD",
+        "min_bounty": 0,
+        "max_bounty": 0,
+        "avg_bounty": 0,
+        "bounty_vals": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 0
+        },
+        "additional_data": {
+          "reporterIP": [
+            "true"
+          ],
+          "allowCollab": [
+            "true"
+          ],
+          "userAgent": [
+            "BugBase-VDP"
+          ],
+          "automatedTooling": [
+            "200"
+          ],
+          "requestHeader": [
+            "X-BugBase-Username"
+          ],
+          "researcherActivities": [
+            "Recon",
+            "API Testing",
+            "Website Testing",
+            "Vulnerability Scanning"
+          ],
+          "assetEnvironments": [
+            "Google Cloud"
+          ],
+          "languageFrameworks": [
+            "TypeScript",
+            "React",
+            "MongoDB",
+            "Python"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "67177ae8394a25eb59f4b56e",
+            "group_name": "Axion Ray",
+            "is_in_scope": true,
+            "group_labels": [
+              "Microservices",
+              "Infrastructure"
+            ],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 2,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/programs/67177a6a87192e44324bb925/profile/c8bfafddb488b9143cc5bb72c03146441e68b43f.png"
+      }
     },
     {
       "id": "bb-boat-lifestyle",
       "platform": "bugbase",
       "name": "boAt Lifestyle",
       "program_url": "https://bugbase.ai/programs/boat-lifestyle",
-      "website": "https://boat-lifestyle.com",
+      "website": "https://www.boat-lifestyle.com/",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -54,10 +279,98 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 1,
-      "scope_out_count": 15,
+      "scope_in_count": 5,
+      "scope_out_count": 0,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "624a92b3e1793ef26bf4319e",
+        "username": "boat-lifestyle",
+        "program_type": "vdp",
+        "is_private": false,
+        "is_managed": true,
+        "is_visible": true,
+        "is_accepting_bugs": true,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": true,
+        "campaign_active": false,
+        "labels": [
+          "managed"
+        ],
+        "created_at": "2022-04-04T06:39:47Z",
+        "public_currency": "USD",
+        "min_bounty": 0,
+        "max_bounty": 0,
+        "avg_bounty": 0,
+        "bounty_vals": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 0
+        },
+        "additional_data": {
+          "researcherActivities": [
+            "web-testing"
+          ],
+          "assetEnvironments": [
+            "AWS"
+          ],
+          "languageFrameworks": [
+            "Shopify",
+            "PhP"
+          ],
+          "allowCollab": [
+            "false"
+          ],
+          "reporterIP": [
+            "false"
+          ],
+          "videoPOC": [
+            "false"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "68e4d79dc19507dc76b99363",
+            "group_name": "In Scope Targets",
+            "is_in_scope": true,
+            "group_labels": [],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 5,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/programs/624a92b3e1793ef26bf4319e/profile/81f8887174660132991e1c8e1153fd0e588850d3.png"
+      }
     },
     {
       "id": "bb-bugbase",
@@ -73,17 +386,125 @@
       "reward_max": 500,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 4,
-      "scope_out_count": 1,
+      "scope_in_count": 1,
+      "scope_out_count": 4,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "6233757ccab0b23f48677544",
+        "username": "bugbase",
+        "program_type": "bugbounty",
+        "is_private": false,
+        "is_managed": true,
+        "is_visible": true,
+        "is_accepting_bugs": true,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": false,
+        "campaign_active": false,
+        "labels": [
+          "managed"
+        ],
+        "created_at": "2022-03-17T17:53:00Z",
+        "public_currency": "USD",
+        "min_bounty": 100,
+        "max_bounty": 500,
+        "avg_bounty": 212.5,
+        "bounty_vals": {
+          "low": 0,
+          "medium": 100,
+          "high": 250,
+          "critical": 500
+        },
+        "additional_data": {
+          "allowCollab": [
+            "false"
+          ],
+          "reporterIP": [
+            "false"
+          ],
+          "videoPOC": [
+            "false"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "682c2091135e18ea6a4951fc",
+            "group_name": "In Scope Targets",
+            "is_in_scope": true,
+            "group_labels": [],
+            "rewards": [
+              "bounty"
+            ],
+            "display": "value",
+            "asset_count": 1,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 100,
+              "high": 250,
+              "critical": 500
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 100,
+                "upper": 100
+              },
+              "high": {
+                "lower": 250,
+                "upper": 250
+              },
+              "critical": {
+                "lower": 500,
+                "upper": 500
+              }
+            }
+          },
+          {
+            "id": "682c2091135e18ea6a4951fd",
+            "group_name": "Out Of Scope Targets",
+            "is_in_scope": false,
+            "group_labels": [],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 4,
+            "bounty_vals": null,
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/v1/logo.jpg"
+      }
     },
     {
       "id": "bb-cloud-software-group",
       "platform": "bugbase",
       "name": "Cloud Software Group",
       "program_url": "https://bugbase.ai/programs/cloud-software-group",
-      "website": null,
+      "website": "https://www.cloud.com",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -92,17 +513,158 @@
       "reward_max": 10000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 1,
-      "scope_out_count": 2,
-      "submission_state": "open",
-      "managed": false
+      "scope_in_count": 7,
+      "scope_out_count": 0,
+      "submission_state": "paused",
+      "managed": false,
+      "platform_data": {
+        "native_id": "6682d57f8139fdb80f469319",
+        "username": "cloud-software-group",
+        "program_type": "bugbounty",
+        "is_private": false,
+        "is_managed": false,
+        "is_visible": true,
+        "is_accepting_bugs": false,
+        "is_accepting_drafts": false,
+        "is_blacklisted": false,
+        "non_target": false,
+        "campaign_active": false,
+        "labels": [
+          "upcoming",
+          "self-managed"
+        ],
+        "created_at": "2024-07-01T16:12:47Z",
+        "public_currency": "USD",
+        "min_bounty": 100,
+        "max_bounty": 10000,
+        "avg_bounty": 3650,
+        "bounty_vals": {
+          "low": 100,
+          "medium": 500,
+          "high": 4000,
+          "critical": 10000
+        },
+        "additional_data": {
+          "reporterIP": [
+            "true"
+          ],
+          "allowCollab": [
+            "true"
+          ],
+          "userAgent": [
+            "x-bugbase"
+          ],
+          "automatedTooling": [
+            "75"
+          ],
+          "requestHeader": [
+            "x-bugbase-username"
+          ],
+          "researcherActivities": [
+            "Website Testing",
+            "Vulnerability Scanning"
+          ],
+          "assetEnvironments": [
+            "Windows",
+            "Linux"
+          ],
+          "languageFrameworks": [
+            "JavaScript",
+            "Python",
+            "C++"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "6690482f9de797fa211a3bf9",
+            "group_name": "citrix",
+            "is_in_scope": true,
+            "group_labels": [
+              "Infrastructure"
+            ],
+            "rewards": [
+              "bounty"
+            ],
+            "display": "value",
+            "asset_count": 2,
+            "bounty_vals": {
+              "low": 100,
+              "medium": 500,
+              "high": 4000,
+              "critical": 10000
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 100,
+                "upper": 100
+              },
+              "medium": {
+                "lower": 500,
+                "upper": 500
+              },
+              "high": {
+                "lower": 4000,
+                "upper": 4000
+              },
+              "critical": {
+                "lower": 10000,
+                "upper": 10000
+              }
+            }
+          },
+          {
+            "id": "6690482f9de797fa211a3bfa",
+            "group_name": "Cloud Software Group",
+            "is_in_scope": true,
+            "group_labels": [
+              "Infrastructure"
+            ],
+            "rewards": [
+              "bounty"
+            ],
+            "display": "value",
+            "asset_count": 5,
+            "bounty_vals": {
+              "low": 100,
+              "medium": 500,
+              "high": 4000,
+              "critical": 10000
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 100,
+                "upper": 100
+              },
+              "medium": {
+                "lower": 500,
+                "upper": 500
+              },
+              "high": {
+                "lower": 4000,
+                "upper": 4000
+              },
+              "critical": {
+                "lower": 10000,
+                "upper": 10000
+              }
+            }
+          }
+        ],
+        "require_whitelist": [
+          "6682d50ebbfa410cdb27f187"
+        ],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/v1/programs/cloud-software-group/d7546d6deda953bf424561fa847f88dbf546dd7b/profile/1720461181536-CloudSoftwareGroupLogoHorWhiteBluesmallNEW.png"
+      }
     },
     {
       "id": "bb-dekcoai",
       "platform": "bugbase",
       "name": "dekco.ai",
       "program_url": "https://bugbase.ai/programs/dekcoai",
-      "website": null,
+      "website": "https://dekco.ai",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -111,17 +673,115 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
-      "scope_out_count": 1,
+      "scope_in_count": 2,
+      "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "6760a350b8ba5d9b2491ad37",
+        "username": "dekcoai",
+        "program_type": "vdp",
+        "is_private": false,
+        "is_managed": false,
+        "is_visible": true,
+        "is_accepting_bugs": true,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": true,
+        "campaign_active": false,
+        "labels": [
+          "self-managed"
+        ],
+        "created_at": "2024-12-16T22:01:52Z",
+        "public_currency": "USD",
+        "min_bounty": 0,
+        "max_bounty": 0,
+        "avg_bounty": 0,
+        "bounty_vals": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 0
+        },
+        "additional_data": {
+          "userAgent": [],
+          "automatedTooling": [
+            "10"
+          ],
+          "requestHeader": [
+            "X-BugBase-UserName"
+          ],
+          "researcherActivities": [
+            "Website Testing",
+            "API Testing"
+          ],
+          "assetEnvironments": [
+            "Web"
+          ],
+          "languageFrameworks": [
+            "JavaScript"
+          ],
+          "allowCollab": [
+            "false"
+          ],
+          "reporterIP": [
+            "false"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "6760a437b8ba5d9b24920bc6",
+            "group_name": "Dekco.ai",
+            "is_in_scope": true,
+            "group_labels": [
+              "Infrastructure",
+              "API Cluster",
+              "Microservices"
+            ],
+            "rewards": [
+              "swag"
+            ],
+            "display": "value",
+            "asset_count": 2,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/programs/6760a350b8ba5d9b2491ad37/profile/9d94acda372961a14b4d4f5ec22501c2e9f0940d.png"
+      }
     },
     {
       "id": "bb-fourcore",
       "platform": "bugbase",
       "name": "FourCore VDP",
       "program_url": "https://bugbase.ai/programs/fourcore",
-      "website": null,
+      "website": "https://fourcore.io",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -130,36 +790,284 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
-      "scope_out_count": 1,
+      "scope_in_count": 1,
+      "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "677690419cfa0464025735bd",
+        "username": "fourcore",
+        "program_type": "vdp",
+        "is_private": false,
+        "is_managed": false,
+        "is_visible": true,
+        "is_accepting_bugs": true,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": true,
+        "campaign_active": false,
+        "labels": [
+          "self-managed"
+        ],
+        "created_at": "2025-01-02T13:10:25Z",
+        "public_currency": "USD",
+        "min_bounty": 0,
+        "max_bounty": 0,
+        "avg_bounty": 0,
+        "bounty_vals": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 0
+        },
+        "additional_data": {
+          "reporterIP": [
+            "true"
+          ],
+          "allowCollab": [
+            "true"
+          ],
+          "researcherActivities": [
+            "API Testing"
+          ],
+          "assetEnvironments": [
+            "Web"
+          ],
+          "languageFrameworks": [
+            "JavaScript"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "6776908e9cfa04640257369f",
+            "group_name": "FourCore ATTACK IN-1",
+            "is_in_scope": true,
+            "group_labels": [
+              "Infrastructure"
+            ],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 1,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/programs/677690419cfa0464025735bd/profile/340eb9a3e386cec6db3bd42ed6795a32868ff944.png"
+      }
     },
     {
       "id": "bb-groww",
       "platform": "bugbase",
       "name": "Groww BugBounty",
       "program_url": "https://bugbase.ai/programs/groww",
-      "website": null,
+      "website": "https://groww.in",
       "country_code": "IN",
-      "country_basis": "platform",
+      "country_basis": "domain",
       "org_type": "unknown",
       "offers_bounties": true,
       "reward_min": 250,
       "reward_max": 3000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
-      "scope_out_count": 49,
-      "submission_state": "open",
-      "managed": false
+      "scope_in_count": 9,
+      "scope_out_count": 4,
+      "submission_state": "paused",
+      "managed": false,
+      "platform_data": {
+        "native_id": "672328f66fd70baede6b4f6a",
+        "username": "groww",
+        "program_type": "bugbounty",
+        "is_private": false,
+        "is_managed": false,
+        "is_visible": true,
+        "is_accepting_bugs": false,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": true,
+        "campaign_active": false,
+        "labels": [
+          "upcoming",
+          "self-managed"
+        ],
+        "created_at": "2024-10-31T06:51:34Z",
+        "public_currency": "USD",
+        "min_bounty": 250,
+        "max_bounty": 3000,
+        "avg_bounty": 1187.5,
+        "bounty_vals": {
+          "low": 250,
+          "medium": 500,
+          "high": 1000,
+          "critical": 3000
+        },
+        "additional_data": {
+          "reporterIP": [
+            "true"
+          ],
+          "allowCollab": [
+            "true"
+          ],
+          "userAgent": [
+            "groww/bugbase"
+          ],
+          "automatedTooling": [
+            "100"
+          ],
+          "requestHeader": [
+            "X-Bugbase-Username"
+          ],
+          "researcherActivities": [
+            "Bug Bounty",
+            "Website Testing",
+            "API Testing",
+            "Mobile Application Testing",
+            "WAF/RASP Bypass",
+            "Penetration Testing",
+            "Recon"
+          ],
+          "assetEnvironments": [
+            "Google Cloud",
+            "Firebase",
+            "MacOS",
+            "iOS",
+            "Web",
+            "Android",
+            "Mobile",
+            "Azure",
+            "AWS"
+          ],
+          "languageFrameworks": [
+            "JavaScript",
+            "TypeScript",
+            "Python",
+            "Java",
+            "React",
+            "MongoDB",
+            "MySQL",
+            "SQL",
+            "Node.js",
+            "Swift",
+            "Kotlin",
+            "Go"
+          ],
+          "videoPOC": [
+            "false"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "6a3a27a51221ebc3f1427074",
+            "group_name": "Groww In-Scope Assets",
+            "is_in_scope": true,
+            "group_labels": [
+              "Infrastructure",
+              "API Cluster",
+              "Payment Gateway",
+              "Microservices"
+            ],
+            "rewards": [
+              "bounty"
+            ],
+            "display": "range",
+            "asset_count": 12,
+            "bounty_vals": {
+              "low": 250,
+              "medium": 500,
+              "high": 1000,
+              "critical": 3000
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 250,
+                "upper": 250
+              },
+              "medium": {
+                "lower": 500,
+                "upper": 500
+              },
+              "high": {
+                "lower": 1000,
+                "upper": 1000
+              },
+              "critical": {
+                "lower": 3000,
+                "upper": 3000
+              }
+            }
+          },
+          {
+            "id": "6a3a27a51221ebc3f1427075",
+            "group_name": "Groww Out-Of-Scope Assets",
+            "is_in_scope": false,
+            "group_labels": [],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 8,
+            "bounty_vals": {
+              "low": 250,
+              "medium": 500,
+              "high": 1000,
+              "critical": 3000
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/programs/672328f66fd70baede6b4f6a/profile/79adfd52ebbe732f4ed7f397a0b3fd88c0e2ec3d.png"
+      }
     },
     {
       "id": "bb-happynumbers",
       "platform": "bugbase",
       "name": "Happy Numbers",
       "program_url": "https://bugbase.ai/programs/happynumbers",
-      "website": null,
+      "website": "https://happynumbers.com",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -168,17 +1076,109 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
-      "scope_out_count": 1,
+      "scope_in_count": 1,
+      "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "6763ce0529906f12946bbde0",
+        "username": "happynumbers",
+        "program_type": "vdp",
+        "is_private": false,
+        "is_managed": false,
+        "is_visible": true,
+        "is_accepting_bugs": true,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": true,
+        "campaign_active": false,
+        "labels": [
+          "self-managed"
+        ],
+        "created_at": "2024-12-19T07:40:53Z",
+        "public_currency": "USD",
+        "min_bounty": 0,
+        "max_bounty": 0,
+        "avg_bounty": 0,
+        "bounty_vals": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 0
+        },
+        "additional_data": {
+          "reporterIP": [
+            "true"
+          ],
+          "allowCollab": [
+            "true"
+          ],
+          "researcherActivities": [
+            "Website Testing",
+            "Bug Bounty"
+          ],
+          "assetEnvironments": [
+            "Windows",
+            "MacOS",
+            "Android",
+            "Web"
+          ],
+          "languageFrameworks": [
+            "Python",
+            "Ruby",
+            "JavaScript"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "6763ce419779b1fdc7385755",
+            "group_name": "Happy Numbers In-Scope Group",
+            "is_in_scope": true,
+            "group_labels": [
+              "Infrastructure"
+            ],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 1,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/programs/6763ce0529906f12946bbde0/profile/c6c0b70011a01af900912ec27e9326ed30b00565.png"
+      }
     },
     {
       "id": "bb-moreficent-bug-bounty",
       "platform": "bugbase",
       "name": "Moreficent Bug Bounty",
       "program_url": "https://bugbase.ai/programs/moreficent_bug_bounty",
-      "website": null,
+      "website": "https://moreficent.com",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -187,17 +1187,202 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
-      "scope_out_count": 0,
+      "scope_in_count": null,
+      "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "634555a259f34e303c156c52",
+        "username": "moreficent_bug_bounty",
+        "program_type": "vdp",
+        "is_private": false,
+        "is_managed": false,
+        "is_visible": true,
+        "is_accepting_bugs": true,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": true,
+        "campaign_active": false,
+        "labels": [
+          "self-managed"
+        ],
+        "created_at": "2022-10-11T11:38:10Z",
+        "public_currency": "USD",
+        "min_bounty": 0,
+        "max_bounty": 0,
+        "avg_bounty": 6.045,
+        "bounty_vals": {
+          "low": 2.14,
+          "medium": 4.29,
+          "high": 6.73,
+          "critical": 11.02
+        },
+        "additional_data": {
+          "researcherActivities": [
+            "Website Testing",
+            "API Testing",
+            "Bug Bounty",
+            "Vulnerability Scanning"
+          ],
+          "assetEnvironments": [
+            "Web",
+            "AWS",
+            "Linux"
+          ],
+          "languageFrameworks": [
+            "TypeScript",
+            "Rust",
+            "Docker",
+            "React"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "634558aa59f34e303c156f4d",
+            "group_name": "user_facing",
+            "is_in_scope": true,
+            "group_labels": [],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 1,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          },
+          {
+            "id": "634558aa59f34e303c156f4e",
+            "group_name": "kernel_scope",
+            "is_in_scope": true,
+            "group_labels": [],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 8,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          },
+          {
+            "id": "634558aa59f34e303c156f4f",
+            "group_name": "api_tier_1",
+            "is_in_scope": true,
+            "group_labels": [],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 2,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          },
+          {
+            "id": "634558aa59f34e303c156f50",
+            "group_name": "api_tier_2",
+            "is_in_scope": true,
+            "group_labels": [],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 2,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/v1/programs/moreficent_bug_bounty-i7un/190fd359dbfe390e09bc02dcc49b301483ab378e/profile/logo-nobg.png-Tue%20Oct%2011%202022"
+      }
     },
     {
       "id": "bb-needl-ai",
       "platform": "bugbase",
       "name": "Needl.Ai",
       "program_url": "https://bugbase.ai/programs/needl.ai",
-      "website": null,
+      "website": "https://needl.ai",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -206,36 +1391,381 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
-      "scope_out_count": 4,
+      "scope_in_count": 15,
+      "scope_out_count": 0,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "645b4b701f6458414c1bf80f",
+        "username": "needl.ai",
+        "program_type": "vdp",
+        "is_private": false,
+        "is_managed": true,
+        "is_visible": true,
+        "is_accepting_bugs": true,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": true,
+        "campaign_active": false,
+        "labels": [
+          "managed"
+        ],
+        "created_at": "2023-05-10T07:44:48Z",
+        "public_currency": "USD",
+        "min_bounty": 0,
+        "max_bounty": 0,
+        "avg_bounty": 0,
+        "bounty_vals": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 0
+        },
+        "additional_data": {
+          "researcherActivities": [
+            "Website Testing",
+            "API Testing",
+            "Bug Bounty",
+            "Vulnerability Scanning",
+            "Mobile Application Testing",
+            "Penetration Testing",
+            "WAF/RASP Bypass",
+            "Static Code Analysis",
+            "Recon"
+          ],
+          "assetEnvironments": [
+            "Linux",
+            "Android",
+            "iOS",
+            "Web",
+            "AWS"
+          ],
+          "languageFrameworks": [
+            "JavaScript",
+            "TypeScript",
+            "Python",
+            "Node.js",
+            "React",
+            "SQL"
+          ],
+          "allowCollab": [
+            "true"
+          ],
+          "automatedTooling": [
+            "100"
+          ],
+          "requestHeader": [
+            "X-Bugbase-<username>"
+          ],
+          "reporterIP": [
+            "false"
+          ],
+          "videoPOC": [
+            "false"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "6846849632cb81bf0e49fc99",
+            "group_name": "Main WebApp",
+            "is_in_scope": true,
+            "group_labels": [],
+            "rewards": [
+              "swag"
+            ],
+            "display": "value",
+            "asset_count": 11,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          },
+          {
+            "id": "6846849632cb81bf0e49fc9a",
+            "group_name": "Marketing Sites",
+            "is_in_scope": true,
+            "group_labels": [],
+            "rewards": [
+              "swag"
+            ],
+            "display": "value",
+            "asset_count": 2,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          },
+          {
+            "id": "6846849632cb81bf0e49fc9b",
+            "group_name": "Dev Envs",
+            "is_in_scope": true,
+            "group_labels": [],
+            "rewards": [
+              "swag"
+            ],
+            "display": "value",
+            "asset_count": 2,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          },
+          {
+            "id": "6846849632cb81bf0e49fc9c",
+            "group_name": "Miscellaneous",
+            "is_in_scope": true,
+            "group_labels": [],
+            "rewards": [
+              "swag"
+            ],
+            "display": "value",
+            "asset_count": 3,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/v1/programs/needl.ai-k21p/81e55027b905bc1938ffb504ef74ef1f839c1e92/profile/1683705386265-LogoFeviconbig1.png"
+      }
     },
     {
       "id": "bb-olx",
       "platform": "bugbase",
       "name": "OLX India",
       "program_url": "https://bugbase.ai/programs/olx",
-      "website": null,
+      "website": "https://www.olx.in",
       "country_code": "IN",
-      "country_basis": "platform",
+      "country_basis": "domain",
       "org_type": "unknown",
       "offers_bounties": false,
       "reward_min": null,
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
-      "scope_out_count": 3,
+      "scope_in_count": 3,
+      "scope_out_count": 2,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "65894f741fe2a65982bf7ae0",
+        "username": "olx",
+        "program_type": "vdp",
+        "is_private": false,
+        "is_managed": false,
+        "is_visible": true,
+        "is_accepting_bugs": true,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": false,
+        "campaign_active": false,
+        "labels": [
+          "self-managed"
+        ],
+        "created_at": "2023-12-25T09:46:28Z",
+        "public_currency": "USD",
+        "min_bounty": 0,
+        "max_bounty": 0,
+        "avg_bounty": 0,
+        "bounty_vals": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 0
+        },
+        "additional_data": {
+          "reporterIP": [
+            "true"
+          ],
+          "allowCollab": [
+            "true"
+          ],
+          "researcherActivities": [
+            "Penetration Testing",
+            "Website Testing",
+            "Recon",
+            "API Testing",
+            "Mobile Application Testing",
+            "WAF/RASP Bypass"
+          ],
+          "assetEnvironments": [
+            "AWS",
+            "Android",
+            "iOS",
+            "Web"
+          ],
+          "languageFrameworks": [],
+          "requestHeader": [
+            "X-Bug-Bounty : OLX"
+          ],
+          "videoPOC": [
+            "false"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "69fc8e9c668063b4c4143c6e",
+            "group_name": "OLX In Scope Assets",
+            "is_in_scope": true,
+            "group_labels": [
+              "Microservices"
+            ],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 3,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          },
+          {
+            "id": "69fc8e9c668063b4c4143c6f",
+            "group_name": "OLX Out of Scope Assets",
+            "is_in_scope": false,
+            "group_labels": [
+              "Microservices"
+            ],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 2,
+            "bounty_vals": null,
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/programs/65894f741fe2a65982bf7ae0/profile/f37b03ad554de24b270f22ff0d406e652a18ac47.png"
+      }
     },
     {
       "id": "bb-razorpay-bugbounty",
       "platform": "bugbase",
       "name": "Razorpay BugBounty",
       "program_url": "https://bugbase.ai/programs/razorpay-bugbounty",
-      "website": null,
+      "website": "https://razorpay.com/",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -244,17 +1774,113 @@
       "reward_max": 3000,
       "reward_currency": "USD",
       "safe_harbor": "unknown",
-      "scope_in_count": 1,
-      "scope_out_count": 3,
-      "submission_state": "open",
-      "managed": false
+      "scope_in_count": 6,
+      "scope_out_count": 0,
+      "submission_state": "paused",
+      "managed": false,
+      "platform_data": {
+        "native_id": "65193baec784a4c695ab3bb2",
+        "username": "razorpay-bugbounty",
+        "program_type": "bugbounty",
+        "is_private": false,
+        "is_managed": false,
+        "is_visible": true,
+        "is_accepting_bugs": false,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": true,
+        "campaign_active": false,
+        "labels": [
+          "upcoming",
+          "self-managed"
+        ],
+        "created_at": "2023-10-01T09:28:14Z",
+        "public_currency": "USD",
+        "min_bounty": 200,
+        "max_bounty": 3000,
+        "avg_bounty": 1175,
+        "bounty_vals": {
+          "low": 200,
+          "medium": 500,
+          "high": 1000,
+          "critical": 3000
+        },
+        "additional_data": {
+          "reporterIP": [
+            "true"
+          ],
+          "allowCollab": [
+            "false"
+          ],
+          "requestHeader": [
+            "X-Bug-Bounty"
+          ],
+          "researcherActivities": [
+            "Recon",
+            "Website Testing",
+            "API Testing"
+          ],
+          "assetEnvironments": [
+            "Windows",
+            "MacOS",
+            "Linux"
+          ],
+          "languageFrameworks": [
+            "JavaScript",
+            "TypeScript",
+            "Python"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "65193bdd4104d840e90603b2",
+            "group_name": "In-Scope Assets",
+            "is_in_scope": true,
+            "group_labels": [],
+            "rewards": [
+              "bounty"
+            ],
+            "display": "value",
+            "asset_count": 6,
+            "bounty_vals": {
+              "low": 200,
+              "medium": 500,
+              "high": 1500,
+              "critical": 3000
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 200,
+                "upper": 200
+              },
+              "medium": {
+                "lower": 500,
+                "upper": 500
+              },
+              "high": {
+                "lower": 1500,
+                "upper": 1500
+              },
+              "critical": {
+                "lower": 3000,
+                "upper": 3000
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/v1/programs/razorpay-bugbounty-1eg/209b805934f17d9c80bb65380147d5cbf02153e7/profile/1696152783979-rzplogo.png"
+      }
     },
     {
       "id": "bb-shelfmerch",
       "platform": "bugbase",
       "name": "Shelfmerch VDP",
       "program_url": "https://bugbase.ai/programs/shelfmerch",
-      "website": null,
+      "website": "https://shelfmerch.com",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -266,14 +1892,89 @@
       "scope_in_count": 1,
       "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "639715812fc2df39a7aa03a9",
+        "username": "shelfmerch",
+        "program_type": "vdp",
+        "is_private": false,
+        "is_managed": false,
+        "is_visible": true,
+        "is_accepting_bugs": true,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": true,
+        "campaign_active": false,
+        "labels": [
+          "self-managed"
+        ],
+        "created_at": "2022-12-12T11:50:25Z",
+        "public_currency": "USD",
+        "min_bounty": 0,
+        "max_bounty": 0,
+        "avg_bounty": 0,
+        "bounty_vals": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 0
+        },
+        "additional_data": {
+          "researcherActivities": [
+            "Bug Bounty"
+          ],
+          "assetEnvironments": [
+            "Linux",
+            "Magento"
+          ],
+          "languageFrameworks": [
+            "PHP",
+            "JavaScript"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "63973ea974ebcf9c6254779f",
+            "group_name": "Shelfmerch In-Scope Group",
+            "is_in_scope": true,
+            "group_labels": [],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 1,
+            "bounty_vals": null,
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/v1/programs/shelfmerch-vdp-ta44/b81c8ef332095f87f3ad4144a19bd592d1cafea7/profile/Artboard%202%20copy%205Shelf%20Merch.png-Mon%20Dec%2012%202022"
+      }
     },
     {
       "id": "bb-silvertouch-vdp",
       "platform": "bugbase",
       "name": "SilverTouch-VDP",
       "program_url": "https://bugbase.ai/programs/silvertouch-vdp",
-      "website": null,
+      "website": "https://hrms.silvertouch.com/",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -282,17 +1983,107 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
-      "scope_out_count": 2,
+      "scope_in_count": 1,
+      "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "656ef76675e5694c49c2bcf8",
+        "username": "silvertouch-vdp",
+        "program_type": "vdp",
+        "is_private": false,
+        "is_managed": false,
+        "is_visible": true,
+        "is_accepting_bugs": true,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": true,
+        "campaign_active": false,
+        "labels": [
+          "self-managed"
+        ],
+        "created_at": "2023-12-05T10:11:50Z",
+        "public_currency": "USD",
+        "min_bounty": 0,
+        "max_bounty": 0,
+        "avg_bounty": 0,
+        "bounty_vals": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 0
+        },
+        "additional_data": {
+          "researcherActivities": [
+            "Website Testing",
+            "Recon",
+            "Vulnerability Scanning"
+          ],
+          "assetEnvironments": [
+            "Windows",
+            "Web",
+            "Mobile"
+          ],
+          "languageFrameworks": [
+            "dot.net"
+          ],
+          "allowCollab": [
+            "false"
+          ],
+          "reporterIP": [
+            "false"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "656ef7ddfdba70afd3c3cad6",
+            "group_name": "In Scope Testing",
+            "is_in_scope": true,
+            "group_labels": [
+              "SilverHRMS"
+            ],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 1,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/v1/programs/silvertouch-vdp/c740bbb0eed4c4dc0c9090b3adb1b7ba43770cb7/profile/1701928631633-Screenshot20231207at11.26.58AM.png"
+      }
     },
     {
       "id": "bb-socialveins-bug-bounty",
       "platform": "bugbase",
       "name": "Socialveins Bug Bounty",
       "program_url": "https://bugbase.ai/programs/socialveins-bug-bounty",
-      "website": "https://app.socialveins.com",
+      "website": "https://socialveins.com",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -302,16 +2093,102 @@
       "reward_currency": null,
       "safe_harbor": "unknown",
       "scope_in_count": 2,
-      "scope_out_count": 1,
+      "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "632b47e7435f5d5feafb690a",
+        "username": "socialveins-bug-bounty",
+        "program_type": "vdp",
+        "is_private": false,
+        "is_managed": false,
+        "is_visible": true,
+        "is_accepting_bugs": true,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": true,
+        "campaign_active": false,
+        "labels": [
+          "self-managed"
+        ],
+        "created_at": "2022-09-21T17:20:39Z",
+        "public_currency": "USD",
+        "min_bounty": 0,
+        "max_bounty": 0,
+        "avg_bounty": 0,
+        "bounty_vals": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 0
+        },
+        "additional_data": {
+          "researcherActivities": [
+            "Website Testing",
+            "API Testing",
+            "WAF/RASP Bypass"
+          ],
+          "assetEnvironments": [
+            "Web",
+            "Netlify",
+            "Azure",
+            "AWS"
+          ],
+          "languageFrameworks": [
+            "JavaScript",
+            "Node.js",
+            "React",
+            "MongoDB"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "632e71d1435f5d5feafbc855",
+            "group_name": "web_platform",
+            "is_in_scope": true,
+            "group_labels": [],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 2,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/v1/programs/sv_web_f_bb_rdp-nn8r/fdae5b950340a6af93d119056675db2373e63357/profile/512x512.png-Sat%20Sep%2024%202022"
+      }
     },
     {
       "id": "bb-subspace",
       "platform": "bugbase",
       "name": "Subspace Money",
       "program_url": "https://bugbase.ai/programs/subspace",
-      "website": null,
+      "website": "https://subspace.money",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -320,17 +2197,104 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
-      "scope_out_count": 2,
+      "scope_in_count": 4,
+      "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "63e1ebb599962ec0a4d8c92f",
+        "username": "subspace",
+        "program_type": "vdp",
+        "is_private": false,
+        "is_managed": false,
+        "is_visible": true,
+        "is_accepting_bugs": true,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": true,
+        "campaign_active": false,
+        "labels": [
+          "self-managed"
+        ],
+        "created_at": "2023-02-07T06:12:05Z",
+        "public_currency": "USD",
+        "min_bounty": 0,
+        "max_bounty": 0,
+        "avg_bounty": 0,
+        "bounty_vals": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 0
+        },
+        "additional_data": {
+          "researcherActivities": [
+            "Website Testing",
+            "Recon"
+          ],
+          "assetEnvironments": [
+            "Linux",
+            "Android"
+          ],
+          "languageFrameworks": [
+            "Python",
+            "JavaScript",
+            "Flutter"
+          ],
+          "allowCollab": [
+            "false"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "63f18eeb79e8e89181210ea9",
+            "group_name": "subspace in-scope",
+            "is_in_scope": true,
+            "group_labels": [],
+            "rewards": [
+              "swag"
+            ],
+            "display": "value",
+            "asset_count": 4,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/v1/programs/subspace-x8jv/8fc0717707ef3c8499d10b2765c4923128d9ee1a/profile/1675750817344-splash.png"
+      }
     },
     {
       "id": "bb-tatamotors",
       "platform": "bugbase",
       "name": "Tata Motors",
       "program_url": "https://bugbase.ai/programs/tatamotors",
-      "website": null,
+      "website": "https://tatamotors.com",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -339,17 +2303,113 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
-      "scope_out_count": 1,
-      "submission_state": "open",
-      "managed": true
+      "scope_in_count": 11,
+      "scope_out_count": 0,
+      "submission_state": "paused",
+      "managed": true,
+      "platform_data": {
+        "native_id": "679473a03b7946d4763e4a8f",
+        "username": "tatamotors",
+        "program_type": "vdp",
+        "is_private": false,
+        "is_managed": true,
+        "is_visible": true,
+        "is_accepting_bugs": false,
+        "is_accepting_drafts": false,
+        "is_blacklisted": false,
+        "non_target": false,
+        "campaign_active": false,
+        "labels": [
+          "upcoming",
+          "managed"
+        ],
+        "created_at": "2025-01-25T05:16:16Z",
+        "public_currency": "USD",
+        "min_bounty": 0,
+        "max_bounty": 0,
+        "avg_bounty": 0,
+        "bounty_vals": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 0
+        },
+        "additional_data": {
+          "reporterIP": [
+            "true"
+          ],
+          "automatedTooling": [
+            "400"
+          ],
+          "researcherActivities": [
+            "Website Testing",
+            "Recon",
+            "API Testing"
+          ],
+          "assetEnvironments": [
+            "Windows",
+            "Linux",
+            "Android",
+            "Web"
+          ],
+          "languageFrameworks": [
+            "TypeScript",
+            "JavaScript"
+          ],
+          "allowCollab": [
+            "false"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "679473ba3b7946d4763e5309",
+            "group_name": "In-Scope Assets",
+            "is_in_scope": true,
+            "group_labels": [
+              "Applications"
+            ],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 11,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/programs/679473a03b7946d4763e4a8f/profile/ba15755426c8cdfaaa20a557d4384aa99203f42c.png"
+      }
     },
     {
       "id": "bb-thinkfuturetechnologies",
       "platform": "bugbase",
       "name": "Think Future Technology VDP",
       "program_url": "https://bugbase.ai/programs/thinkfuturetechnologies",
-      "website": "https://www.tftus.com",
+      "website": "https://www.tftus.com/",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -358,17 +2418,144 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 2,
+      "scope_in_count": 1,
       "scope_out_count": 1,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "64c6ba4014feea5aa9bf07cd",
+        "username": "thinkfuturetechnologies",
+        "program_type": "vdp",
+        "is_private": false,
+        "is_managed": false,
+        "is_visible": true,
+        "is_accepting_bugs": true,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": true,
+        "campaign_active": false,
+        "labels": [
+          "self-managed"
+        ],
+        "created_at": "2023-07-30T19:30:08Z",
+        "public_currency": "USD",
+        "min_bounty": 0,
+        "max_bounty": 0,
+        "avg_bounty": 0,
+        "bounty_vals": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 0
+        },
+        "additional_data": {
+          "researcherActivities": [
+            "Recon",
+            "Website Testing",
+            "Code Review",
+            "Vulnerability Scanning",
+            "Penetration Testing",
+            "Static Code Analysis",
+            "WAF/RASP Bypass"
+          ],
+          "assetEnvironments": [
+            "Windows",
+            "Linux",
+            "Web",
+            "AWS"
+          ],
+          "languageFrameworks": [
+            "PHP",
+            "MySQL"
+          ],
+          "allowCollab": [
+            "false"
+          ],
+          "reporterIP": [
+            "false"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "65001bf2b76d3fa983652911",
+            "group_name": "Website",
+            "is_in_scope": true,
+            "group_labels": [],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 1,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          },
+          {
+            "id": "65001bf2b76d3fa983652912",
+            "group_name": "Subdomain *.tftus.com",
+            "is_in_scope": false,
+            "group_labels": [],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 1,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/v1/programs/thinkfuturetechnologies/17ef8b395a2a42f286f9aa5d9ed50ad13a0f95a2/profile/1694505710385-logowhitebg.png"
+      }
     },
     {
       "id": "bb-vibinex",
       "platform": "bugbase",
       "name": "Vibinex",
       "program_url": "https://bugbase.ai/programs/vibinex",
-      "website": null,
+      "website": "https://vibinex.com/",
       "country_code": "IN",
       "country_basis": "platform",
       "org_type": "unknown",
@@ -377,10 +2564,104 @@
       "reward_max": null,
       "reward_currency": null,
       "safe_harbor": "unknown",
-      "scope_in_count": 0,
-      "scope_out_count": 1,
+      "scope_in_count": 3,
+      "scope_out_count": 0,
       "submission_state": "open",
-      "managed": false
+      "managed": false,
+      "platform_data": {
+        "native_id": "656ae10175e5694c4955ce13",
+        "username": "vibinex",
+        "program_type": "vdp",
+        "is_private": false,
+        "is_managed": false,
+        "is_visible": true,
+        "is_accepting_bugs": true,
+        "is_accepting_drafts": true,
+        "is_blacklisted": false,
+        "non_target": true,
+        "campaign_active": false,
+        "labels": [
+          "self-managed"
+        ],
+        "created_at": "2023-12-02T07:47:13Z",
+        "public_currency": "USD",
+        "min_bounty": 0,
+        "max_bounty": 0,
+        "avg_bounty": 0,
+        "bounty_vals": {
+          "low": 0,
+          "medium": 0,
+          "high": 0,
+          "critical": 0
+        },
+        "additional_data": {
+          "researcherActivities": [
+            "Code Review",
+            "Static Code Analysis",
+            "Desktop Application Testing"
+          ],
+          "assetEnvironments": [
+            "Linux",
+            "docker"
+          ],
+          "languageFrameworks": [
+            "TypeScript",
+            "rust",
+            "gcp",
+            "app engine",
+            "kubernetes",
+            "postgresql"
+          ],
+          "allowCollab": [
+            "false"
+          ],
+          "reporterIP": [
+            "false"
+          ]
+        },
+        "scope_groups": [
+          {
+            "id": "656ae16d75e5694c4955cea6",
+            "group_name": "vibinex",
+            "is_in_scope": true,
+            "group_labels": [
+              "github"
+            ],
+            "rewards": [],
+            "display": "value",
+            "asset_count": 3,
+            "bounty_vals": {
+              "low": 0,
+              "medium": 0,
+              "high": 0,
+              "critical": 0
+            },
+            "bounty_range": {
+              "low": {
+                "lower": 0,
+                "upper": 0
+              },
+              "medium": {
+                "lower": 0,
+                "upper": 0
+              },
+              "high": {
+                "lower": 0,
+                "upper": 0
+              },
+              "critical": {
+                "lower": 0,
+                "upper": 0
+              }
+            }
+          }
+        ],
+        "require_whitelist": [],
+        "active_campaigns": [],
+        "vault_enabled": [],
+        "vpn_enabled": [],
+        "logo_url": "https://bugbase.s3.ap-south-1.amazonaws.com/v1/programs/vibinex/8cfd000cd33109c030b0c0aa6a8fe65c4854a53e/profile/1701678363268-vibinex.jpeg"
+      }
     }
   ]
 }

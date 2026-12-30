@@ -1,0 +1,262 @@
+{
+  "schema_version": 2,
+  "platform": "whitehub",
+  "synced_at": "2026-12-30",
+  "scopes": {
+    "wh-cystack": {
+      "in_scope": [
+        {
+          "target": "*.cystack.net",
+          "type": "domain",
+          "name": "*.cystack.net",
+          "type_label": "Website"
+        },
+        {
+          "target": "*.cystack.io",
+          "type": "domain",
+          "name": "*.cystack.io",
+          "type_label": "Website"
+        },
+        {
+          "target": "*.cystack.org",
+          "type": "domain",
+          "name": "*.cystack.org",
+          "type_label": "Website"
+        },
+        {
+          "target": "*.whitehub.net",
+          "type": "domain",
+          "name": "*.whitehub.net",
+          "type_label": "Website"
+        },
+        {
+          "target": "Desktop Software",
+          "type": "desktop",
+          "name": "Desktop Software",
+          "type_label": "Desktop"
+        },
+        {
+          "target": "Android App",
+          "type": "android",
+          "name": "Android App",
+          "type_label": "Android"
+        },
+        {
+          "target": "iOS App",
+          "type": "ios",
+          "name": "iOS App",
+          "type_label": "iOS"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "https://git.cystack.org/platform/id",
+          "type": "source_code",
+          "name": "https://git.cystack.org/platform/id",
+          "type_label": "Source Code"
+        },
+        {
+          "target": "https://git.cystack.org/platform/dash",
+          "type": "source_code",
+          "name": "https://git.cystack.org/platform/dash",
+          "type_label": "Source Code"
+        },
+        {
+          "target": "https://git.cystack.org/endpoint/file-labelling",
+          "type": "source_code",
+          "name": "https://git.cystack.org/endpoint/file-labelling",
+          "type_label": "Source Code"
+        },
+        {
+          "target": "https://git.cystack.org/endpoint/backup",
+          "type": "source_code",
+          "name": "https://git.cystack.org/endpoint/backup",
+          "type_label": "Source Code"
+        },
+        {
+          "target": "https://git.cystack.org/platform/gateway",
+          "type": "source_code",
+          "name": "https://git.cystack.org/platform/gateway",
+          "type_label": "Source Code"
+        },
+        {
+          "target": "https://git.cystack.org/platform/dash-api",
+          "type": "source_code",
+          "name": "https://git.cystack.org/platform/dash-api",
+          "type_label": "Source Code"
+        },
+        {
+          "target": "https://git.cystack.org/platform/platform-go",
+          "type": "source_code",
+          "name": "https://git.cystack.org/platform/platform-go",
+          "type_label": "Source Code"
+        },
+        {
+          "target": "https://git.cystack.org/helper/livechat",
+          "type": "source_code",
+          "name": "https://git.cystack.org/helper/livechat",
+          "type_label": "Source Code"
+        },
+        {
+          "target": "https://git.cystack.org/endpoint/homesafe/agent-android-lite",
+          "type": "source_code",
+          "name": "https://git.cystack.org/endpoint/homesafe/agent-android-lite",
+          "type_label": "Source Code"
+        },
+        {
+          "target": "https://git.cystack.org/endpoint/homesafe/agent-ios",
+          "type": "source_code",
+          "name": "https://git.cystack.org/endpoint/homesafe/agent-ios",
+          "type_label": "Source Code"
+        },
+        {
+          "target": "https://git.cystack.org/endpoint/homesafe/parent-app",
+          "type": "source_code",
+          "name": "https://git.cystack.org/endpoint/homesafe/parent-app",
+          "type_label": "Source Code"
+        },
+        {
+          "target": "https://git.cystack.org/brand/homesafe",
+          "type": "source_code",
+          "name": "https://git.cystack.org/brand/homesafe",
+          "type_label": "Source Code"
+        },
+        {
+          "target": "https://git.cystack.org/endpoint/agent-android",
+          "type": "source_code",
+          "name": "https://git.cystack.org/endpoint/agent-android",
+          "type_label": "Source Code"
+        },
+        {
+          "target": "https://git.cystack.org/endpoint/agent",
+          "type": "source_code",
+          "name": "https://git.cystack.org/endpoint/agent",
+          "type_label": "Source Code"
+        }
+      ]
+    },
+    "wh-farm": {
+      "in_scope": [
+        {
+          "target": "https://github.com/farm-fe/farm",
+          "type": "source_code",
+          "name": "https://github.com/farm-fe/farm",
+          "type_label": "Source Code"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "wh-hackme": {
+      "in_scope": [
+        {
+          "target": "Testing WhiteHub",
+          "type": "other",
+          "name": "Testing WhiteHub",
+          "type_label": "Other"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "wh-locker": {
+      "in_scope": [
+        {
+          "target": "*.locker.io",
+          "type": "domain",
+          "name": "*.locker.io",
+          "type_label": "Website"
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=com.cystack.locker",
+          "type": "android",
+          "name": "Android App",
+          "type_label": "Android"
+        },
+        {
+          "target": "https://apps.apple.com/us/app/locker-password-manager/id1586927301",
+          "type": "ios",
+          "name": "IOS app",
+          "type_label": "iOS"
+        },
+        {
+          "target": "https://chrome.google.com/webstore/detail/locker-free-password-mana/cmajindocfndlkpkjnmjpjoilibjgmgh",
+          "type": "desktop",
+          "name": "Extension",
+          "type_label": "Desktop"
+        },
+        {
+          "target": "https://github.com/lockerpm",
+          "type": "source_code",
+          "name": "Source code",
+          "type_label": "Source Code"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "wh-nami": {
+      "in_scope": [
+        {
+          "target": "nami.exchange",
+          "type": "domain",
+          "name": "nami.exchange",
+          "type_label": "Website"
+        },
+        {
+          "target": "data.nami.exchange",
+          "type": "domain",
+          "name": "data.nami.exchange",
+          "type_label": "Website"
+        },
+        {
+          "target": "namiinsurance.io",
+          "type": "domain",
+          "name": "namiinsurance.io",
+          "type_label": "Website"
+        },
+        {
+          "target": "api.namiinsurance.io",
+          "type": "domain",
+          "name": "api.namiinsurance.io",
+          "type_label": "Website"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "wh-nukeviet": {
+      "in_scope": [
+        {
+          "target": "https://github.com/nukeviet/nukeviet/",
+          "type": "source_code",
+          "name": "https://github.com/nukeviet/nukeviet/",
+          "type_label": "Source Code"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "wh-orpc": {
+      "in_scope": [
+        {
+          "target": "https://github.com/unnoq/orpc",
+          "type": "source_code",
+          "name": "https://github.com/unnoq/orpc",
+          "type_label": "Source Code"
+        }
+      ],
+      "out_of_scope": []
+    },
+    "wh-vdp": {
+      "in_scope": [],
+      "out_of_scope": []
+    },
+    "wh-zblibrary": {
+      "in_scope": [
+        {
+          "target": "https://github.com/TommyLemon/Android-ZBLibrary",
+          "type": "source_code",
+          "name": "https://github.com/TommyLemon/Android-ZBLibrary",
+          "type_label": "Source Code"
+        }
+      ],
+      "out_of_scope": []
+    }
+  }
+}

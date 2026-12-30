@@ -1,7 +1,36 @@
 {
+  "schema_version": 2,
   "platform": "bugbountych",
-  "synced_at": "2026-12-13",
+  "synced_at": "2026-12-30",
   "programs": [
+    {
+      "id": "bbch-005dffd2-8516-48d7-bc3b-b01998033d95",
+      "platform": "bugbountych",
+      "name": "PER Auskunft",
+      "program_url": "https://app.signalfisher.com/public/engagement/list",
+      "website": null,
+      "country_code": "CH",
+      "country_basis": "platform",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": null,
+      "reward_max": null,
+      "reward_currency": null,
+      "safe_harbor": "unknown",
+      "scope_in_count": null,
+      "scope_out_count": null,
+      "submission_state": "open",
+      "managed": true,
+      "platform_data": {
+        "native_id": "005dffd2-8516-48d7-bc3b-b01998033d95",
+        "organization_name": "Abraxas",
+        "state": 1,
+        "type": 0,
+        "start_date_time": "2025-02-20T15:52:00Z",
+        "end_date_time": null,
+        "scopes_count": null
+      }
+    },
     {
       "id": "bbch-065351e2-2766-4169-aab9-dc4abaca3cb1",
       "platform": "bugbountych",
@@ -19,7 +48,44 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "065351e2-2766-4169-aab9-dc4abaca3cb1",
+        "organization_name": "Mobiliar",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2026-04-07T00:00:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
+    },
+    {
+      "id": "bbch-12b9d5d3-a119-411b-9a52-285f6558ff3d",
+      "platform": "bugbountych",
+      "name": "VOTING Stimmunterlagen Online",
+      "program_url": "https://app.signalfisher.com/public/engagement/list",
+      "website": null,
+      "country_code": "CH",
+      "country_basis": "platform",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": null,
+      "reward_max": null,
+      "reward_currency": null,
+      "safe_harbor": "unknown",
+      "scope_in_count": null,
+      "scope_out_count": null,
+      "submission_state": "open",
+      "managed": true,
+      "platform_data": {
+        "native_id": "12b9d5d3-a119-411b-9a52-285f6558ff3d",
+        "organization_name": "Abraxas",
+        "state": 1,
+        "type": 0,
+        "start_date_time": "2024-10-17T12:14:00Z",
+        "end_date_time": null,
+        "scopes_count": null
+      }
     },
     {
       "id": "bbch-13237a73-75c3-49a9-ab0d-26655f0fcf31",
@@ -38,7 +104,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "13237a73-75c3-49a9-ab0d-26655f0fcf31",
+        "organization_name": "Nagra",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2025-10-06T08:24:00Z",
+        "end_date_time": "2026-12-31T00:01:00Z",
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-1783d3b1-7d98-4971-8dd0-0754c08b053a",
@@ -57,7 +132,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "1783d3b1-7d98-4971-8dd0-0754c08b053a",
+        "organization_name": "Sensirion",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2026-09-01T00:00:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-1a3bae31-f20f-43fe-a3ce-ff4f59595076",
@@ -76,7 +160,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "1a3bae31-f20f-43fe-a3ce-ff4f59595076",
+        "organization_name": "SAK St.Gallisch-Appenzellische Kraftwerke",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2025-03-19T09:54:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-26ed354b-a1b8-4180-9668-71c58f419812",
@@ -95,7 +188,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "26ed354b-a1b8-4180-9668-71c58f419812",
+        "organization_name": "Valiant Bank",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2024-07-25T22:00:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-28963724-45a6-43e5-8906-4fc1075550aa",
@@ -114,7 +216,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "28963724-45a6-43e5-8906-4fc1075550aa",
+        "organization_name": "MediData",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2026-02-11T15:57:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-291c747e-d690-45bd-9aa3-54990d75e265",
@@ -133,7 +244,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "291c747e-d690-45bd-9aa3-54990d75e265",
+        "organization_name": "KPT",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2024-02-07T14:59:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-2d63f8dd-fc5f-482a-bc3e-c4c4ee60f624",
@@ -152,7 +272,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "2d63f8dd-fc5f-482a-bc3e-c4c4ee60f624",
+        "organization_name": "Puzzle ITC",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2024-01-08T12:58:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-3b8277b1-4b39-41ad-b7d8-74c6a5ec78cf",
@@ -171,7 +300,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "3b8277b1-4b39-41ad-b7d8-74c6a5ec78cf",
+        "organization_name": "Kernkraftwerk Gösgen-Däniken",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2025-04-24T15:53:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-4311aa09-78ed-44f4-8005-f4dc6a0e4e3d",
@@ -190,7 +328,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "4311aa09-78ed-44f4-8005-f4dc6a0e4e3d",
+        "organization_name": "Talus Informatik AG",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2024-03-01T12:10:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-43f98579-7afc-400e-a5fa-f64c15e2bb90",
@@ -209,7 +356,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "43f98579-7afc-400e-a5fa-f64c15e2bb90",
+        "organization_name": "Kanton Zürich",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2025-03-10T10:19:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-470451ae-a71a-4b88-b86e-7d66601b3536",
@@ -228,7 +384,44 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "470451ae-a71a-4b88-b86e-7d66601b3536",
+        "organization_name": "Mobiliar",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2025-03-17T10:50:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
+    },
+    {
+      "id": "bbch-52e5b266-6795-4c10-8ba2-f8b6e9ffa867",
+      "platform": "bugbountych",
+      "name": "VOTING Stimmregister",
+      "program_url": "https://app.signalfisher.com/public/engagement/list",
+      "website": null,
+      "country_code": "CH",
+      "country_basis": "platform",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": null,
+      "reward_max": null,
+      "reward_currency": null,
+      "safe_harbor": "unknown",
+      "scope_in_count": null,
+      "scope_out_count": null,
+      "submission_state": "open",
+      "managed": true,
+      "platform_data": {
+        "native_id": "52e5b266-6795-4c10-8ba2-f8b6e9ffa867",
+        "organization_name": "Abraxas",
+        "state": 1,
+        "type": 0,
+        "start_date_time": "2024-02-08T08:51:00Z",
+        "end_date_time": null,
+        "scopes_count": null
+      }
     },
     {
       "id": "bbch-568e2d99-380c-433b-86fd-8ee6063fc141",
@@ -247,7 +440,44 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "568e2d99-380c-433b-86fd-8ee6063fc141",
+        "organization_name": "Baloise",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2025-02-09T23:00:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
+    },
+    {
+      "id": "bbch-5e931b4d-6b9b-46cc-bba1-efe003c764f7",
+      "platform": "bugbountych",
+      "name": "VOTING Wahlvorschlag",
+      "program_url": "https://app.signalfisher.com/public/engagement/list",
+      "website": null,
+      "country_code": "CH",
+      "country_basis": "platform",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": null,
+      "reward_max": null,
+      "reward_currency": null,
+      "safe_harbor": "unknown",
+      "scope_in_count": null,
+      "scope_out_count": null,
+      "submission_state": "open",
+      "managed": true,
+      "platform_data": {
+        "native_id": "5e931b4d-6b9b-46cc-bba1-efe003c764f7",
+        "organization_name": "Abraxas",
+        "state": 1,
+        "type": 0,
+        "start_date_time": "2025-10-02T12:33:00Z",
+        "end_date_time": null,
+        "scopes_count": null
+      }
     },
     {
       "id": "bbch-60614891-2c06-4dca-9aa5-b2309136b8ac",
@@ -266,7 +496,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "60614891-2c06-4dca-9aa5-b2309136b8ac",
+        "organization_name": "Energie Wasser Bern",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2026-02-04T08:59:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-62a21a99-6a44-4569-bbc7-dea6cfa9e3e0",
@@ -285,7 +524,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "62a21a99-6a44-4569-bbc7-dea6cfa9e3e0",
+        "organization_name": "gibb",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2025-05-07T14:31:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-677a659f-ae2d-433c-a533-a320dc2616c6",
@@ -304,7 +552,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "677a659f-ae2d-433c-a533-a320dc2616c6",
+        "organization_name": "Canton de Geneve",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2024-09-08T22:00:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-7c6f9d41-44eb-4fdb-a046-dd742cfb661c",
@@ -323,7 +580,44 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "7c6f9d41-44eb-4fdb-a046-dd742cfb661c",
+        "organization_name": "EKT",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2024-05-01T05:22:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
+    },
+    {
+      "id": "bbch-7fc2e125-15fc-4eee-80d3-96dfaa78fa08",
+      "platform": "bugbountych",
+      "name": "e-ID Public program",
+      "program_url": "https://app.signalfisher.com/public/engagement/list",
+      "website": null,
+      "country_code": "CH",
+      "country_basis": "platform",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": null,
+      "reward_max": null,
+      "reward_currency": null,
+      "safe_harbor": "unknown",
+      "scope_in_count": null,
+      "scope_out_count": null,
+      "submission_state": "open",
+      "managed": true,
+      "platform_data": {
+        "native_id": "7fc2e125-15fc-4eee-80d3-96dfaa78fa08",
+        "organization_name": "Swiss Federal Administration",
+        "state": 1,
+        "type": 0,
+        "start_date_time": "2026-04-15T10:00:15Z",
+        "end_date_time": null,
+        "scopes_count": null
+      }
     },
     {
       "id": "bbch-815cf11b-5835-4f8c-94f7-1cfb11f9943f",
@@ -342,7 +636,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "815cf11b-5835-4f8c-94f7-1cfb11f9943f",
+        "organization_name": "Stadler Rail AG",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2026-06-11T14:23:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-8e0b15d5-9916-497d-ae1f-639e78a772fd",
@@ -361,7 +664,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "8e0b15d5-9916-497d-ae1f-639e78a772fd",
+        "organization_name": "Schwyzer Kantonalbank",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2024-04-23T07:45:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-9aaae401-7099-4ba7-88a6-fc949eb567ad",
@@ -380,7 +692,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "9aaae401-7099-4ba7-88a6-fc949eb567ad",
+        "organization_name": "Lienhardt und Partner Privatbank Zürich",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2025-06-02T11:50:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-9c2f5e93-58e7-4b9a-aa16-59f3c8150565",
@@ -399,7 +720,44 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "9c2f5e93-58e7-4b9a-aa16-59f3c8150565",
+        "organization_name": "Stadt Zürich",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2026-03-08T23:00:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
+    },
+    {
+      "id": "bbch-9eeb7834-5382-434e-9c04-d943121e5125",
+      "platform": "bugbountych",
+      "name": "AGOV public program",
+      "program_url": "https://app.signalfisher.com/public/engagement/list",
+      "website": null,
+      "country_code": "CH",
+      "country_basis": "platform",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": null,
+      "reward_max": null,
+      "reward_currency": null,
+      "safe_harbor": "unknown",
+      "scope_in_count": null,
+      "scope_out_count": null,
+      "submission_state": "open",
+      "managed": true,
+      "platform_data": {
+        "native_id": "9eeb7834-5382-434e-9c04-d943121e5125",
+        "organization_name": "Swiss Federal Administration",
+        "state": 1,
+        "type": 0,
+        "start_date_time": "2025-12-07T23:00:00Z",
+        "end_date_time": null,
+        "scopes_count": null
+      }
     },
     {
       "id": "bbch-a0f8cc7f-413e-48a3-84ee-0a4cd2958e1b",
@@ -418,7 +776,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "a0f8cc7f-413e-48a3-84ee-0a4cd2958e1b",
+        "organization_name": "Liechtensteinische Landesverwaltung",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2025-07-30T09:38:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-a1ab667b-4229-44d3-82da-d79b3cd528ff",
@@ -437,7 +804,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "a1ab667b-4229-44d3-82da-d79b3cd528ff",
+        "organization_name": "Adcubum AG",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2024-11-13T15:03:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-a7b2e7e1-a5f0-41e6-98fe-7a9d1dfa4014",
@@ -456,12 +832,21 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "a7b2e7e1-a5f0-41e6-98fe-7a9d1dfa4014",
+        "organization_name": "Atupri",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2025-11-24T23:00:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
-      "id": "bbch-abraxas-voting",
+      "id": "bbch-a8722095-f101-4475-848d-273fc60d1ed4",
       "platform": "bugbountych",
-      "name": "Abraxas Voting",
+      "name": "VOTING E-Collecting",
       "program_url": "https://app.signalfisher.com/public/engagement/list",
       "website": null,
       "country_code": "CH",
@@ -475,26 +860,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": false
-    },
-    {
-      "id": "bbch-agov-public-program",
-      "platform": "bugbountych",
-      "name": "AGOV public program",
-      "program_url": "https://app.signalfisher.com/public/engagement/list",
-      "website": null,
-      "country_code": "CH",
-      "country_basis": "platform",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": null,
-      "reward_currency": null,
-      "safe_harbor": "unknown",
-      "scope_in_count": null,
-      "scope_out_count": null,
-      "submission_state": "open",
-      "managed": false
+      "managed": true,
+      "platform_data": {
+        "native_id": "a8722095-f101-4475-848d-273fc60d1ed4",
+        "organization_name": "Abraxas",
+        "state": 1,
+        "type": 0,
+        "start_date_time": "2025-12-08T06:01:00Z",
+        "end_date_time": null,
+        "scopes_count": null
+      }
     },
     {
       "id": "bbch-b1830ea9-e387-4778-9364-97a05576c3f0",
@@ -513,7 +888,44 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "b1830ea9-e387-4778-9364-97a05576c3f0",
+        "organization_name": "Sulzer",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2025-04-02T22:00:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
+    },
+    {
+      "id": "bbch-b26c0ab2-cb52-4d7b-867a-f70987f164ed",
+      "platform": "bugbountych",
+      "name": "Abraxas Voting",
+      "program_url": "https://app.signalfisher.com/public/engagement/list",
+      "website": null,
+      "country_code": "CH",
+      "country_basis": "platform",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": null,
+      "reward_max": null,
+      "reward_currency": null,
+      "safe_harbor": "unknown",
+      "scope_in_count": null,
+      "scope_out_count": null,
+      "submission_state": "open",
+      "managed": true,
+      "platform_data": {
+        "native_id": "b26c0ab2-cb52-4d7b-867a-f70987f164ed",
+        "organization_name": "Abraxas",
+        "state": 1,
+        "type": 0,
+        "start_date_time": "2022-08-22T06:32:00Z",
+        "end_date_time": null,
+        "scopes_count": null
+      }
     },
     {
       "id": "bbch-c1788598-bb0b-4e93-8812-27f5712d7aaf",
@@ -532,7 +944,44 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "c1788598-bb0b-4e93-8812-27f5712d7aaf",
+        "organization_name": "Kanton Aargau",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2024-04-09T12:03:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
+    },
+    {
+      "id": "bbch-c5429ef3-a5f8-4cc8-8d28-bf4a158a29e0",
+      "platform": "bugbountych",
+      "name": "E-Login",
+      "program_url": "https://app.signalfisher.com/public/engagement/list",
+      "website": null,
+      "country_code": "CH",
+      "country_basis": "platform",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": null,
+      "reward_max": null,
+      "reward_currency": null,
+      "safe_harbor": "unknown",
+      "scope_in_count": null,
+      "scope_out_count": null,
+      "submission_state": "open",
+      "managed": true,
+      "platform_data": {
+        "native_id": "c5429ef3-a5f8-4cc8-8d28-bf4a158a29e0",
+        "organization_name": "Kanton St.Gallen",
+        "state": 1,
+        "type": 0,
+        "start_date_time": "2025-12-08T06:02:00Z",
+        "end_date_time": null,
+        "scopes_count": null
+      }
     },
     {
       "id": "bbch-cb21619f-715b-430a-8858-059ebc646ea7",
@@ -551,7 +1000,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "cb21619f-715b-430a-8858-059ebc646ea7",
+        "organization_name": "Aargau Verkehr",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2025-03-07T07:53:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-cc9f13b5-5568-4cc6-8f83-6ca747751b1a",
@@ -570,7 +1028,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "cc9f13b5-5568-4cc6-8f83-6ca747751b1a",
+        "organization_name": "Jungfrau Management AG",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2025-03-27T06:28:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-d4996d43-20c3-4ad8-8702-14c62e507cb5",
@@ -589,7 +1056,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "d4996d43-20c3-4ad8-8702-14c62e507cb5",
+        "organization_name": "Stiftung Alters und Pflegeheime Binningen",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2026-10-12T13:52:00Z",
+        "end_date_time": "2027-10-12T00:00:00Z",
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-dd5761e8-104c-408b-8588-365b6b2fb2b5",
@@ -608,7 +1084,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "dd5761e8-104c-408b-8588-365b6b2fb2b5",
+        "organization_name": "Abraxas",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2024-02-20T13:11:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-de64822a-60a2-45be-96ba-cd24a48bca24",
@@ -627,45 +1112,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
-    },
-    {
-      "id": "bbch-e-id-public-program",
-      "platform": "bugbountych",
-      "name": "e-ID Public program",
-      "program_url": "https://app.signalfisher.com/public/engagement/list",
-      "website": null,
-      "country_code": "CH",
-      "country_basis": "platform",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": null,
-      "reward_currency": null,
-      "safe_harbor": "unknown",
-      "scope_in_count": null,
-      "scope_out_count": null,
-      "submission_state": "open",
-      "managed": false
-    },
-    {
-      "id": "bbch-e-login",
-      "platform": "bugbountych",
-      "name": "E-Login",
-      "program_url": "https://app.signalfisher.com/public/engagement/list",
-      "website": null,
-      "country_code": "CH",
-      "country_basis": "platform",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": null,
-      "reward_currency": null,
-      "safe_harbor": "unknown",
-      "scope_in_count": null,
-      "scope_out_count": null,
-      "submission_state": "open",
-      "managed": false
+      "managed": true,
+      "platform_data": {
+        "native_id": "de64822a-60a2-45be-96ba-cd24a48bca24",
+        "organization_name": "SignalFisher",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2023-01-01T00:00:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-e0a9f8fe-ef96-45c9-99e7-f6d4453dfbff",
@@ -684,7 +1140,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "e0a9f8fe-ef96-45c9-99e7-f6d4453dfbff",
+        "organization_name": "Landqart",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2026-10-26T00:00:00Z",
+        "end_date_time": "2027-10-26T00:00:00Z",
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-e9d09507-886e-4a6d-8808-883033d824e9",
@@ -703,7 +1168,44 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "e9d09507-886e-4a6d-8808-883033d824e9",
+        "organization_name": "Canton du Jura",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2024-08-18T22:00:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
+    },
+    {
+      "id": "bbch-f7d48517-4ec6-4d91-bc94-5337c30cf5bc",
+      "platform": "bugbountych",
+      "name": "VOTING Stimmunterlagen Offline",
+      "program_url": "https://app.signalfisher.com/public/engagement/list",
+      "website": null,
+      "country_code": "CH",
+      "country_basis": "platform",
+      "org_type": "unknown",
+      "offers_bounties": true,
+      "reward_min": null,
+      "reward_max": null,
+      "reward_currency": null,
+      "safe_harbor": "unknown",
+      "scope_in_count": null,
+      "scope_out_count": null,
+      "submission_state": "open",
+      "managed": true,
+      "platform_data": {
+        "native_id": "f7d48517-4ec6-4d91-bc94-5337c30cf5bc",
+        "organization_name": "Abraxas",
+        "state": 1,
+        "type": 0,
+        "start_date_time": "2023-03-31T15:32:00Z",
+        "end_date_time": null,
+        "scopes_count": null
+      }
     },
     {
       "id": "bbch-fdd8a99f-b6ae-403a-9811-80a03e5542e3",
@@ -722,7 +1224,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
+      "managed": true,
+      "platform_data": {
+        "native_id": "fdd8a99f-b6ae-403a-9811-80a03e5542e3",
+        "organization_name": "bexio",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2024-05-06T09:32:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     },
     {
       "id": "bbch-fec64995-e81c-493b-92ee-f68149a27ab4",
@@ -741,121 +1252,16 @@
       "scope_in_count": null,
       "scope_out_count": null,
       "submission_state": "open",
-      "managed": true
-    },
-    {
-      "id": "bbch-per-auskunft",
-      "platform": "bugbountych",
-      "name": "PER Auskunft",
-      "program_url": "https://app.signalfisher.com/public/engagement/list",
-      "website": null,
-      "country_code": "CH",
-      "country_basis": "platform",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": null,
-      "reward_currency": null,
-      "safe_harbor": "unknown",
-      "scope_in_count": null,
-      "scope_out_count": null,
-      "submission_state": "open",
-      "managed": false
-    },
-    {
-      "id": "bbch-voting-e-collecting",
-      "platform": "bugbountych",
-      "name": "VOTING E-Collecting",
-      "program_url": "https://app.signalfisher.com/public/engagement/list",
-      "website": null,
-      "country_code": "CH",
-      "country_basis": "platform",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": null,
-      "reward_currency": null,
-      "safe_harbor": "unknown",
-      "scope_in_count": null,
-      "scope_out_count": null,
-      "submission_state": "open",
-      "managed": false
-    },
-    {
-      "id": "bbch-voting-stimmregister",
-      "platform": "bugbountych",
-      "name": "VOTING Stimmregister",
-      "program_url": "https://app.signalfisher.com/public/engagement/list",
-      "website": null,
-      "country_code": "CH",
-      "country_basis": "platform",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": null,
-      "reward_currency": null,
-      "safe_harbor": "unknown",
-      "scope_in_count": null,
-      "scope_out_count": null,
-      "submission_state": "open",
-      "managed": false
-    },
-    {
-      "id": "bbch-voting-stimmunterlagen-offline",
-      "platform": "bugbountych",
-      "name": "VOTING Stimmunterlagen Offline",
-      "program_url": "https://app.signalfisher.com/public/engagement/list",
-      "website": null,
-      "country_code": "CH",
-      "country_basis": "platform",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": null,
-      "reward_currency": null,
-      "safe_harbor": "unknown",
-      "scope_in_count": null,
-      "scope_out_count": null,
-      "submission_state": "open",
-      "managed": false
-    },
-    {
-      "id": "bbch-voting-stimmunterlagen-online",
-      "platform": "bugbountych",
-      "name": "VOTING Stimmunterlagen Online",
-      "program_url": "https://app.signalfisher.com/public/engagement/list",
-      "website": null,
-      "country_code": "CH",
-      "country_basis": "platform",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": null,
-      "reward_currency": null,
-      "safe_harbor": "unknown",
-      "scope_in_count": null,
-      "scope_out_count": null,
-      "submission_state": "open",
-      "managed": false
-    },
-    {
-      "id": "bbch-voting-wahlvorschlag",
-      "platform": "bugbountych",
-      "name": "VOTING Wahlvorschlag",
-      "program_url": "https://app.signalfisher.com/public/engagement/list",
-      "website": null,
-      "country_code": "CH",
-      "country_basis": "platform",
-      "org_type": "unknown",
-      "offers_bounties": true,
-      "reward_min": null,
-      "reward_max": null,
-      "reward_currency": null,
-      "safe_harbor": "unknown",
-      "scope_in_count": null,
-      "scope_out_count": null,
-      "submission_state": "open",
-      "managed": false
+      "managed": true,
+      "platform_data": {
+        "native_id": "fec64995-e81c-493b-92ee-f68149a27ab4",
+        "organization_name": "Neue Zürcher Zeitung AG",
+        "state": 1,
+        "type": 10,
+        "start_date_time": "2025-05-06T09:10:00Z",
+        "end_date_time": null,
+        "scopes_count": 0
+      }
     }
   ]
 }

@@ -1,0 +1,1642 @@
+{
+  "schema_version": 2,
+  "platform": "bugbase",
+  "synced_at": "2026-12-30",
+  "scopes": {
+    "bb-airmeet": {
+      "in_scope": [
+        {
+          "target": "https://www.airmeet.com/",
+          "type": "web",
+          "scope_group_id": "637dbb5e8ebb5a6ab850560f",
+          "asset_name": "https://www.airmeet.com/",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2024-11-24T17:45:32Z",
+          "resolved_bugs_count": 15,
+          "resolved_bugs_percentage": 100,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "https://assets.airmeet.com/",
+          "type": "web",
+          "scope_group_id": "637dbb5e8ebb5a6ab8505610",
+          "asset_name": "airmeet-412 - https://assets.airmeet.com/",
+          "labels": [
+            "bugbounty"
+          ],
+          "status": "active",
+          "updated_at": "2022-09-19T14:27:48Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://explore.airmeet.com/",
+          "type": "web",
+          "scope_group_id": "637dbb5e8ebb5a6ab8505610",
+          "asset_name": "https://explore.airmeet.com/",
+          "labels": [
+            "Development"
+          ],
+          "status": "active",
+          "updated_at": "2022-11-17T07:12:58Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://help.airmeet.com/",
+          "type": "web",
+          "scope_group_id": "637dbb5e8ebb5a6ab8505610",
+          "asset_name": "airmeet-412 - https://help.airmeet.com/",
+          "labels": [
+            "bugbounty"
+          ],
+          "status": "active",
+          "updated_at": "2022-09-19T14:27:48Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://hub.airmeet.com/",
+          "type": "web",
+          "scope_group_id": "637dbb5e8ebb5a6ab8505610",
+          "asset_name": "airmeet-412 - https://hub.airmeet.com/",
+          "labels": [
+            "bugbounty"
+          ],
+          "status": "active",
+          "updated_at": "2022-09-19T14:27:48Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://static.airmeet.com/",
+          "type": "web",
+          "scope_group_id": "637dbb5e8ebb5a6ab8505610",
+          "asset_name": "airmeet-412 - https://static.airmeet.com/",
+          "labels": [
+            "bugbounty"
+          ],
+          "status": "active",
+          "updated_at": "2022-09-19T14:27:48Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://status.airmeet.com/",
+          "type": "web",
+          "scope_group_id": "637dbb5e8ebb5a6ab8505610",
+          "asset_name": "airmeet-412 - https://status.airmeet.com/",
+          "labels": [
+            "bugbounty"
+          ],
+          "status": "active",
+          "updated_at": "2022-09-19T14:27:48Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://updates.airmeet.com/",
+          "type": "web",
+          "scope_group_id": "637dbb5e8ebb5a6ab8505610",
+          "asset_name": "airmeet-412 - https://updates.airmeet.com/",
+          "labels": [
+            "bugbounty"
+          ],
+          "status": "active",
+          "updated_at": "2022-09-19T14:27:48Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://www.airmeet.com/hub/",
+          "type": "web",
+          "scope_group_id": "637dbb5e8ebb5a6ab8505610",
+          "asset_name": "airmeet-412 - https://www.airmeet.com/hub/",
+          "labels": [
+            "bugbounty"
+          ],
+          "status": "active",
+          "updated_at": "2022-09-19T14:27:48Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        }
+      ]
+    },
+    "bb-axionray": {
+      "in_scope": [
+        {
+          "target": "https://preview.qa.axionray.com",
+          "type": "web",
+          "scope_group_id": "67177ae8394a25eb59f4b56e",
+          "asset_name": "Preview QA",
+          "labels": [
+            "QA"
+          ],
+          "status": "active",
+          "updated_at": "2025-11-28T16:34:38Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://www.axionray.com",
+          "type": "web",
+          "scope_group_id": "67177ae8394a25eb59f4b56e",
+          "asset_name": "Axion Ray Website",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2024-10-22T10:11:27Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "bb-boat-lifestyle": {
+      "in_scope": [
+        {
+          "target": "https://app.boat-lifestyle.com/",
+          "type": "others",
+          "scope_group_id": "68e4d79dc19507dc76b99363",
+          "asset_name": "boat-lifestyle - https://app.boat-lifestyle.com/",
+          "labels": [
+            "bugbounty"
+          ],
+          "status": "active",
+          "updated_at": "2022-09-19T14:27:42Z",
+          "resolved_bugs_count": 2,
+          "resolved_bugs_percentage": 4.65,
+          "total_submissions": 1,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://auth.boat-lifestyle.com",
+          "type": "others",
+          "scope_group_id": "68e4d79dc19507dc76b99363",
+          "asset_name": "boat-lifestyle - https://auth.boat-lifestyle.com",
+          "labels": [
+            "bugbounty"
+          ],
+          "status": "active",
+          "updated_at": "2022-09-19T14:27:42Z",
+          "resolved_bugs_count": 2,
+          "resolved_bugs_percentage": 4.65,
+          "total_submissions": 1,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://boat-lifestyle.com",
+          "type": "others",
+          "scope_group_id": "68e4d79dc19507dc76b99363",
+          "asset_name": "boat-lifestyle - https://boat-lifestyle.com",
+          "labels": [
+            "bugbounty"
+          ],
+          "status": "active",
+          "updated_at": "2022-09-19T14:28:13Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": 1,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://support.boat-lifestyle.com/",
+          "type": "others",
+          "scope_group_id": "68e4d79dc19507dc76b99363",
+          "asset_name": "boat-lifestyle - https://support.boat-lifestyle.com/",
+          "labels": [
+            "bugbounty"
+          ],
+          "status": "active",
+          "updated_at": "2022-09-19T14:27:41Z",
+          "resolved_bugs_count": 4,
+          "resolved_bugs_percentage": 9.3,
+          "total_submissions": 1,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://wearable.boat-lifestyle.com/",
+          "type": "others",
+          "scope_group_id": "68e4d79dc19507dc76b99363",
+          "asset_name": "boat-lifestyle - https://wearable.boat-lifestyle.com/",
+          "labels": [
+            "bugbounty"
+          ],
+          "status": "active",
+          "updated_at": "2022-09-19T14:27:42Z",
+          "resolved_bugs_count": 7,
+          "resolved_bugs_percentage": 16.27,
+          "total_submissions": 2,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "bb-bugbase": {
+      "in_scope": [
+        {
+          "target": "https://bugbase.ai",
+          "type": "web",
+          "scope_group_id": "682c2091135e18ea6a4951fc",
+          "asset_name": "BugBase Web App",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-06-27T05:24:57Z",
+          "resolved_bugs_count": 5,
+          "resolved_bugs_percentage": 7.24,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": "TestFlight ID"
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "https://copilot*.bugbase.in/",
+          "type": "web",
+          "scope_group_id": "682c2091135e18ea6a4951fd",
+          "asset_name": "Bugbase Pentest Copilot",
+          "labels": [
+            "Copilot"
+          ],
+          "status": "active",
+          "updated_at": "2023-06-29T05:34:52Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://employee.bugbase.in/",
+          "type": "web",
+          "scope_group_id": "682c2091135e18ea6a4951fd",
+          "asset_name": "BugBase Employee",
+          "labels": [
+            "Production",
+            "Internal",
+            "Employee Portal"
+          ],
+          "status": "active",
+          "updated_at": "2022-09-19T14:27:45Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://kpi.bugbase.in",
+          "type": "api",
+          "scope_group_id": "682c2091135e18ea6a4951fd",
+          "asset_name": "BugBase KPI Server",
+          "labels": [
+            "KPI Server"
+          ],
+          "status": "active",
+          "updated_at": "2023-04-26T09:54:34Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://testing.bugbase.in/",
+          "type": "web",
+          "scope_group_id": "682c2091135e18ea6a4951fd",
+          "asset_name": "BugBase Testing",
+          "labels": [
+            "Testing",
+            "Staging"
+          ],
+          "status": "active",
+          "updated_at": "2022-09-19T14:27:45Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        }
+      ]
+    },
+    "bb-cloud-software-group": {
+      "in_scope": [
+        {
+          "target": "http://citrixworkspaceapi.net",
+          "type": "api",
+          "scope_group_id": "6690482f9de797fa211a3bf9",
+          "asset_name": "CWS API",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-04T14:00:35Z",
+          "resolved_bugs_count": 1,
+          "resolved_bugs_percentage": 100,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://accounts-internal.cloud.com",
+          "type": "web",
+          "scope_group_id": "6690482f9de797fa211a3bfa",
+          "asset_name": "CSG Internal Accounts",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2024-07-04T15:33:45Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://accounts.cloud.com",
+          "type": "web",
+          "scope_group_id": "6690482f9de797fa211a3bfa",
+          "asset_name": "CSG Accounts",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2024-12-19T06:43:49Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://citrix.cloud.com/",
+          "type": "web",
+          "scope_group_id": "6690482f9de797fa211a3bf9",
+          "asset_name": "Citrix Web App",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-09T12:09:51Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [
+            "email",
+            "phone"
+          ],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://eu.cloud.com",
+          "type": "web",
+          "scope_group_id": "6690482f9de797fa211a3bfa",
+          "asset_name": "EU Cloud Web App",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2024-12-08T00:35:59Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://onboarding.cloud.com",
+          "type": "web",
+          "scope_group_id": "6690482f9de797fa211a3bfa",
+          "asset_name": "CSG Onboarding",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2024-07-04T15:31:41Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://us.cloud.com",
+          "type": "web",
+          "scope_group_id": "6690482f9de797fa211a3bfa",
+          "asset_name": "US Cloud Web App",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2024-07-04T15:28:15Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "bb-dekcoai": {
+      "in_scope": [
+        {
+          "target": "pacs.dekco.ai",
+          "type": "web",
+          "scope_group_id": "6760a437b8ba5d9b24920bc6",
+          "asset_name": "Production website and api",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2024-12-16T21:54:07Z",
+          "resolved_bugs_count": 5,
+          "resolved_bugs_percentage": 100,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "stage.dekco.ai",
+          "type": "web",
+          "scope_group_id": "6760a437b8ba5d9b24920bc6",
+          "asset_name": "Staging website and api",
+          "labels": [
+            "Staging"
+          ],
+          "status": "active",
+          "updated_at": "2024-12-16T21:54:12Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "bb-fourcore": {
+      "in_scope": [
+        {
+          "target": "https://prod.fourcore.io",
+          "type": "api",
+          "scope_group_id": "6776908e9cfa04640257369f",
+          "asset_name": "FourCore ATTACK IN-1 API",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-02T13:11:26Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "bb-groww": {
+      "in_scope": [
+        {
+          "target": "*growwmf.in",
+          "type": "web",
+          "scope_group_id": "6a3a27a51221ebc3f1427074",
+          "asset_name": "Groww Mutual Fund",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-12-12T08:00:53Z",
+          "resolved_bugs_count": 3,
+          "resolved_bugs_percentage": 7.31,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://*.groww.in",
+          "type": "web",
+          "scope_group_id": "6a3a27a51221ebc3f1427074",
+          "asset_name": "Groww Sub-Domains",
+          "labels": [
+            "others"
+          ],
+          "status": "active",
+          "updated_at": "2024-11-22T01:36:33Z",
+          "resolved_bugs_count": 12,
+          "resolved_bugs_percentage": 29.26,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://api.groww.in",
+          "type": "api",
+          "scope_group_id": "6a3a27a51221ebc3f1427074",
+          "asset_name": "[API Trading ](https://groww.in/trade-api/docs)",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-12-12T07:33:07Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://apps.apple.com/in/app/groww-credit-instant-loan-app/id6633433697",
+          "type": "ios",
+          "scope_group_id": "6a3a27a51221ebc3f1427074",
+          "asset_name": "Groww Credit iOS Application",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-04-25T04:09:22Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://apps.apple.com/in/app/groww-stocks-mutual-fund-ipo/id1404871703",
+          "type": "ios",
+          "scope_group_id": "6a3a27a51221ebc3f1427074",
+          "asset_name": "Groww Mobile iOS",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2024-11-18T06:56:10Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://groww.in",
+          "type": "web",
+          "scope_group_id": "6a3a27a51221ebc3f1427074",
+          "asset_name": "Groww Website",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2024-11-18T11:01:59Z",
+          "resolved_bugs_count": 14,
+          "resolved_bugs_percentage": 34.14,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://mapi.groww.in",
+          "type": "api",
+          "scope_group_id": "6a3a27a51221ebc3f1427074",
+          "asset_name": "Groww Mobile Endpoint",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-03-03T14:34:29Z",
+          "resolved_bugs_count": 2,
+          "resolved_bugs_percentage": 4.87,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=com.nextbillion.groww&hl=en_IN&pli=1",
+          "type": "android",
+          "scope_group_id": "6a3a27a51221ebc3f1427074",
+          "asset_name": "Groww Mobile Android",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-02T12:18:10Z",
+          "resolved_bugs_count": 8,
+          "resolved_bugs_percentage": 19.51,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=in.groww.dash&hl=en_IN",
+          "type": "android",
+          "scope_group_id": "6a3a27a51221ebc3f1427074",
+          "asset_name": "Groww Credit Android Application",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-04-25T04:08:29Z",
+          "resolved_bugs_count": 2,
+          "resolved_bugs_percentage": 4.87,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "https://growwerp.groww.in",
+          "type": "web",
+          "scope_group_id": "6a3a27a51221ebc3f1427075",
+          "asset_name": "Groww ERP",
+          "labels": [
+            "ERP"
+          ],
+          "status": "active",
+          "updated_at": "2024-10-31T09:19:54Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://mfastra.in/",
+          "type": "web",
+          "scope_group_id": "6a3a27a51221ebc3f1427075",
+          "asset_name": "Mf Astra",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-08-05T10:02:58Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "smallcases-release.groww.in",
+          "type": "web",
+          "scope_group_id": "6a3a27a51221ebc3f1427075",
+          "asset_name": "[Smallcases-release](https://smallcases-release.groww.in)",
+          "labels": [
+            "Staging"
+          ],
+          "status": "active",
+          "updated_at": "2025-12-12T08:11:59Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "smallcases.groww.in",
+          "type": "web",
+          "scope_group_id": "6a3a27a51221ebc3f1427075",
+          "asset_name": "[Smallcases](https://smallcases.groww.in)",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-04-25T04:44:24Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        }
+      ]
+    },
+    "bb-happynumbers": {
+      "in_scope": [
+        {
+          "target": "https://happynumbers.com",
+          "type": "web",
+          "scope_group_id": "6763ce419779b1fdc7385755",
+          "asset_name": "Happy Numbers main home page",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2024-12-19T07:40:12Z",
+          "resolved_bugs_count": 8,
+          "resolved_bugs_percentage": 100,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "bb-needl-ai": {
+      "in_scope": [
+        {
+          "target": "https://api.needl.ai",
+          "type": "api",
+          "scope_group_id": "6846849632cb81bf0e49fc99",
+          "asset_name": "api.needl.ai",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2023-05-10T07:36:54Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://app.needl.ai",
+          "type": "web",
+          "scope_group_id": "6846849632cb81bf0e49fc99",
+          "asset_name": "app.needl.ai",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-02T04:21:27Z",
+          "resolved_bugs_count": 9,
+          "resolved_bugs_percentage": 90,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://app.needl.ai/admin",
+          "type": "web",
+          "scope_group_id": "6846849632cb81bf0e49fc99",
+          "asset_name": "app.needl.ai/admin",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-06-09T05:24:14Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://app.needl.ai/admin/api",
+          "type": "api",
+          "scope_group_id": "6846849632cb81bf0e49fc99",
+          "asset_name": "app.needl.ai/admin/api",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-06-09T05:35:37Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://app.needl.ai/flagr",
+          "type": "web",
+          "scope_group_id": "6846849632cb81bf0e49fc99",
+          "asset_name": "app.needl.ai/flagr",
+          "labels": [
+            "Production",
+            "DevOps"
+          ],
+          "status": "active",
+          "updated_at": "2025-06-09T05:27:07Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://app.needl.ai/grafana",
+          "type": "web",
+          "scope_group_id": "6846849632cb81bf0e49fc9c",
+          "asset_name": "app.needl.ai/grafana",
+          "labels": [
+            "Production",
+            "DevOps"
+          ],
+          "status": "active",
+          "updated_at": "2025-06-09T05:26:19Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://app.needl.ai/k8s",
+          "type": "api",
+          "scope_group_id": "6846849632cb81bf0e49fc99",
+          "asset_name": "app.needl.ai/k8s",
+          "labels": [
+            "Production",
+            "DevOps"
+          ],
+          "status": "active",
+          "updated_at": "2025-06-09T05:34:23Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://app.needl.ai/mixpanel",
+          "type": "api",
+          "scope_group_id": "6846849632cb81bf0e49fc9c",
+          "asset_name": "app.needl.ai/mixpanel",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-06-09T05:57:49Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://apps.apple.com/gb/app/needl-ai/id1667440792",
+          "type": "ios",
+          "scope_group_id": "6846849632cb81bf0e49fc99",
+          "asset_name": "IOS app - Needl.Ai",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2023-05-10T07:39:48Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://auth.needl.ai",
+          "type": "web",
+          "scope_group_id": "6846849632cb81bf0e49fc99",
+          "asset_name": "auth.needl.ai",
+          "labels": [
+            "Production",
+            "Authentication"
+          ],
+          "status": "active",
+          "updated_at": "2023-05-10T07:43:08Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://imgproxy.needl.ai",
+          "type": "api",
+          "scope_group_id": "6846849632cb81bf0e49fc9c",
+          "asset_name": "imgproxy.needl.ai",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2023-05-10T07:37:37Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://needl.ai",
+          "type": "web",
+          "scope_group_id": "6846849632cb81bf0e49fc9a",
+          "asset_name": "needl.ai",
+          "labels": [
+            "Production",
+            "Marketing"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-01T09:43:34Z",
+          "resolved_bugs_count": 1,
+          "resolved_bugs_percentage": 10,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://needl.ai/help",
+          "type": "web",
+          "scope_group_id": "6846849632cb81bf0e49fc9a",
+          "asset_name": "needl.ai/help",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-06-09T06:36:06Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=com.needl.ai.needl",
+          "type": "android",
+          "scope_group_id": "6846849632cb81bf0e49fc99",
+          "asset_name": "Android App - Needl.Ai",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2023-05-10T07:39:22Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://pricing.needl.ai",
+          "type": "api",
+          "scope_group_id": "6846849632cb81bf0e49fc99",
+          "asset_name": "pricing.needl.ai",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2023-05-10T07:38:50Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "bb-olx": {
+      "in_scope": [
+        {
+          "target": "https://*.olx.in",
+          "type": "web",
+          "scope_group_id": "69fc8e9c668063b4c4143c6e",
+          "asset_name": "Web Application",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2023-12-25T09:42:05Z",
+          "resolved_bugs_count": 7,
+          "resolved_bugs_percentage": 87.5,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://apps.apple.com/in/app/olx-buy-sell-near-you/id913492792",
+          "type": "ios",
+          "scope_group_id": "69fc8e9c668063b4c4143c6e",
+          "asset_name": "iOS Application",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2023-12-25T09:44:43Z",
+          "resolved_bugs_count": 1,
+          "resolved_bugs_percentage": 12.5,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=com.olx.southasia&pcampaignid=web_share",
+          "type": "android",
+          "scope_group_id": "69fc8e9c668063b4c4143c6e",
+          "asset_name": "Android Application",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2026-02-20T09:12:00Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "https://*.cashmycar.olx.in",
+          "type": "wildcard",
+          "scope_group_id": "69fc8e9c668063b4c4143c6f",
+          "asset_name": "All the subdomains under cashmycar",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2026-05-07T13:07:55Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://*.olxautos.in",
+          "type": "wildcard",
+          "scope_group_id": "69fc8e9c668063b4c4143c6f",
+          "asset_name": "Olx Autos Endpoints",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2026-02-16T13:14:49Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        }
+      ]
+    },
+    "bb-razorpay-bugbounty": {
+      "in_scope": [
+        {
+          "target": "https://api.razorpay.com",
+          "type": "api",
+          "scope_group_id": "65193bdd4104d840e90603b2",
+          "asset_name": "Razorpay API",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2023-10-01T09:19:56Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://checkout.razorpay.com",
+          "type": "web",
+          "scope_group_id": "65193bdd4104d840e90603b2",
+          "asset_name": "Razorpay Checkout",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2023-10-01T09:23:37Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://dashboard.razorpay.com",
+          "type": "web",
+          "scope_group_id": "65193bdd4104d840e90603b2",
+          "asset_name": "Razorpay Dashboard",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2024-12-28T10:47:36Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://invoices.razorpay.com",
+          "type": "web",
+          "scope_group_id": "65193bdd4104d840e90603b2",
+          "asset_name": "Razorpay Invoices",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2023-10-01T09:23:55Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://payroll.razorpay.com",
+          "type": "web",
+          "scope_group_id": "65193bdd4104d840e90603b2",
+          "asset_name": "Razorpay Payroll",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-08T18:43:52Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://x.razorpay.com",
+          "type": "web",
+          "scope_group_id": "65193bdd4104d840e90603b2",
+          "asset_name": "RazorpayX",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2023-10-01T09:22:50Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "bb-shelfmerch": {
+      "in_scope": [
+        {
+          "target": "https://shelfmerch.com/",
+          "type": "web",
+          "scope_group_id": "63973ea974ebcf9c6254779f",
+          "asset_name": "Shelfmerch",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2024-12-02T16:29:13Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "bb-silvertouch-vdp": {
+      "in_scope": [
+        {
+          "target": "http://silverhrms.silvertouch.com",
+          "type": "web",
+          "scope_group_id": "656ef7ddfdba70afd3c3cad6",
+          "asset_name": "SilverHRMS",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2023-12-05T10:10:16Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "bb-socialveins-bug-bounty": {
+      "in_scope": [
+        {
+          "target": "https://api.sociaveins.com",
+          "type": "api",
+          "scope_group_id": "632e71d1435f5d5feafbc855",
+          "asset_name": "Socialveins API",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2022-09-24T02:56:06Z",
+          "resolved_bugs_count": 2,
+          "resolved_bugs_percentage": 33.33,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://app.socialveins.com",
+          "type": "web",
+          "scope_group_id": "632e71d1435f5d5feafbc855",
+          "asset_name": "Socialveins Website",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2024-12-06T16:45:09Z",
+          "resolved_bugs_count": 4,
+          "resolved_bugs_percentage": 66.66,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "bb-subspace": {
+      "in_scope": [
+        {
+          "target": "https://app.subspace.money",
+          "type": "web",
+          "scope_group_id": "63f18eeb79e8e89181210ea9",
+          "asset_name": "Subspace app website",
+          "labels": [
+            "Development"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-04T17:34:17Z",
+          "resolved_bugs_count": 3,
+          "resolved_bugs_percentage": 33.33,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://db.subspace.money/v1/graphql",
+          "type": "api",
+          "scope_group_id": "63f18eeb79e8e89181210ea9",
+          "asset_name": "Subspace hasura graphql api",
+          "labels": [
+            "Development"
+          ],
+          "status": "active",
+          "updated_at": "2023-02-19T02:52:00Z",
+          "resolved_bugs_count": 1,
+          "resolved_bugs_percentage": 11.11,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=org.grow90.whatsub",
+          "type": "android",
+          "scope_group_id": "63f18eeb79e8e89181210ea9",
+          "asset_name": "Mobile app",
+          "labels": [
+            "Development"
+          ],
+          "status": "active",
+          "updated_at": "2023-02-07T06:07:44Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://subspace.money",
+          "type": "web",
+          "scope_group_id": "63f18eeb79e8e89181210ea9",
+          "asset_name": "Subspace main website",
+          "labels": [
+            "Development"
+          ],
+          "status": "active",
+          "updated_at": "2024-12-29T22:42:29Z",
+          "resolved_bugs_count": 4,
+          "resolved_bugs_percentage": 44.44,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "bb-tatamotors": {
+      "in_scope": [
+        {
+          "target": "ed.tatamotors.com",
+          "type": "web",
+          "scope_group_id": "679473ba3b7946d4763e5309",
+          "asset_name": "ED Tata Motors",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-25T05:14:27Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "ev.tatamotors.com",
+          "type": "web",
+          "scope_group_id": "679473ba3b7946d4763e5309",
+          "asset_name": "EV Tata Motors",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-25T05:11:21Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "fleetverse.tatamotors.com",
+          "type": "web",
+          "scope_group_id": "679473ba3b7946d4763e5309",
+          "asset_name": "Fleet Verse Tata Motors",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-25T05:14:47Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://play.google.com/store/apps/details?id=com.tatamotors.ecommerce&pcampaignid=web_share",
+          "type": "web",
+          "scope_group_id": "679473ba3b7946d4763e5309",
+          "asset_name": "e-Dukaan-mobile app",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-25T05:12:35Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "infoviz.tatamotors.com",
+          "type": "web",
+          "scope_group_id": "679473ba3b7946d4763e5309",
+          "asset_name": "Info Viz Tata Motors",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-25T05:14:15Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "itservicedesk.tatamotors.com",
+          "type": "web",
+          "scope_group_id": "679473ba3b7946d4763e5309",
+          "asset_name": "IT Service Desk Tata Motors",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-25T05:13:55Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "mfg.inservices.tatamotors.com",
+          "type": "web",
+          "scope_group_id": "679473ba3b7946d4763e5309",
+          "asset_name": "MFG Tata Motors",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-25T05:11:45Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "tatamotors.com.sa",
+          "type": "web",
+          "scope_group_id": "679473ba3b7946d4763e5309",
+          "asset_name": "Tata Motors SA",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-25T05:15:08Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "tops.tatamotors.com",
+          "type": "web",
+          "scope_group_id": "679473ba3b7946d4763e5309",
+          "asset_name": "Tops Tata Motors",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-25T05:13:08Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "www.cars.tatamotors.com",
+          "type": "web",
+          "scope_group_id": "679473ba3b7946d4763e5309",
+          "asset_name": "Cars Tata Motors",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-25T05:10:59Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "www.tatamotors.com",
+          "type": "web",
+          "scope_group_id": "679473ba3b7946d4763e5309",
+          "asset_name": "Tata Motors",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2025-01-25T05:12:55Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": []
+    },
+    "bb-thinkfuturetechnologies": {
+      "in_scope": [
+        {
+          "target": "www.tftus.com",
+          "type": "web",
+          "scope_group_id": "65001bf2b76d3fa983652911",
+          "asset_name": "TFT-Website",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2024-12-18T05:32:10Z",
+          "resolved_bugs_count": 26,
+          "resolved_bugs_percentage": 100,
+          "total_submissions": null,
+          "whitelist_requirements": [],
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": [
+        {
+          "target": "*.tftus.com",
+          "type": "web",
+          "scope_group_id": "65001bf2b76d3fa983652912",
+          "asset_name": "Subdomain",
+          "labels": [
+            "Production"
+          ],
+          "status": "active",
+          "updated_at": "2023-09-12T07:37:02Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        }
+      ]
+    },
+    "bb-vibinex": {
+      "in_scope": [
+        {
+          "target": "https://github.com/Alokit-Innovations/vibi-dpu",
+          "type": "web",
+          "scope_group_id": "656ae16d75e5694c4955cea6",
+          "asset_name": "vibi-dpu",
+          "labels": [
+            "github",
+            "worker",
+            "rust"
+          ],
+          "status": "active",
+          "updated_at": "2023-12-02T07:43:28Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://github.com/Alokit-Innovations/vibinex-server",
+          "type": "web",
+          "scope_group_id": "656ae16d75e5694c4955cea6",
+          "asset_name": "vibinex-server",
+          "labels": [
+            "github",
+            "typescript",
+            "next"
+          ],
+          "status": "active",
+          "updated_at": "2023-12-02T07:44:26Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        },
+        {
+          "target": "https://vibinex.com/",
+          "type": "web",
+          "scope_group_id": "656ae16d75e5694c4955cea6",
+          "asset_name": "vibinex-website",
+          "labels": [
+            "website"
+          ],
+          "status": "active",
+          "updated_at": "2023-12-02T07:46:37Z",
+          "resolved_bugs_count": 0,
+          "resolved_bugs_percentage": 0,
+          "total_submissions": null,
+          "whitelist_requirements": null,
+          "custom_whitelist_description": null
+        }
+      ],
+      "out_of_scope": []
+    }
+  }
+}
