@@ -1707,12 +1707,20 @@ class TestValidatePlatforms(unittest.TestCase):
         for plat, spath in schema_files.items():
             sdoc = json.loads(spath.read_text(encoding="utf-8"))
             pdata_schema = sdoc["properties"]["programs"]["items"]["properties"]["platform_data"]
-            self.assertEqual(vp.PLATFORM_DATA_REQUIRED[plat], set(pdata_schema["required"]), plat)
-            self.assertEqual(vp.PLATFORM_DATA_REQUIRED[plat], set(pdata_schema["properties"].keys()), plat)
+            expected_sv = 3 if plat in vp.INITIAL_V3_PLATFORMS else 2
+            self.assertEqual(expected_sv, sdoc["properties"]["schema_version"]["const"], plat)
+            expected_keys = (
+                vp.PLATFORM_DATA_V3_REQUIRED[plat]
+                if plat in vp.INITIAL_V3_PLATFORMS
+                else vp.PLATFORM_DATA_REQUIRED[plat]
+            )
+            self.assertEqual(expected_keys, set(pdata_schema["required"]), plat)
+            self.assertEqual(expected_keys, set(pdata_schema["properties"].keys()), plat)
 
         # Scope sidecar schema platform enum and asset defs must match validator rules
         scopes_schema = json.loads((schema_dir / "scopes.schema.json").read_text(encoding="utf-8"))
         hosted_per_platform = vp.PER_PLATFORM_PLATFORMS - vp.EXTERNAL_PLATFORMS
+        self.assertEqual([2, 3], scopes_schema["properties"]["schema_version"]["enum"])
         self.assertEqual(hosted_per_platform, set(scopes_schema["properties"]["platform"]["enum"]))
         sdefs = scopes_schema["$defs"]
 
@@ -1854,13 +1862,66 @@ class TestValidatePlatforms(unittest.TestCase):
             check_types(node["properties"], expected, where)
 
         tier_nums = {k: NN for k in ("low", "medium", "high", "critical")}
-        check_nested("hackerone-hosted", ("bounty_table",), tier_nums)
+        h1_tier_nums = {
+            "id": NS,
+            **{
+                k: NN for k in (
+                    "low_minimum", "low", "medium_minimum", "medium",
+                    "high_minimum", "high", "critical_minimum", "critical",
+                )
+            },
+        }
+        check_nested("hackerone-hosted", ("bounty_table",), h1_tier_nums)
+        check_nested(
+            "bugcrowd",
+            ("reward_summary",),
+            {k: NS for k in ("summary", "min_reward", "max_reward", "hint", "compensation_summary")},
+        )
         check_nested(
             "bugcrowd",
             ("reward_ranges",),
             {"group_index": ("int_min", 0), "group_id": NS, "group_name": NS, "tiers": ("object", None)},
         )
         check_nested("bugcrowd", ("reward_ranges", "tiers"), {"min": NN, "max": NN})
+        check_nested("intigriti", ("average_payout",), {"value": NN, "currency": NS})
+        check_nested("intigriti", ("total_payout",), {"value": NN, "currency": NS})
+        check_nested(
+            "intigriti",
+            ("testing_requirements",),
+            {"automated_tooling": NI0, "intigriti_me": NB, "request_header": NS, "user_agent": NS},
+        )
+        check_nested(
+            "intigriti",
+            ("bounty_tables",),
+            {"bounty_tier_id": NI, "bounty_tier": NS, "currency": NS, "ranges": ("array", None)},
+        )
+        check_nested(
+            "intigriti",
+            ("bounty_tables", "ranges"),
+            {"min_score": NN, "max_score": NN, "min_bounty": NN, "max_bounty": NN, "currency": NS},
+        )
+        check_nested(
+            "yeswehack",
+            ("stats",),
+            {
+                "average_first_time_response": NN0, "average_reward": NN0,
+                "max_reward": NN0, "total_reports": NI0,
+                "total_reports_current_month": NI0,
+                "total_reports_last24_hours": NI0,
+                "total_reports_last7_days": NI0,
+            },
+        )
+        check_nested(
+            "yeswehack",
+            ("reward_grid",),
+            {k: ("nullable_ref", None) for k in ("default", "very_low", "low", "medium", "high", "critical")},
+        )
+        for rk in ("default", "very_low", "low", "medium", "high", "critical"):
+            check_nested(
+                "yeswehack",
+                ("reward_grid", rk),
+                {k: NN for k in ("bounty_low", "bounty_medium", "bounty_high", "bounty_critical")},
+            )
         check_nested(
             "immunefi",
             ("rewards",),
@@ -2056,15 +2117,32 @@ class TestValidatePlatforms(unittest.TestCase):
             "label": NS,
             "name": NS,
             "type_label": NS,
+            "max_severity": NS,
+            "confidentiality_requirement": NS,
+            "integrity_requirement": NS,
+            "availability_requirement": NS,
+            "created_at": ISO,
+            "uri": NS,
+            "ip_address": NS,
+            "tags": SL,
+            "company_asset_id": NS,
+            "required_skills": SL,
+            "source": URL,
+            "scope_type_name": NS,
+            "asset_value": NS,
         }
         # Standoff365 asset ids are integers, unlike the string ids above.
         asset_types_by_platform = {"standoff365": {"id": NI}}
-        for plat, extras in vp.SCOPE_ASSET_EXTRA_FIELDS.items():
+        expected_asset_extras = dict(vp.SCOPE_ASSET_EXTRA_FIELDS)
+        expected_asset_extras.update(vp.SCOPE_ASSET_V3_EXTRA_FIELDS)
+        expected_asset_required = dict(vp.SCOPE_ASSET_REQUIRED_EXTRA_FIELDS)
+        expected_asset_required.update(vp.SCOPE_ASSET_V3_REQUIRED_EXTRA_FIELDS)
+        for plat, extras in expected_asset_extras.items():
             def_name = "asset_" + plat.replace("-", "_")
             node = sdefs[def_name]
             expected_keys = {"target", "type"} | extras
             self.assertEqual(expected_keys, set(node["properties"].keys()), def_name)
-            required = {"target", "type"} | vp.SCOPE_ASSET_REQUIRED_EXTRA_FIELDS.get(plat, set())
+            required = {"target", "type"} | expected_asset_required.get(plat, set())
             self.assertEqual(required, set(node["required"]), def_name)
             self.assertIs(False, node.get("additionalProperties"), def_name)
             expected_types = {k: asset_types[k] for k in expected_keys}
@@ -2152,6 +2230,67 @@ class TestValidatePlatforms(unittest.TestCase):
                 "vault_enabled": SL, "vpn_enabled": SL, "logo_url": URL,
             },
             "bugbase.platform_data",
+        )
+
+        check_types(
+            pdata_props("hackerone-hosted"),
+            {
+                "currency": NS, "started_accepting_at": ISO, "launched_at": ISO,
+                "response_efficiency_percentage": NI0, "response_efficiency_indicator": NS,
+                "resolved_report_count": NI0, "allows_bounty_splitting": NB,
+                "allows_private_disclosure": NB, "offers_swag": NB,
+                "top_bounty_lower_amount": NN, "top_bounty_upper_amount": NN,
+                "minimum_bounty_table_value": NN, "maximum_bounty_table_value": NN,
+                "bounty_table_use_range": NB, "bounty_table_updated_at": ISO,
+                "logo_url": URL,
+            },
+            "hackerone-hosted.platform_data",
+        )
+        check_types(
+            pdata_props("hackerone-external"),
+            {"offers_rewards": NB, "thanks_url": URL, "logo_url": URL},
+            "hackerone-external.platform_data",
+        )
+        check_types(
+            pdata_props("bugcrowd"),
+            {
+                "brief_id": NS, "engagement_id": NS, "bounty_id": NS,
+                "engagement_code": NS, "starts_at": ISO, "ends_at": ISO,
+                "collaboration_enabled": NB, "safe_harbor_label": NS,
+                "industry_name": NS, "industry_tag_id": NS, "is_demo": NB,
+                "scope_rank": NI0, "service_level": NS,
+                "engagement_type_label": NS, "engagement_type_icon": NS,
+                "access_status": NS, "logo_url": URL, "participation": NS,
+                "crowd_selection_strategy": NS,
+            },
+            "bugcrowd.platform_data",
+        )
+        check_types(
+            pdata_props("intigriti"),
+            {
+                "company_name": NS, "company_sustainable": NB,
+                "industry": NS, "industry_name": NS, "program_type": NS,
+                "created_at": ISO, "last_submission_at": ISO,
+                "last_updated_at": ISO, "scope_updated_at": ISO,
+                "allow_collaboration": NB, "skip_triage": NB,
+                "award_rep": NB, "has_updates": NB,
+                "accepted_submission_count": NI0, "submission_count": NI0,
+            },
+            "intigriti.platform_data",
+        )
+        check_types(
+            pdata_props("yeswehack"),
+            {
+                "bounty": NB, "vdp": NB, "program_type": NS,
+                "last_update_at": ISO, "average_first_response_time": NN0,
+                "supported_languages": SL, "hunter_audience": NS,
+                "report_collaboration_active": NB, "report_count_per_scope": NB,
+                "report_submission_cost": NI0, "scopes_count": NI0,
+                "systemic_issue_rule_enabled": NB, "leakage_rule_enabled": NB,
+                "user_agent": NS, "qualifying_vulnerabilities": SL,
+                "non_qualifying_vulnerabilities": SL, "logo_url": URL,
+            },
+            "yeswehack.platform_data",
         )
 
         self.assertEqual(vp.PLATFORMS, vp.PER_PLATFORM_PLATFORMS)
@@ -2463,6 +2602,466 @@ class TestValidatePlatforms(unittest.TestCase):
                     _write_json(path, doc)
                     self.assertEqual([], vp.validate_platforms(data_dir))
 
+
+
+    def test_initial_five_v3_valid_and_invalid_payloads(self) -> None:
+        def build_v3_tree(data_dir: pathlib.Path) -> None:
+            _build_valid_fixture_tree(data_dir)
+            _write_json(
+                data_dir / "platforms" / "hackerone-hosted.json",
+                {
+                    "schema_version": 3,
+                    "platform": "hackerone-hosted",
+                    "synced_at": "2026-12-30",
+                    "programs": [
+                        {
+                            "id": "h1-hosted-42",
+                            "platform": "hackerone-hosted",
+                            "name": "Example Corp",
+                            "program_url": "https://hackerone.com/example",
+                            "website": "https://example.com",
+                            "country_code": "US",
+                            "country_basis": "domain",
+                            "org_type": "unknown",
+                            "offers_bounties": True,
+                            "reward_min": 100,
+                            "reward_max": 10000,
+                            "reward_currency": "USD",
+                            "safe_harbor": "unknown",
+                            "scope_in_count": 1,
+                            "scope_out_count": 0,
+                            "submission_state": "open",
+                            "managed": True,
+                            "platform_data": {
+                                "handle": "example",
+                                "native_id": "42",
+                                "team_state": "public_mode",
+                                "triage_active": True,
+                                "base_bounty": 100,
+                                "currency": "USD",
+                                "started_accepting_at": "2026-01-01T00:00:00Z",
+                                "launched_at": "2026-01-02T00:00:00Z",
+                                "response_efficiency_percentage": 95,
+                                "response_efficiency_indicator": "ok",
+                                "resolved_report_count": 12,
+                                "allows_bounty_splitting": True,
+                                "allows_private_disclosure": False,
+                                "offers_swag": False,
+                                "top_bounty_lower_amount": 4000,
+                                "top_bounty_upper_amount": 10000,
+                                "minimum_bounty_table_value": 100,
+                                "maximum_bounty_table_value": 10000,
+                                "bounty_table_use_range": True,
+                                "bounty_table_updated_at": "2026-06-01T00:00:00Z",
+                                "logo_url": "https://profile-photos.hackerone-user-content.com/logo.png",
+                                "bounty_table": [
+                                    {
+                                        "id": "19163",
+                                        "low_minimum": 100,
+                                        "low": 250,
+                                        "medium_minimum": 300,
+                                        "medium": 1000,
+                                        "high_minimum": 1500,
+                                        "high": 4000,
+                                        "critical_minimum": 5000,
+                                        "critical": 10000,
+                                    }
+                                ],
+                            },
+                        }
+                    ],
+                },
+            )
+            _write_json(
+                data_dir / "platforms" / "scopes" / "hackerone-hosted.json",
+                {
+                    "schema_version": 3,
+                    "platform": "hackerone-hosted",
+                    "synced_at": "2026-12-30",
+                    "scopes": {
+                        "h1-hosted-42": {
+                            "in_scope": [
+                                {
+                                    "target": "example.com",
+                                    "type": "url",
+                                    "eligible_for_bounty": True,
+                                    "id": "1043828",
+                                    "max_severity": "critical",
+                                    "confidentiality_requirement": "high",
+                                    "integrity_requirement": "high",
+                                    "availability_requirement": "high",
+                                    "created_at": "2026-01-01T00:00:00Z",
+                                    "updated_at": "2026-02-01T00:00:00Z",
+                                }
+                            ],
+                            "out_of_scope": [],
+                        }
+                    },
+                },
+            )
+            _write_json(
+                data_dir / "platforms" / "hackerone-external.json",
+                {
+                    "schema_version": 3,
+                    "platform": "hackerone-external",
+                    "synced_at": "2026-12-30",
+                    "programs": [
+                        {
+                            "id": "h1-ext-10",
+                            "platform": "hackerone-external",
+                            "name": "External Co",
+                            "program_url": "https://hackerone.com/external",
+                            "website": "https://external.example",
+                            "country_code": "GLOBAL",
+                            "country_basis": "domain",
+                            "org_type": "unknown",
+                            "platform_data": {
+                                "team_handle": "external",
+                                "team_id": "1830",
+                                "team_name": "External Co",
+                                "external_program_id": "10",
+                                "external_program_handle": "external",
+                                "external_program_name": "External Co",
+                                "offers_rewards": True,
+                                "thanks_url": "https://external.example/thanks",
+                                "logo_url": "https://profile-photos.hackerone-user-content.com/ext.png",
+                            },
+                        }
+                    ],
+                },
+            )
+            _write_json(
+                data_dir / "platforms" / "bugcrowd.json",
+                {
+                    "schema_version": 3,
+                    "platform": "bugcrowd",
+                    "synced_at": "2026-12-30",
+                    "programs": [
+                        {
+                            "id": "bc-acme",
+                            "platform": "bugcrowd",
+                            "name": "Acme",
+                            "program_url": "https://bugcrowd.com/engagements/acme",
+                            "website": None,
+                            "country_code": "GLOBAL",
+                            "country_basis": "domain",
+                            "org_type": "unknown",
+                            "offers_bounties": True,
+                            "reward_min": 150,
+                            "reward_max": 3000,
+                            "reward_currency": "USD",
+                            "safe_harbor": "stated",
+                            "scope_in_count": 1,
+                            "scope_out_count": 0,
+                            "submission_state": "open",
+                            "managed": False,
+                            "platform_data": {
+                                "slug": "acme",
+                                "brief_url": "/engagements/acme",
+                                "category": "bug_bounty",
+                                "catalog_fallback": False,
+                                "brief_id": "brief-1",
+                                "engagement_id": "eng-1",
+                                "bounty_id": "bounty-1",
+                                "engagement_code": "acme",
+                                "starts_at": "2026-01-01T00:00:00Z",
+                                "ends_at": None,
+                                "collaboration_enabled": True,
+                                "safe_harbor_label": "Safe harbor",
+                                "industry_name": "Software",
+                                "industry_tag_id": "tag-1",
+                                "is_demo": False,
+                                "scope_rank": 2,
+                                "service_level": "Self-managed",
+                                "engagement_type_label": "Bug Bounty",
+                                "engagement_type_icon": "bug-bounty",
+                                "access_status": "open",
+                                "logo_url": "https://logos.bugcrowdusercontent.com/acme.png",
+                                "participation": "open",
+                                "crowd_selection_strategy": "none",
+                                "reward_summary": {
+                                    "summary": "Points - $3,000",
+                                    "min_reward": "Points",
+                                    "max_reward": "$3,000",
+                                    "hint": None,
+                                    "compensation_summary": None,
+                                },
+                                "reward_ranges": [
+                                    {
+                                        "group_index": 0,
+                                        "group_id": "grp-1",
+                                        "group_name": "Web",
+                                        "tiers": {"1": {"min": 150, "max": 3000}},
+                                    }
+                                ],
+                            },
+                        }
+                    ],
+                },
+            )
+            _write_json(
+                data_dir / "platforms" / "scopes" / "bugcrowd.json",
+                {
+                    "schema_version": 3,
+                    "platform": "bugcrowd",
+                    "synced_at": "2026-12-30",
+                    "scopes": {
+                        "bc-acme": {
+                            "in_scope": [
+                                {
+                                    "target": "https://acme.example",
+                                    "type": "website",
+                                    "group_index": 0,
+                                    "id": "tgt-1",
+                                    "uri": "https://acme.example",
+                                    "name": "Acme Web",
+                                    "ip_address": "192.0.2.1",
+                                    "tags": ["API Testing"],
+                                }
+                            ],
+                            "out_of_scope": [],
+                        }
+                    },
+                },
+            )
+            _write_json(
+                data_dir / "platforms" / "intigriti.json",
+                {
+                    "schema_version": 3,
+                    "platform": "intigriti",
+                    "synced_at": "2026-12-30",
+                    "programs": [
+                        {
+                            "id": "ig-acme-app",
+                            "platform": "intigriti",
+                            "name": "Acme App",
+                            "program_url": "https://www.intigriti.com/programs/acme/app/detail",
+                            "website": None,
+                            "country_code": "GLOBAL",
+                            "country_basis": "domain",
+                            "org_type": "unknown",
+                            "offers_bounties": True,
+                            "reward_min": 50,
+                            "reward_max": 5000,
+                            "reward_currency": "EUR",
+                            "safe_harbor": "stated",
+                            "scope_in_count": 1,
+                            "scope_out_count": 0,
+                            "submission_state": "open",
+                            "managed": False,
+                            "platform_data": {
+                                "company_handle": "acme",
+                                "company_name": "Acme",
+                                "company_sustainable": False,
+                                "handle": "app",
+                                "native_id": "prog-1",
+                                "status": "open",
+                                "confidentiality_level": "public",
+                                "tac_required": False,
+                                "two_factor_required": False,
+                                "industry": "software",
+                                "industry_name": "Software",
+                                "program_type": "Bug bounty program",
+                                "min_bounty_currency": "EUR",
+                                "created_at": "2025-01-01T00:00:00Z",
+                                "last_submission_at": "2026-12-01T00:00:00Z",
+                                "last_updated_at": "2026-12-15T00:00:00Z",
+                                "scope_updated_at": "2026-12-10T00:00:00Z",
+                                "allow_collaboration": True,
+                                "skip_triage": False,
+                                "award_rep": True,
+                                "has_updates": True,
+                                "average_payout": {"value": 500, "currency": "EUR"},
+                                "total_payout": {"value": 10000, "currency": "EUR"},
+                                "accepted_submission_count": 20,
+                                "submission_count": 100,
+                                "testing_requirements": {
+                                    "automated_tooling": 5,
+                                    "intigriti_me": True,
+                                    "request_header": "X-Intigriti-Username:{Username}",
+                                    "user_agent": None,
+                                },
+                                "bounty_tables": [
+                                    {
+                                        "bounty_tier_id": 3,
+                                        "bounty_tier": "Tier 2",
+                                        "currency": "EUR",
+                                        "ranges": [
+                                            {
+                                                "min_score": 0.1,
+                                                "max_score": 3.9,
+                                                "min_bounty": 50,
+                                                "max_bounty": 500,
+                                                "currency": "EUR",
+                                            }
+                                        ],
+                                    }
+                                ],
+                            },
+                        }
+                    ],
+                },
+            )
+            _write_json(
+                data_dir / "platforms" / "scopes" / "intigriti.json",
+                {
+                    "schema_version": 3,
+                    "platform": "intigriti",
+                    "synced_at": "2026-12-30",
+                    "scopes": {
+                        "ig-acme-app": {
+                            "in_scope": [
+                                {
+                                    "target": "app.acme.example",
+                                    "type": "url",
+                                    "bounty_tier": "Tier 2",
+                                    "id": "asset-1",
+                                    "company_asset_id": "ca-1",
+                                    "required_skills": ["web_hacking"],
+                                    "source": "https://play.google.com/store/apps/details?id=example.app",
+                                }
+                            ],
+                            "out_of_scope": [],
+                        }
+                    },
+                },
+            )
+            _write_json(
+                data_dir / "platforms" / "yeswehack.json",
+                {
+                    "schema_version": 3,
+                    "platform": "yeswehack",
+                    "synced_at": "2026-12-30",
+                    "programs": [
+                        {
+                            "id": "ywh-acme",
+                            "platform": "yeswehack",
+                            "name": "Acme YWH",
+                            "program_url": "https://yeswehack.com/programs/acme",
+                            "website": None,
+                            "country_code": "FR",
+                            "country_basis": "platform",
+                            "org_type": "unknown",
+                            "offers_bounties": True,
+                            "reward_min": 50,
+                            "reward_max": 2500,
+                            "reward_currency": "EUR",
+                            "safe_harbor": "unknown",
+                            "scope_in_count": 1,
+                            "scope_out_count": 0,
+                            "submission_state": "open",
+                            "managed": True,
+                            "platform_data": {
+                                "slug": "acme",
+                                "business_unit_name": "Acme",
+                                "business_unit_slug": "acme",
+                                "business_unit_currency": "EUR",
+                                "country": "FR",
+                                "activity_area": "Tech",
+                                "bounty": True,
+                                "vdp": False,
+                                "program_type": "bug-bounty",
+                                "gift": False,
+                                "hall_of_fame": True,
+                                "last_update_at": "2026-12-20T12:00:00Z",
+                                "average_first_response_time": 1,
+                                "supported_languages": ["GB", "FR"],
+                                "hunter_audience": None,
+                                "report_collaboration_active": True,
+                                "report_count_per_scope": False,
+                                "report_submission_cost": 2,
+                                "scopes_count": 1,
+                                "systemic_issue_rule_enabled": False,
+                                "leakage_rule_enabled": True,
+                                "user_agent": "Acme-YWH",
+                                "qualifying_vulnerabilities": ["SQLi"],
+                                "non_qualifying_vulnerabilities": ["Clickjacking"],
+                                "logo_url": "https://cdn-yeswehack.com/program/thumbnail/acme",
+                                "stats": {
+                                    "average_first_time_response": 1,
+                                    "average_reward": 50000,
+                                    "max_reward": 250000,
+                                    "total_reports": 100,
+                                    "total_reports_current_month": 5,
+                                    "total_reports_last24_hours": 1,
+                                    "total_reports_last7_days": 3,
+                                },
+                                "reward_grid": {
+                                    "default": {"bounty_low": 50, "bounty_medium": 200, "bounty_high": 500, "bounty_critical": 2500},
+                                    "very_low": None,
+                                    "low": None,
+                                    "medium": None,
+                                    "high": None,
+                                    "critical": None,
+                                },
+                            },
+                        }
+                    ],
+                },
+            )
+            _write_json(
+                data_dir / "platforms" / "scopes" / "yeswehack.json",
+                {
+                    "schema_version": 3,
+                    "platform": "yeswehack",
+                    "synced_at": "2026-12-30",
+                    "scopes": {
+                        "ywh-acme": {
+                            "in_scope": [
+                                {
+                                    "target": "https://acme.example",
+                                    "type": "web-application",
+                                    "scope_type_name": "Web application",
+                                    "asset_value": "HIGH",
+                                }
+                            ],
+                            "out_of_scope": [],
+                        }
+                    },
+                },
+            )
+
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir = pathlib.Path(tmp) / "data"
+            build_v3_tree(data_dir)
+            self.assertEqual([], vp.validate_platforms(data_dir))
+
+            def assert_bad(mutate, needle: str) -> None:
+                build_v3_tree(data_dir)
+                mutate(data_dir)
+                errs = vp.validate_platforms(data_dir)
+                self.assertTrue(any(needle in e for e in errs), f"Expected {needle!r} in {errs}")
+
+            def mod(rel: str, fn):
+                def _apply(dd: pathlib.Path) -> None:
+                    p = dd / "platforms" / rel
+                    d = json.loads(p.read_text(encoding="utf-8"))
+                    fn(d)
+                    _write_json(p, d)
+                return _apply
+
+            # Sidecar schema_version mismatch
+            assert_bad(mod("scopes/yeswehack.json", lambda d: d.__setitem__("schema_version", 2)), "schema_version 2 != primary 3")
+            # v3 rejected on non-initial platform
+            assert_bad(mod("immunefi.json", lambda d: d.__setitem__("schema_version", 3)), "schema_version 3 is not defined")
+            # H1 hosted invalid field & missing asset field
+            assert_bad(mod("hackerone-hosted.json", lambda d: d["programs"][0]["platform_data"].__setitem__("response_efficiency_percentage", -1)), "response_efficiency_percentage")
+            assert_bad(mod("hackerone-hosted.json", lambda d: d["programs"][0]["platform_data"]["bounty_table"][0].pop("low_minimum")), "missing keys low_minimum")
+            assert_bad(mod("scopes/hackerone-hosted.json", lambda d: d["scopes"]["h1-hosted-42"]["in_scope"][0].pop("max_severity")), "missing asset keys max_severity")
+            # H1 external invalid URL & offers_rewards
+            assert_bad(mod("hackerone-external.json", lambda d: d["programs"][0]["platform_data"].__setitem__("offers_rewards", "yes")), "offers_rewards")
+            assert_bad(mod("hackerone-external.json", lambda d: d["programs"][0]["platform_data"].__setitem__("thanks_url", "not-a-url")), "thanks_url")
+            # Bugcrowd invalid reward_summary & tags
+            assert_bad(mod("bugcrowd.json", lambda d: d["programs"][0]["platform_data"]["reward_summary"].__setitem__("min_reward", 123)), "reward_summary.min_reward")
+            assert_bad(mod("scopes/bugcrowd.json", lambda d: d["scopes"]["bc-acme"]["in_scope"][0].__setitem__("tags", "api")), "tags must be a list of strings")
+            # Intigriti invalid testing_requirements & bounty_tables & asset source
+            assert_bad(mod("intigriti.json", lambda d: d["programs"][0]["platform_data"]["testing_requirements"].__setitem__("automated_tooling", -1)), "automated_tooling")
+            assert_bad(mod("intigriti.json", lambda d: d["programs"][0]["platform_data"]["bounty_tables"][0]["ranges"][0].pop("min_score")), "missing keys min_score")
+            assert_bad(mod("scopes/intigriti.json", lambda d: d["scopes"]["ig-acme-app"]["in_scope"][0].__setitem__("source", "ftp://bad")), "source must be http(s) URL")
+            # YesWeHack invalid stats & reward_grid & missing asset_value
+            assert_bad(mod("yeswehack.json", lambda d: d["programs"][0]["platform_data"]["stats"].__setitem__("total_reports", -1)), "total_reports")
+            assert_bad(mod("yeswehack.json", lambda d: d["programs"][0]["platform_data"]["reward_grid"].pop("critical")), "missing keys critical")
+            assert_bad(mod("scopes/yeswehack.json", lambda d: d["scopes"]["ywh-acme"]["in_scope"][0].pop("asset_value")), "missing asset keys asset_value")
 
 
 if __name__ == "__main__":
