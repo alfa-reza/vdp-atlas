@@ -1,6 +1,6 @@
 # VDP Atlas Dataset & Export Documentation
 
-Structured JSON files in `data/` are the canonical English single source of truth for VDP Atlas. Translations live separately in [`locales/`](../locales/), and all Markdown pages in [`directory/`](../directory/), `README.md`, and `README-id.md` are generated deterministically from `data/` and `locales/`.
+Structured JSON files in `data/` are the canonical English single source of truth for VDP Atlas. Translations live separately in [`locales/`](../locales/), and all Markdown pages in [`directory/`](../directory/), `README.md`, and `locales/id/README.md` are generated deterministically from `data/` and `locales/`.
 
 ## Structure
 
@@ -45,7 +45,7 @@ python3 scripts/validate_platforms.py data
 
 ## Build Markdown Pages
 
-Regenerate `README.md`, `README-id.md`, and all `directory/` pages:
+Regenerate `README.md`, `locales/id/README.md`, and all `directory/` pages:
 
 ```bash
 python3 scripts/build.py .

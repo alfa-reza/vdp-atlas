@@ -369,7 +369,7 @@ def validate_locales(root: pathlib.Path, warnings: list[str] | None = None) -> l
         allowed_children = (
             {"ui.json"}
             if lang == i18n.BASE_LANG
-            else {"ui.json", "countries.json", "do-not-test.json", "self-hosted"}
+            else {"ui.json", "countries.json", "do-not-test.json", "self-hosted", "README.md", "GUIDE.md"}
         )
         for stray in sorted(child.iterdir()):
             if stray.name not in allowed_children:
