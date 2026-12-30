@@ -10,7 +10,12 @@
     "schema_version": {"const": 2},
     "platform": {
       "type": "string",
-      "enum": ["hackerone-hosted", "bugcrowd", "intigriti", "yeswehack"]
+      "enum": [
+        "hackerone-hosted", "bugcrowd", "intigriti", "yeswehack",
+        "immunefi", "hackenproof", "standoff365", "issuehunt",
+        "bugbase", "bugbountych", "gobugfree", "bugbop",
+        "whitehub", "redstorm", "secuna"
+      ]
     },
     "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
     "scopes": {"type": "object"}
@@ -41,9 +46,73 @@
       }
     },
     {
+      "if": {"properties": {"platform": {"const": "immunefi"}}},
+      "then": {
+        "properties": {
+          "scopes": {"$ref": "#/$defs/scopes_map_immunefi"}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"platform": {"const": "hackenproof"}}},
+      "then": {
+        "properties": {
+          "scopes": {"$ref": "#/$defs/scopes_map_hackenproof"}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"platform": {"const": "standoff365"}}},
+      "then": {
+        "properties": {
+          "scopes": {"$ref": "#/$defs/scopes_map_standoff365"}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"platform": {"const": "issuehunt"}}},
+      "then": {
+        "properties": {
+          "scopes": {"$ref": "#/$defs/scopes_map_issuehunt"}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"platform": {"const": "bugbase"}}},
+      "then": {
+        "properties": {
+          "scopes": {"$ref": "#/$defs/scopes_map_bugbase"}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"platform": {"const": "gobugfree"}}},
+      "then": {
+        "properties": {
+          "scopes": {"$ref": "#/$defs/scopes_map_gobugfree"}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"platform": {"const": "whitehub"}}},
+      "then": {
+        "properties": {
+          "scopes": {"$ref": "#/$defs/scopes_map_whitehub"}
+        }
+      }
+    },
+    {
       "if": {
         "properties": {
-          "platform": {"not": {"enum": ["hackerone-hosted", "bugcrowd", "intigriti"]}}
+          "platform": {
+            "not": {
+              "enum": [
+                "hackerone-hosted", "bugcrowd", "intigriti",
+                "immunefi", "hackenproof", "standoff365", "issuehunt",
+                "bugbase", "gobugfree", "whitehub"
+              ]
+            }
+          }
         }
       },
       "then": {
@@ -91,6 +160,122 @@
         "target": {"type": "string", "minLength": 1},
         "type": {"type": "string", "minLength": 1},
         "bounty_tier": {"type": ["string", "null"]}
+      }
+    },
+    "asset_immunefi": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "target", "type", "is_primacy_of_impact", "id", "added_at",
+        "revision", "description"
+      ],
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "type": {"type": "string", "minLength": 1},
+        "is_primacy_of_impact": {"type": ["boolean", "null"]},
+        "id": {"type": ["string", "null"]},
+        "added_at": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+        },
+        "revision": {"type": ["integer", "null"], "minimum": 0},
+        "description": {"type": ["string", "null"]}
+      }
+    },
+    "asset_hackenproof": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "target", "type", "criticality", "id", "position",
+        "target_description"
+      ],
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "type": {"type": "string", "minLength": 1},
+        "criticality": {"type": ["string", "null"]},
+        "id": {"type": ["string", "null"]},
+        "position": {"type": ["integer", "null"]},
+        "target_description": {"type": ["string", "null"]}
+      }
+    },
+    "asset_standoff365": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "type", "severity", "id", "app_type_id"],
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "type": {"type": "string", "minLength": 1},
+        "severity": {"type": ["string", "null"]},
+        "id": {"type": ["integer", "null"]},
+        "app_type_id": {"type": ["integer", "null"]}
+      }
+    },
+    "asset_issuehunt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "type"],
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "type": {"type": "string", "minLength": 1},
+        "scope_group_id": {"type": ["string", "null"]}
+      }
+    },
+    "asset_bugbase": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "target", "type", "scope_group_id", "asset_name", "labels",
+        "status", "updated_at", "resolved_bugs_count",
+        "resolved_bugs_percentage", "total_submissions",
+        "whitelist_requirements", "custom_whitelist_description"
+      ],
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "type": {"type": "string", "minLength": 1},
+        "scope_group_id": {"type": ["string", "null"]},
+        "asset_name": {"type": ["string", "null"]},
+        "labels": {"type": "array", "items": {"type": "string"}},
+        "status": {"type": ["string", "null"]},
+        "updated_at": {
+          "type": ["string", "null"],
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+        },
+        "resolved_bugs_count": {"type": ["integer", "null"], "minimum": 0},
+        "resolved_bugs_percentage": {"type": ["number", "null"], "minimum": 0},
+        "total_submissions": {"type": ["integer", "null"], "minimum": 0},
+        "whitelist_requirements": {
+          "oneOf": [
+            {"type": "null"},
+            {"type": "array", "items": {"type": "string"}}
+          ]
+        },
+        "custom_whitelist_description": {"type": ["string", "null"]}
+      }
+    },
+    "asset_gobugfree": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "type"],
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "type": {"type": "string", "minLength": 1},
+        "label": {"type": ["string", "null"]},
+        "description": {"type": ["string", "null"]}
+      }
+    },
+    "asset_whitehub": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target", "type"],
+      "properties": {
+        "target": {"type": "string", "minLength": 1},
+        "type": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Asset type as reported by the platform. Known values include web, mobile, domain, android, ios, desktop, source_code, api, and other. The value is not restricted to this list, so new platform values remain valid."
+        },
+        "name": {"type": ["string", "null"]},
+        "type_label": {"type": ["string", "null"]}
       }
     },
     "scopes_map_base": {
@@ -149,6 +334,111 @@
           "properties": {
             "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_intigriti"}},
             "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_intigriti"}}
+          }
+        }
+      }
+    },
+    "scopes_map_immunefi": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in_scope", "out_of_scope"],
+          "properties": {
+            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_immunefi"}},
+            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_immunefi"}}
+          }
+        }
+      }
+    },
+    "scopes_map_hackenproof": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in_scope", "out_of_scope"],
+          "properties": {
+            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_hackenproof"}},
+            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_hackenproof"}}
+          }
+        }
+      }
+    },
+    "scopes_map_standoff365": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in_scope", "out_of_scope"],
+          "properties": {
+            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_standoff365"}},
+            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_standoff365"}}
+          }
+        }
+      }
+    },
+    "scopes_map_issuehunt": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in_scope", "out_of_scope"],
+          "properties": {
+            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_issuehunt"}},
+            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_issuehunt"}}
+          }
+        }
+      }
+    },
+    "scopes_map_bugbase": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in_scope", "out_of_scope"],
+          "properties": {
+            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_bugbase"}},
+            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_bugbase"}}
+          }
+        }
+      }
+    },
+    "scopes_map_gobugfree": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in_scope", "out_of_scope"],
+          "properties": {
+            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_gobugfree"}},
+            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_gobugfree"}}
+          }
+        }
+      }
+    },
+    "scopes_map_whitehub": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^[a-z0-9-]+$": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["in_scope", "out_of_scope"],
+          "properties": {
+            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_whitehub"}},
+            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_whitehub"}}
           }
         }
       }

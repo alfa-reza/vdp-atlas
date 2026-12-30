@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/issuehunt.schema.json",
+  "title": "VDP Atlas IssueHunt Programs (per-platform schema)",
+  "description": "Per-platform schema for data/platforms/issuehunt.json. Scope assets (including scope_group_id) live in data/platforms/scopes/issuehunt.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "platform", "synced_at", "programs"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "platform": {"const": "issuehunt"},
+    "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
+    "programs": {
+      "type": "array",
+      "items": {
+        "allOf": [{"$ref": "core.schema.json#/$defs/hosted_core"}],
+        "properties": {
+          "platform": {"const": "issuehunt"},
+          "platform_data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "slug", "native_id", "organization_id", "organization_name",
+              "organization_bounty_approved", "program_type", "visibility",
+              "activated", "frozen", "first_activated_at", "cvss_version",
+              "reply_speed", "new_reports_count", "credit_system",
+              "organization_icon", "languages", "test_forms",
+              "rewards", "scope_groups"
+            ],
+            "properties": {
+              "slug": {"type": "string", "minLength": 1},
+              "native_id": {"type": "string", "minLength": 1},
+              "organization_id": {"type": ["string", "null"]},
+              "organization_name": {"type": ["string", "null"]},
+              "organization_bounty_approved": {"type": ["boolean", "null"]},
+              "program_type": {"type": "string", "enum": ["bounty", "vdp"]},
+              "visibility": {"type": "string", "minLength": 1},
+              "activated": {"type": ["boolean", "null"]},
+              "frozen": {"type": ["boolean", "null"]},
+              "first_activated_at": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+              },
+              "cvss_version": {"type": ["string", "null"]},
+              "reply_speed": {"type": ["integer", "null"], "minimum": 0},
+              "new_reports_count": {"type": ["integer", "null"], "minimum": 0},
+              "credit_system": {"type": ["string", "null"]},
+              "organization_icon": {"$ref": "core.schema.json#/$defs/nullable_url"},
+              "languages": {"type": "array", "items": {"type": "string"}},
+              "test_forms": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["id", "title"],
+                  "properties": {
+                    "id": {"type": ["string", "null"]},
+                    "title": {"type": ["string", "null"]}
+                  }
+                }
+              },
+              "rewards": {
+                "oneOf": [
+                  {"type": "null"},
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["criticality_rewards", "vrts"],
+                    "properties": {
+                      "criticality_rewards": {
+                        "type": "object",
+                        "additionalProperties": {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "required": ["from", "to"],
+                          "properties": {
+                            "from": {"type": ["number", "null"]},
+                            "to": {"type": ["number", "null"]}
+                          }
+                        }
+                      },
+                      "vrts": {
+                        "type": "array",
+                        "items": {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "required": ["criticality", "from", "to"],
+                          "properties": {
+                            "criticality": {"type": ["string", "null"]},
+                            "from": {"type": ["number", "null"]},
+                            "to": {"type": ["number", "null"]}
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              },
+              "scope_groups": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["id", "types", "identifier", "description", "scopes"],
+                  "properties": {
+                    "id": {"type": ["string", "null"]},
+                    "types": {"type": "array", "items": {"type": "string"}},
+                    "identifier": {"type": ["string", "null"]},
+                    "description": {"type": ["string", "null"]},
+                    "scopes": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": ["id", "criticality", "vrt_id"],
+                        "properties": {
+                          "id": {"type": ["string", "null"]},
+                          "criticality": {"type": ["string", "null"]},
+                          "vrt_id": {"type": ["string", "null"]}
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "unevaluatedProperties": false
+      }
+    }
+  }
+}

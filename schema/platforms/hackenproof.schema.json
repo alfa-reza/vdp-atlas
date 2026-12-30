@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/hackenproof.schema.json",
+  "title": "VDP Atlas HackenProof Programs (per-platform schema)",
+  "description": "Per-platform schema for data/platforms/hackenproof.json. Scope assets (including criticality, id, position, and target_description) live in data/platforms/scopes/hackenproof.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "platform", "synced_at", "programs"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "platform": {"const": "hackenproof"},
+    "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
+    "programs": {
+      "type": "array",
+      "items": {
+        "allOf": [{"$ref": "core.schema.json#/$defs/hosted_core"}],
+        "properties": {
+          "platform": {"const": "hackenproof"},
+          "platform_data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "slug", "company_slug", "company_name",
+              "company_twitter_link", "company_telegram_link",
+              "company_discord_link", "company_linkedin_link",
+              "company_contact_us_link", "company_bounty_programs_count",
+              "company_vdp_programs_count", "company_submissions",
+              "company_tvl", "company_max_bounty", "company_kyc",
+              "company_created_at", "company_last_program_published_at",
+              "program_type", "state", "status_name", "audit_program",
+              "deposit", "new_program", "program_of_the_week", "hai_reward",
+              "hacker_ranks_count", "logo_url", "focus_area",
+              "private", "managed_by_company_name", "kyc_required",
+              "kyc_required_for_payment", "poc_required", "dual_defence",
+              "submission_cost", "min_reputation_points", "start_date",
+              "end_date", "published_date", "updated_at", "unending_program",
+              "total_rewards", "rewards", "sla", "labels", "repo_url",
+              "pool_url", "final_report_url", "submitted_reports",
+              "valid_reports_count", "views_count"
+            ],
+            "properties": {
+              "slug": {"type": "string", "minLength": 1},
+              "company_slug": {"type": ["string", "null"]},
+              "company_name": {"type": ["string", "null"]},
+              "company_twitter_link": {"$ref": "core.schema.json#/$defs/nullable_url"},
+              "company_telegram_link": {"$ref": "core.schema.json#/$defs/nullable_url"},
+              "company_discord_link": {"$ref": "core.schema.json#/$defs/nullable_url"},
+              "company_linkedin_link": {"$ref": "core.schema.json#/$defs/nullable_url"},
+              "company_contact_us_link": {"$ref": "core.schema.json#/$defs/nullable_url"},
+              "company_bounty_programs_count": {"type": ["integer", "null"], "minimum": 0},
+              "company_vdp_programs_count": {"type": ["integer", "null"], "minimum": 0},
+              "company_submissions": {"type": ["integer", "null"], "minimum": 0},
+              "company_tvl": {"type": ["number", "null"]},
+              "company_max_bounty": {"type": ["number", "null"]},
+              "company_kyc": {"type": ["boolean", "null"]},
+              "company_created_at": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "company_last_program_published_at": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "program_type": {"type": ["string", "null"]},
+              "state": {"type": ["string", "null"]},
+              "status_name": {"type": ["string", "null"]},
+              "audit_program": {"type": ["boolean", "null"]},
+              "deposit": {"type": ["boolean", "null"]},
+              "new_program": {"type": ["boolean", "null"]},
+              "program_of_the_week": {"type": ["boolean", "null"]},
+              "hai_reward": {"type": ["number", "null"]},
+              "hacker_ranks_count": {"type": ["integer", "null"], "minimum": 0},
+              "logo_url": {"$ref": "core.schema.json#/$defs/nullable_url"},
+              "focus_area": {"type": ["string", "null"]},
+              "private": {"type": ["boolean", "null"]},
+              "managed_by_company_name": {"type": ["string", "null"]},
+              "kyc_required": {"type": ["boolean", "null"]},
+              "kyc_required_for_payment": {"type": ["boolean", "null"]},
+              "poc_required": {"type": ["boolean", "null"]},
+              "dual_defence": {"type": ["boolean", "null"]},
+              "submission_cost": {"type": ["number", "null"]},
+              "min_reputation_points": {"type": ["number", "null"]},
+              "start_date": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "end_date": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "published_date": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "updated_at": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "unending_program": {"type": ["boolean", "null"]},
+              "total_rewards": {"type": ["number", "null"]},
+              "rewards": {
+                "oneOf": [
+                  {"type": "null"},
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "low_min", "low_max", "medium_min", "medium_max",
+                      "high_min", "high_max", "critical_min", "critical_max"
+                    ],
+                    "properties": {
+                      "low_min": {"type": ["number", "null"]},
+                      "low_max": {"type": ["number", "null"]},
+                      "medium_min": {"type": ["number", "null"]},
+                      "medium_max": {"type": ["number", "null"]},
+                      "high_min": {"type": ["number", "null"]},
+                      "high_max": {"type": ["number", "null"]},
+                      "critical_min": {"type": ["number", "null"]},
+                      "critical_max": {"type": ["number", "null"]}
+                    }
+                  }
+                ]
+              },
+              "sla": {
+                "oneOf": [
+                  {"type": "null"},
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "first_response", "resolution_time",
+                      "time_to_reward", "time_to_triage"
+                    ],
+                    "properties": {
+                      "first_response": {"type": ["integer", "null"]},
+                      "resolution_time": {"type": ["integer", "null"]},
+                      "time_to_reward": {"type": ["integer", "null"]},
+                      "time_to_triage": {"type": ["integer", "null"]}
+                    }
+                  }
+                ]
+              },
+              "labels": {
+                "oneOf": [
+                  {"type": "null"},
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["types", "languages", "platforms", "project_types"],
+                    "properties": {
+                      "types": {"type": "array", "items": {"type": "string"}},
+                      "languages": {"type": "array", "items": {"type": "string"}},
+                      "platforms": {"type": "array", "items": {"type": "string"}},
+                      "project_types": {"type": "array", "items": {"type": "string"}}
+                    }
+                  }
+                ]
+              },
+              "repo_url": {"$ref": "core.schema.json#/$defs/nullable_url"},
+              "pool_url": {"$ref": "core.schema.json#/$defs/nullable_url"},
+              "final_report_url": {"$ref": "core.schema.json#/$defs/nullable_url"},
+              "submitted_reports": {"type": ["integer", "null"], "minimum": 0},
+              "valid_reports_count": {"type": ["integer", "null"], "minimum": 0},
+              "views_count": {"type": ["integer", "null"], "minimum": 0}
+            }
+          }
+        },
+        "unevaluatedProperties": false
+      }
+    }
+  }
+}
