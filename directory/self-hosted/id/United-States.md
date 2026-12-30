@@ -1,6 +1,6 @@
 # Amerika Serikat
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/United-States.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/United-States.md)
 
 **354 VDP & bounty aktif** · **92 kontak pelaporan pasif** · [Pemerintah pusat (74)](#pemerintah-pusat-74) · [Pemerintah daerah (106)](#pemerintah-daerah-106) · [Perusahaan & platform (241)](#perusahaan--platform-241) · [Universitas & institusi (23)](#universitas--institusi-23) · [Open-source & infrastruktur (2)](#open-source--infrastruktur-2)
 

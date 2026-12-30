@@ -1,6 +1,6 @@
 # Zimbabwe
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Zimbabwe.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Zimbabwe.md)
 
 **2 VDP & bounty aktif** · **1 kontak pelaporan pasif** · [Perusahaan & platform (3)](#perusahaan--platform-3)
 

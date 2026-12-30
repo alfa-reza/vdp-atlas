@@ -1,6 +1,6 @@
 # Tiongkok
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/China.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/China.md)
 
 **8 VDP & bounty aktif** · **5 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (8)](#perusahaan--platform-8) · [Universitas & institusi (3)](#universitas--institusi-3)
 

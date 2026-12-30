@@ -1,6 +1,6 @@
 # Meksiko
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Mexico.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Mexico.md)
 
 **2 VDP & bounty aktif** · **6 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Universitas & institusi (4)](#universitas--institusi-4)
 

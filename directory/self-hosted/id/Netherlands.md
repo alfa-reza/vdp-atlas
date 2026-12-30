@@ -1,6 +1,6 @@
 # Belanda
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Netherlands.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Netherlands.md)
 
 **286 VDP & bounty aktif** · **204 kontak pelaporan pasif** · [Pemerintah pusat (96)](#pemerintah-pusat-96) · [Pemerintah daerah (81)](#pemerintah-daerah-81) · [Perusahaan & platform (272)](#perusahaan--platform-272) · [Universitas & institusi (36)](#universitas--institusi-36) · [Open-source & infrastruktur (5)](#open-source--infrastruktur-5)
 

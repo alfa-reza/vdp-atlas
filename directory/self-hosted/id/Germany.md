@@ -1,6 +1,6 @@
 # Jerman
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Germany.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Germany.md)
 
 **70 VDP & bounty aktif** · **325 kontak pelaporan pasif** · [Pemerintah pusat (23)](#pemerintah-pusat-23) · [Pemerintah daerah (65)](#pemerintah-daerah-65) · [Perusahaan & platform (236)](#perusahaan--platform-236) · [Universitas & institusi (62)](#universitas--institusi-62) · [Open-source & infrastruktur (9)](#open-source--infrastruktur-9)
 

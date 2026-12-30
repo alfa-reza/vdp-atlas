@@ -1,6 +1,6 @@
 # Ceko
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Czech-Republic.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Czech-Republic.md)
 
 **17 VDP & bounty aktif** · **151 kontak pelaporan pasif** · [Pemerintah pusat (16)](#pemerintah-pusat-16) · [Pemerintah daerah (8)](#pemerintah-daerah-8) · [Perusahaan & platform (132)](#perusahaan--platform-132) · [Universitas & institusi (9)](#universitas--institusi-9) · [Open-source & infrastruktur (3)](#open-source--infrastruktur-3)
 

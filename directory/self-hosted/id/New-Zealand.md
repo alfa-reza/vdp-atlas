@@ -1,6 +1,6 @@
 # Selandia Baru
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/New-Zealand.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/New-Zealand.md)
 
 **16 VDP & bounty aktif** · **11 kontak pelaporan pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (18)](#perusahaan--platform-18)
 

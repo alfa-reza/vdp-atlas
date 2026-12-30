@@ -1,6 +1,6 @@
 # Armenia
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Armenia.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Armenia.md)
 
 **0 VDP & bounty aktif** · **3 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (2)](#perusahaan--platform-2)
 

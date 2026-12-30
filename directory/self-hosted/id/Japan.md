@@ -1,6 +1,6 @@
 # Jepang
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Japan.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Japan.md)
 
 **6 VDP & bounty aktif** · **61 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (42)](#pemerintah-daerah-42) · [Perusahaan & platform (18)](#perusahaan--platform-18) · [Universitas & institusi (5)](#universitas--institusi-5)
 

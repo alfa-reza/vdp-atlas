@@ -1,6 +1,6 @@
 # Irlandia
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Ireland.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Ireland.md)
 
 **2 VDP & bounty aktif** · **2 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Universitas & institusi (1)](#universitas--institusi-1)
 

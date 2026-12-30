@@ -1,6 +1,6 @@
 # Afrika Selatan
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/South-Africa.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/South-Africa.md)
 
 **15 VDP & bounty aktif** · **10 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (18)](#perusahaan--platform-18) · [Universitas & institusi (2)](#universitas--institusi-2)
 

@@ -1,6 +1,6 @@
 # Prancis
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/France.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/France.md)
 
 **17 VDP & bounty aktif** · **98 kontak pelaporan pasif** · [Pemerintah pusat (13)](#pemerintah-pusat-13) · [Pemerintah daerah (21)](#pemerintah-daerah-21) · [Perusahaan & platform (68)](#perusahaan--platform-68) · [Universitas & institusi (13)](#universitas--institusi-13)
 

@@ -1,6 +1,6 @@
 # Kazakhstan
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Kazakhstan.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Kazakhstan.md)
 
 **4 VDP & bounty aktif** · **4 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Perusahaan & platform (5)](#perusahaan--platform-5)
 

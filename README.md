@@ -2,7 +2,7 @@
 
 An open dataset of vulnerability disclosure programs, bug bounties, and security reporting channels across 174 countries and global platforms.
 
-**English** · [Bahasa Indonesia](README-id.md)
+**English** · [Bahasa Indonesia](locales/id/README.md)
 
 ![Records](https://img.shields.io/badge/records-13149-2563eb) ![Countries](https://img.shields.io/badge/countries-174-2563eb) ![Platforms](https://img.shields.io/badge/platforms-15-7c3aed) [![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)
 

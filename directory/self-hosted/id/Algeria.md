@@ -1,6 +1,6 @@
 # Aljazair
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Algeria.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Algeria.md)
 
 **1 VDP & bounty aktif** · **5 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (3)](#perusahaan--platform-3) · [Universitas & institusi (2)](#universitas--institusi-2)
 

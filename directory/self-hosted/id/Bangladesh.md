@@ -1,6 +1,6 @@
 # Bangladesh
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Bangladesh.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Bangladesh.md)
 
 **13 VDP & bounty aktif** · **9 kontak pelaporan pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Perusahaan & platform (13)](#perusahaan--platform-13) · [Universitas & institusi (3)](#universitas--institusi-3)
 

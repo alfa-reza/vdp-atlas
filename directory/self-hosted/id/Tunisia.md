@@ -1,6 +1,6 @@
 # Tunisia
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Tunisia.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Tunisia.md)
 
 **6 VDP & bounty aktif** · **8 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (11)](#perusahaan--platform-11) · [Universitas & institusi (1)](#universitas--institusi-1)
 

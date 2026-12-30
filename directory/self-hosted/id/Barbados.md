@@ -1,6 +1,6 @@
 # Barbados
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Barbados.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Barbados.md)
 
 **0 VDP & bounty aktif** · **4 kontak pelaporan pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4)
 

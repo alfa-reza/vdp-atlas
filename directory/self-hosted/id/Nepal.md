@@ -1,6 +1,6 @@
 # Nepal
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Nepal.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Nepal.md)
 
 **9 VDP & bounty aktif** · **5 kontak pelaporan pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (8)](#perusahaan--platform-8)
 

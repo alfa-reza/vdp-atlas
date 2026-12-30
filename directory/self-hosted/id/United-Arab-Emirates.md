@@ -1,6 +1,6 @@
 # Uni Emirat Arab
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/United-Arab-Emirates.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/United-Arab-Emirates.md)
 
 **13 VDP & bounty aktif** · **7 kontak pelaporan pasif** · [Pemerintah pusat (5)](#pemerintah-pusat-5) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (13)](#perusahaan--platform-13)
 

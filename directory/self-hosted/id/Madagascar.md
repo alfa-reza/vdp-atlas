@@ -1,6 +1,6 @@
 # Madagascar
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Madagascar.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Madagascar.md)
 
 **1 VDP & bounty aktif** · **0 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1)
 

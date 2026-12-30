@@ -1,6 +1,6 @@
 # Denmark
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Denmark.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Denmark.md)
 
 **16 VDP & bounty aktif** · **70 kontak pelaporan pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (9)](#pemerintah-daerah-9) · [Perusahaan & platform (67)](#perusahaan--platform-67) · [Universitas & institusi (3)](#universitas--institusi-3) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 

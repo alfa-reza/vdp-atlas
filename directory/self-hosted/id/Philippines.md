@@ -1,6 +1,6 @@
 # Filipina
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Philippines.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Philippines.md)
 
 **3 VDP & bounty aktif** · **11 kontak pelaporan pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Pemerintah daerah (4)](#pemerintah-daerah-4) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Universitas & institusi (4)](#universitas--institusi-4)
 

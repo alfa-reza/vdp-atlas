@@ -1,6 +1,6 @@
 # Arab Saudi
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Saudi-Arabia.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Saudi-Arabia.md)
 
 **10 VDP & bounty aktif** · **11 kontak pelaporan pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Perusahaan & platform (10)](#perusahaan--platform-10) · [Universitas & institusi (7)](#universitas--institusi-7)
 

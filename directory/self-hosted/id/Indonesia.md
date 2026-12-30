@@ -1,6 +1,6 @@
 # Indonesia
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Indonesia.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Indonesia.md)
 
 **90 VDP & bounty aktif** · **239 kontak pelaporan pasif** · [Pemerintah pusat (44)](#pemerintah-pusat-44) · [Pemerintah daerah (123)](#pemerintah-daerah-123) · [Perusahaan & platform (99)](#perusahaan--platform-99) · [Universitas & institusi (63)](#universitas--institusi-63)
 

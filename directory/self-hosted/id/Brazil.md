@@ -1,6 +1,6 @@
 # Brasil
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Brazil.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Brazil.md)
 
 **10 VDP & bounty aktif** · **102 kontak pelaporan pasif** · [Pemerintah pusat (13)](#pemerintah-pusat-13) · [Pemerintah daerah (10)](#pemerintah-daerah-10) · [Perusahaan & platform (68)](#perusahaan--platform-68) · [Universitas & institusi (20)](#universitas--institusi-20) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 

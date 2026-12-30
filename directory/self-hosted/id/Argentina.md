@@ -1,6 +1,6 @@
 # Argentina
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Argentina.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Argentina.md)
 
 **6 VDP & bounty aktif** · **16 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (6)](#pemerintah-daerah-6) · [Perusahaan & platform (9)](#perusahaan--platform-9) · [Universitas & institusi (5)](#universitas--institusi-5)
 

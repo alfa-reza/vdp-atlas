@@ -1,6 +1,6 @@
 # India
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/India.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/India.md)
 
 **75 VDP & bounty aktif** · **37 kontak pelaporan pasif** · [Pemerintah pusat (7)](#pemerintah-pusat-7) · [Pemerintah daerah (14)](#pemerintah-daerah-14) · [Perusahaan & platform (87)](#perusahaan--platform-87) · [Universitas & institusi (4)](#universitas--institusi-4)
 

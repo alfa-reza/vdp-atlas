@@ -1,6 +1,6 @@
 # Rusia
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Russia.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Russia.md)
 
 **3 VDP & bounty aktif** · **29 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (26)](#perusahaan--platform-26) · [Universitas & institusi (2)](#universitas--institusi-2) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 

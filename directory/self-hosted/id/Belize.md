@@ -1,6 +1,6 @@
 # Belize
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Belize.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Belize.md)
 
 **1 VDP & bounty aktif** · **0 kontak pelaporan pasif** · [Perusahaan & platform (1)](#perusahaan--platform-1)
 
