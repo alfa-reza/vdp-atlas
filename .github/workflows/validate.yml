@@ -160,10 +160,10 @@ jobs:
       - name: Auto-commit generated outputs on push to main
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |
-          if [ -n "$(git status --porcelain README.md README-id.md directory/)" ]; then
+          if [ -n "$(git status --porcelain README.md locales/id/README.md directory/)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add README.md README-id.md directory/
+            git add README.md locales/id/README.md directory/
             TRIGGER_SHA=$(git rev-parse --short HEAD)
             git commit -m "chore(sync): rebuild directory & READMEs after ${TRIGGER_SHA} [skip ci]"
             git push

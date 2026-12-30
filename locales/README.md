@@ -12,6 +12,8 @@ locales/
   en/
     ui.json                     # Canonical English UI labels and page copy
   id/
+    README.md                   # Generated Indonesian landing page (do not hand-edit)
+    GUIDE.md                    # Hand-edited Indonesian researcher guide
     ui.json                     # Indonesian UI labels and page copy
     countries.json              # Localized country names, keyed by country_code
     do-not-test.json            # Localized do-not-test summaries, keyed by entry id
@@ -105,7 +107,7 @@ For every translated field, `_hashes` stores an 8-character SHA-256 prefix (`sha
    ```
 
 > [!NOTE]
-> Never commit hand-edited `README.md`, `README-id.md`, or `directory/` files in a PR — CI rebuilds and auto-commits generated Markdown outputs on merge to `main`.
+> Never commit hand-edited `README.md`, `locales/id/README.md`, or `directory/` files in a PR — CI rebuilds and auto-commits generated Markdown outputs on merge to `main`.
 
 ### Adding a New Locale
 

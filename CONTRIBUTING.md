@@ -5,7 +5,7 @@ Thanks for helping keep this directory accurate. Contributions go through [GitHu
 **[Report a new program](https://github.com/alfa-reza/vdp-atlas/issues/new?template=new-vdp.md)** · **[Correct an entry](https://github.com/alfa-reza/vdp-atlas/issues/new?template=correction.md)** · [Submit a pull request](#submit-a-pull-request) · [Translate VDP Atlas](#translate-vdp-atlas) · [Fix a platform listing](#fix-a-platform-listing)
 
 > [!WARNING]
-> **Never hand-edit** `README.md`, `README-id.md`, `directory/`, or `data/platforms/*.json`: they are generated or synced automatically.
+> **Never hand-edit** `README.md`, `locales/id/README.md`, `directory/`, or `data/platforms/*.json`: they are generated or synced automatically.
 
 ## Report a new program
 
@@ -133,7 +133,7 @@ The failures reviewers see most often:
 Translations live in sharded JSON overlays under `locales/<lang>/` (for example, `locales/id/`). To add or update translations:
 
 1. Run `python3 scripts/i18n_sync.py --lang id --check` to list missing or stale entries (or `--extract worklist.json` to export them).
-2. Edit only the relevant files under `locales/<lang>/` (never hand-edit `README-id.md` or `directory/`).
+2. Edit only the relevant files under `locales/<lang>/` (never hand-edit `locales/id/README.md` or `directory/`).
 3. Run `python3 scripts/i18n_sync.py --lang id --update-hashes` so source hashes match the current English text.
 4. Validate with `python3 scripts/validate.py data` and `python3 scripts/i18n_sync.py --lang id --check`, then open a PR.
 
