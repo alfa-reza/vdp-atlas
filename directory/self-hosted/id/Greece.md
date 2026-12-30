@@ -1,6 +1,6 @@
 # Yunani
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Greece.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Greece.md)
 
 **1 VDP & bounty aktif** · **15 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (11)](#perusahaan--platform-11) · [Universitas & institusi (1)](#universitas--institusi-1)
 

@@ -1,6 +1,6 @@
 # Maroko
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Morocco.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Morocco.md)
 
 **9 VDP & bounty aktif** · **12 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (18)](#perusahaan--platform-18)
 

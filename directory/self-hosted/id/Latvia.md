@@ -1,6 +1,6 @@
 # Latvia
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Latvia.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Latvia.md)
 
 **9 VDP & bounty aktif** · **10 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (3)](#pemerintah-daerah-3) · [Perusahaan & platform (11)](#perusahaan--platform-11) · [Universitas & institusi (2)](#universitas--institusi-2)
 

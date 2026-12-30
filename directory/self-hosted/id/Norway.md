@@ -1,6 +1,6 @@
 # Norwegia
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Norway.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Norway.md)
 
 **23 VDP & bounty aktif** · **130 kontak pelaporan pasif** · [Pemerintah pusat (40)](#pemerintah-pusat-40) · [Pemerintah daerah (26)](#pemerintah-daerah-26) · [Perusahaan & platform (80)](#perusahaan--platform-80) · [Universitas & institusi (6)](#universitas--institusi-6) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 

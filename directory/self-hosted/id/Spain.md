@@ -1,6 +1,6 @@
 # Spanyol
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Spain.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Spain.md)
 
 **9 VDP & bounty aktif** · **38 kontak pelaporan pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Pemerintah daerah (15)](#pemerintah-daerah-15) · [Perusahaan & platform (24)](#perusahaan--platform-24) · [Universitas & institusi (4)](#universitas--institusi-4)
 

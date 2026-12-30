@@ -1,6 +1,6 @@
 # Senegal
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Senegal.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Senegal.md)
 
 **2 VDP & bounty aktif** · **5 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (1)](#universitas--institusi-1)
 

@@ -1,6 +1,6 @@
 # Swedia
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Sweden.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Sweden.md)
 
 **22 VDP & bounty aktif** · **191 kontak pelaporan pasif** · [Pemerintah pusat (47)](#pemerintah-pusat-47) · [Pemerintah daerah (61)](#pemerintah-daerah-61) · [Perusahaan & platform (87)](#perusahaan--platform-87) · [Universitas & institusi (18)](#universitas--institusi-18)
 

@@ -1,6 +1,6 @@
 # RD Kongo
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/DR-Congo.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/DR-Congo.md)
 
 **0 VDP & bounty aktif** · **4 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Perusahaan & platform (1)](#perusahaan--platform-1)
 

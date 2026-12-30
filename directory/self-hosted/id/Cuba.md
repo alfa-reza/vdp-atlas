@@ -1,6 +1,6 @@
 # Kuba
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Cuba.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Cuba.md)
 
 **0 VDP & bounty aktif** · **1 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1)
 

@@ -1,6 +1,6 @@
 # Ghana
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Ghana.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Ghana.md)
 
 **0 VDP & bounty aktif** · **5 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Universitas & institusi (2)](#universitas--institusi-2)
 

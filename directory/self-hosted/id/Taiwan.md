@@ -1,6 +1,6 @@
 # Taiwan
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Taiwan.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Taiwan.md)
 
 **11 VDP & bounty aktif** · **8 kontak pelaporan pasif** · [Pemerintah pusat (3)](#pemerintah-pusat-3) · [Pemerintah daerah (2)](#pemerintah-daerah-2) · [Perusahaan & platform (13)](#perusahaan--platform-13) · [Universitas & institusi (1)](#universitas--institusi-1)
 

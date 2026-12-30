@@ -1,6 +1,6 @@
 # Kolombia
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Colombia.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Colombia.md)
 
 **2 VDP & bounty aktif** · **6 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (4)](#perusahaan--platform-4) · [Universitas & institusi (2)](#universitas--institusi-2)
 

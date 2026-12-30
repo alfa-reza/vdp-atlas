@@ -1,6 +1,6 @@
 # Serbia
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Serbia.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Serbia.md)
 
 **2 VDP & bounty aktif** · **1 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (1)](#perusahaan--platform-1)
 

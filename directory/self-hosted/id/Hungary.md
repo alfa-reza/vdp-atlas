@@ -1,6 +1,6 @@
 # Hongaria
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Hungary.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Hungary.md)
 
 **1 VDP & bounty aktif** · **23 kontak pelaporan pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (16)](#perusahaan--platform-16) · [Universitas & institusi (3)](#universitas--institusi-3)
 

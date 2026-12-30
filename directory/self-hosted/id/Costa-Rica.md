@@ -1,6 +1,6 @@
 # Kosta Rika
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Costa-Rica.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Costa-Rica.md)
 
 **0 VDP & bounty aktif** · **3 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Universitas & institusi (1)](#universitas--institusi-1)
 

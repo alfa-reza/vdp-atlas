@@ -1,6 +1,6 @@
 # Swiss
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Switzerland.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Switzerland.md)
 
 **36 VDP & bounty aktif** · **210 kontak pelaporan pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (37)](#pemerintah-daerah-37) · [Perusahaan & platform (183)](#perusahaan--platform-183) · [Universitas & institusi (20)](#universitas--institusi-20)
 

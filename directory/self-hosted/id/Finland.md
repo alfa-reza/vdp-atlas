@@ -1,6 +1,6 @@
 # Finlandia
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Finland.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Finland.md)
 
 **8 VDP & bounty aktif** · **58 kontak pelaporan pasif** · [Pemerintah pusat (9)](#pemerintah-pusat-9) · [Pemerintah daerah (5)](#pemerintah-daerah-5) · [Perusahaan & platform (48)](#perusahaan--platform-48) · [Universitas & institusi (4)](#universitas--institusi-4)
 

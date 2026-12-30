@@ -1,6 +1,6 @@
 # Portugal
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Portugal.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Portugal.md)
 
 **6 VDP & bounty aktif** · **32 kontak pelaporan pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (6)](#pemerintah-daerah-6) · [Perusahaan & platform (15)](#perusahaan--platform-15) · [Universitas & institusi (11)](#universitas--institusi-11)
 

@@ -1,6 +1,6 @@
 # Researcher Guide & Safety Rules
 
-[Back to Home (EN)](README.md) · [Versi Bahasa Indonesia](GUIDE-id.md) · [Do-Not-Test Warnings](directory/do-not-test.md)
+[Back to Home (EN)](README.md) · [Versi Bahasa Indonesia](locales/id/GUIDE.md) · [Do-Not-Test Warnings](directory/do-not-test.md)
 
 > [!NOTE]
 > Always read the **live official policy** directly on the organization's website before testing any system.

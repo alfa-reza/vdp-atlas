@@ -1,6 +1,6 @@
 # Italia
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Italy.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Italy.md)
 
 **20 VDP & bounty aktif** · **43 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (21)](#pemerintah-daerah-21) · [Perusahaan & platform (33)](#perusahaan--platform-33) · [Universitas & institusi (7)](#universitas--institusi-7)
 

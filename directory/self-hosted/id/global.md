@@ -1,6 +1,6 @@
 # Program Global & Lintas Negara
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/global.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/global.md)
 
 **839 VDP & bounty aktif** · **209 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (936)](#perusahaan--platform-936) · [Universitas & institusi (1)](#universitas--institusi-1) · [Open-source & infrastruktur (109)](#open-source--infrastruktur-109)
 

@@ -1,6 +1,6 @@
 # Etiopia
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Ethiopia.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Ethiopia.md)
 
 **0 VDP & bounty aktif** · **3 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1) · [Perusahaan & platform (1)](#perusahaan--platform-1) · [Universitas & institusi (1)](#universitas--institusi-1)
 

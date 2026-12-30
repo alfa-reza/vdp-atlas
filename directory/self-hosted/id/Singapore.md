@@ -1,6 +1,6 @@
 # Singapura
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Singapore.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Singapore.md)
 
 **8 VDP & bounty aktif** · **10 kontak pelaporan pasif** · [Pemerintah pusat (4)](#pemerintah-pusat-4) · [Perusahaan & platform (14)](#perusahaan--platform-14)
 

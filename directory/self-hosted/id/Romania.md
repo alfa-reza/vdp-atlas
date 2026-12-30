@@ -1,6 +1,6 @@
 # Romania
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Romania.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Romania.md)
 
 **4 VDP & bounty aktif** · **41 kontak pelaporan pasif** · [Pemerintah pusat (10)](#pemerintah-pusat-10) · [Pemerintah daerah (7)](#pemerintah-daerah-7) · [Perusahaan & platform (26)](#perusahaan--platform-26) · [Universitas & institusi (2)](#universitas--institusi-2)
 

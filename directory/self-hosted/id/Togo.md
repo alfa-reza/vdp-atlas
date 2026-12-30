@@ -1,6 +1,6 @@
 # Togo
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Togo.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Togo.md)
 
 **0 VDP & bounty aktif** · **2 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2)
 

@@ -1,6 +1,6 @@
 # Ukraina
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Ukraine.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Ukraine.md)
 
 **11 VDP & bounty aktif** · **44 kontak pelaporan pasif** · [Pemerintah pusat (15)](#pemerintah-pusat-15) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (35)](#perusahaan--platform-35) · [Universitas & institusi (4)](#universitas--institusi-4)
 

@@ -1,6 +1,6 @@
 # Turki
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Turkey.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Turkey.md)
 
 **12 VDP & bounty aktif** · **24 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (1)](#pemerintah-daerah-1) · [Perusahaan & platform (29)](#perusahaan--platform-29) · [Universitas & institusi (4)](#universitas--institusi-4)
 

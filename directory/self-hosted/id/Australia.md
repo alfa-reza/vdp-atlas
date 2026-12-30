@@ -1,6 +1,6 @@
 # Australia
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Australia.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Australia.md)
 
 **42 VDP & bounty aktif** · **25 kontak pelaporan pasif** · [Pemerintah pusat (6)](#pemerintah-pusat-6) · [Pemerintah daerah (16)](#pemerintah-daerah-16) · [Perusahaan & platform (39)](#perusahaan--platform-39) · [Universitas & institusi (6)](#universitas--institusi-6)
 

@@ -1,6 +1,6 @@
 # Kanada
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Canada.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Canada.md)
 
 **24 VDP & bounty aktif** · **11 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Pemerintah daerah (7)](#pemerintah-daerah-7) · [Perusahaan & platform (20)](#perusahaan--platform-20) · [Universitas & institusi (5)](#universitas--institusi-5) · [Open-source & infrastruktur (1)](#open-source--infrastruktur-1)
 

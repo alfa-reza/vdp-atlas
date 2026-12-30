@@ -1,6 +1,6 @@
 # Austria
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Austria.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Austria.md)
 
 **11 VDP & bounty aktif** · **82 kontak pelaporan pasif** · [Pemerintah pusat (9)](#pemerintah-pusat-9) · [Pemerintah daerah (10)](#pemerintah-daerah-10) · [Perusahaan & platform (57)](#perusahaan--platform-57) · [Universitas & institusi (14)](#universitas--institusi-14) · [Open-source & infrastruktur (3)](#open-source--infrastruktur-3)
 

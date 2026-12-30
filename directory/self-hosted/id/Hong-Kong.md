@@ -1,6 +1,6 @@
 # Hong Kong
 
-[Kembali ke Beranda](../../../README-id.md#browse-directory) · [Panduan](../../../GUIDE-id.md) · [English](../en/Hong-Kong.md)
+[Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Hong-Kong.md)
 
 **1 VDP & bounty aktif** · **6 kontak pelaporan pasif** · [Pemerintah pusat (2)](#pemerintah-pusat-2) · [Perusahaan & platform (2)](#perusahaan--platform-2) · [Universitas & institusi (3)](#universitas--institusi-3)
 
