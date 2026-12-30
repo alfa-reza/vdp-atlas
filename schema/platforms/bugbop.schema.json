@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/bugbop.schema.json",
+  "title": "VDP Atlas Bugbop Programs (per-platform schema)",
+  "description": "Per-platform schema for data/platforms/bugbop.json. Scope assets live in data/platforms/scopes/bugbop.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "platform", "synced_at", "programs"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "platform": {"const": "bugbop"},
+    "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
+    "programs": {
+      "type": "array",
+      "items": {
+        "allOf": [{"$ref": "core.schema.json#/$defs/hosted_core"}],
+        "properties": {
+          "platform": {"const": "bugbop"},
+          "platform_data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "native_id", "access_label", "submission_cta",
+              "bounty_label", "bounty_status",
+              "bounties_paid_label", "bounties_paid_count",
+              "bounties_paid_avg", "bounties_paid_currency"
+            ],
+            "properties": {
+              "native_id": {"type": "string", "minLength": 1},
+              "access_label": {"type": ["string", "null"]},
+              "submission_cta": {"type": ["string", "null"]},
+              "bounty_label": {"type": ["string", "null"]},
+              "bounty_status": {"type": ["string", "null"]},
+              "bounties_paid_label": {"type": ["string", "null"]},
+              "bounties_paid_count": {"type": ["integer", "null"], "minimum": 0},
+              "bounties_paid_avg": {"type": ["number", "null"], "minimum": 0},
+              "bounties_paid_currency": {"type": ["string", "null"]}
+            }
+          }
+        },
+        "unevaluatedProperties": false
+      }
+    }
+  }
+}

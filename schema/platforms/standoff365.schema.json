@@ -1,0 +1,216 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/standoff365.schema.json",
+  "title": "VDP Atlas Standoff 365 Programs (per-platform schema)",
+  "description": "Per-platform schema for data/platforms/standoff365.json. Scope assets (including severity, id, and app_type_id) live in data/platforms/scopes/standoff365.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "platform", "synced_at", "programs"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "platform": {"const": "standoff365"},
+    "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
+    "programs": {
+      "type": "array",
+      "items": {
+        "allOf": [{"$ref": "core.schema.json#/$defs/hosted_core"}],
+        "properties": {
+          "platform": {"const": "standoff365"},
+          "platform_data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "slug", "native_id", "terms", "reward_kind", "visibility",
+              "with_confirmation", "needs_confirmation", "only_max_payment",
+              "reward_tiers", "vendor", "allowed_countries", "age_restriction",
+              "kyc_required", "standoff_triage", "triage_type", "published_at",
+              "finished_at", "archived_at", "rating", "statistics",
+              "first_response_target_seconds", "decision_target_seconds",
+              "payout_target_seconds", "reports_forbidden", "has_triagers",
+              "finished", "with_contract", "can_share_rewards",
+              "duplicate_rules", "enable_vpn", "triage_enabled",
+              "needs_kyc", "personal_entrepreneurs_allowed",
+              "is_external_partner_program", "created_at", "updated_at",
+              "contract_type", "participation_format", "participants_count"
+            ],
+            "properties": {
+              "slug": {"type": "string", "minLength": 1},
+              "native_id": {"type": "integer", "minimum": 1},
+              "terms": {"type": ["string", "null"]},
+              "reward_kind": {"type": ["string", "null"]},
+              "visibility": {"type": ["string", "null"]},
+              "with_confirmation": {"type": ["boolean", "null"]},
+              "needs_confirmation": {"type": ["boolean", "null"]},
+              "only_max_payment": {"type": ["boolean", "null"]},
+              "reward_tiers": {
+                "oneOf": [
+                  {"type": "null"},
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["none", "low", "medium", "high", "critical"],
+                    "properties": {
+                      "none": {"$ref": "#/$defs/tier_range"},
+                      "low": {"$ref": "#/$defs/tier_range"},
+                      "medium": {"$ref": "#/$defs/tier_range"},
+                      "high": {"$ref": "#/$defs/tier_range"},
+                      "critical": {"$ref": "#/$defs/tier_range"}
+                    }
+                  }
+                ]
+              },
+              "vendor": {
+                "oneOf": [
+                  {"type": "null"},
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "id", "name", "short_name", "status", "partner_name",
+                      "partner_id", "created", "last_modified", "published_at"
+                    ],
+                    "properties": {
+                      "id": {"type": ["integer", "null"]},
+                      "name": {"type": ["string", "null"]},
+                      "short_name": {"type": ["string", "null"]},
+                      "status": {"type": ["string", "null"]},
+                      "partner_name": {"type": ["string", "null"]},
+                      "partner_id": {"type": ["integer", "null"]},
+                      "created": {
+                        "type": ["string", "null"],
+                        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+                      },
+                      "last_modified": {
+                        "type": ["string", "null"],
+                        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+                      },
+                      "published_at": {
+                        "type": ["string", "null"],
+                        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+                      }
+                    }
+                  }
+                ]
+              },
+              "allowed_countries": {"type": "array", "items": {"type": "integer"}},
+              "age_restriction": {"type": ["integer", "null"], "minimum": 0},
+              "kyc_required": {"type": ["boolean", "null"]},
+              "standoff_triage": {"type": ["boolean", "null"]},
+              "triage_type": {"type": ["string", "null"]},
+              "published_at": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+              },
+              "finished_at": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+              },
+              "archived_at": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+              },
+              "rating": {
+                "oneOf": [
+                  {"type": "null"},
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["status", "value"],
+                    "properties": {
+                      "status": {"type": ["string", "null"]},
+                      "value": {"type": ["number", "null"]}
+                    }
+                  }
+                ]
+              },
+              "first_response_target_seconds": {"type": ["integer", "null"], "minimum": 0},
+              "decision_target_seconds": {"type": ["integer", "null"], "minimum": 0},
+              "payout_target_seconds": {"type": ["integer", "null"], "minimum": 0},
+              "reports_forbidden": {"type": ["boolean", "null"]},
+              "has_triagers": {"type": ["boolean", "null"]},
+              "finished": {"type": ["boolean", "null"]},
+              "with_contract": {"type": ["boolean", "null"]},
+              "can_share_rewards": {"type": ["boolean", "null"]},
+              "duplicate_rules": {"type": ["boolean", "null"]},
+              "enable_vpn": {"type": ["boolean", "null"]},
+              "triage_enabled": {"type": ["boolean", "null"]},
+              "needs_kyc": {"type": ["boolean", "null"]},
+              "personal_entrepreneurs_allowed": {"type": ["boolean", "null"]},
+              "is_external_partner_program": {"type": ["boolean", "null"]},
+              "created_at": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+              },
+              "updated_at": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+              },
+              "contract_type": {"type": ["string", "null"]},
+              "participation_format": {"type": ["string", "null"]},
+              "participants_count": {"type": ["integer", "null"], "minimum": 0},
+              "statistics": {
+                "oneOf": [
+                  {"type": "null"},
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "reports_accepted", "reports_total", "reports_in_progress",
+                      "last_accepted_report_date", "avg_first_response_seconds",
+                      "avg_decision_seconds", "avg_reward_assignment_seconds",
+                      "rewards"
+                    ],
+                    "properties": {
+                      "reports_accepted": {"type": ["integer", "null"], "minimum": 0},
+                      "reports_total": {"type": ["integer", "null"], "minimum": 0},
+                      "reports_in_progress": {"type": ["integer", "null"], "minimum": 0},
+                      "last_accepted_report_date": {
+                        "type": ["string", "null"],
+                        "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+                      },
+                      "avg_first_response_seconds": {"type": ["number", "null"]},
+                      "avg_decision_seconds": {"type": ["number", "null"]},
+                      "avg_reward_assignment_seconds": {"type": ["number", "null"]},
+                      "rewards": {
+                        "type": "object",
+                        "additionalProperties": {
+                          "type": "object",
+                          "additionalProperties": false,
+                          "required": ["min", "max", "total_bounties", "average_bounty", "sum_last_period"],
+                          "properties": {
+                            "min": {"type": ["number", "null"]},
+                            "max": {"type": ["number", "null"]},
+                            "total_bounties": {"type": ["number", "null"]},
+                            "average_bounty": {"type": ["number", "null"]},
+                            "sum_last_period": {"type": ["number", "null"]}
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "unevaluatedProperties": false
+      }
+    }
+  },
+  "$defs": {
+    "tier_range": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["min", "max"],
+          "properties": {
+            "min": {"type": ["number", "null"]},
+            "max": {"type": ["number", "null"]}
+          }
+        }
+      ]
+    }
+  }
+}

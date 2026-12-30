@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/whitehub.schema.json",
+  "title": "VDP Atlas WhiteHub Programs (per-platform schema)",
+  "description": "Per-platform schema for data/platforms/whitehub.json. Scope assets (including raw name and type_label) live in data/platforms/scopes/whitehub.json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "platform", "synced_at", "programs"],
+  "properties": {
+    "schema_version": {"const": 2},
+    "platform": {"const": "whitehub"},
+    "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
+    "programs": {
+      "type": "array",
+      "items": {
+        "allOf": [{"$ref": "core.schema.json#/$defs/hosted_core"}],
+        "properties": {
+          "platform": {"const": "whitehub"},
+          "platform_data": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "slug", "company_name", "visibility", "status_label",
+              "managed_by_whitehub", "reward_range_label",
+              "accepted_reports", "rewarded_reports",
+              "listing_position", "listing_name", "listing_url",
+              "language", "logo_url", "reward_tiers"
+            ],
+            "properties": {
+              "slug": {"type": "string", "minLength": 1},
+              "company_name": {"type": ["string", "null"]},
+              "visibility": {"type": ["string", "null"]},
+              "status_label": {"type": ["string", "null"]},
+              "managed_by_whitehub": {"type": ["boolean", "null"]},
+              "reward_range_label": {"type": ["string", "null"]},
+              "accepted_reports": {"type": ["integer", "null"], "minimum": 0},
+              "rewarded_reports": {"type": ["integer", "null"], "minimum": 0},
+              "listing_position": {"type": ["integer", "null"], "minimum": 1},
+              "listing_name": {"type": ["string", "null"]},
+              "listing_url": {"$ref": "core.schema.json#/$defs/nullable_url"},
+              "language": {"type": ["string", "null"]},
+              "logo_url": {"$ref": "core.schema.json#/$defs/nullable_url"},
+              "reward_tiers": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "severity", "points", "reward_min", "reward_max", "currency"
+                  ],
+                  "properties": {
+                    "severity": {"type": "string", "minLength": 1},
+                    "points": {"type": ["number", "null"]},
+                    "reward_min": {"type": ["number", "null"]},
+                    "reward_max": {"type": ["number", "null"]},
+                    "currency": {"type": ["string", "null"]}
+                  }
+                }
+              }
+            }
+          }
+        },
+        "unevaluatedProperties": false
+      }
+    }
+  }
+}
