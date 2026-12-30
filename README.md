@@ -1,4 +1,7 @@
-# VDP Atlas
+<div align="center">
+  <img src="assets/vdp-atlas.svg" alt="VDP Atlas" width="120" height="120" />
+  <h1>VDP Atlas</h1>
+</div>
 
 An open dataset of vulnerability disclosure programs, bug bounties, and security reporting channels across 174 countries and global platforms.
 
