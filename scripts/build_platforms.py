@@ -17,7 +17,9 @@ from dataset import EXTERNAL_PLATFORMS, PLATFORM_NAMES, load_platform_docs, load
 from render import (  # noqa: E402
     alpha_anchor,
     alpha_nav,
+    bucket_label,
     esc_text,
+    render_alpha_index,
     render_external_entry,
     render_hosted_entry,
 )
@@ -55,7 +57,7 @@ def _render_hosted_page(
     scopes: dict | None = None,
     scope_sidecar_link: str = "",
 ) -> list[str]:
-    nav = "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)"
+    nav = "[Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md)"
     if index_stem:
         nav += f" · [All letters]({index_stem}.md)"
     lines = [
@@ -65,18 +67,21 @@ def _render_hosted_page(
         "",
         f"> [!NOTE]\n> **{fmt_num(len(entries))} public programs** synced from {esc_text(name)} (last synced `{synced_at}`). "
         "Entries are automated scraper listings for initial discovery only; verify live scope, rewards, "
-        "eligibility, and safe harbor directly on the platform before testing. Hosted listings are not "
-        "counted as hand-verified self-hosted programs. Expand any entry for the synced record; "
-        "individual scope targets remain in the scope sidecar JSON.",
+        "eligibility, and safe harbor directly on the platform before testing. Safe harbor is omitted when unknown. "
+        "Hosted listings are not counted as hand-verified self-hosted programs.",
         "",
     ]
     show_alpha = not index_stem and len(entries) >= 100
     if show_alpha:
         lines.append(f"**Jump to letter:** {alpha_nav([e.get('name', '') for e in entries])}")
         lines.append("")
-    # Sort by the stripped display name so stray leading spaces in scraper
-    # data do not strand entries at the top under the wrong letter.
-    entries = sorted(entries, key=lambda e: str(e.get("name", "")).strip().lower())
+    # Sort alphabetically with non-letter ('#') bucket last, matching alpha_nav.
+    def _sort_key(e: dict) -> tuple[bool, str]:
+        nm = str(e.get("name", "")).strip()
+        is_non_alpha = not (nm and nm[0].isascii() and nm[0].isalpha())
+        return (is_non_alpha, nm.lower())
+
+    entries = sorted(entries, key=_sort_key)
     seen: set = set()
     for e in entries:
         if show_alpha:
@@ -98,7 +103,7 @@ def _render_hosted_page(
 
 
 def _render_external_page(name: str, entries: list, synced_at: str, index_stem: str | None = None) -> list[str]:
-    nav = "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)"
+    nav = "[Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md)"
     if index_stem:
         nav += f" · [All letters]({index_stem}.md)"
     lines = [
@@ -119,35 +124,25 @@ def _render_external_page(name: str, entries: list, synced_at: str, index_stem: 
 
 
 def _render_external_index(name: str, chunks: list[tuple[str, int]], total: int, synced_at: str, stem: str = "") -> list[str]:
-    lines = [
-        f"# {name}",
-        "",
-        "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)",
-        "",
-        f"> [!NOTE]\n> **{fmt_num(total)} external directory references** (last synced `{synced_at}`), split alphabetically "
+    nav = "[Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md)"
+    note = (
+        f"**{fmt_num(total)} external directory references** (last synced `{synced_at}`), split alphabetically "
         "to keep each page readable. These entries are **not hosted by HackerOne**, have **not been verified "
-        "by VDP Atlas**, and are **not counted as active VDPs**. They may duplicate self-hosted records.",
-        "",
-    ]
-    for key, count in chunks:
-        lines.append(f"- [{key.upper()}]({stem}-{key}.md) ({fmt_num(count)})")
-    return lines
+        "by VDP Atlas**, and are **not counted as active VDPs**. They may duplicate self-hosted records."
+    )
+    rows = [(key, fmt_num(count)) for key, count in chunks]
+    return render_alpha_index(name, nav, note, stem, rows, ("Bucket", "References"))
 
 
 def _render_hosted_index(name: str, chunks: list[tuple[str, int]], total: int, synced_at: str, stem: str = "") -> list[str]:
-    lines = [
-        f"# {name} programs",
-        "",
-        "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)",
-        "",
-        f"> [!NOTE]\n> **{fmt_num(total)} public programs** synced from {esc_text(name)} (last synced `{synced_at}`), split alphabetically "
+    nav = "[Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md)"
+    note = (
+        f"**{fmt_num(total)} public programs** synced from {esc_text(name)} (last synced `{synced_at}`), split alphabetically "
         "to keep each page readable. Entries are automated scraper listings, unverified by VDP Atlas, and not "
-        "counted as hand-verified self-hosted programs.",
-        "",
-    ]
-    for key, count in chunks:
-        lines.append(f"- [{key.upper()}]({stem}-{key}.md) ({fmt_num(count)})")
-    return lines
+        "counted as hand-verified self-hosted programs."
+    )
+    rows = [(key, fmt_num(count)) for key, count in chunks]
+    return render_alpha_index(f"{name} programs", nav, note, stem, rows, ("Bucket", "Programs"))
 
 
 def _split_chunks(entries: list) -> list[tuple[str, list]]:
@@ -209,7 +204,7 @@ def build_platforms(root: pathlib.Path) -> int:
             if len(entries) > SPLIT_THRESHOLD:
                 def make_external_page(key, chunk_entries, _name=name, _stem=stem, _synced=synced_at):
                     lines = _render_external_page(_name, chunk_entries, _synced, index_stem=_stem)
-                    lines[0] = f"# {_name}: {key.upper()} ({fmt_num(len(chunk_entries))})"
+                    lines[0] = f"# {_name}: {bucket_label(key)} ({fmt_num(len(chunk_entries))})"
                     return lines
                 _write_split(out_dir, stem, entries, active_stems, make_external_page,
                              lambda rows, total, _n=name, _s=synced_at, _stem=stem: _render_external_index(_n, rows, total, _s, _stem),
@@ -225,7 +220,7 @@ def build_platforms(root: pathlib.Path) -> int:
             if len(entries) > SPLIT_THRESHOLD:
                 def make_hosted_page(key, chunk_entries, _name=name, _stem=stem, _synced=synced_at, _sc=scopes, _sl=sidecar_link):
                     lines = _render_hosted_page(_name, chunk_entries, _synced, index_stem=_stem, scopes=_sc, scope_sidecar_link=_sl)
-                    lines[0] = f"# {_name} programs: {key.upper()} ({fmt_num(len(chunk_entries))})"
+                    lines[0] = f"# {_name} programs: {bucket_label(key)} ({fmt_num(len(chunk_entries))})"
                     return lines
                 _write_split(out_dir, stem, entries, active_stems, make_hosted_page,
                              lambda rows, total, _n=name, _s=synced_at, _stem=stem: _render_hosted_index(_n, rows, total, _s, _stem),

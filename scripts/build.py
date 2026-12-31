@@ -26,7 +26,9 @@ from dataset import (  # noqa: E402,F401  (re-exported for backwards compat)
     load_self_hosted,
 )
 from render import (  # noqa: E402,F401
+    bucket_label,
     esc_text,
+    render_alpha_index,
     render_self_entry,
 )
 from stats import compute_stats, fmt_num  # noqa: E402
@@ -297,31 +299,31 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                     chunks[ch].append(p)
                 keys = sorted(chunks, key=lambda k: (k == "other", k))
 
-                active_word = _ui_val(ui, "labels", "active", default="aktif" if lang == "id" else "active")
-                passive_word = _ui_val(ui, "labels", "passive", default="pasif" if lang == "id" else "passive")
-                idx_lines = [f"# {title}", "", nav_line, "", stat_lbl, ""]
+                idx_rows: list[tuple[str, ...]] = []
                 for key in keys:
                     chunk_items = chunks[key]
-                    label = "#" if key == "other" else key.upper()
+                    label = bucket_label(key)
                     cp_passive = sum(1 for p in chunk_items if p["program_type"] == "passive")
                     cp_active = len(chunk_items) - cp_passive
-                    idx_lines.append(
-                        f"- [{label}]({slug}-{key}.md) ({fmt_num(len(chunk_items), lang, root=root)}: "
-                        f"{fmt_num(cp_active, lang, root=root)} {active_word} / "
-                        f"{fmt_num(cp_passive, lang, root=root)} {passive_word})"
-                    )
+                    idx_rows.append((
+                        key,
+                        fmt_num(len(chunk_items), lang, root=root),
+                        fmt_num(cp_active, lang, root=root),
+                        fmt_num(cp_passive, lang, root=root),
+                    ))
 
                     all_letters_lbl = "Semua huruf" if lang == "id" else "All letters"
                     chunk_nav = " · ".join([
                         f"[{back_lbl}]({back_path})",
                         f"[{guide_lbl}]({guide_path})",
-                        f"[{all_letters_lbl}]({slug}.md)",
                         f"[{other_lbl}](../{other_lang}/{slug}-{key}.md)",
+                        f"[{all_letters_lbl}]({slug}.md)",
                     ])
                     cp_stat = (
                         f"**{fmt_num(cp_active, lang, root=root)} {active_stat_lbl}** · "
                         f"**{fmt_num(cp_passive, lang, root=root)} {passive_stat_lbl}**"
                     )
+                    chunk_cats = len({p["category"] for p in chunk_items})
                     chunk_lines = [
                         f"# {title}: {label} ({fmt_num(len(chunk_items), lang, root=root)})",
                         "",
@@ -329,13 +331,32 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                         "",
                         cp_stat,
                         "",
-                        *_render_self_sections(chunk_items, include_jumps=False),
+                        *_render_self_sections(chunk_items, include_jumps=chunk_cats > 1),
                     ]
                     (out_dir / f"{slug}-{key}.md").write_text(
                         "\n".join(chunk_lines).rstrip() + rendered_notice,
                         encoding="utf-8",
                     )
 
+                if lang == "id":
+                    idx_note = (
+                        f"**{fmt_num(len(progs), lang, root=root)} program self-hosted** "
+                        f"({fmt_num(n_active, lang, root=root)} {active_stat_lbl} · "
+                        f"{fmt_num(n_passive, lang, root=root)} {passive_stat_lbl}), "
+                        "dibagi per huruf agar setiap halaman mudah dibaca. "
+                        "Kanal pasif tidak memberikan izin pengujian aktif; selalu baca kebijakan resmi."
+                    )
+                    idx_headers = ("Kelompok", "Total", "Aktif", "Pasif")
+                else:
+                    idx_note = (
+                        f"**{fmt_num(len(progs), lang, root=root)} self-hosted programs** "
+                        f"({fmt_num(n_active, lang, root=root)} {active_stat_lbl} · "
+                        f"{fmt_num(n_passive, lang, root=root)} {passive_stat_lbl}), "
+                        "split alphabetically to keep each page readable. "
+                        "Passive channels do not grant active testing authorization; always read the official policy."
+                    )
+                    idx_headers = ("Bucket", "Total", "Active", "Passive")
+                idx_lines = render_alpha_index(title, nav_line, idx_note, slug, idx_rows, idx_headers)
                 (out_dir / f"{slug}.md").write_text(
                     "\n".join(idx_lines).rstrip() + rendered_notice,
                     encoding="utf-8",

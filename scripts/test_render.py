@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regression tests for collapsible-panel Markdown rendering (scripts/render.py)."""
+"""Regression tests for collapsible-panel Markdown rendering and directory indexes."""
 from __future__ import annotations
 
 import pathlib
@@ -28,7 +28,7 @@ class TestRenderPanels(unittest.TestCase):
         self.assertEqual(out.count("<details>"), 1)
         self.assertEqual(out.count("</details>"), 1)
 
-    def test_self_entry_en_id_field_parity(self) -> None:
+    def test_self_entry_en_id_field_parity_and_dedup_urls(self) -> None:
         prog = {
             "id": "id-example",
             "name": "Example Corp <Lab> & Co",
@@ -36,7 +36,7 @@ class TestRenderPanels(unittest.TestCase):
             "category": "company",
             "program_type": "active",
             "official_url": "https://example.id/security",
-            "policy_url": "https://example.id/policy",
+            "policy_url": "https://example.id/security/",
             "contact_url": "https://example.id/contact",
             "contact_email": "security@example.id",
             "securitytxt_url": "https://example.id/.well-known/security.txt",
@@ -62,10 +62,17 @@ class TestRenderPanels(unittest.TestCase):
         self._assert_panel_structure(id_)
         self.assertEqual(_body_bullet_count(en), _body_bullet_count(id_))
 
-        # Summary escapes HTML and carries text labels (no icon-only info).
+        # Identical official_url and policy_url combined into one bullet.
+        self.assertIn("- Official URL / Policy: https://example.id/security", en)
+        self.assertIn("- URL resmi / Kebijakan: https://example.id/security", id_)
+
+        # Summary carries provenance + escaped HTML + localized text labels.
         en_summary = en.splitlines()[1]
         id_summary = id_.splitlines()[1]
         self.assertIn("Example Corp &lt;Lab&gt; &amp; Co", en_summary)
+        self.assertIn("self-hosted", en_summary)
+        self.assertIn("active", en_summary)
+        self.assertIn("aktif", id_summary)
         self.assertIn("Paid bounty", en_summary)
         self.assertIn("Bounty berbayar", id_summary)
         self.assertIn("restricted", en_summary)
@@ -92,10 +99,10 @@ class TestRenderPanels(unittest.TestCase):
         }
         en = render.render_self_entry(prog, "Indonesia", False, "en")
         id_ = render.render_self_entry(prog, "Indonesia", False, "id")
-        self.assertIn(" · passive</summary>", en)
-        self.assertIn(" · pasif</summary>", id_)
+        self.assertIn(" · self-hosted · passive</summary>", en)
+        self.assertIn(" · self-hosted · pasif</summary>", id_)
 
-    def test_hosted_entry_formats_tables_scope_and_omits_volatile_keys(self) -> None:
+    def test_hosted_entry_tables_scope_humanize_and_omit_noise(self) -> None:
         entry = {
             "id": "h1-hosted-1080",
             "name": "Airbnb & Hosts",
@@ -116,6 +123,8 @@ class TestRenderPanels(unittest.TestCase):
             "platform_data": {
                 "handle": "airbnb",
                 "base_bounty": 0,
+                "is_paused": False,
+                "brief_url": "/engagements/airbnb",
                 "bounty_table": [{"low": 250, "medium": 5000, "high": 17999, "critical": 25000}],
                 "reward_ranges": [
                     {
@@ -123,6 +132,20 @@ class TestRenderPanels(unittest.TestCase):
                         "tiers": {"1": {"min": 1000, "max": 2000}, "2": {"min": 500, "max": 500}},
                     }
                 ],
+                "rewards": [
+                    {
+                        "asset_type": "smart_contract",
+                        "severity": "critical",
+                        "min_reward": 10000,
+                        "max_reward": 50000,
+                    }
+                ],
+                "eligibility_criteria": ["no_ofac_sdn"],
+                "poc_per_type_and_severity": ["websites_and_applications - critical"],
+                "responsible_publication_category": "category_2",
+                "kyc": True,
+                "launch_date": "2024-07-30T16:00:00Z",
+                "known_issues": [{"id": 1530, "description": "Known bug"}],
                 "logo_url": "https://example.com/logo.png",
                 "statistics": {"reports_total": 99},
                 "updated_at": "2026-12-30T00:00:00Z",
@@ -144,48 +167,123 @@ class TestRenderPanels(unittest.TestCase):
         self._assert_panel_structure(out)
         summary = out.splitlines()[1]
         self.assertIn("Airbnb &amp; Hosts", summary)
+        self.assertIn("open", summary)
         self.assertIn("bounty 250-25,000 USD", summary)
         self.assertIn("scope 2 in", summary)
         self.assertNotIn("? out", summary)
-        self.assertIn("open", summary)
 
-        self.assertIn("- Safe harbor: unknown (verify on the platform)", out)
-        self.assertIn("- Managed: no", out)
-        self.assertIn("- Base bounty: 0", out)
-        self.assertIn("- Bounty table: low 250, medium 5,000, high 17,999, critical 25,000 USD", out)
-        self.assertIn("- Reward ranges: In Scope: P1 1,000-2,000, P2 500 USD", out)
-        self.assertIn("api: 1, url: 1", out)
-        self.assertIn("[scope sidecar](../../data/platforms/scopes/hackerone-hosted.json)", out)
-        # Volatile/UI-only keys are omitted.
-        for omitted in ("Logo url", "Statistics", "Updated at", "Participants count"):
+        # Compact HTML reward tables rendered cleanly.
+        self.assertIn("<table><thead><tr><th>Severity</th><th>Reward</th></tr></thead>", out)
+        self.assertIn("<td>Low</td><td>250 USD</td>", out)
+        self.assertIn("<td>Critical</td><td>25,000 USD</td>", out)
+        self.assertIn("<table><thead><tr><th>Group</th><th>Tier</th><th>Reward</th></tr></thead>", out)
+        self.assertIn("<td>In Scope</td><td>P1</td><td>1,000-2,000 USD</td>", out)
+        self.assertIn("<table><thead><tr><th>Asset type</th><th>Severity</th><th>Reward</th></tr></thead>", out)
+        self.assertIn("<td>smart contract</td><td>Critical</td><td>10,000-50,000 USD</td>", out)
+
+        # Humanized labels, comma-free IDs, trimmed dates, exact lookup key.
+        self.assertIn("no OFAC SDN", out)
+        self.assertIn("websites and applications - critical", out)
+        self.assertIn("category 2", out)
+        self.assertIn("- KYC: yes", out)
+        self.assertIn("- Launch date: 2024-07-30", out)
+        self.assertIn("id: 1530", out)
+        self.assertNotIn("id: 1,530", out)
+        self.assertIn('key `scopes["h1-hosted-1080"]`', out)
+        self.assertIn("[platform-wide JSON snapshot](../../data/platforms/scopes/hackerone-hosted.json)", out)
+
+        # Unknown safe harbor and omitted/volatile/dead keys are not printed.
+        for omitted in (
+            "Safe harbor: unknown",
+            "Base bounty",
+            "Is paused",
+            "Brief url",
+            "Logo url",
+            "Statistics",
+            "Updated at",
+            "Participants count",
+        ):
             self.assertNotIn(omitted, out)
 
-    def test_external_entry_panel(self) -> None:
+    def test_hosted_entry_missing_and_mismatched_sidecar(self) -> None:
+        base = {
+            "id": "bb-test",
+            "name": "TestProg",
+            "program_url": "https://example.com/prog",
+            "scope_in_count": 3,
+            "scope_out_count": 1,
+            "submission_state": "open",
+        }
+        missing = render.render_hosted_entry(
+            base,
+            scope_data=None,
+            scope_sidecar_link="../../data/platforms/scopes/bb.json",
+        )
+        self.assertIn('no snapshot record for key `scopes["bb-test"]`', missing)
+
+        mismatched = render.render_hosted_entry(
+            base,
+            scope_data={"in_scope": [{"target": "a", "type": "url"}], "out_of_scope": []},
+            scope_sidecar_link="../../data/platforms/scopes/bb.json",
+        )
+        self.assertIn("snapshot count differs (1 in / 0 out)", mismatched)
+
+    def test_external_entry_provenance_dedup_and_distinct_ids(self) -> None:
         entry = {
-            "name": "Openclass",
-            "program_url": "https://hackerone.com/openclass",
-            "website": "https://example.org",
+            "name": "ABB",
+            "program_url": "https://hackerone.com/abbgroupnews",
+            "website": "https://www.abb.com",
             "country_code": "US",
             "country_basis": "domain",
             "policy_url": "https://example.org/policy",
-            "disclosure_url": "https://example.org/disclosure",
+            "disclosure_url": "https://example.org/policy/",
             "contact_email": "sec@example.org",
-            "platform_data": {"team_handle": "openclass"},
+            "platform_data": {
+                "external_program_handle": "abbgroupnews",
+                "external_program_id": "2192",
+                "external_program_name": "ABB",
+                "team_handle": "abbgroupnews",
+                "team_id": "5094",
+                "team_name": "ABB",
+            },
         }
         out = render.render_external_entry(entry)
         self._assert_panel_structure(out)
         summary = out.splitlines()[1]
-        for token in ("Openclass", "US", "policy", "disclosure", "contact"):
+        for token in ("ABB", "unverified external ref", "US", "policy", "contact"):
             self.assertIn(token, summary)
-        self.assertIn("- Policy: https://example.org/policy", out)
-        self.assertIn("- Disclosure: https://example.org/disclosure", out)
-        self.assertIn("- Email: sec@example.org", out)
-        self.assertIn("- Team handle: openclass", out)
+        self.assertNotIn("disclosure", summary)
+        self.assertIn("- Program (external ref): https://hackerone.com/abbgroupnews", out)
+        self.assertIn("- Policy / Disclosure: https://example.org/policy", out)
+        self.assertIn("- External program ID: 2192", out)
+        self.assertIn("- Team ID: 5094", out)
+        self.assertNotIn("- Team name:", out)
+        self.assertNotIn("- Team handle:", out)
         self.assertIsNone(re.search(r"<img\b", out))
 
 
-class TestBuildDirectoryTitles(unittest.TestCase):
-    def test_country_and_split_global_titles_not_leaked(self) -> None:
+class TestAlphaIndexAndBuilder(unittest.TestCase):
+    def test_alpha_nav_places_hash_last(self) -> None:
+        nav = render.alpha_nav(["1win", "Zeta", "Alpha", "#foo"])
+        self.assertEqual(nav, "[A](#letter-a) · [Z](#letter-z) · [#](#letter-other)")
+
+    def test_shared_alpha_index_variants(self) -> None:
+        idx = render.render_alpha_index(
+            "Test Index",
+            "[Home](../../README.md)",
+            "**10 items** split alphabetically.",
+            "test",
+            [("a", 8), ("other", 2)],
+            ("Bucket", "Entries"),
+        )
+        text = "\n".join(idx)
+        self.assertIn("# Test Index", text)
+        self.assertIn("> [!NOTE]\n> **10 items** split alphabetically.", text)
+        self.assertIn("| Bucket | Entries |", text)
+        self.assertIn("| [A](test-a.md) | 8 |", text)
+        self.assertIn("| [#](test-other.md) | 2 |", text)
+
+    def test_country_and_split_global_titles_and_jumps(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = pathlib.Path(tmp)
             countries = [
@@ -226,7 +324,7 @@ class TestBuildDirectoryTitles(unittest.TestCase):
                     "notes": {"en": "", "id": ""},
                 },
                 {
-                    "id": "global-a",
+                    "id": "global-a1",
                     "name": "Alpha Global",
                     "country_code": "GLOBAL",
                     "category": "company",
@@ -241,12 +339,27 @@ class TestBuildDirectoryTitles(unittest.TestCase):
                     "notes": {"en": "", "id": ""},
                 },
                 {
-                    "id": "global-b",
-                    "name": "Beta Passive",
+                    "id": "global-a2",
+                    "name": "Apache Test",
+                    "country_code": "GLOBAL",
+                    "category": "open_source",
+                    "program_type": "passive",
+                    "official_url": "https://apache.example/security",
+                    "channels": ["email"],
+                    "languages": ["EN"],
+                    "safe_harbor": "none",
+                    "recognition": ["none"],
+                    "reward": "none",
+                    "source": "vdp-atlas",
+                    "notes": {"en": "", "id": ""},
+                },
+                {
+                    "id": "global-other",
+                    "name": "1Password Test",
                     "country_code": "GLOBAL",
                     "category": "company",
-                    "program_type": "passive",
-                    "official_url": "https://beta.example/security",
+                    "program_type": "active",
+                    "official_url": "https://1p.example/security",
                     "channels": ["email"],
                     "languages": ["EN"],
                     "safe_harbor": "none",
@@ -256,7 +369,6 @@ class TestBuildDirectoryTitles(unittest.TestCase):
                     "notes": {"en": "", "id": ""},
                 },
             ]
-            # Write minimal locales so build_directory loads UI cleanly.
             for lang in ("en", "id"):
                 loc = root / "locales" / lang
                 loc.mkdir(parents=True, exist_ok=True)
@@ -279,13 +391,21 @@ class TestBuildDirectoryTitles(unittest.TestCase):
             id_glob = (root / "directory/self-hosted/id/global.md").read_text(encoding="utf-8")
             self.assertEqual(en_glob.splitlines()[0], "# Global & Multi-Country Programs")
             self.assertEqual(id_glob.splitlines()[0], "# Program Global & Lintas Negara")
-            self.assertIn("- [A](global-a.md) (1: 1 active / 0 passive)", en_glob)
-            self.assertIn("- [B](global-b.md) (1: 0 aktif / 1 pasif)", id_glob)
+            self.assertIn("| Bucket | Total | Active | Passive |", en_glob)
+            self.assertIn("| Kelompok | Total | Aktif | Pasif |", id_glob)
+            self.assertIn("| [A](global-a.md) | 2 | 1 | 1 |", en_glob)
+            self.assertIn("| [#](global-other.md) | 1 | 1 | 0 |", en_glob)
 
             en_glob_a = (root / "directory/self-hosted/en/global-a.md").read_text(encoding="utf-8")
             id_glob_a = (root / "directory/self-hosted/id/global-a.md").read_text(encoding="utf-8")
-            self.assertEqual(en_glob_a.splitlines()[0], "# Global & Multi-Country Programs: A (1)")
-            self.assertEqual(id_glob_a.splitlines()[0], "# Program Global & Lintas Negara: A (1)")
+            self.assertEqual(en_glob_a.splitlines()[0], "# Global & Multi-Country Programs: A (2)")
+            self.assertEqual(id_glob_a.splitlines()[0], "# Program Global & Lintas Negara: A (2)")
+            # Category shortcuts restored on multi-category letter page.
+            self.assertIn("[Companies & platforms (1)](#companies--platforms-1)", en_glob_a)
+            self.assertIn("[Open-source & infrastructure (1)](#open-source--infrastructure-1)", en_glob_a)
+
+            en_glob_other = (root / "directory/self-hosted/en/global-other.md").read_text(encoding="utf-8")
+            self.assertEqual(en_glob_other.splitlines()[0], "# Global & Multi-Country Programs: # (1)")
 
 
 if __name__ == "__main__":
