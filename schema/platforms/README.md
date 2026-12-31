@@ -72,3 +72,10 @@ Field selections and live-measured sidecar sizes were verified against live plat
 ## Remaining Platforms (Compact Schema)
 
 None. All platforms have per-platform schemas.
+
+## Validator Code
+
+`scripts/validate_platforms.py` is the entry point; the implementation is the `scripts/platform_validators/` package — a shared engine in `core.py` (record checks, scope sidecars, field-group helpers) plus one module per platform mirroring this directory (for example `scripts/platform_validators/bugcrowd.py` for `bugcrowd.schema.json`).
+
+- **Add a field to a platform:** update its schema here, then add the field to the `REQUIRED` set and the matching field group in that platform's module. Nothing else changes.
+- **Add a platform:** add its schema here plus one module in `scripts/platform_validators/` and register it in that package's `__init__.py`.

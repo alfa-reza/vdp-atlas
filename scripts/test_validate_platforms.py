@@ -2606,6 +2606,35 @@ class TestValidatePlatforms(unittest.TestCase):
 
 
 
+    def test_impossible_calendar_dates_rejected(self) -> None:
+        # DATE_RE/ISO_UTC_RE accept 2026-02-30 syntactically; the validator
+        # must also reject impossible calendar values.
+        cases = [
+            ("platforms/hackenproof.json", lambda pd: pd.__setitem__("published_date", "2026-02-30"), "published_date"),
+            ("platforms/intigriti.json", lambda pd: pd.__setitem__("scope_updated_at", "2026-02-30T99:99:99Z"), "scope_updated_at"),
+            ("platforms/immunefi.json", lambda pd: pd.__setitem__("launch_date", "2026-02-30T00:00:00Z"), "launch_date"),
+            ("platforms/secuna.json", lambda pd: pd.__setitem__("launched_at", "2026-02-30"), "launched_at"),
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir = pathlib.Path(tmp) / "data"
+            for rel, mutate, needle in cases:
+                with self.subTest(needle=needle):
+                    _build_valid_fixture_tree(data_dir)
+                    path = data_dir / rel
+                    doc = json.loads(path.read_text(encoding="utf-8"))
+                    mutate(doc["programs"][0]["platform_data"])
+                    _write_json(path, doc)
+                    errs = vp.validate_platforms(data_dir)
+                    self.assertTrue(any(needle in e for e in errs), (needle, errs))
+            with self.subTest(needle="bad synced_at"):
+                _build_valid_fixture_tree(data_dir)
+                path = data_dir / "platforms" / "bugbop.json"
+                doc = json.loads(path.read_text(encoding="utf-8"))
+                doc["synced_at"] = "2026-02-30"
+                _write_json(path, doc)
+                errs = vp.validate_platforms(data_dir)
+                self.assertTrue(any("bad synced_at" in e for e in errs), errs)
+
     def test_initial_five_reconciled_valid_and_invalid_payloads(self) -> None:
         def build_reconciled_tree(data_dir: pathlib.Path) -> None:
             _build_valid_fixture_tree(data_dir)
