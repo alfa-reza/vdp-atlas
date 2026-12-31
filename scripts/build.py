@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import pathlib
 import re
+import string
 import sys
 from collections import defaultdict
 from typing import Any
@@ -25,17 +26,12 @@ from dataset import (  # noqa: E402,F401  (re-exported for backwards compat)
     load_self_hosted,
 )
 from render import (  # noqa: E402,F401
-    alpha_anchor,
-    alpha_nav,
     esc_text,
-    format_active_card,
-    format_passive_line,
-    icon,
-    legend,
-    page_icons_self,
     render_self_entry,
 )
 from stats import compute_stats, fmt_num  # noqa: E402
+
+SELF_SPLIT_THRESHOLD = 1000
 
 CATEGORIES_EN = [
     ("national_government", "National government"),
@@ -237,35 +233,27 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
             empty_msg = _ui_val(ui, "pages", "country", "empty_message", default=def_empty)
             notice_tpl = _ui_val(ui, "pages", "country", "auto_notice", default=def_notice)
 
-            title = _country_name(c, lang)
-            by_cat = defaultdict(list)
-            for p in progs:
-                by_cat[p["category"]].append(p)
-            n_passive = sum(1 for p in progs if p["program_type"] == "passive")
-            n_active = len(progs) - n_passive
+            out_dir = dir_root / "self-hosted" / lang
+            slug = c["slug"]
+            for old_chunk in out_dir.glob(f"{slug}-*.md"):
+                old_chunk.unlink()
 
-            out = [f"# {title}", ""]
-            out.append(" · ".join([
-                f"[{back_lbl}]({back_path})",
-                f"[{guide_lbl}]({guide_path})",
-                f"[{other_lbl}](../{other_lang}/{c['slug']}.md)",
-            ]))
-            out.append("")
-            stat_lbl = (
-                f"**{fmt_num(n_active, lang, root=root)} {active_stat_lbl}** · "
-                f"**{fmt_num(n_passive, lang, root=root)} {passive_stat_lbl}**"
-            )
-            jumps = []
-            for ck, clbl in cats:
-                cnt = len(by_cat.get(ck, []))
-                if cnt:
-                    hdr = f"{clbl} ({cnt})"
-                    jumps.append(f"[{clbl} ({fmt_num(cnt, lang, root=root)})](#{anchor_id(hdr)})")
-            out.append(stat_lbl + (" · " + " · ".join(jumps) if jumps else ""))
-            out.append("")
-            if not progs:
-                out.append(empty_msg)
-            else:
+            rendered_notice = f"\n\n---\n{notice_tpl.replace('{cc}', cc.lower())}\n"
+
+            def _render_self_sections(items_all: list, include_jumps: bool) -> list[str]:
+                by_cat = defaultdict(list)
+                for p in items_all:
+                    by_cat[p["category"]].append(p)
+                sec: list[str] = []
+                if include_jumps:
+                    jumps = []
+                    for ck, clbl in cats:
+                        cnt = len(by_cat.get(ck, []))
+                        if cnt:
+                            hdr = f"{clbl} ({cnt})"
+                            jumps.append(f"[{clbl} ({fmt_num(cnt, lang, root=root)})](#{anchor_id(hdr)})")
+                    if jumps:
+                        sec.extend([" · ".join(jumps), ""])
                 for ck, clbl in cats:
                     items = by_cat.get(ck, [])
                     if not items:
@@ -273,22 +261,88 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                     items.sort(key=lambda x: clean_display_name(x["name"], country_en, is_global).lower())
                     active_items = [p for p in items if p["program_type"] == "active"]
                     passive_items = [p for p in items if p["program_type"] == "passive"]
-                    out.append(f"## {clbl} ({fmt_num(len(items), lang, root=root)})")
-                    out.append("")
+                    sec.append(f"## {clbl} ({fmt_num(len(items), lang, root=root)})")
+                    sec.append("")
                     for p in active_items:
-                        out.append(render_self_entry(p, country_en, is_global, lang, "../../../", ui=ui))
-                        out.append("")
+                        sec.append(render_self_entry(p, country_en, is_global, lang, "../../../", ui=ui))
+                        sec.append("")
                     if passive_items:
-                        out.append(f"### {passive_heading_lbl} ({fmt_num(len(passive_items), lang, root=root)})")
-                        out.append("")
-                        out.append(passive_warn)
-                        out.append("")
+                        sec.append(f"### {passive_heading_lbl} ({fmt_num(len(passive_items), lang, root=root)})")
+                        sec.append("")
+                        sec.append(passive_warn)
+                        sec.append("")
                         for p in passive_items:
-                            out.append(render_self_entry(p, country_en, is_global, lang, "../../../", ui=ui))
-                            out.append("")
+                            sec.append(render_self_entry(p, country_en, is_global, lang, "../../../", ui=ui))
+                            sec.append("")
+                return sec
 
-            rendered_notice = f"\n\n---\n{notice_tpl.replace('{cc}', cc.lower())}\n"
-            (dir_root / "self-hosted" / lang / f"{c['slug']}.md").write_text("\n".join(out).rstrip() + rendered_notice, encoding="utf-8")
+            n_passive = sum(1 for p in progs if p["program_type"] == "passive")
+            n_active = len(progs) - n_passive
+            stat_lbl = (
+                f"**{fmt_num(n_active, lang, root=root)} {active_stat_lbl}** · "
+                f"**{fmt_num(n_passive, lang, root=root)} {passive_stat_lbl}**"
+            )
+            nav_line = " · ".join([
+                f"[{back_lbl}]({back_path})",
+                f"[{guide_lbl}]({guide_path})",
+                f"[{other_lbl}](../{other_lang}/{slug}.md)",
+            ])
+
+            if len(progs) > SELF_SPLIT_THRESHOLD:
+                chunks: dict[str, list] = defaultdict(list)
+                for p in progs:
+                    nm = clean_display_name(p["name"], country_en, is_global).strip()
+                    ch = nm[:1].lower() if nm and nm[0] in string.ascii_letters else "other"
+                    chunks[ch].append(p)
+                keys = sorted(chunks, key=lambda k: (k == "other", k))
+
+                idx_lines = [f"# {title}", "", nav_line, "", stat_lbl, ""]
+                for key in keys:
+                    chunk_items = chunks[key]
+                    label = "#" if key == "other" else key.upper()
+                    idx_lines.append(f"- [{label}]({slug}-{key}.md) ({fmt_num(len(chunk_items), lang, root=root)})")
+
+                    all_letters_lbl = "Semua huruf" if lang == "id" else "All letters"
+                    chunk_nav = " · ".join([
+                        f"[{back_lbl}]({back_path})",
+                        f"[{guide_lbl}]({guide_path})",
+                        f"[{all_letters_lbl}]({slug}.md)",
+                        f"[{other_lbl}](../{other_lang}/{slug}-{key}.md)",
+                    ])
+                    cp_passive = sum(1 for p in chunk_items if p["program_type"] == "passive")
+                    cp_active = len(chunk_items) - cp_passive
+                    cp_stat = (
+                        f"**{fmt_num(cp_active, lang, root=root)} {active_stat_lbl}** · "
+                        f"**{fmt_num(cp_passive, lang, root=root)} {passive_stat_lbl}**"
+                    )
+                    chunk_lines = [
+                        f"# {title}: {label} ({fmt_num(len(chunk_items), lang, root=root)})",
+                        "",
+                        chunk_nav,
+                        "",
+                        cp_stat,
+                        "",
+                        *_render_self_sections(chunk_items, include_jumps=False),
+                    ]
+                    (out_dir / f"{slug}-{key}.md").write_text(
+                        "\n".join(chunk_lines).rstrip() + rendered_notice,
+                        encoding="utf-8",
+                    )
+
+                (out_dir / f"{slug}.md").write_text(
+                    "\n".join(idx_lines).rstrip() + rendered_notice,
+                    encoding="utf-8",
+                )
+            else:
+                out = [f"# {title}", "", nav_line, "", stat_lbl, ""]
+                if not progs:
+                    out.append(empty_msg)
+                else:
+                    out.extend(_render_self_sections(progs, include_jumps=True))
+                (out_dir / f"{slug}.md").write_text(
+                    "\n".join(out).rstrip() + rendered_notice,
+                    encoding="utf-8",
+                )
 
     build_country_indexes(dir_root, programs, countries, root=root)
 
