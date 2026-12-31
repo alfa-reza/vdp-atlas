@@ -2,13 +2,19 @@
 """Validator for platform datasets (data/platforms/*.json) and scope sidecars
 (data/platforms/scopes/*.json).
 
-Supports both schemas during migration:
+Supports all active schema versions during migration:
 - Compact schema (schema_version omitted or 1): single compact record shape
   for platforms that have not moved to a per-platform schema yet.
 - Per-platform schema (schema_version: 2): shared hosted or minimal external
   core plus strict per-platform `platform_data` extensions
   (schema/platforms/<platform>.schema.json) and required scope asset sidecars
   (data/platforms/scopes/<platform>.json) for hosted platforms.
+- Reconciled per-platform schema (schema_version: 3): expanded schemas for
+  the initial five platforms (`hackerone-hosted`, `hackerone-external`,
+  `bugcrowd`, `intigriti`, `yeswehack`) after reconciling deferred structured
+  fields from the raw-data audit; schema_version 2 remains accepted for
+  those five datasets until production sync writes their updated payloads
+  and sidecars.
 
 Platform entries are synced automatically from vdp-atlas-scraper, not
 hand-verified, so safe_harbor is never "explicit", country_code is a
@@ -225,7 +231,7 @@ SCOPE_ASSET_REQUIRED_EXTRA_FIELDS: dict[str, set[str]] = {
     },
 }
 
-INITIAL_V3_PLATFORMS = {
+RECONCILED_PLATFORMS = {
     "hackerone-hosted",
     "hackerone-external",
     "bugcrowd",
@@ -233,7 +239,16 @@ INITIAL_V3_PLATFORMS = {
     "yeswehack",
 }
 
-PLATFORM_DATA_V3_REQUIRED: dict[str, set[str]] = {
+YESWEHACK_ASSET_VALUES = {
+    "DEFAULT",
+    "VERY_LOW",
+    "LOW",
+    "MEDIUM",
+    "HIGH",
+    "CRITICAL",
+}
+
+PLATFORM_DATA_RECONCILED_REQUIRED: dict[str, set[str]] = {
     "hackerone-hosted": {
         "handle", "native_id", "team_state", "triage_active",
         "base_bounty", "currency", "started_accepting_at", "launched_at",
@@ -287,7 +302,7 @@ PLATFORM_DATA_V3_REQUIRED: dict[str, set[str]] = {
     },
 }
 
-SCOPE_ASSET_V3_EXTRA_FIELDS: dict[str, set[str]] = {
+SCOPE_ASSET_RECONCILED_EXTRA_FIELDS: dict[str, set[str]] = {
     "hackerone-hosted": {
         "eligible_for_bounty", "id", "max_severity",
         "confidentiality_requirement", "integrity_requirement",
@@ -302,8 +317,8 @@ SCOPE_ASSET_V3_EXTRA_FIELDS: dict[str, set[str]] = {
     "yeswehack": {"scope_type_name", "asset_value"},
 }
 
-SCOPE_ASSET_V3_REQUIRED_EXTRA_FIELDS: dict[str, set[str]] = {
-    k: set(v) for k, v in SCOPE_ASSET_V3_EXTRA_FIELDS.items()
+SCOPE_ASSET_RECONCILED_REQUIRED_EXTRA_FIELDS: dict[str, set[str]] = {
+    k: set(v) for k, v in SCOPE_ASSET_RECONCILED_EXTRA_FIELDS.items()
 }
 
 URL_RE = re.compile(r"^https?://[^\s]+$")
@@ -374,12 +389,12 @@ def _is_nullable_url(val: object) -> bool:
     return val is None or (isinstance(val, str) and bool(URL_RE.match(val)))
 
 
-def _validate_platform_data_v3(platform: str, pdata: object, where: str, errors: list[str]) -> None:
+def _validate_platform_data_reconciled(platform: str, pdata: object, where: str, errors: list[str]) -> None:
     if not isinstance(pdata, dict):
         errors.append(f"{where}: platform_data must be an object")
         return
 
-    req = PLATFORM_DATA_V3_REQUIRED[platform]
+    req = PLATFORM_DATA_RECONCILED_REQUIRED[platform]
     _check_exact_keys(pdata, req, f"{where}.platform_data", errors)
 
     if platform == "hackerone-hosted":
@@ -1485,9 +1500,9 @@ def _validate_scope_asset(
     if not isinstance(asset, dict):
         errors.append(f"{where}: asset must be an object")
         return
-    if schema_version == 3 and platform in SCOPE_ASSET_V3_EXTRA_FIELDS:
-        extra_fields = SCOPE_ASSET_V3_EXTRA_FIELDS[platform]
-        required_extra = SCOPE_ASSET_V3_REQUIRED_EXTRA_FIELDS[platform]
+    if schema_version == 3 and platform in SCOPE_ASSET_RECONCILED_EXTRA_FIELDS:
+        extra_fields = SCOPE_ASSET_RECONCILED_EXTRA_FIELDS[platform]
+        required_extra = SCOPE_ASSET_RECONCILED_REQUIRED_EXTRA_FIELDS[platform]
     else:
         extra_fields = SCOPE_ASSET_EXTRA_FIELDS.get(platform, set())
         required_extra = SCOPE_ASSET_REQUIRED_EXTRA_FIELDS.get(platform, set())
@@ -1538,9 +1553,14 @@ def _validate_scope_asset(
             if "source" in asset and not _is_nullable_url(asset.get("source")):
                 errors.append(f"{where}: source must be http(s) URL or null")
     if platform == "yeswehack" and schema_version == 3:
-        for k in ("scope_type_name", "asset_value"):
-            if k in asset and not _is_nullable_str(asset.get(k)):
-                errors.append(f"{where}: {k} must be string or null")
+        if "scope_type_name" in asset and not _is_nullable_str(asset.get("scope_type_name")):
+            errors.append(f"{where}: scope_type_name must be string or null")
+        if "asset_value" in asset:
+            aval = asset.get("asset_value")
+            if aval is not None and (not isinstance(aval, str) or aval not in YESWEHACK_ASSET_VALUES):
+                errors.append(
+                    f"{where}: asset_value must be one of {sorted(YESWEHACK_ASSET_VALUES)} or null"
+                )
     if platform == "immunefi":
         if "is_primacy_of_impact" in asset and not _is_nullable_bool(asset.get("is_primacy_of_impact")):
             errors.append(f"{where}: is_primacy_of_impact must be boolean or null")
@@ -1752,7 +1772,7 @@ def validate_platforms(data_dir: pathlib.Path) -> list[str]:
         if schema_version == 2 and platform not in PER_PLATFORM_PLATFORMS:
             errors.append(f"{pfile.name}: per-platform schema is not yet defined for {platform}")
             continue
-        if schema_version == 3 and platform not in INITIAL_V3_PLATFORMS:
+        if schema_version == 3 and platform not in RECONCILED_PLATFORMS:
             errors.append(f"{pfile.name}: schema_version 3 is not defined for {platform}")
             continue
 
@@ -1856,7 +1876,7 @@ def validate_platforms(data_dir: pathlib.Path) -> list[str]:
             if schema_version == 2:
                 _validate_platform_data(platform, e.get("platform_data"), where, errors)
             elif schema_version == 3:
-                _validate_platform_data_v3(platform, e.get("platform_data"), where, errors)
+                _validate_platform_data_reconciled(platform, e.get("platform_data"), where, errors)
 
     _validate_scope_sidecars(plat_dir, platform_meta, errors)
     return errors

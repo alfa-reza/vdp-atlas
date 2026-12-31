@@ -1707,11 +1707,11 @@ class TestValidatePlatforms(unittest.TestCase):
         for plat, spath in schema_files.items():
             sdoc = json.loads(spath.read_text(encoding="utf-8"))
             pdata_schema = sdoc["properties"]["programs"]["items"]["properties"]["platform_data"]
-            expected_sv = 3 if plat in vp.INITIAL_V3_PLATFORMS else 2
+            expected_sv = 3 if plat in vp.RECONCILED_PLATFORMS else 2
             self.assertEqual(expected_sv, sdoc["properties"]["schema_version"]["const"], plat)
             expected_keys = (
-                vp.PLATFORM_DATA_V3_REQUIRED[plat]
-                if plat in vp.INITIAL_V3_PLATFORMS
+                vp.PLATFORM_DATA_RECONCILED_REQUIRED[plat]
+                if plat in vp.RECONCILED_PLATFORMS
                 else vp.PLATFORM_DATA_REQUIRED[plat]
             )
             self.assertEqual(expected_keys, set(pdata_schema["required"]), plat)
@@ -2134,9 +2134,9 @@ class TestValidatePlatforms(unittest.TestCase):
         # Standoff365 asset ids are integers, unlike the string ids above.
         asset_types_by_platform = {"standoff365": {"id": NI}}
         expected_asset_extras = dict(vp.SCOPE_ASSET_EXTRA_FIELDS)
-        expected_asset_extras.update(vp.SCOPE_ASSET_V3_EXTRA_FIELDS)
+        expected_asset_extras.update(vp.SCOPE_ASSET_RECONCILED_EXTRA_FIELDS)
         expected_asset_required = dict(vp.SCOPE_ASSET_REQUIRED_EXTRA_FIELDS)
-        expected_asset_required.update(vp.SCOPE_ASSET_V3_REQUIRED_EXTRA_FIELDS)
+        expected_asset_required.update(vp.SCOPE_ASSET_RECONCILED_REQUIRED_EXTRA_FIELDS)
         for plat, extras in expected_asset_extras.items():
             def_name = "asset_" + plat.replace("-", "_")
             node = sdefs[def_name]
@@ -2148,6 +2148,8 @@ class TestValidatePlatforms(unittest.TestCase):
             expected_types = {k: asset_types[k] for k in expected_keys}
             expected_types.update(asset_types_by_platform.get(plat, {}))
             check_types(node["properties"], expected_types, def_name)
+        ywh_asset_val = sdefs["asset_yeswehack"]["properties"]["asset_value"]
+        self.assertEqual(vp.YESWEHACK_ASSET_VALUES | {None}, set(ywh_asset_val["enum"]))
         base_node = sdefs["asset_base"]
         self.assertEqual({"target", "type"}, set(base_node["required"]))
         self.assertIs(False, base_node.get("additionalProperties"))
@@ -2604,8 +2606,8 @@ class TestValidatePlatforms(unittest.TestCase):
 
 
 
-    def test_initial_five_v3_valid_and_invalid_payloads(self) -> None:
-        def build_v3_tree(data_dir: pathlib.Path) -> None:
+    def test_initial_five_reconciled_valid_and_invalid_payloads(self) -> None:
+        def build_reconciled_tree(data_dir: pathlib.Path) -> None:
             _build_valid_fixture_tree(data_dir)
             _write_json(
                 data_dir / "platforms" / "hackerone-hosted.json",
@@ -3023,11 +3025,11 @@ class TestValidatePlatforms(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as tmp:
             data_dir = pathlib.Path(tmp) / "data"
-            build_v3_tree(data_dir)
+            build_reconciled_tree(data_dir)
             self.assertEqual([], vp.validate_platforms(data_dir))
 
             def assert_bad(mutate, needle: str) -> None:
-                build_v3_tree(data_dir)
+                build_reconciled_tree(data_dir)
                 mutate(data_dir)
                 errs = vp.validate_platforms(data_dir)
                 self.assertTrue(any(needle in e for e in errs), f"Expected {needle!r} in {errs}")
@@ -3042,7 +3044,7 @@ class TestValidatePlatforms(unittest.TestCase):
 
             # Sidecar schema_version mismatch
             assert_bad(mod("scopes/yeswehack.json", lambda d: d.__setitem__("schema_version", 2)), "schema_version 2 != primary 3")
-            # v3 rejected on non-initial platform
+            # Reconciled schema_version 3 rejected on platforms that do not define it
             assert_bad(mod("immunefi.json", lambda d: d.__setitem__("schema_version", 3)), "schema_version 3 is not defined")
             # H1 hosted invalid field & missing asset field
             assert_bad(mod("hackerone-hosted.json", lambda d: d["programs"][0]["platform_data"].__setitem__("response_efficiency_percentage", -1)), "response_efficiency_percentage")
@@ -3058,10 +3060,11 @@ class TestValidatePlatforms(unittest.TestCase):
             assert_bad(mod("intigriti.json", lambda d: d["programs"][0]["platform_data"]["testing_requirements"].__setitem__("automated_tooling", -1)), "automated_tooling")
             assert_bad(mod("intigriti.json", lambda d: d["programs"][0]["platform_data"]["bounty_tables"][0]["ranges"][0].pop("min_score")), "missing keys min_score")
             assert_bad(mod("scopes/intigriti.json", lambda d: d["scopes"]["ig-acme-app"]["in_scope"][0].__setitem__("source", "ftp://bad")), "source must be http(s) URL")
-            # YesWeHack invalid stats & reward_grid & missing asset_value
+            # YesWeHack invalid stats, reward_grid, missing asset_value, and invalid asset_value enum
             assert_bad(mod("yeswehack.json", lambda d: d["programs"][0]["platform_data"]["stats"].__setitem__("total_reports", -1)), "total_reports")
             assert_bad(mod("yeswehack.json", lambda d: d["programs"][0]["platform_data"]["reward_grid"].pop("critical")), "missing keys critical")
             assert_bad(mod("scopes/yeswehack.json", lambda d: d["scopes"]["ywh-acme"]["in_scope"][0].pop("asset_value")), "missing asset keys asset_value")
+            assert_bad(mod("scopes/yeswehack.json", lambda d: d["scopes"]["ywh-acme"]["in_scope"][0].__setitem__("asset_value", "EXTREME")), "asset_value must be one of")
 
 
 if __name__ == "__main__":

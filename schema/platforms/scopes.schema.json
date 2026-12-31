@@ -210,7 +210,11 @@
         "target": {"type": "string", "minLength": 1},
         "type": {"type": "string", "minLength": 1},
         "scope_type_name": {"type": ["string", "null"]},
-        "asset_value": {"type": ["string", "null"]}
+        "asset_value": {
+          "type": ["string", "null"],
+          "enum": ["DEFAULT", "VERY_LOW", "LOW", "MEDIUM", "HIGH", "CRITICAL", null],
+          "description": "Asset value tier joining directly to the matching lowercased reward_grid key."
+        }
       }
     },
     "asset_immunefi": {
