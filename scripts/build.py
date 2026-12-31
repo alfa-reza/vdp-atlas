@@ -263,11 +263,6 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                     jumps.append(f"[{clbl} ({fmt_num(cnt, lang, root=root)})](#{anchor_id(hdr)})")
             out.append(stat_lbl + (" · " + " · ".join(jumps) if jumps else ""))
             out.append("")
-            if progs:
-                # Legend lists only icons this page's entries actually use.
-                lg = legend(lang, "../../../", page_icons_self(progs, lang), ui=ui)
-                if lg:
-                    out.extend([lg, ""])
             if not progs:
                 out.append(empty_msg)
             else:
@@ -282,6 +277,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                     out.append("")
                     for p in active_items:
                         out.append(render_self_entry(p, country_en, is_global, lang, "../../../", ui=ui))
+                        out.append("")
                     if passive_items:
                         out.append(f"### {passive_heading_lbl} ({fmt_num(len(passive_items), lang, root=root)})")
                         out.append("")
@@ -289,6 +285,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                         out.append("")
                         for p in passive_items:
                             out.append(render_self_entry(p, country_en, is_global, lang, "../../../", ui=ui))
+                            out.append("")
 
             rendered_notice = f"\n\n---\n{notice_tpl.replace('{cc}', cc.lower())}\n"
             (dir_root / "self-hosted" / lang / f"{c['slug']}.md").write_text("\n".join(out).rstrip() + rendered_notice, encoding="utf-8")

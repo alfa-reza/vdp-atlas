@@ -13,13 +13,11 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
-from dataset import EXTERNAL_PLATFORMS, PLATFORM_NAMES, load_platform_docs  # noqa: E402,F401
+from dataset import EXTERNAL_PLATFORMS, PLATFORM_NAMES, load_platform_docs, load_platform_scopes  # noqa: E402,F401
 from render import (  # noqa: E402
     alpha_anchor,
     alpha_nav,
     esc_text,
-    legend,
-    page_icons_hosted,
     render_external_entry,
     render_hosted_entry,
 )
@@ -48,7 +46,15 @@ def _footer(base: str, stem: str | None = None, has_scopes: bool = False) -> lis
     ]
 
 
-def _render_hosted_page(name: str, entries: list, synced_at: str, index_stem: str | None = None) -> list[str]:
+def _render_hosted_page(
+    name: str,
+    entries: list,
+    synced_at: str,
+    index_stem: str | None = None,
+    *,
+    scopes: dict | None = None,
+    scope_sidecar_link: str = "",
+) -> list[str]:
     nav = "[Back to Home](../../README.md) · [Platform Index](README.md) · [Researcher Guide](../../GUIDE.md)"
     if index_stem:
         nav += f" · [All letters]({index_stem}.md)"
@@ -60,14 +66,10 @@ def _render_hosted_page(name: str, entries: list, synced_at: str, index_stem: st
         f"> [!NOTE]\n> **{fmt_num(len(entries))} public programs** synced from {esc_text(name)} (last synced `{synced_at}`). "
         "Entries are automated scraper listings for initial discovery only; verify live scope, rewards, "
         "eligibility, and safe harbor directly on the platform before testing. Hosted listings are not "
-        "counted as hand-verified self-hosted programs. Only the program link, bounty/safe-harbor "
-        "icons when present, and submission state are shown here; full scraper metadata remains in the platform JSON.",
+        "counted as hand-verified self-hosted programs. Expand any entry for the synced record; "
+        "individual scope targets remain in the scope sidecar JSON.",
         "",
     ]
-    # Legend lists only icons this page's entries actually use.
-    lg = legend("en", "../../", page_icons_hosted(entries))
-    if lg:
-        lines.extend([lg, ""])
     show_alpha = not index_stem and len(entries) >= 100
     if show_alpha:
         lines.append(f"**Jump to letter:** {alpha_nav([e.get('name', '') for e in entries])}")
@@ -84,7 +86,14 @@ def _render_hosted_page(name: str, entries: list, synced_at: str, index_stem: st
                 seen.add(ch)
                 lines.append(alpha_anchor(nm))
                 lines.append("")
-        lines.append(render_hosted_entry(e, "../../"))
+        pid = str(e.get("id", ""))
+        lines.append(render_hosted_entry(
+            e,
+            "../../",
+            scope_data=(scopes or {}).get(pid),
+            scope_sidecar_link=scope_sidecar_link,
+        ))
+        lines.append("")
     return lines
 
 
@@ -103,8 +112,9 @@ def _render_external_page(name: str, entries: list, synced_at: str, index_stem: 
         "other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.",
         "",
     ]
-    # No icon legend: external entries carry no icons.
-    lines.extend(render_external_entry(e) for e in entries)
+    for e in entries:
+        lines.append(render_external_entry(e))
+        lines.append("")
     return lines
 
 
@@ -209,17 +219,19 @@ def build_platforms(root: pathlib.Path) -> int:
                 lines.extend(_footer("../../", stem, has_scopes=has_scopes))
                 (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
         else:
+            scopes = load_platform_scopes(root, stem) if has_scopes else {}
+            sidecar_link = f"../../data/platforms/scopes/{stem}.json" if has_scopes else ""
             hosted_rows.append(f"| [{esc_text(name)}]({stem}.md) | {fmt_num(len(entries))} | `{synced_at}` |")
             if len(entries) > SPLIT_THRESHOLD:
-                def make_hosted_page(key, chunk_entries, _name=name, _stem=stem, _synced=synced_at):
-                    lines = _render_hosted_page(_name, chunk_entries, _synced, index_stem=_stem)
+                def make_hosted_page(key, chunk_entries, _name=name, _stem=stem, _synced=synced_at, _sc=scopes, _sl=sidecar_link):
+                    lines = _render_hosted_page(_name, chunk_entries, _synced, index_stem=_stem, scopes=_sc, scope_sidecar_link=_sl)
                     lines[0] = f"# {_name} programs: {key.upper()} ({fmt_num(len(chunk_entries))})"
                     return lines
                 _write_split(out_dir, stem, entries, active_stems, make_hosted_page,
                              lambda rows, total, _n=name, _s=synced_at, _stem=stem: _render_hosted_index(_n, rows, total, _s, _stem),
                              has_scopes=has_scopes)
             else:
-                lines = _render_hosted_page(name, entries, synced_at)
+                lines = _render_hosted_page(name, entries, synced_at, scopes=scopes, scope_sidecar_link=sidecar_link)
                 lines.extend(_footer("../../", stem, has_scopes=has_scopes))
                 (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
 
