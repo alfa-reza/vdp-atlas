@@ -30,7 +30,8 @@ def check_v2(pdata, where, errors):
 
 def check_v3(pdata, where, errors):
     loc = f"{where}.platform_data"
-    check_fields(pdata, loc, errors, nonempty=["handle"],
+    check_fields(pdata, loc, errors, colon=True, nonempty=["handle"])
+    check_fields(pdata, loc, errors,
                  strings=["native_id", "team_state", "currency", "response_efficiency_indicator"],
                  bools=["triage_active", "allows_bounty_splitting", "allows_private_disclosure",
                         "offers_swag", "bounty_table_use_range"],

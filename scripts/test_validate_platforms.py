@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import pathlib
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -2634,6 +2635,59 @@ class TestValidatePlatforms(unittest.TestCase):
                 _write_json(path, doc)
                 errs = vp.validate_platforms(data_dir)
                 self.assertTrue(any("bad synced_at" in e for e in errs), errs)
+
+    def test_malformed_enum_values_rejected_not_crash(self) -> None:
+        # Deliberate change: list/dict enum values used to raise TypeError
+        # on main; they now produce normal validation errors.
+        cases = [
+            ("platforms/bugcrowd.json", "category", [1], "invalid category"),
+            ("platforms/bugcrowd.json", "category", {"x": 1}, "invalid category"),
+            ("platforms/issuehunt.json", "program_type", [1], "program_type"),
+            ("platforms/issuehunt.json", "program_type", {"x": 1}, "program_type"),
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir = pathlib.Path(tmp) / "data"
+            for rel, key, value, needle in cases:
+                with self.subTest(rel=rel, key=key, value=value):
+                    _build_valid_fixture_tree(data_dir)
+                    path = data_dir / rel
+                    doc = json.loads(path.read_text(encoding="utf-8"))
+                    doc["programs"][0]["platform_data"][key] = value
+                    _write_json(path, doc)
+                    errs = vp.validate_platforms(data_dir)
+                    self.assertTrue(any(needle in e for e in errs), (needle, errs))
+
+    def test_sidecar_impossible_synced_at_rejected(self) -> None:
+        # Same impossible date in primary and sidecar, so a synced_at
+        # mismatch alone cannot satisfy this assertion.
+        with tempfile.TemporaryDirectory() as tmp:
+            data_dir = pathlib.Path(tmp) / "data"
+            _build_valid_fixture_tree(data_dir)
+            for rel in ("platforms/bugbop.json", "platforms/scopes/bugbop.json"):
+                path = data_dir / rel
+                doc = json.loads(path.read_text(encoding="utf-8"))
+                doc["synced_at"] = "2026-02-30"
+                _write_json(path, doc)
+            errs = vp.validate_platforms(data_dir)
+            self.assertTrue(any("scopes/bugbop.json: bad synced_at" in e for e in errs), errs)
+
+    def test_package_and_script_import_modes(self) -> None:
+        # Both `python3 -m scripts.validate_platforms` and importing the
+        # module as scripts.validate_platforms must work from the repo root.
+        proc = subprocess.run(
+            [sys.executable, "-c",
+             "from scripts.validate_platforms import validate_platforms, SAFE_HARBOR; print('import-ok')"],
+            cwd=REPO_ROOT, capture_output=True, text=True, timeout=60,
+        )
+        self.assertEqual(0, proc.returncode, proc.stderr)
+        self.assertIn("import-ok", proc.stdout)
+        with tempfile.TemporaryDirectory() as tmp:
+            proc = subprocess.run(
+                [sys.executable, "-m", "scripts.validate_platforms", tmp],
+                cwd=REPO_ROOT, capture_output=True, text=True, timeout=60,
+            )
+            self.assertEqual(0, proc.returncode, proc.stderr)
+            self.assertIn("platform validation OK: 0", proc.stdout)
 
     def test_initial_five_reconciled_valid_and_invalid_payloads(self) -> None:
         def build_reconciled_tree(data_dir: pathlib.Path) -> None:
