@@ -2,12 +2,12 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/intigriti.schema.json",
   "title": "VDP Atlas Intigriti Programs (per-platform schema)",
-  "description": "Per-platform schema for data/platforms/intigriti.json, aligned with both the Researcher API and legacy public scrape. Scope assets (including bounty_tier) live in data/platforms/scopes/intigriti.json.",
+  "description": "Per-platform schema (schema_version: 3) for data/platforms/intigriti.json, aligned with both the Researcher API and legacy public scrape. Scope assets (including bounty_tier, id, company_asset_id, required_skills, and source) live in data/platforms/scopes/intigriti.json.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "platform", "synced_at", "programs"],
   "properties": {
-    "schema_version": {"const": 2},
+    "schema_version": {"const": 3},
     "platform": {"const": "intigriti"},
     "synced_at": {"$ref": "core.schema.json#/$defs/synced_at"},
     "programs": {
@@ -20,29 +20,120 @@
             "type": "object",
             "additionalProperties": false,
             "required": [
-              "company_handle", "handle", "native_id", "status",
-              "confidentiality_level", "tac_required", "two_factor_required",
-              "min_bounty_currency", "scope_updated_at"
+              "company_handle", "company_name", "company_sustainable",
+              "handle", "native_id", "status", "confidentiality_level",
+              "tac_required", "two_factor_required", "industry",
+              "industry_name", "program_type", "min_bounty_currency",
+              "created_at", "last_submission_at", "last_updated_at",
+              "scope_updated_at", "allow_collaboration", "skip_triage",
+              "award_rep", "has_updates", "average_payout", "total_payout",
+              "accepted_submission_count", "submission_count",
+              "testing_requirements", "bounty_tables"
             ],
             "properties": {
               "company_handle": {"type": "string", "minLength": 1},
+              "company_name": {"type": ["string", "null"]},
+              "company_sustainable": {"type": ["boolean", "null"]},
               "handle": {"type": "string", "minLength": 1},
               "native_id": {"type": ["string", "null"]},
               "status": {"type": ["string", "null"]},
               "confidentiality_level": {"type": ["string", "null"]},
               "tac_required": {"type": ["boolean", "null"]},
               "two_factor_required": {"type": ["boolean", "null"]},
+              "industry": {"type": ["string", "null"]},
+              "industry_name": {"type": ["string", "null"]},
+              "program_type": {"type": ["string", "null"]},
               "min_bounty_currency": {"type": ["string", "null"]},
+              "created_at": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+              },
+              "last_submission_at": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+              },
+              "last_updated_at": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$"
+              },
               "scope_updated_at": {
                 "type": ["string", "null"],
                 "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$",
                 "description": "UTC ISO-8601 timestamp of the latest scope version."
+              },
+              "allow_collaboration": {"type": ["boolean", "null"]},
+              "skip_triage": {"type": ["boolean", "null"]},
+              "award_rep": {"type": ["boolean", "null"]},
+              "has_updates": {"type": ["boolean", "null"]},
+              "average_payout": {"$ref": "#/$defs/money_amount"},
+              "total_payout": {"$ref": "#/$defs/money_amount"},
+              "accepted_submission_count": {"type": ["integer", "null"], "minimum": 0},
+              "submission_count": {"type": ["integer", "null"], "minimum": 0},
+              "testing_requirements": {
+                "oneOf": [
+                  {"type": "null"},
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["automated_tooling", "intigriti_me", "request_header", "user_agent"],
+                    "properties": {
+                      "automated_tooling": {"type": ["integer", "null"], "minimum": 0},
+                      "intigriti_me": {"type": ["boolean", "null"]},
+                      "request_header": {"type": ["string", "null"]},
+                      "user_agent": {"type": ["string", "null"]}
+                    }
+                  }
+                ]
+              },
+              "bounty_tables": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["bounty_tier_id", "bounty_tier", "currency", "ranges"],
+                  "properties": {
+                    "bounty_tier_id": {"type": ["integer", "null"]},
+                    "bounty_tier": {"type": ["string", "null"]},
+                    "currency": {"type": ["string", "null"]},
+                    "ranges": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "required": ["min_score", "max_score", "min_bounty", "max_bounty", "currency"],
+                        "properties": {
+                          "min_score": {"type": ["number", "null"]},
+                          "max_score": {"type": ["number", "null"]},
+                          "min_bounty": {"type": ["number", "null"]},
+                          "max_bounty": {"type": ["number", "null"]},
+                          "currency": {"type": ["string", "null"]}
+                        }
+                      }
+                    }
+                  }
+                }
               }
             }
           }
         },
         "unevaluatedProperties": false
       }
+    }
+  },
+  "$defs": {
+    "money_amount": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["value", "currency"],
+          "properties": {
+            "value": {"type": ["number", "null"]},
+            "currency": {"type": ["string", "null"]}
+          }
+        }
+      ]
     }
   }
 }
