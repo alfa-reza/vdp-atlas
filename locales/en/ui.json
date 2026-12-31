@@ -6,20 +6,6 @@
     "english_name": "English"
   },
   "number_thousands_sep": ",",
-  "icons": {
-    "coins": "Monetary bounty",
-    "shield": "Safe harbor: stated/partial (as stated, not verified)",
-    "shield-check": "Safe harbor: explicit (verified)",
-    "trophy": "Hall of Fame",
-    "certificate": "Certificate",
-    "award": "Public credit",
-    "mail": "Appreciation letter",
-    "gift": "Swag / token reward",
-    "lock": "Restricted or invite-only (see text)",
-    "inbox": "Passive reporting only, no testing authorization",
-    "badge-check": "CVE credit",
-    "chart-column": "Leaderboard"
-  },
   "recognition": {
     "hall_of_fame": "Hall of Fame",
     "thanks": "Thank-you credit",
@@ -53,8 +39,6 @@
     "closed_channel": "Closed, Paused, Invite-Only, or Non-Institutional Channels"
   },
   "labels": {
-    "icon_legend_title": "Icon legend",
-    "icon_legend_note": "*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*",
     "partial_tag": "(partial)",
     "passive_tag": "(passive)",
     "back_to_home": "Back to Home",

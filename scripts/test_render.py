@@ -5,10 +5,12 @@ from __future__ import annotations
 import pathlib
 import re
 import sys
+import tempfile
 import unittest
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 
+import build  # noqa: E402
 import render  # noqa: E402
 
 
@@ -180,6 +182,110 @@ class TestRenderPanels(unittest.TestCase):
         self.assertIn("- Email: sec@example.org", out)
         self.assertIn("- Team handle: openclass", out)
         self.assertIsNone(re.search(r"<img\b", out))
+
+
+class TestBuildDirectoryTitles(unittest.TestCase):
+    def test_country_and_split_global_titles_not_leaked(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            countries = [
+                {"country_code": "ID", "slug": "Indonesia", "name_en": "Indonesia", "name_id": "Indonesia"},
+                {
+                    "country_code": "GLOBAL",
+                    "slug": "global",
+                    "name_en": "Global & Multi-Country Programs",
+                    "name_id": "Program Global & Lintas Negara",
+                },
+            ]
+            dnt = [
+                {
+                    "id": "dnt-1",
+                    "entity": "Do Not Test Example",
+                    "country_code": "ID",
+                    "category": "testing_prohibited",
+                    "source_url": "https://example.invalid",
+                    "summary_en": "Testing prohibited.",
+                    "summary_id": "Pengujian dilarang.",
+                    "last_checked": "2026-12-31",
+                }
+            ]
+            programs = [
+                {
+                    "id": "id-active",
+                    "name": "Acme ID",
+                    "country_code": "ID",
+                    "category": "company",
+                    "program_type": "active",
+                    "official_url": "https://acme.id/security",
+                    "channels": ["email"],
+                    "languages": ["ID"],
+                    "safe_harbor": "none",
+                    "recognition": ["none"],
+                    "reward": "none",
+                    "source": "vdp-atlas",
+                    "notes": {"en": "", "id": ""},
+                },
+                {
+                    "id": "global-a",
+                    "name": "Alpha Global",
+                    "country_code": "GLOBAL",
+                    "category": "company",
+                    "program_type": "active",
+                    "official_url": "https://alpha.example/security",
+                    "channels": ["email"],
+                    "languages": ["EN"],
+                    "safe_harbor": "none",
+                    "recognition": ["none"],
+                    "reward": "none",
+                    "source": "vdp-atlas",
+                    "notes": {"en": "", "id": ""},
+                },
+                {
+                    "id": "global-b",
+                    "name": "Beta Passive",
+                    "country_code": "GLOBAL",
+                    "category": "company",
+                    "program_type": "passive",
+                    "official_url": "https://beta.example/security",
+                    "channels": ["email"],
+                    "languages": ["EN"],
+                    "safe_harbor": "none",
+                    "recognition": ["none"],
+                    "reward": "none",
+                    "source": "vdp-atlas",
+                    "notes": {"en": "", "id": ""},
+                },
+            ]
+            # Write minimal locales so build_directory loads UI cleanly.
+            for lang in ("en", "id"):
+                loc = root / "locales" / lang
+                loc.mkdir(parents=True, exist_ok=True)
+                src_ui = pathlib.Path(__file__).resolve().parent.parent / "locales" / lang / "ui.json"
+                (loc / "ui.json").write_text(src_ui.read_text(encoding="utf-8"), encoding="utf-8")
+
+            orig_threshold = build.SELF_SPLIT_THRESHOLD
+            try:
+                build.SELF_SPLIT_THRESHOLD = 1
+                build.build_directory(root, programs, countries, dnt)
+            finally:
+                build.SELF_SPLIT_THRESHOLD = orig_threshold
+
+            en_id_md = (root / "directory/self-hosted/en/Indonesia.md").read_text(encoding="utf-8")
+            id_id_md = (root / "directory/self-hosted/id/Indonesia.md").read_text(encoding="utf-8")
+            self.assertEqual(en_id_md.splitlines()[0], "# Indonesia")
+            self.assertEqual(id_id_md.splitlines()[0], "# Indonesia")
+
+            en_glob = (root / "directory/self-hosted/en/global.md").read_text(encoding="utf-8")
+            id_glob = (root / "directory/self-hosted/id/global.md").read_text(encoding="utf-8")
+            self.assertEqual(en_glob.splitlines()[0], "# Global & Multi-Country Programs")
+            self.assertEqual(id_glob.splitlines()[0], "# Program Global & Lintas Negara")
+            self.assertIn("- [A](global-a.md) (1: 1 active / 0 passive)", en_glob)
+            self.assertIn("- [B](global-b.md) (1: 0 aktif / 1 pasif)", id_glob)
+
+            en_glob_a = (root / "directory/self-hosted/en/global-a.md").read_text(encoding="utf-8")
+            id_glob_a = (root / "directory/self-hosted/id/global-a.md").read_text(encoding="utf-8")
+            self.assertEqual(en_glob_a.splitlines()[0], "# Global & Multi-Country Programs: A (1)")
+            self.assertEqual(id_glob_a.splitlines()[0], "# Program Global & Lintas Negara: A (1)")
 
 
 if __name__ == "__main__":

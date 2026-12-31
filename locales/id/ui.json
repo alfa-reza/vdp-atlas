@@ -6,20 +6,6 @@
     "english_name": "Indonesian"
   },
   "number_thousands_sep": ".",
-  "icons": {
-    "coins": "Bounty berbayar",
-    "shield": "Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)",
-    "shield-check": "Safe harbor: eksplisit (terverifikasi)",
-    "trophy": "Hall of Fame",
-    "certificate": "Sertifikat",
-    "award": "Kredit publik",
-    "mail": "Surat apresiasi",
-    "gift": "Suvenir / imbalan token",
-    "lock": "Terbatas atau khusus undangan (lihat teks)",
-    "inbox": "Pelaporan pasif saja, tanpa izin pengujian",
-    "badge-check": "Kredit CVE",
-    "chart-column": "Papan peringkat"
-  },
   "recognition": {
     "hall_of_fame": "Hall of Fame",
     "thanks": "Ucapan terima kasih",
@@ -53,8 +39,6 @@
     "closed_channel": "Ditutup, Dijeda, Khusus Undangan, atau Kanal Bawaan Vendor"
   },
   "labels": {
-    "icon_legend_title": "Legenda ikon",
-    "icon_legend_note": "*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*",
     "partial_tag": "(parsial)",
     "passive_tag": "(pasif)",
     "back_to_home": "Kembali ke Beranda",

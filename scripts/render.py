@@ -27,41 +27,6 @@ from dataset import clean_display_name, is_uninformative, present_list, present_
 _REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 _UI_CACHE: dict[tuple[str, str, float, float], dict[str, Any]] = {}
 
-# Icons are local thesvg UI SVG files under assets/icons/ (CC BY 4.0, see
-# notice/README.md), referenced as <img> tags because GitHub strips inline
-# <svg> from Markdown. Every icon carries a meaningful localized alt/title
-# (screen readers and hover), and important state is always repeated as
-# text next to the icon, never carried by the icon alone. Icon colors are
-# mid-tone fills chosen to stay legible on GitHub's light and dark themes.
-ICON_LABEL = {
-    "coins": ("Monetary bounty", "Bounty berbayar"),
-    "shield": ("Safe harbor: stated/partial (as stated, not verified)", "Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"),
-    "shield-check": ("Safe harbor: explicit (verified)", "Safe harbor: eksplisit (terverifikasi)"),
-    "trophy": ("Hall of Fame", "Hall of Fame"),
-    "certificate": ("Certificate", "Sertifikat"),
-    "award": ("Public credit", "Kredit publik"),
-    "mail": ("Appreciation letter", "Surat apresiasi"),
-    "gift": ("Swag / token reward", "Suvenir / imbalan token"),
-    "lock": ("Restricted or invite-only (see text)", "Terbatas atau khusus undangan (lihat teks)"),
-    "inbox": ("Passive reporting only, no testing authorization", "Pelaporan pasif saja, tanpa izin pengujian"),
-    "badge-check": ("CVE credit", "Kredit CVE"),
-    "chart-column": ("Leaderboard", "Papan peringkat"),
-}
-# Canonical legend order; a page legend only lists icons it actually uses.
-LEGEND_ORDER = [
-    "coins", "shield", "shield-check", "trophy", "certificate", "award",
-    "mail", "gift", "badge-check", "chart-column", "lock", "inbox",
-]
-
-RECOGNITION_ICONS = {
-    "hall_of_fame": "trophy",
-    "certificate": "certificate",
-    "letter": "mail",
-    "swag": "gift",
-    "thanks": "award",
-    "cve": "badge-check",
-    "leaderboard": "chart-column",
-}
 RECOGNITION_LABEL = {
     "en": {"hall_of_fame": "Hall of Fame", "thanks": "Thank-you credit", "letter": "Appreciation letter",
            "certificate": "Certificate", "cve": "CVE credit", "leaderboard": "Leaderboard",
@@ -109,11 +74,6 @@ def _ui_str(ui: dict[str, Any], section: str, key: str, default: str) -> str:
     return default
 
 
-def icon_label(name: str, lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> str:
-    fallback = ICON_LABEL.get(name, ("", ""))[1 if lang == "id" else 0]
-    return _ui_str(_get_ui(lang, root, ui), "icons", name, fallback)
-
-
 def recognition_label(key: str, lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> str:
     fallback = RECOGNITION_LABEL.get(lang, RECOGNITION_LABEL["en"]).get(key, "")
     return _ui_str(_get_ui(lang, root, ui), "recognition", key, fallback)
@@ -129,18 +89,6 @@ def safe_harbor_label(key: str, lang: str = "en", root: pathlib.Path | None = No
     return _ui_str(_get_ui(lang, root, ui), "safe_harbor", key, fallback)
 
 
-def icon(
-    name: str,
-    lang: str = "en",
-    base: str = "",
-    *,
-    root: pathlib.Path | None = None,
-    ui: dict[str, Any] | None = None,
-) -> str:
-    label = icon_label(name, lang, root, ui).replace('"', "&quot;")
-    return f'<img src="{base}assets/icons/{name}.svg" width="16" height="16" alt="{label}" title="{label}">'
-
-
 def _restriction_text(p: dict, lang: str = "en") -> str:
     """Extract restriction text from either multilingual or single-lang hydrated programs."""
     restr = p.get("restriction")
@@ -149,20 +97,6 @@ def _restriction_text(p: dict, lang: str = "en") -> str:
     if "description" in restr:
         return present_str(restr.get("description"))
     return present_str(restr.get(lang) or restr.get(i18n.BASE_LANG))
-
-
-def page_icons_self(programs, lang: str = "en") -> set:
-    used: set = set()
-    for p in programs:
-        used.update(self_entry_icons(p, lang))
-    return used
-
-
-def page_icons_hosted(entries) -> set:
-    used: set = set()
-    for e in entries:
-        used.update(hosted_entry_icons(e))
-    return used
 
 
 def esc_text(s) -> str:
@@ -179,49 +113,6 @@ def link(name, url) -> str:
     label = label.replace("[", "\\[").replace("]", "\\]")
     url = present_str(url)
     return f"[{label}]({safe_url(url)})" if url else f"**{label}**"
-
-
-def legend(
-    lang: str = "en",
-    icon_base: str = "",
-    icons=None,
-    *,
-    root: pathlib.Path | None = None,
-    ui: dict[str, Any] | None = None,
-) -> str:
-    """Collapsed icon legend listing only ``icons`` (default: all known).
-
-    Pages pass the set of icons their entries actually use, so a legend
-    never documents icons that cannot appear there (e.g. no legend at all
-    on external-reference pages, whose entries carry no icons).
-    """
-    wanted = [n for n in LEGEND_ORDER if icons is None or n in icons]
-    if not wanted:
-        return ""
-    ui_doc = _get_ui(lang, root, ui)
-    title = _ui_str(
-        ui_doc,
-        "labels",
-        "icon_legend_title",
-        "Legenda ikon" if lang == "id" else "Icon legend",
-    )
-    rows = [f"- {icon(name, lang, icon_base, ui=ui_doc)} {icon_label(name, lang, ui=ui_doc)}" for name in wanted]
-    default_note = (
-        "*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*"
-        if lang == "id"
-        else "*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*"
-    )
-    note = _ui_str(ui_doc, "labels", "icon_legend_note", default_note)
-    return "\n".join([
-        "<details>",
-        f"<summary><strong>{title}</strong></summary>",
-        "",
-        *rows,
-        "",
-        note,
-        "",
-        "</details>",
-    ])
 
 
 def alpha_nav(names, prefix: str = "letter") -> str:
@@ -242,52 +133,6 @@ def alpha_anchor(name: str, prefix: str = "letter") -> str:
 
 
 _ASCII_LETTERS = string.ascii_letters
-
-
-def _dedup_icons(icons: list[str]) -> list[str]:
-    seen: list[str] = []
-    for i in icons:
-        if i and i not in seen:
-            seen.append(i)
-    return seen
-
-
-def self_entry_icons(p: dict, lang: str = "en") -> list[str]:
-    """Icons shown on a self-hosted entry headline, deduplicated.
-
-    Deduplication matters: 'swag' recognition and a 'token' reward both
-    map to the gift icon, and the lock icon must appear at most once even
-    though restrictions are rendered separately from the flag icons.
-    """
-    icons: list[str] = []
-    if p.get("program_type") == "passive":
-        icons.append("inbox")
-    if p.get("reward") == "paid":
-        icons.append("coins")
-    sh = present_str(p.get("safe_harbor"))
-    if sh == "explicit":
-        icons.append("shield-check")
-    elif sh == "partial":
-        icons.append("shield")
-    for rec in present_list(p.get("recognition")):
-        if rec in RECOGNITION_ICONS:
-            icons.append(RECOGNITION_ICONS[rec])
-    if p.get("reward") == "token":
-        icons.append("gift")
-    if _restriction_text(p, lang):
-        icons.append("lock")
-    return _dedup_icons(icons)
-
-
-def hosted_entry_icons(e: dict) -> list[str]:
-    icons: list[str] = []
-    if e.get("offers_bounties") is True:
-        icons.append("coins")
-    if present_str(e.get("safe_harbor")) in ("stated", "partial"):
-        icons.append("shield")
-    if present_str(e.get("submission_state")) == "invite_only":
-        icons.append("lock")
-    return _dedup_icons(icons)
 
 
 # Volatile/UI-only platform_data keys omitted from rendered panels to avoid daily diff churn.

@@ -232,6 +232,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
             passive_warn = _ui_val(ui, "pages", "country", "passive_warning", default=def_passive_warn)
             empty_msg = _ui_val(ui, "pages", "country", "empty_message", default=def_empty)
             notice_tpl = _ui_val(ui, "pages", "country", "auto_notice", default=def_notice)
+            title = _country_name(c, lang)
 
             out_dir = dir_root / "self-hosted" / lang
             slug = c["slug"]
@@ -296,11 +297,19 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                     chunks[ch].append(p)
                 keys = sorted(chunks, key=lambda k: (k == "other", k))
 
+                active_word = _ui_val(ui, "labels", "active", default="aktif" if lang == "id" else "active")
+                passive_word = _ui_val(ui, "labels", "passive", default="pasif" if lang == "id" else "passive")
                 idx_lines = [f"# {title}", "", nav_line, "", stat_lbl, ""]
                 for key in keys:
                     chunk_items = chunks[key]
                     label = "#" if key == "other" else key.upper()
-                    idx_lines.append(f"- [{label}]({slug}-{key}.md) ({fmt_num(len(chunk_items), lang, root=root)})")
+                    cp_passive = sum(1 for p in chunk_items if p["program_type"] == "passive")
+                    cp_active = len(chunk_items) - cp_passive
+                    idx_lines.append(
+                        f"- [{label}]({slug}-{key}.md) ({fmt_num(len(chunk_items), lang, root=root)}: "
+                        f"{fmt_num(cp_active, lang, root=root)} {active_word} / "
+                        f"{fmt_num(cp_passive, lang, root=root)} {passive_word})"
+                    )
 
                     all_letters_lbl = "Semua huruf" if lang == "id" else "All letters"
                     chunk_nav = " · ".join([
@@ -309,8 +318,6 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                         f"[{all_letters_lbl}]({slug}.md)",
                         f"[{other_lbl}](../{other_lang}/{slug}-{key}.md)",
                     ])
-                    cp_passive = sum(1 for p in chunk_items if p["program_type"] == "passive")
-                    cp_active = len(chunk_items) - cp_passive
                     cp_stat = (
                         f"**{fmt_num(cp_active, lang, root=root)} {active_stat_lbl}** · "
                         f"**{fmt_num(cp_passive, lang, root=root)} {passive_stat_lbl}**"
