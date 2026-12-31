@@ -28,7 +28,7 @@ class TestRenderPanels(unittest.TestCase):
         self.assertEqual(out.count("<details>"), 1)
         self.assertEqual(out.count("</details>"), 1)
 
-    def test_self_entry_en_id_field_parity_and_dedup_urls(self) -> None:
+    def test_self_entry_en_id_field_parity_and_separate_urls(self) -> None:
         prog = {
             "id": "id-example",
             "name": "Example Corp <Lab> & Co",
@@ -62,9 +62,13 @@ class TestRenderPanels(unittest.TestCase):
         self._assert_panel_structure(id_)
         self.assertEqual(_body_bullet_count(en), _body_bullet_count(id_))
 
-        # Identical official_url and policy_url combined into one bullet.
-        self.assertIn("- Official URL / Policy: https://example.id/security", en)
-        self.assertIn("- URL resmi / Kebijakan: https://example.id/security", id_)
+        # Identical official_url and policy_url remain separate rows.
+        self.assertIn("- Official URL: https://example.id/security\n", en)
+        self.assertIn("- Policy: https://example.id/security/\n", en)
+        self.assertNotIn("Official URL / Policy", en)
+        self.assertIn("- URL resmi: https://example.id/security\n", id_)
+        self.assertIn("- Kebijakan: https://example.id/security/\n", id_)
+        self.assertNotIn("URL resmi / Kebijakan", id_)
 
         # Summary carries provenance + escaped HTML + localized text labels.
         en_summary = en.splitlines()[1]
@@ -144,6 +148,7 @@ class TestRenderPanels(unittest.TestCase):
                 "poc_per_type_and_severity": ["websites_and_applications - critical"],
                 "responsible_publication_category": "category_2",
                 "kyc": True,
+                "team_state": "public_mode",
                 "launch_date": "2024-07-30T16:00:00Z",
                 "known_issues": [{"id": 1530, "description": "Known bug"}],
                 "logo_url": "https://example.com/logo.png",
@@ -186,6 +191,8 @@ class TestRenderPanels(unittest.TestCase):
         self.assertIn("websites and applications - critical", out)
         self.assertIn("category 2", out)
         self.assertIn("- KYC: yes", out)
+        self.assertIn("- Team state: Public", out)
+        self.assertNotIn("public_mode", out)
         self.assertIn("- Launch date: 2024-07-30", out)
         self.assertIn("id: 1530", out)
         self.assertNotIn("id: 1,530", out)
@@ -254,9 +261,12 @@ class TestRenderPanels(unittest.TestCase):
             self.assertIn(token, summary)
         self.assertNotIn("disclosure", summary)
         self.assertIn("- Program (external ref): https://hackerone.com/abbgroupnews", out)
-        self.assertIn("- Policy / Disclosure: https://example.org/policy", out)
+        self.assertIn("- Policy: https://example.org/policy\n", out)
+        self.assertIn("- Disclosure: https://example.org/policy/\n", out)
+        self.assertNotIn("Policy / Disclosure", out)
         self.assertIn("- External program ID: 2192", out)
         self.assertIn("- Team ID: 5094", out)
+        self.assertNotIn("- External program name:", out)
         self.assertNotIn("- Team name:", out)
         self.assertNotIn("- Team handle:", out)
         self.assertIsNone(re.search(r"<img\b", out))

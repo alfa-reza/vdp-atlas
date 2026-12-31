@@ -389,6 +389,7 @@ def _fmt_platform_data_groups(
     currency: str = "",
     *,
     dedup_external: bool = False,
+    entry_name: str = "",
 ) -> tuple[list[str], list[str], list[str], list[str]]:
     """Split platform_data into (reward_table_blocks, reward_lines, eligibility_lines, metadata_lines)."""
     if not isinstance(pd, dict):
@@ -403,6 +404,8 @@ def _fmt_platform_data_groups(
             skip_keys.add("team_name")
         if pd.get("team_handle") and pd.get("team_handle") == pd.get("external_program_handle"):
             skip_keys.add("team_handle")
+        if entry_name and pd.get("external_program_name") == entry_name:
+            skip_keys.add("external_program_name")
     for k in sorted(pd):
         if k in _VOLATILE_PLATFORM_KEYS or k in skip_keys:
             continue
@@ -428,7 +431,9 @@ def _fmt_platform_data_groups(
                 continue
         if k == "scope_groups":
             fv = _fmt_scope_groups(v)
-        elif k in ("eligibility_criteria", "program_type", "product_type", "project_type", "poc_per_type_and_severity", "responsible_publication_category"):
+        elif k == "team_state" and str(v).strip() == "public_mode":
+            fv = "Public"
+        elif k in ("eligibility_criteria", "program_type", "product_type", "project_type", "poc_per_type_and_severity", "responsible_publication_category", "team_state"):
             fv = _fmt_value(v, humanize=True, key_name=k)
         else:
             fv = _fmt_value(v, key_name=k)
@@ -524,8 +529,7 @@ def render_self_entry(
 
     body: list[str] = []
     links: list[str] = []
-    # 1. Links first, combining identical URLs.
-    seen_urls: dict[str, int] = {}
+    # 1. Links first (one field per row, even when URLs match).
     for field, key, en_def, id_def in (
         ("official_url", "official_url", "Official URL", "URL resmi"),
         ("policy_url", "policy_url", "Policy", "Kebijakan"),
@@ -535,17 +539,8 @@ def render_self_entry(
         ("hall_of_fame_url", "hall_of_fame_url", "Hall of Fame", "Hall of Fame"),
     ):
         val = present_str(p.get(field))
-        if not val:
-            continue
-        norm = _norm_url(val)
-        lbl = L(key, en_def, id_def)
-        if norm in seen_urls:
-            idx = seen_urls[norm]
-            existing_lbl, existing_url = links[idx][2:].split(": ", 1)
-            links[idx] = f"- {existing_lbl} / {lbl}: {existing_url}"
-        else:
-            seen_urls[norm] = len(links)
-            links.append(f"- {lbl}: {esc_text(val)}")
+        if val:
+            links.append(f"- {L(key, en_def, id_def)}: {esc_text(val)}")
     email = present_str(p.get("contact_email"))
     if email:
         links.append(f"- {L('contact_email', 'Email', 'Email')}: {esc_text(email)}")
@@ -753,20 +748,17 @@ def render_external_entry(e: dict) -> str:
         summary.append("contact")
 
     body: list[str] = []
-    # 1. Links first, combining identical URLs.
+    # 1. Links first (policy and disclosure kept separate even when identical).
     prog_url = present_str(e.get("program_url"))
     web_url = present_str(e.get("website"))
     if prog_url:
         body.append(f"- Program (external ref): {esc_text(prog_url)}")
     if web_url and _norm_url(web_url) != _norm_url(prog_url):
         body.append(f"- Website: {esc_text(web_url)}")
-    if policy and disclosure and _norm_url(disclosure) == _norm_url(policy):
-        body.append(f"- Policy / Disclosure: {esc_text(policy)}")
-    else:
-        if policy:
-            body.append(f"- Policy: {esc_text(policy)}")
-        if disclosure:
-            body.append(f"- Disclosure: {esc_text(disclosure)}")
+    if policy:
+        body.append(f"- Policy: {esc_text(policy)}")
+    if disclosure:
+        body.append(f"- Disclosure: {esc_text(disclosure)}")
     if email:
         body.append(f"- Email: {esc_text(email)}")
 
@@ -781,6 +773,7 @@ def render_external_entry(e: dict) -> str:
     tb_blocks, r_lines, e_lines, m_lines = _fmt_platform_data_groups(
         e.get("platform_data"),
         dedup_external=True,
+        entry_name=name,
     )
     body.extend(r_lines)
     body.extend(e_lines)
