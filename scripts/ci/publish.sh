@@ -47,6 +47,11 @@ for attempt in 1 2 3; do
   git reset --hard HEAD
   git checkout --detach "$base"
   git clean -fd
+  # main is source-only; a tracked directory here indicates a broken cutover.
+  if [[ -n "$(git ls-files directory/)" ]]; then
+    echo "Unexpected tracked directory/ on main; refusing to publish." >&2
+    exit 1
+  fi
   latest_stage_date=""
   parent="$base"
   if [[ -n "$stage" ]]; then
@@ -56,13 +61,25 @@ for attempt in 1 2 3; do
       parent="$stage"
       # The staging branch is automation-owned. Refuse foreign history, including
       # a stale pre-history-rewrite branch. Main is never force-pushed.
-      while IFS='|' read -r author subject; do
-        [[ -z "$author" ]] && continue
-        if [[ "$author" != "$bot_email" || "$subject" != "chore(platforms): daily staging sync ("* ]]; then
-          echo "Unexpected commit on sync/platforms; inspect before continuing." >&2
-          exit 1
+      while IFS='|' read -r commit author subject; do
+        [[ -z "$commit" ]] && continue
+        if [[ "$author" == "$bot_email" ]]; then
+          case "$subject" in
+            "chore(platforms): daily staging sync ("*) continue ;;
+            "chore(directory): weekly staging snapshot ("*)
+              # A reset snapshot is a single child of main, and only adds
+              # directory pages and generated READMEs. Never accept unrelated bot changes.
+              if [[ "$(git rev-list --parents -n 1 "$commit" | wc -w)" == 2 ]] &&
+                 git merge-base --is-ancestor "$commit^" "$base" &&
+                 git diff --quiet "$commit^" "$commit" -- . ':(exclude)directory/**' \
+                   ':(exclude)README.md' ':(exclude,glob)locales/*/README.md'; then
+                continue
+              fi ;;
+          esac
         fi
-      done < <(git log "$base..$stage" --format='%ae|%s')
+        echo "Unexpected commit on sync/platforms; inspect before continuing." >&2
+        exit 1
+      done < <(git log "$base..$stage" --format='%H|%ae|%s')
       # Do not overwrite changes to platform JSON that arrived on main after
       # staging diverged (for example a schema/data migration).
       common=$(git merge-base "$base" "$stage")
@@ -70,7 +87,7 @@ for attempt in 1 2 3; do
         echo "Platform JSON changed on main after staging diverged; reconcile before publishing." >&2
         exit 1
       fi
-      latest_stage_date=$(git log -1 --format=%s "$base..$stage" | sed -n 's/^chore(platforms): daily staging sync (\([0-9-]*\)).*/\1/p')
+      latest_stage_date=$(git log -1 --format=%s "$base..$stage" | sed -nE 's/^chore\((platforms|directory)\): (daily staging sync|weekly staging snapshot) \(([0-9-]*)\).*/\3/p')
       if [[ -n "$latest_stage_date" && "$scrape_date" < "$latest_stage_date" ]]; then
         echo "Scrape workspace predates latest staging sync; refusing replay." >&2
         exit 1
@@ -87,9 +104,20 @@ for attempt in 1 2 3; do
   # The scraper-side module only materializes guarded datasets locally.
   sync_report=$(env -u GITHUB_TOKEN -u GITLAB_TOKEN -u CODEBERG_TOKEN -u GIT_AUTH_TOKEN python3 "$workspace/sync_to_atlas.py" "$workspace/platforms" "$PWD")
   printf '%s\n' "$sync_report"
-  env -u GITHUB_TOKEN -u GITLAB_TOKEN -u CODEBERG_TOKEN -u GIT_AUTH_TOKEN bash scripts/ci/check.sh
-  git add -A -- data/platforms README.md ':(glob)locales/*/README.md' directory/
-  tree=$(git write-tree)
+  # Always start with a fresh directory render, so deleted countries/locales
+  # and stale chunks cannot survive a rebuild or a ref-race retry.
+  stage_dir=$(mktemp -d "$tmp/directory.XXXXXX")
+  env -u GITHUB_TOKEN -u GITLAB_TOKEN -u CODEBERG_TOKEN -u GIT_AUTH_TOKEN bash scripts/ci/check.sh "$stage_dir"
+  git add -A -- data/platforms README.md ':(glob)locales/*/README.md'
+  main_tree=$(git write-tree)
+  # Data sync dates may stay unchanged on a no-change or partial scrape;
+  # staging also records which day's validated build its directory represents.
+  env -u GITHUB_TOKEN -u GITLAB_TOKEN -u CODEBERG_TOKEN -u GIT_AUTH_TOKEN python3 scripts/build.py . --staging-readmes "$scrape_date"
+  git add -A -- README.md ':(glob)locales/*/README.md'
+  rm -rf directory
+  mv "$stage_dir" directory
+  git add -f -- directory/
+  stage_tree=$(git write-tree)
   # sync_to_atlas.py reports per-platform guards even when its exit status is
   # successful (other platforms were accepted). Never land that partial result.
   weekly_ready=0
@@ -115,26 +143,36 @@ PYCOUNTS
   # the next week, but cannot produce another main commit for the same Sunday.
   landed_today=$(git log --first-parent -1 --format=%H --grep="^chore(platforms): weekly platform sync (.* to $scrape_date)$" "$base")
   # On Sunday UTC land the current validated data as one ordinary main commit.
-  # Reset the automation-owned staging ref atomically with that landing.
+  # Reset staging to a fresh directory snapshot atop that main commit,
+  # publishing both distinct trees atomically. Readers never lose directory/.
   if [[ "$weekday" == 7 && "$weekly_ready" == 1 && -z "$landed_today" ]]; then
-    if [[ "$tree" == "$(git rev-parse "$base^{tree}")" ]]; then
+    if [[ "$main_tree" == "$(git rev-parse "$base^{tree}")" ]]; then
       published="$base"
     else
       summary=""
       first_date="$scrape_date"
       if [[ -n "$stage" ]]; then
-        summary=$(git log --reverse --format='%s%n%b' "$base..$stage")
-        first_date=$(git log --reverse --format=%s "$base..$stage" | sed -n 's/^chore(platforms): daily staging sync (\([0-9-]*\)).*/\1/p' | sed -n '1p')
+        summary=$(git log --reverse --grep='^chore(platforms): daily staging sync (' --format='%s%n%b' "$base..$stage")
+        first_date=$(git log --reverse --grep='^chore(platforms): daily staging sync (' --format=%s "$base..$stage" | sed -n 's/^chore(platforms): daily staging sync (\([0-9-]*\)).*/\1/p' | sed -n '1p')
         first_date=${first_date:-$scrape_date}
       fi
-      published=$(git commit-tree "$tree" -p "$base" \
+      published=$(git commit-tree "$main_tree" -p "$base" \
         -m "chore(platforms): weekly platform sync ($first_date to $scrape_date)" \
         -m "Daily staging commits:" -m "${summary:-No prior staging changes.}" \
         -m "Scraper: $scraper_sha" -m "Scrape status: $scrape_status_report" -m "$sync_report" -m "$counts")
     fi
+    snapshot_subject="chore(directory): weekly staging snapshot ($scrape_date)"
+    if [[ -n "$stage" ]] && [[ "$(git show -s --format=%s "$stage")" == "$snapshot_subject" ]] &&
+       [[ "$(git rev-parse "$stage^")" == "$published" ]] &&
+       [[ "$(git rev-parse "$stage^{tree}")" == "$stage_tree" ]]; then
+      snapshot="$stage"
+    else
+      snapshot=$(git commit-tree "$stage_tree" -p "$published" -m "$snapshot_subject" \
+        -m "Scraper: $scraper_sha" -m "$sync_report" -m "$counts")
+    fi
     # No force update of main; only the staging ref uses an explicit lease.
     if git push --atomic --force-with-lease="$stage_ref:$stage" origin \
-      "$published:refs/heads/main" "$published:$stage_ref"; then
+      "$published:refs/heads/main" "$snapshot:$stage_ref"; then
       break
     fi
   else
@@ -144,14 +182,14 @@ PYCOUNTS
     fi
     # Keep staging history until weekly landing; incorporate current main
     # ancestry and use its tree plus the latest staged platform data.
-    if [[ "$tree" == "$(git rev-parse "$parent^{tree}")" && "$latest_stage_date" == "$scrape_date" ]] && git merge-base --is-ancestor "$base" "$parent"; then
+    if [[ "$stage_tree" == "$(git rev-parse "$parent^{tree}")" && "$latest_stage_date" == "$scrape_date" ]] && git merge-base --is-ancestor "$base" "$parent"; then
       candidate="$parent"
     else
       parents=(-p "$parent")
       if ! git merge-base --is-ancestor "$base" "$parent"; then
         parents+=(-p "$base")
       fi
-      candidate=$(git commit-tree "$tree" "${parents[@]}" \
+      candidate=$(git commit-tree "$stage_tree" "${parents[@]}" \
         -m "chore(platforms): daily staging sync ($scrape_date)" -m "Scraper: $scraper_sha" -m "Scrape status: $scrape_status_report" -m "$sync_report" -m "$counts")
     fi
     if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$base" ]]; then

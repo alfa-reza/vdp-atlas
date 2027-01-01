@@ -30,15 +30,21 @@ jobs:
             echo "Platform datasets are managed by Atlas CircleCI. Submit self-hosted programs under data/self-hosted/."
             exit 1
           fi
+      - name: Reject tracked directory output on main
+        run: |
+          if [ -n "$(git ls-files directory/)" ]; then
+            echo "directory/ is published only on sync/platforms. Do not commit it to main."
+            exit 1
+          fi
       - name: Validate, build, and smoke-test
         run: bash scripts/ci/check.sh
       - name: Test publishing against disposable local Git repositories
         run: |
           bash scripts/ci/test_scrape.sh
           bash scripts/ci/test_publish.sh
-      - name: Require generated outputs in the PR
+      - name: Require regenerated READMEs in the PR
         run: |
-          if [ -n "$(git status --porcelain README.md ':(glob)locales/*/README.md' directory/)" ]; then
-            echo "Run python3 scripts/build.py . and commit the generated files to this PR."
+          if [ -n "$(git status --porcelain README.md ':(glob)locales/*/README.md')" ]; then
+            echo "Run python3 scripts/build.py . and commit only the generated READMEs to this PR."
             exit 1
           fi

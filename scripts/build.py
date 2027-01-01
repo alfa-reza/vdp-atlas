@@ -6,11 +6,13 @@ keep self-hosted, platform-hosted and external pages visually consistent.
 """
 from __future__ import annotations
 
+import argparse
 import os
 import pathlib
 import re
 import sys
 from collections import defaultdict
+from datetime import date
 from typing import Any
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -51,6 +53,12 @@ DNT_GROUPS = (
 
 CIRCLECI_BADGE = ("[![CircleCI](https://dl.circleci.com/status-badge/img/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main.svg?style=svg)]"
                   "(https://dl.circleci.com/status-badge/redirect/circleci/Vudu9MpoarwXHDeg4LDXw7/FFbjtPzXd3m2tACKMordgH/tree/main)")
+
+# The generated directory lives on staging, including when browsed from mirrors.
+STAGING_TREE = "https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms"
+STAGING_BLOB = "https://github.com/alfa-reza/vdp-atlas/blob/sync/platforms"
+# Set to the deployed public website URL when available.
+WEBSITE_URL: str | None = None
 
 
 def anchor_id(text: str) -> str:
@@ -100,14 +108,13 @@ def navigation(*links: str) -> str:
     return " · ".join(link for link in links if link)
 
 
-def report_stale_locale_pages(root: pathlib.Path, langs: list[str]) -> None:
-    directory = root / "directory"
+def report_stale_locale_pages(root: pathlib.Path, langs: list[str], directory: pathlib.Path) -> None:
     stale = [p for p in (directory / "self-hosted").glob("*")
              if p.is_dir() and p.name not in langs]
-    expected = {dnt_path(root, lang) for lang in langs}
+    expected = {directory / dnt_path(root, lang).name for lang in langs}
     stale.extend(p for p in directory.glob("do-not-test*.md") if p not in expected)
     for path in sorted(stale):
-        print(f"WARNING: stale generated locale output: {path.relative_to(root)}; remove it if the locale was retired.", file=sys.stderr)
+        print(f"WARNING: stale generated locale output: {pathlib.Path('directory') / path.relative_to(directory)}; remove it if the locale was retired.", file=sys.stderr)
 
 
 def _country_name_en(c: dict) -> str:
@@ -122,13 +129,17 @@ def _dnt_summary(d: dict, lang: str) -> str:
     return str(d.get(f"summary_{lang}") or d.get("summary_en") or d.get("summary") or "")
 
 
-def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: list) -> None:
+def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: list,
+                    *, output_dir: pathlib.Path | None = None) -> None:
     root = pathlib.Path(root)
     dir_root = root / "directory"
+    # Keep navigation rooted at the published repository layout even when CI
+    # renders to a temporary directory outside the checkout.
+    out_dir = pathlib.Path(output_dir) if output_dir is not None else dir_root
     langs = i18n.list_locales(root)
-    report_stale_locale_pages(root, langs)
+    report_stale_locale_pages(root, langs, out_dir)
     for sub in langs:
-        (dir_root / "self-hosted" / sub).mkdir(parents=True, exist_ok=True)
+        (out_dir / "self-hosted" / sub).mkdir(parents=True, exist_ok=True)
 
     ui_by_lang = {lang: i18n.load_ui(root, lang) for lang in langs}
     cmap = {c["country_code"]: c for c in countries}
@@ -176,7 +187,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                 cname = _country_name(c_obj, lang) if c_obj else d["country_code"]
                 lines.append(f"| [{esc_text(d['entity'])}]({d['source_url']}) | {esc_text(cname)} | {esc_text(_dnt_summary(d, lang))} |")
             lines.append("")
-        page.write_text("\n".join(lines).rstrip() + f"\n\n---\n{notice_line}\n", encoding="utf-8")
+        (out_dir / page.relative_to(dir_root)).write_text("\n".join(lines).rstrip() + f"\n\n---\n{notice_line}\n", encoding="utf-8")
 
     for c in countries:
         cc = c["country_code"]
@@ -250,9 +261,9 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                             out.append(render_self_entry(p, country_en, is_global, lang, "../../../", ui=ui))
 
             rendered_notice = f"\n\n---\n{notice_tpl.replace('{cc}', cc.lower())}\n"
-            page.write_text("\n".join(out).rstrip() + rendered_notice, encoding="utf-8")
+            (out_dir / page.relative_to(dir_root)).write_text("\n".join(out).rstrip() + rendered_notice, encoding="utf-8")
 
-    build_country_indexes(dir_root, programs, countries, root=root)
+    build_country_indexes(dir_root, programs, countries, root=root, output_dir=out_dir)
 
 
 def build_country_indexes(
@@ -260,6 +271,7 @@ def build_country_indexes(
     programs: list,
     countries: list,
     root: pathlib.Path | None = None,
+    *, output_dir: pathlib.Path | None = None,
 ) -> None:
     """Per-language country index pages (tables: counts are compared here).
 
@@ -268,6 +280,7 @@ def build_country_indexes(
     """
     dir_root = pathlib.Path(dir_root)
     repo_root = pathlib.Path(root) if root is not None else dir_root.parent
+    out_dir = pathlib.Path(output_dir) if output_dir is not None else dir_root
 
     active_counts: defaultdict = defaultdict(int)
     passive_counts: defaultdict = defaultdict(int)
@@ -343,13 +356,14 @@ def build_country_indexes(
                 f"| [{esc_text(_country_name(c, lang))}]({c['slug']}.md) | "
                 f"{fmt_num(passive_counts[c['country_code']], lang, root=repo_root)} |"
             )
-        (dir_root / "self-hosted" / lang / "README.md").write_text(
+        (out_dir / "self-hosted" / lang / "README.md").write_text(
             "\n".join(lines).rstrip() + f"\n\n---\n{notice_line}\n",
             encoding="utf-8",
         )
 
 
-def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list, platform_docs: list | None = None) -> None:
+def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list,
+                  platform_docs: list | None = None, *, staging_date: str | None = None) -> None:
     root = pathlib.Path(root)
     if platform_docs is None:
         platform_docs = load_platform_docs(root)
@@ -397,10 +411,11 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             f"| **{copy['row_total']}** | **{n(stats['total_raw_records'])}** |",
             "",
             " · ".join([
-                f"[{copy['link_browse_by_country']}]({prefix}directory/self-hosted/{lang}/README.md)",
-                f"[{copy['link_global_programs']}]({prefix}directory/self-hosted/{lang}/global.md)",
-                f"[{copy['link_hosted_platforms']}]({prefix}directory/platforms/README.md)",
-                f"[{copy['link_external_references']}]({prefix}directory/platforms/README.md#external-directories-unverified-references)",
+                *([f"[{copy['link_website']}]({WEBSITE_URL})"] if WEBSITE_URL else []),
+                f"[{copy['link_browse_by_country']}]({STAGING_BLOB}/directory/self-hosted/{lang}/README.md)",
+                f"[{copy['link_global_programs']}]({STAGING_BLOB}/directory/self-hosted/{lang}/global.md)",
+                f"[{copy['link_hosted_platforms']}]({STAGING_TREE}/directory/platforms)",
+                f"[{copy['link_external_references']}]({STAGING_BLOB}/directory/platforms/README.md#external-directories-unverified-references)",
             ]),
             "",
             copy["counts_disclaimer"],
@@ -422,6 +437,9 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
                 "",
             ])
 
+        if staging_date:
+            lines.extend([copy["staging_directory_date"].format(date=staging_date), ""])
+
         lines.extend([
             copy["platform_sync_cadence"],
             "",
@@ -429,7 +447,7 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             "",
             " · ".join([
                 f"[{guide_lbl}]({relative_link(page, guide_path(root, lang))})",
-                f"[Do-Not-Test]({relative_link(page, dnt_path(root, lang))})",
+                f"[Do-Not-Test]({STAGING_BLOB}/directory/{dnt_path(root, lang).name})",
                 f"[{copy['link_contributing']}]({prefix}CONTRIBUTING.md)",
             ]),
             "",
@@ -447,15 +465,28 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
 
 
 def main() -> None:
-    root = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(".")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("root", nargs="?", type=pathlib.Path, default=pathlib.Path("."))
+    output = parser.add_mutually_exclusive_group()
+    output.add_argument("--directory-output", type=pathlib.Path,
+                        help="Write directory pages here instead of ROOT/directory (links retain the published layout)")
+    output.add_argument("--staging-readmes", type=date.fromisoformat, metavar="YYYY-MM-DD",
+                        help="Regenerate only staging READMEs, with the UTC scrape date used for the directory build")
+    args = parser.parse_args()
+    root = args.root
     programs, countries, dnt = load_hydrated_dataset(root, lang="all")
     platform_docs = load_platform_docs(root)
 
-    build_directory(root, programs, countries, dnt)
+    if args.staging_readmes is not None:
+        build_readmes(root, programs, countries, dnt, platform_docs,
+                      staging_date=args.staging_readmes.isoformat())
+        return
+
+    build_directory(root, programs, countries, dnt, output_dir=args.directory_output)
     build_readmes(root, programs, countries, dnt, platform_docs)
 
     from build_platforms import build_platforms
-    build_platforms(root)
+    build_platforms(root, output_dir=args.directory_output / "platforms" if args.directory_output is not None else None)
 
     stats = compute_stats(programs, platform_docs, countries)
     print(f"Built {len(countries)*len(i18n.list_locales(root))} country/global listings + do-not-test tables + READMEs: "

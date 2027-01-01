@@ -170,8 +170,8 @@ def _write_split(out_dir, stem: str, entries: list, active_stems: set, make_page
     (out_dir / f"{stem}.md").write_text("\n".join(lines), encoding="utf-8")
 
 
-def build_platforms(root: pathlib.Path) -> int:
-    out_dir = root / "directory" / "platforms"
+def build_platforms(root: pathlib.Path, *, output_dir: pathlib.Path | None = None) -> int:
+    out_dir = pathlib.Path(output_dir) if output_dir is not None else root / "directory" / "platforms"
     out_dir.mkdir(parents=True, exist_ok=True)
     docs = load_platform_docs(root)
     try:

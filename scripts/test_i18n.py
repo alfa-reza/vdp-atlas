@@ -111,6 +111,20 @@ class LocaleIntegrationTest(unittest.TestCase):
                 self.assertIn(f"[Teste de idioma](do-not-test-{lang}.md)",
                               (root / f"directory/do-not-test{suffix}.md").read_text())
 
+            # Website, when deployed, precedes staging navigation in every locale.
+            # The per-branch build date is independent of the latest changed data.
+            with patch("build.WEBSITE_URL", "https://example.invalid"):
+                build_readmes(root, programs, countries, warnings, load_platform_docs(root),
+                              staging_date="2027-01-10")
+                for code in [*initial_langs, lang]:
+                    page = root / "README.md" if code == "en" else root / "locales" / code / "README.md"
+                    content = page.read_text()
+                    index = f"/sync/platforms/directory/self-hosted/{code}/README.md"
+                    self.assertLess(content.index("https://example.invalid"), content.index(index))
+                    self.assertIn("2027-01-10", content)
+            build_readmes(root, programs, countries, warnings, load_platform_docs(root))
+            self.assertNotIn("2027-01-10", (root / "README.md").read_text())
+
             # Test exact locale code selection and all export formats using the real CLI.
             with patch("builtins.input", side_effect=["1", "all", lang, "2"]):
                 cfg = export.run_wizard(programs, countries, export.Config(root=root))
