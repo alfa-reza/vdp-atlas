@@ -41,7 +41,7 @@ Open the [correction form](https://github.com/alfa-reza/vdp-atlas/issues/new?tem
 
 1. Fork and branch.
 2. Edit only `data/self-hosted/<country>.json` (e.g. `nl.json`, `global.json`) or `data/do-not-test.json`.
-3. Validate locally (below) and open the PR; generated pages rebuild after merge.
+3. Validate locally (below), run the builder, and commit generated pages together with the source changes before opening the PR. Rebase on current `main` and regenerate if CI reports stale output. Never edit generated output by hand.
 
 **One rule to know before you start:** the `portal` channel only *labels* the reporting route. It never makes a platform URL acceptable. If reports go through HackerOne etc. but the policy page is organisation-owned, record `portal`, yet every URL field, `domains[]`, and the contact-email domain must still be the organisation's own, never a platform host.
 
@@ -135,7 +135,7 @@ Translations live in sharded JSON overlays under `locales/<lang>/` (for example,
 1. Run `python3 scripts/i18n_sync.py --lang id --check` to list missing or stale entries (or `--extract worklist.json` to export them).
 2. Edit only the relevant files under `locales/<lang>/` (never hand-edit `locales/<lang>/README.md` or `directory/`).
 3. Run `python3 scripts/i18n_sync.py --lang id --update-hashes` so source hashes match the current English text.
-4. Validate with `python3 scripts/validate.py data` and `python3 scripts/i18n_sync.py --lang id --check`, then open a PR.
+4. Validate with `python3 scripts/validate.py data` and `python3 scripts/i18n_sync.py --lang id --check`, then run `python3 scripts/build.py .`, commit the generated files and open a PR.
 
 See [`locales/README.md`](locales/README.md) for the full overlay format, hash tracking rules, and instructions for starting a new locale. Adding locale files alone enables generated self-hosted pages and exports; hosted platform and external reference Markdown stays English-only.
 
@@ -150,3 +150,9 @@ Please don't edit `data/platforms/*.json` here. Those listings stay synced from 
 - Localization: [`locales/README.md`](locales/README.md) · [`scripts/i18n_sync.py`](scripts/i18n_sync.py)
 - Platform hosts: [`scripts/platforms.py`](scripts/platforms.py)
 - Countries: [`data/countries.json`](data/countries.json)
+
+## Automation
+
+See the [automation flow](.circleci/README.md) for the responsibilities of each CI workflow.
+
+Draft pull requests receive validation after they are marked ready for review.
