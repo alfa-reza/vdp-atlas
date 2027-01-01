@@ -7,6 +7,7 @@
     "program_type": "passive",
     "official_url": "https://devby.io/",
     "policy_url": null,
+    "organization_url": null,
     "contact_url": null,
     "contact_email": "security@devby.io",
     "securitytxt_url": "https://devby.io/.well-known/security.txt",

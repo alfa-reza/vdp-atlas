@@ -6,6 +6,7 @@
     "category": "company",
     "official_url": "https://www.lgt.com/",
     "policy_url": null,
+    "organization_url": null,
     "contact_url": null,
     "contact_email": "vulnerability-disclosure@lgt.com",
     "securitytxt_url": "https://www.lgt.com/.well-known/security.txt",

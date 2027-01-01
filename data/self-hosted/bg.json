@@ -5,7 +5,8 @@
     "country_code": "BG",
     "category": "company",
     "official_url": "https://www.a1.bg/mscontacts",
-    "policy_url": "https://www.a1.bg/mscontacts",
+    "policy_url": null,
+    "organization_url": null,
     "contact_url": "https://www.a1.bg/mscontacts",
     "contact_email": "responsible.disclosure@a1.group",
     "securitytxt_url": null,
@@ -44,7 +45,8 @@
     "category": "national_government",
     "program_type": "passive",
     "official_url": "https://www.govcert.bg/en/csirt-handbook/",
-    "policy_url": "https://www.govcert.bg/en/csirt-handbook/",
+    "policy_url": null,
+    "organization_url": null,
     "contact_url": null,
     "contact_email": "cert@govcert.bg",
     "securitytxt_url": null,
@@ -97,6 +99,7 @@
     "official_url": "https://ue-varna.bg/",
     "pgp_key_url": null,
     "policy_url": "https://bugbounty.ue-varna.bg/#bugSection",
+    "organization_url": null,
     "program_type": "active",
     "recognition": [
       "swag"
