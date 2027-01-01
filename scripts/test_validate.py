@@ -94,6 +94,10 @@ class UrlFieldSemanticsTest(unittest.TestCase):
             organization_url="https://hackerone.com/example"))
         self.assertTrue(any("organization_url points at platform host" in e for e in errors), errors)
 
+    def test_invalid_port_policy_url_is_rejected_without_crashing(self):
+        errors = _validate(_program(policy_url="https://example.com:bad/policy"))
+        self.assertTrue(any("invalid policy_url" in e for e in errors), errors)
+
     def test_normalize_url_for_equality_preserves_path_case(self):
         self.assertNotEqual(
             normalize_url_for_equality("https://example.com/Policy"),

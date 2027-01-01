@@ -6,8 +6,8 @@ import json
 import pathlib
 import re
 import sys
-from urllib.parse import urlparse
 from collections import Counter
+from urllib.parse import urlparse
 
 # The validator is normally run as `python3 scripts/validate.py`, which puts
 # scripts/ on sys.path. Add it explicitly so local imports work from any cwd.
@@ -79,7 +79,10 @@ def normalize_url_for_equality(url: str) -> str:
     host = (parsed.hostname or "").lower()
     if host.startswith("www."):
         host = host[4:]
-    port = parsed.port
+    try:
+        port = parsed.port
+    except ValueError:
+        port = -1
     if port in (80, 443):
         port = None
     netloc = host + (f":{port}" if port else "")
@@ -210,14 +213,26 @@ def validate_all(data_dir: pathlib.Path) -> list[str]:
         elif not c_em:
             errors.append(f"programs[{pid}]: must provide either official_url or contact_email")
         policy_u = p.get("policy_url")
-        if off_u and policy_u and normalize_url_for_equality(off_u) == normalize_url_for_equality(policy_u):
+        if (isinstance(off_u, str) and isinstance(policy_u, str) and off_u and policy_u
+                and normalize_url_for_equality(off_u) == normalize_url_for_equality(policy_u)):
             errors.append(
                 f"programs[{pid}]: policy_url duplicates official_url; "
                 "use null when there is no distinct policy URL"
             )
         for url_field in ("policy_url", "organization_url", "contact_url", "securitytxt_url", "hall_of_fame_url", "pgp_key_url"):
             url_val = p.get(url_field)
-            if url_val is not None and (not isinstance(url_val, str) or not URL_RE.match(url_val)):
+            if url_val is None:
+                continue
+            valid_url = isinstance(url_val, str) and bool(URL_RE.match(url_val))
+            if valid_url:
+                parsed_url = urlparse(url_val)
+                try:
+                    _ = parsed_url.port
+                except ValueError:
+                    valid_url = False
+                if not parsed_url.hostname:
+                    valid_url = False
+            if not valid_url:
                 errors.append(f"programs[{pid}]: invalid {url_field} {url_val!r}")
         if not p.get("channels") or not set(p["channels"]).issubset(VALID_CHANNELS):
             errors.append(f"programs[{pid}]: invalid channels {p.get('channels')}")
