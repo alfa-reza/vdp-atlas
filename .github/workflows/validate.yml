@@ -33,7 +33,9 @@ jobs:
       - name: Validate, build, and smoke-test
         run: bash scripts/ci/check.sh
       - name: Test publishing against disposable local Git repositories
-        run: bash scripts/ci/test_publish.sh
+        run: |
+          bash scripts/ci/test_scrape.sh
+          bash scripts/ci/test_publish.sh
       - name: Require generated outputs in the PR
         run: |
           if [ -n "$(git status --porcelain README.md ':(glob)locales/*/README.md' directory/)" ]; then

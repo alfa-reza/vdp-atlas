@@ -4,6 +4,9 @@ parameters:
   run_sync:
     type: boolean
     default: false
+  run_sync_dry_run:
+    type: boolean
+    default: false
 
 jobs:
   scrape:
@@ -32,8 +35,7 @@ jobs:
             cd /tmp/scraper
             bundle config set --local path vendor/bundle
             bundle check || bundle install --jobs=2 --retry=3
-            bash "$atlas/scripts/ci/scrape.sh"
-            mv /tmp/platforms-out /tmp/sync-workspace/platforms
+            bash "$atlas/scripts/ci/scrape.sh" /tmp/sync-workspace
       - save_cache:
           key: atlas-scraper-gems-v1-{{ checksum "/tmp/scraper/Gemfile.lock" }}
           paths:
@@ -43,8 +45,24 @@ jobs:
           paths:
             - scraper-sha
             - scrape-date
+            - scrape-status
             - sync_to_atlas.py
             - platforms
+
+  dry-run:
+    docker:
+      - image: cimg/python:3.12
+    resource_class: small
+    steps:
+      - checkout
+      - run:
+          name: Simulate staging and weekly landing in local Git repositories
+          command: |
+            bash scripts/ci/check.sh
+            bash scripts/ci/test_scrape.sh
+            bash scripts/ci/test_publish.sh
+            git clone --depth 1 --branch main https://github.com/alfa-reza/vdp-atlas-scraper.git /tmp/scraper
+            bash scripts/ci/test_publish_real.sh /tmp/scraper/scripts/sync_to_atlas.py
 
   publish-and-mirror:
     docker:
@@ -73,6 +91,7 @@ workflows:
     when:
       and:
         - << pipeline.parameters.run_sync >>
+        - not: << pipeline.parameters.run_sync_dry_run >>
         - equal: [main, << pipeline.git.branch >>]
         - or:
             - equal: [schedule, << pipeline.trigger.type >>]
@@ -80,3 +99,7 @@ workflows:
     jobs:
       - sync-and-mirror:
           serial-group: vdp-atlas/production
+  dry-run:
+    when: << pipeline.parameters.run_sync_dry_run >>
+    jobs:
+      - dry-run

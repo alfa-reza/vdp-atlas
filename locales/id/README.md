@@ -33,7 +33,9 @@ Angka menunjukkan jumlah record, bukan organisasi unik atau target pengujian yan
 
 [Data JSON](../../data/) · [Skema](../../schema/) · [Dokumentasi ekspor](../../data/README.md)
 
-Sinkronisasi platform terakhir: `2026-12-30`
+Sinkronisasi data platform terakhir dalam snapshot ini: `2026-12-30`
+
+Data platform di `main` diperbarui setiap minggu. Untuk pembaruan harian, lihat [direktori platform](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/directory/platforms) atau [data JSON mentah](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/data/platforms) di `sync/platforms`.
 
 ## Sumber Daya
 
