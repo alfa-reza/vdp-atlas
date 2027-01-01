@@ -1,11 +1,11 @@
 # VDP Atlas Dataset & Export Documentation
 
-Structured JSON files in `data/` are the canonical English single source of truth for VDP Atlas. Translations live separately in [`locales/`](../locales/), and all Markdown pages in [`directory/`](../directory/), `README.md`, and `locales/<lang>/README.md` are generated deterministically from `data/` and `locales/`.
+Structured JSON files in `data/` are the canonical English single source of truth for VDP Atlas. Translations live separately in [`locales/`](../locales/), and all Markdown pages in [`directory/`](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/directory/), `README.md`, and `locales/<lang>/README.md` are generated deterministically from `data/` and `locales/`.
 
 ## Structure
 
 - [`data/self-hosted/`](self-hosted/) — Hand-verified self-hosted VDPs, public bug bounties, and passive security reporting channels, split by country code (`global.json`, `id.json`, `us.json`, etc.). Uses canonical flat English text fields.
-- [`data/platforms/`](platforms/) — Automated daily platform syncs from `vdp-atlas-scraper` (hosted programs and external directory references). See [`data/platforms/README.md`](platforms/README.md).
+- [`data/platforms/`](platforms/) — Weekly snapshot on `main` of automated daily platform syncs from `vdp-atlas-scraper` (hosted programs and external directory references). See [`data/platforms/README.md`](platforms/README.md).
 - [`data/countries.json`](countries.json) — Country metadata (`country_code`, `name`, `slug`).
 - [`data/do-not-test.json`](do-not-test.json) — Verified high-risk targets and explicit testing prohibitions (`summary` in English).
 
@@ -45,11 +45,13 @@ python3 scripts/validate_platforms.py data
 
 ## Build Markdown Pages
 
-Regenerate `README.md`, `locales/<lang>/README.md`, and all `directory/` pages:
+Regenerate `README.md`, `locales/<lang>/README.md`, and all `directory/` pages for local preview:
 
 ```bash
 python3 scripts/build.py .
 ```
+
+Only commit the regenerated READMEs to `main`. The ignored `directory/` output is published daily to [`sync/platforms`](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/directory). To render into a separate location, pass `--directory-output /path/to/directory`.
 
 ## Export
 

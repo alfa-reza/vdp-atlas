@@ -85,9 +85,11 @@ publish
 first=$(ref "$stage_ref")
 test "$(ref "$main_ref")" = "$base"
 test "$(git -C "$atlas" rev-parse "$first:data/platforms")" != "$(git -C "$atlas" rev-parse "$base:data/platforms")"
+test -z "$(git -C "$atlas" ls-tree "$base" directory)"
+git -C "$atlas" cat-file -e "$first:directory/platforms/README.md"
 
-# A human change to localized copy arrives on main midweek. The next staging
-# build must incorporate it without copying a stale generated README.
+# A human data and localized-copy change arrives on main midweek. The next
+# staging build must incorporate both rather than copy stale generated pages.
 python3 - "$source_repo/locales/en/ui.json" <<'PY'
 import json, pathlib, sys
 path = pathlib.Path(sys.argv[1])
@@ -95,9 +97,17 @@ doc = json.loads(path.read_text())
 doc["pages"]["readme"]["tagline"] += " Fixture human change."
 path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n")
 PY
-(cd "$source_repo" && python3 scripts/build.py .)
+python3 - "$source_repo/data/self-hosted/id.json" <<'PYDATA'
+import json, pathlib, sys
+path = pathlib.Path(sys.argv[1])
+doc = json.loads(path.read_text())
+doc[0]["name"] += " Fixture Human Data"
+path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n")
+PYDATA
+(cd "$source_repo" && python3 scripts/build.py . --directory-output "$root/preview")
+test ! -e "$source_repo/directory"
 git -C "$source_repo" add .
-git -C "$source_repo" commit -qm 'Human change to localized copy'
+git -C "$source_repo" commit -qm 'Human change to self-hosted data and localized copy'
 git -C "$source_repo" push -q origin main
 human=$(ref "$main_ref")
 
@@ -107,25 +117,48 @@ staged=$(ref "$stage_ref")
 test "$(ref "$main_ref")" = "$human"
 git -C "$atlas" merge-base --is-ancestor "$human" "$staged"
 git -C "$atlas" show "$staged:README.md" | grep -q 'Fixture human change.'
+git -C "$atlas" show "$staged:directory/self-hosted/en/Indonesia.md" | grep -F 'Fixture Human Data' >/dev/null
+git -C "$atlas" show "$staged:directory/self-hosted/id/Indonesia.md" | grep -F 'Fixture Human Data' >/dev/null
 stage_data=$(git -C "$atlas" rev-parse "$staged:data/platforms")
 
 prepare 2027-01-10 2
 publish
 weekly=$(ref "$main_ref")
-test "$(ref "$stage_ref")" = "$weekly"
+snapshot=$(ref "$stage_ref")
+test "$(ref "$snapshot^")" = "$weekly"
+test -z "$(git -C "$atlas" ls-tree "$weekly" directory)"
+git -C "$atlas" diff --quiet "$weekly" "$snapshot" -- . ':(exclude)directory/**' ':(exclude)README.md' ':(exclude,glob)locales/*/README.md'
 test "$(ref "$weekly^")" = "$human"
 test "$(git -C "$atlas" rev-list --count "$human..$weekly")" = 1
 test "$(git -C "$atlas" rev-parse "$weekly:data/platforms")" = "$stage_data"
-test "$(git -C "$atlas" rev-parse "$weekly:directory")" = "$(git -C "$atlas" rev-parse "$staged:directory")"
+git -C "$atlas" cat-file -e "$snapshot:directory/platforms/README.md"
+git -C "$atlas" show "$snapshot:directory/self-hosted/en/Indonesia.md" | grep -F 'Fixture Human Data' >/dev/null
+git -C "$atlas" show "$snapshot:README.md" | grep -Fq 'Directory refreshed for scrape date (UTC): `2027-01-10`'
 for target in gitlab codeberg; do
   test "$(git -C "$root/$target.git" rev-parse main^{tree})" = "$(ref "$weekly^{tree}")"
 done
 
 git clone -q --branch main "$atlas" "$root/fresh"
-(cd "$root/fresh" && python3 scripts/build.py . && git diff --exit-code)
+(cd "$root/fresh" && python3 scripts/build.py . --directory-output "$root/rebuilt" && git diff --exit-code)
+test ! -e "$root/fresh/directory"
+git -C "$atlas" archive "$snapshot" directory | tar -C "$root" -xf -
+diff -qr "$root/directory" "$root/rebuilt"
 for readme in README.md locales/id/README.md; do
   grep -q 'https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/directory/platforms' "$root/fresh/$readme"
   grep -q 'https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/data/platforms' "$root/fresh/$readme"
 done
-printf 'PASS: real Atlas data, full validation, human change, one weekly commit, equal staged data and generated directory, mirror trees and fresh clone\n'
+# All explicit staging links in the maintained docs resolve against the
+# published stage tree, including Do-Not-Test and both locales.
+python3 - "$root/fresh" "$root" <<'PYLINKS'
+import pathlib, re, sys
+main, staging = map(pathlib.Path, sys.argv[1:])
+docs = ["README.md", "GUIDE.md", "locales/id/README.md", "locales/id/GUIDE.md",
+        "data/README.md", "data/platforms/README.md"]
+for doc in docs:
+    for target in re.findall(r"https://github\.com/alfa-reza/vdp-atlas/(?:blob|tree)/sync/platforms/([^#)\s]+)",
+                             (main / doc).read_text()):
+        base = staging if target.startswith("directory") else main
+        assert (base / target).exists(), (doc, target)
+PYLINKS
+printf 'PASS: real Atlas data, full validation, human change, one weekly commit, equal staged data, source-only main, directory preserved on reset, mirror trees and fresh clone\n'
 git -C "$atlas" log -3 --format='%h %s' "$main_ref"

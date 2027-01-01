@@ -23,7 +23,7 @@ Dataset terbuka program pengungkapan kerentanan (VDP), bug bounty, dan kanal pel
 | Referensi eksternal | 5.583 |
 | **Total** | **13.152** |
 
-[Indeks Negara](../../directory/self-hosted/id/README.md) · [Program Global](../../directory/self-hosted/id/global.md) · [Platform Hosted](../../directory/platforms/README.md) · [Referensi Eksternal](../../directory/platforms/README.md#external-directories-unverified-references)
+[Indeks Negara](https://github.com/alfa-reza/vdp-atlas/blob/sync/platforms/directory/self-hosted/id/README.md) · [Program Global](https://github.com/alfa-reza/vdp-atlas/blob/sync/platforms/directory/self-hosted/id/global.md) · [Platform Hosted](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/directory/platforms) · [Referensi Eksternal](https://github.com/alfa-reza/vdp-atlas/blob/sync/platforms/directory/platforms/README.md#external-directories-unverified-references)
 
 Angka menunjukkan jumlah record, bukan organisasi unik atau target pengujian yang diizinkan. Kanal pasif dan referensi eksternal tidak memberikan izin pengujian.
 
@@ -35,11 +35,11 @@ Angka menunjukkan jumlah record, bukan organisasi unik atau target pengujian yan
 
 Sinkronisasi data platform terakhir dalam snapshot ini: `2026-12-30`
 
-Data platform di `main` diperbarui setiap minggu. Untuk pembaruan harian, lihat [direktori platform](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/directory/platforms) atau [data JSON mentah](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/data/platforms) di `sync/platforms`.
+Jumlah entri dan tanggal sinkronisasi menunjukkan kondisi snapshot ini. Data platform di `main` diperbarui setiap minggu; [direktori Markdown](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/directory) dan [data JSON platform harian](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/data/platforms) di `sync/platforms` diperbarui setiap hari.
 
 ## Sumber Daya
 
-[Panduan Peneliti](GUIDE.md) · [Do-Not-Test](../../directory/do-not-test-id.md) · [Kontribusi](../../CONTRIBUTING.md)
+[Panduan Peneliti](GUIDE.md) · [Do-Not-Test](https://github.com/alfa-reza/vdp-atlas/blob/sync/platforms/directory/do-not-test-id.md) · [Kontribusi](../../CONTRIBUTING.md)
 
 > [!CAUTION]
 > Tercantum di sini bukan berarti diizinkan untuk menguji. Selalu baca kebijakan resmi terkini, patuhi scope, dan berhenti jika ragu.

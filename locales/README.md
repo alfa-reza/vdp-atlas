@@ -107,7 +107,7 @@ For every translated field, `_hashes` stores an 8-character SHA-256 prefix (`sha
    ```
 
 > [!NOTE]
-> Never commit hand-edited `README.md`, `locales/<lang>/README.md`, or `directory/` files in a PR — CI rebuilds and auto-commits generated Markdown outputs on merge to `main`.
+> Commit regenerated READMEs alongside translation changes. Never hand-edit generated output; do not commit `directory/` to `main`. The daily staging sync publishes the directory from the current data and translation overlays.
 
 ### Adding a New Locale
 
@@ -126,7 +126,7 @@ A new locale automatically joins CI auditing, the export wizard, all multilingua
 - Language navigation uses the discovered locales in canonical order: English, Indonesian, then other codes alphabetically. Untranslated entries fall back to English.
 - A hand-edited `locales/<lang>/GUIDE.md` is optional. Links fall back to the English guide until one exists.
 - Hosted platform and external reference pages under `directory/platforms/` intentionally remain English-only; raw platform data is not translated.
-- When retiring a locale, remove its locale directory and generated directory pages. The builder reports stale locale pages rather than deleting them automatically.
+- When retiring a locale, remove its locale directory. The next daily staging build starts with an empty output directory, so retired pages disappear automatically. A local in-place preview reports stale locale pages rather than deleting them.
 
 Use the exact locale code in `--lang`, including subtags (e.g. `pt-BR`). In SQLite, quote hyphenated column identifiers, e.g. `SELECT "notes_pt-BR" FROM programs;`. CSV and JSON preserve the code verbatim.
 

@@ -21,7 +21,7 @@ An open dataset of vulnerability disclosure programs, bug bounties, and security
 | External references | 5,583 |
 | **Total** | **13,152** |
 
-[Browse by Country](directory/self-hosted/en/README.md) · [Global Programs](directory/self-hosted/en/global.md) · [Hosted Platforms](directory/platforms/README.md) · [External References](directory/platforms/README.md#external-directories-unverified-references)
+[Browse by Country](https://github.com/alfa-reza/vdp-atlas/blob/sync/platforms/directory/self-hosted/en/README.md) · [Global Programs](https://github.com/alfa-reza/vdp-atlas/blob/sync/platforms/directory/self-hosted/en/global.md) · [Hosted Platforms](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/directory/platforms) · [External References](https://github.com/alfa-reza/vdp-atlas/blob/sync/platforms/directory/platforms/README.md#external-directories-unverified-references)
 
 Counts represent records, not unique organizations or authorized testing targets. Passive channels and external references do not grant testing authorization.
 
@@ -33,11 +33,11 @@ Counts represent records, not unique organizations or authorized testing targets
 
 Latest platform data sync in this snapshot: `2026-12-30`
 
-Platform data on `main` is updated weekly. For daily updates, browse the [platform directory](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/directory/platforms) or [raw JSON data](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/data/platforms) on `sync/platforms`.
+Counts and sync dates describe the current snapshot. Hosted data on `main` is updated weekly; the [Markdown directory](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/directory) and [daily platform JSON](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/data/platforms) on `sync/platforms` are updated daily.
 
 ## Resources
 
-[Researcher Guide](GUIDE.md) · [Do-Not-Test](directory/do-not-test.md) · [Contributing](CONTRIBUTING.md)
+[Researcher Guide](GUIDE.md) · [Do-Not-Test](https://github.com/alfa-reza/vdp-atlas/blob/sync/platforms/directory/do-not-test.md) · [Contributing](CONTRIBUTING.md)
 
 > [!CAUTION]
 > Being listed here does not grant permission to test. Always read the live official policy, stay within scope, and stop if in doubt.
