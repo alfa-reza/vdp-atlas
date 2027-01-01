@@ -5,9 +5,9 @@
     "country_code": "CD",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cert.cd/",
-    "policy_url": null,
     "organization_url": "https://cert.cd/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; no report contact or alerts visible on homepage; passive-findings channel"
   },
   {
@@ -39,9 +38,10 @@
     "name": "Conseil National de Cyberdéfense (CNC) - Cyber Alertes",
     "country_code": "CD",
     "category": "national_government",
-    "official_url": "https://cyberalerte.cnc.cd/",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": "https://cyberalerte.cnc.cd/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://cyberalerte.cnc.cd/signaler",
     "contact_email": null,
     "securitytxt_url": null,
@@ -66,9 +66,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Official cybercrime reporting platform of the Conseil National de Cyberdéfense, a specialised service of the DRC Presidency created by Ordonnance-Loi n°23/170 of 2023. Reports can be made anonymously or with identity and receive a tracking number. A companion Alerte VIP portal targets public figures. No vulnerability disclosure terms, safe harbor or rewards are published.",
-    "program_type": "passive"
+    "notes": "Official cybercrime reporting platform of the Conseil National de Cyberdéfense, a specialised service of the DRC Presidency created by Ordonnance-Loi n°23/170 of 2023. Reports can be made anonymously or with identity and receive a tracking number. A companion Alerte VIP portal targets public figures. No vulnerability disclosure terms, safe harbor or rewards are published."
   },
   {
     "id": "cd-minist-re-de-l-int-rieur-security-txt",
@@ -76,9 +74,9 @@
     "country_code": "CD",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://interieur.gouv.cd/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://interieur.gouv.cd/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@interieur.gouv.cd",
     "securitytxt_url": "https://interieur.gouv.cd/.well-known/security.txt",
@@ -103,7 +101,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; local contact info@interieur.gouv.cd, no policy; passive-findings channel"
   },
   {
@@ -111,9 +108,10 @@
     "name": "YABOO.CD (SENTECH RDC)",
     "country_code": "CD",
     "category": "company",
-    "official_url": "https://www.yaboo.cd/",
-    "policy_url": "https://www.yaboo.cd/securite",
+    "program_type": "passive",
     "organization_url": "https://www.yaboo.cd/",
+    "policy_url": "https://www.yaboo.cd/securite",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "securite@yaboo.cd",
     "securitytxt_url": "https://www.yaboo.cd/.well-known/security.txt",
@@ -139,8 +137,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Congolese (DRC) news, jobs and tenders portal operated by SENTECH RDC in Kinshasa. Its security page and RFC 9116 security.txt give securite@yaboo.cd and a phone number for vulnerability reports, with acknowledgement promised within 72 hours. No safe harbor statement, recognition or reward is published.",
-    "program_type": "passive"
+    "notes": "Congolese (DRC) news, jobs and tenders portal operated by SENTECH RDC in Kinshasa. Its security page and RFC 9116 security.txt give securite@yaboo.cd and a phone number for vulnerability reports, with acknowledgement promised within 72 hours. No safe harbor statement, recognition or reward is published."
   }
 ]

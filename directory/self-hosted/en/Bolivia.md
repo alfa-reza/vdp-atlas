@@ -25,7 +25,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [SENAMHI (Servicio Nacional de Meteorología e Hidrología)](https://senamhi.gob.bo) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [SENAMHI (Servicio Nacional de Meteorología e Hidrología)](https://senamhi.gob.bo/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Subnational governments (1)
 
 - [GADSC Santa Cruz](https://seguridad.santacruz.gob.bo/alcance) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">

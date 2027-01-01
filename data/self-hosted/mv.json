@@ -4,9 +4,10 @@
     "name": "Fahipay",
     "country_code": "MV",
     "category": "company",
-    "official_url": "https://fahipay.mv/",
-    "policy_url": "https://fahipay.mv/policies/disclosure-policy/",
+    "program_type": "passive",
     "organization_url": "https://fahipay.mv/",
+    "policy_url": "https://fahipay.mv/policies/disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@fahipay.mv",
     "securitytxt_url": "https://fahipay.mv/.well-known/security.txt",
@@ -32,9 +33,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Disclosure policy and security.txt of the Maldivian payment service. Reports go by email to admin@fahipay.mv and receipt is acknowledged within 48 hours. No safe harbor statement and no reward.",
-    "program_type": "passive"
+    "notes": "Disclosure policy and security.txt of the Maldivian payment service. Reports go by email to admin@fahipay.mv and receipt is acknowledged within 48 hours. No safe harbor statement and no reward."
   },
   {
     "id": "mv-maldives-ncsa",
@@ -42,9 +41,9 @@
     "country_code": "MV",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://hub.ncsa.gov.mv/resources/bug-bounty-program",
-    "policy_url": null,
     "organization_url": "https://ncsa.gov.mv/",
+    "policy_url": "https://hub.ncsa.gov.mv/resources/bug-bounty-program",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -68,7 +67,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "non-commercial program inviting vulnerability reports on NCSA/national digital systems (CVSS v3.1 scoring); verifiable official certificate after identity verification, explicitly no monetary reward; only safe verification without impact is tolerated; exploitation, exfiltration, or intrusive testing can lead to disqualification and legal action"
   },
   {
@@ -76,9 +74,10 @@
     "name": "One.gov.mv (Maldives ONE platform)",
     "country_code": "MV",
     "category": "national_government",
-    "official_url": "https://one.gov.mv/",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": "https://one.gov.mv/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@mindco.mv",
     "securitytxt_url": "https://one.gov.mv/.well-known/security.txt",
@@ -102,8 +101,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Security.txt only. It points reports to security@mindco.mv, the team that runs the one.gov.mv platform; the same contact is published at www.gov.mv. No policy page and no reward information.",
-    "program_type": "passive"
+    "notes": "Security.txt only. It points reports to security@mindco.mv, the team that runs the one.gov.mv platform; the same contact is published at www.gov.mv. No policy page and no reward information."
   }
 ]

@@ -5,9 +5,9 @@
     "country_code": "MN",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://dreamon.mn/",
-    "policy_url": "https://dream.mn/compliance",
     "organization_url": "https://dreamon.mn/",
+    "policy_url": "https://dream.mn/compliance",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@dreamon.mn",
     "securitytxt_url": null,
@@ -32,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Compliance page invites responsible disclosure to security@dreamon.mn; acknowledges within one business day and aims to triage within five. No safe-harbor pledge."
   },
   {
@@ -41,9 +40,9 @@
     "country_code": "MN",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.mncert.org",
-    "policy_url": null,
     "organization_url": "https://mncert.org/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@mncert.org",
     "securitytxt_url": null,
@@ -68,7 +67,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; non-government community CERT (APCERT/FIRST operational member), phishing monitoring and threat statistics; coordination channel, not a VDP; passive-findings channel. Mongolia has three CERTs: the National CSIRT (ncsirt.gov.mn), this NGO MNCERT/CC, and a Public CSIRT/CC (pubcert.mn, contact@pubcert.mn, est. 2023 under the Ministry of Digital Development) listed separately under Mongolia"
   },
   {
@@ -77,9 +75,9 @@
     "country_code": "MN",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://ncsirt.gov.mn/",
-    "policy_url": null,
     "organization_url": "https://ncsirt.gov.mn/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@ncsirt.gov.mn",
     "securitytxt_url": null,
@@ -104,7 +102,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; contact@ncsirt.gov.mn; covers government sites incl. Ulaanbaatar city; passive-findings channel"
   },
   {
@@ -113,9 +110,9 @@
     "country_code": "MN",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://pubcert.mn/en/rfc2350",
-    "policy_url": null,
     "organization_url": "https://pubcert.mn/",
+    "policy_url": "https://pubcert.mn/en/rfc2350",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@pubcert.mn",
     "securitytxt_url": null,
@@ -140,7 +137,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "RFC 2350 §4.1 lists vulnerability reports among handled incidents. Contacts: contact@pubcert.mn, hotline 113, online form https://www.113.mn/report/. No public VDP terms, no safe harbor, no HoF, no reward. Constituency includes critical infrastructure, private organizations and citizens. Foreign-researcher eligibility is not stated."
   }
 ]

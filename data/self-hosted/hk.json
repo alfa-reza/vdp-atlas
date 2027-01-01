@@ -5,9 +5,9 @@
     "country_code": "HK",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://allswap.io/disclosure",
-    "policy_url": null,
     "organization_url": "https://allswap.io/",
+    "policy_url": "https://allswap.io/disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "service@allswap.io",
     "securitytxt_url": "https://allswap.io/.well-known/security.txt",
@@ -34,7 +34,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Scope covers allswap.io web apps and APIs; public credit after fix with consent; Telegram contact also listed."
   },
   {
@@ -43,9 +42,9 @@
     "country_code": "HK",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.itsc.cuhk.edu.hk/en/it-policies/information-security-policies/information-security-incident-report-policy/",
-    "policy_url": null,
     "organization_url": "https://www.itsc.cuhk.edu.hk/",
+    "policy_url": "https://www.itsc.cuhk.edu.hk/en/it-policies/information-security-policies/information-security-incident-report-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "infosec@cuhk.edu.hk",
     "securitytxt_url": null,
@@ -69,7 +68,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; incident-report policy (INM 001), internal-framed but public address infosec@cuhk.edu.hk; passive-findings channel"
   },
   {
@@ -78,9 +76,9 @@
     "country_code": "HK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://dotwee.io/",
-    "policy_url": null,
     "organization_url": "https://dotwee.io/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://dotwee.com/contact",
     "contact_email": "support@dotwee.com",
     "securitytxt_url": "https://dotwee.com/.well-known/security.txt",
@@ -107,7 +105,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -116,9 +113,9 @@
     "country_code": "HK",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.govcert.gov.hk/en/rfc2350_profile.html",
-    "policy_url": null,
     "organization_url": "https://www.govcert.gov.hk/",
+    "policy_url": "https://www.govcert.gov.hk/en/rfc2350_profile.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -143,7 +140,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "government CERT (PGP published), not a public VDP"
   },
   {
@@ -152,10 +148,10 @@
     "country_code": "HK",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.hkcert.org/zh/incident-reporting",
-    "policy_url": null,
     "organization_url": "https://www.hkcert.org/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.hkcert.org/zh/incident-reporting",
     "contact_email": "hkcert@hkcert.org",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -179,7 +175,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; hkcert@hkcert.org, 24h hotline 8105 6060; public incident channel run by HKPC (distinct from GovCERT.HK); passive-findings channel"
   },
   {
@@ -188,10 +183,10 @@
     "country_code": "HK",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://its.hku.hk/services/information-security/security-abuse-handling/",
-    "policy_url": null,
     "organization_url": "https://its.hku.hk/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://its.hku.hk/services/information-security/security-abuse-handling/",
     "contact_email": "ithelp@hku.hk",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -214,7 +209,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; campus network-abuse handling, internal-framed; ithelp@hku.hk; passive-findings channel"
   },
   {
@@ -223,10 +217,10 @@
     "country_code": "HK",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://itso.hkust.edu.hk/services/cyber-security/incident-responses",
-    "policy_url": null,
     "organization_url": "https://itso.hkust.edu.hk/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://itso.hkust.edu.hk/services/cyber-security/incident-responses",
     "contact_email": "security@ust.hk",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -249,7 +243,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. no recognition promised; explicitly a channel \"for users or outsiders to report security incident or abuse\"; security@ust.hk; best Hong Kong university passive channel; passive-findings channel"
   }
 ]

@@ -5,9 +5,9 @@
     "country_code": "SI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://acrossecurity.com/",
-    "policy_url": null,
     "organization_url": "https://acrossecurity.com/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@acrossecurity.com",
     "securitytxt_url": "https://acrossecurity.com/.well-known/security.txt",
@@ -33,7 +33,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Slovenian security company in Maribor. Its security.txt invites reports of security issues by email, promises public acknowledgement of valid contributions, and states there is no bug bounty. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -42,9 +41,9 @@
     "country_code": "SI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.metropolitan.si/",
-    "policy_url": null,
     "organization_url": "https://www.metropolitan.si/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@adriadigital.si",
     "securitytxt_url": "https://www.metropolitan.si/.well-known/security.txt",
@@ -71,7 +70,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Group security contact for Adria Media brands such as Metropolitan, published in security.txt; reporting channel only, no testing permission is stated."
   },
   {
@@ -80,9 +78,9 @@
     "country_code": "SI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://aeroprint.si/",
-    "policy_url": null,
     "organization_url": "https://aeroprint.si/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "mag@mag.fyi",
     "securitytxt_url": "https://aeroprint.si/.well-known/security.txt",
@@ -108,7 +106,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Printing company in Ljubljana, Slovenia. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -117,9 +114,9 @@
     "country_code": "SI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://alter.si/",
-    "policy_url": null,
     "organization_url": "https://alter.si/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ziga@alter.si",
     "securitytxt_url": "https://alter.si/.well-known/security.txt",
@@ -145,7 +142,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Slovenian online forum community. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -154,9 +150,9 @@
     "country_code": "SI",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.bankart.si/responsible-disclosure",
-    "policy_url": null,
     "organization_url": "https://www.bankart.si/",
+    "policy_url": "https://www.bankart.si/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -184,7 +180,6 @@
       "description": "All security testing must be communicated to the security team in advance and approved in writing (responsible-disclosure@bankart.si); only passive or accidental discoveries may be reported without prior notice"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security Researcher Wall of Fame (confirm; policy principles contradict commitment); ⚠️ written authorization required before any testing (email first; incidental findings may be reported directly); response ≤5 workdays"
   },
   {
@@ -193,9 +188,9 @@
     "country_code": "SI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://data.si/",
-    "policy_url": null,
     "organization_url": "https://data.si/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ales.zevnik@data.si",
     "securitytxt_url": "https://data.si/.well-known/security.txt",
@@ -220,7 +215,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Slovenian business services company publishing a security.txt with a named staff contact. Reporting contact only; no testing permission is stated."
   },
   {
@@ -229,9 +223,9 @@
     "country_code": "SI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.loterija.si/",
-    "policy_url": null,
     "organization_url": "https://www.loterija.si/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@loterija.si",
     "securitytxt_url": "https://www.loterija.si/security.txt",
@@ -257,7 +251,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt for Loterija Slovenije, with a PGP key; no testing authorization is stated."
   },
   {
@@ -266,9 +259,9 @@
     "country_code": "SI",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.podjetniskisklad.si/",
-    "policy_url": null,
     "organization_url": "https://www.podjetniskisklad.si/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tilen.guzelj@podjetniskisklad.si",
     "securitytxt_url": "https://www.podjetniskisklad.si/.well-known/security.txt",
@@ -293,7 +286,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing permission is stated."
   },
   {
@@ -302,9 +294,9 @@
     "country_code": "SI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://primorske.si/",
-    "policy_url": null,
     "organization_url": "https://primorske.si/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "help@primorske.si",
     "securitytxt_url": "https://primorske.si/.well-known/security.txt",
@@ -330,7 +322,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing permission is stated."
   },
   {
@@ -339,9 +330,9 @@
     "country_code": "SI",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://rechazo.si/legal/security",
-    "policy_url": null,
     "organization_url": "https://rechazo.si/",
+    "policy_url": "https://rechazo.si/legal/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@rechazo.si",
     "securitytxt_url": "https://rechazo.si/.well-known/security.txt",
@@ -367,7 +358,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Vulnerability disclosure policy for rechazo.si with explicit safe harbour for good faith research within its rules; credit in a thank-you list and a reference letter on request, no cash rewards."
   },
   {
@@ -376,9 +366,9 @@
     "country_code": "SI",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.register.si/en/responsible-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://www.register.si/",
+    "policy_url": "https://www.register.si/en/responsible-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "dns@register.si",
     "securitytxt_url": "https://www.register.si/.well-known/security.txt",
@@ -404,7 +394,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Responsible disclosure policy of the .si registry stating what can be tested and promising no legal consequences for research following its rules; no rewards and no hall of fame."
   },
   {
@@ -412,9 +401,10 @@
     "name": "SI-CERT / Nacionalni odzivni center za kibernetsko varnost",
     "country_code": "SI",
     "category": "national_government",
-    "official_url": "https://cert.si/",
-    "policy_url": "https://cert.si/koordinirano-razkrivanje-ranljivosti/",
+    "program_type": "passive",
     "organization_url": "https://www.cert.si/",
+    "policy_url": "https://cert.si/koordinirano-razkrivanje-ranljivosti/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@cert.si",
     "securitytxt_url": "https://cert.si/.well-known/security.txt",
@@ -441,9 +431,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "National CSIRT of Slovenia and the statutory coordinator for coordinated vulnerability disclosure under the Information Security Act (ZInfV-1). Vulnerabilities are reported by email to cert@cert.si; SI-CERT acts as a trusted intermediary and keeps the reporter anonymous.",
-    "program_type": "passive"
+    "notes": "National CSIRT of Slovenia and the statutory coordinator for coordinated vulnerability disclosure under the Information Security Act (ZInfV-1). Vulnerabilities are reported by email to cert@cert.si; SI-CERT acts as a trusted intermediary and keeps the reporter anonymous."
   },
   {
     "id": "si-tax-fin-lex",
@@ -451,9 +439,9 @@
     "country_code": "SI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.tax-fin-lex.si/",
-    "policy_url": null,
     "organization_url": "https://www.tax-fin-lex.si/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@tax-fin-lex.si",
     "securitytxt_url": "https://tax-fin-lex.si/.well-known/security.txt",
@@ -479,7 +467,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting contact via security.txt for the Slovenian legal portal Tax-Fin-Lex; no testing permission stated."
   }
 ]

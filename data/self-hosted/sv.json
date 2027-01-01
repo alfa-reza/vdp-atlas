@@ -5,10 +5,10 @@
     "country_code": "SV",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://ace.gob.sv/page/formularios",
-    "policy_url": null,
     "organization_url": "https://ace.gob.sv/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://ace.gob.sv/page/formularios",
     "contact_email": "contacto@ace.gob.sv",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -32,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National cybersecurity agency. The forms page includes a \"Reporte de Incidentes\" service (24/7 emergencies) plus data-protection forms, and lists contacto@ace.gob.sv / (503) 7530-6114. No vulnerability disclosure policy, scope or safe harbor is published. Passive incident channel only."
   }
 ]

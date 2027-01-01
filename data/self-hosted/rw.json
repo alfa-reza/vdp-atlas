@@ -5,9 +5,9 @@
     "country_code": "RW",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.cmu.edu/computing/safe/report-concerns/index.html",
-    "policy_url": null,
     "organization_url": "https://www.cmu.edu/",
+    "policy_url": "https://www.cmu.edu/computing/safe/report-concerns/index.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "iso-ir@andrew.cmu.edu",
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Coordinated vulnerability disclosure guidelines with non-retaliation safe harbor."
   },
   {
@@ -39,9 +38,10 @@
     "name": "MTN Rwanda security.txt",
     "country_code": "RW",
     "category": "company",
-    "official_url": "https://www.mtn.co.rw/.well-known/security.txt",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": "https://www.mtn.co.rw/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "InformationSecurity.RW@mtn.com",
     "securitytxt_url": "https://www.mtn.co.rw/.well-known/security.txt",
@@ -66,9 +66,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "RFC 9116 security.txt on MTN Rwanda's canonical host; contacts are InformationSecurity.RW@mtn.com and hubert.kwizera@mtn.com. The MTN Group HackerOne program is listed separately in GLOBAL; this entry records the Rwanda subsidiary's own channel. No policy, safe harbor or reward is stated.",
-    "program_type": "passive"
+    "notes": "RFC 9116 security.txt on MTN Rwanda's canonical host; contacts are InformationSecurity.RW@mtn.com and hubert.kwizera@mtn.com. The MTN Group HackerOne program is listed separately in GLOBAL; this entry records the Rwanda subsidiary's own channel. No policy, safe harbor or reward is stated."
   },
   {
     "id": "rw-rw-csirt",
@@ -76,9 +74,9 @@
     "country_code": "RW",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cyber.gov.rw",
-    "policy_url": null,
     "organization_url": "https://cyber.gov.rw/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "rwcsirt@ncsa.gov.rw",
     "securitytxt_url": null,
@@ -102,7 +100,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; rwcsirt@ncsa.gov.rw, RFC 2350 published; passive-findings channel"
   }
 ]

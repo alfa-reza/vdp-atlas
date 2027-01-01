@@ -5,10 +5,10 @@
     "country_code": "BH",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.ncsc.gov.bh/en/services/national-csirt/incident-response.html",
-    "policy_url": null,
     "organization_url": "https://www.ncsc.gov.bh/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.ncsc.gov.bh/en/services/national-csirt/incident-response.html",
     "contact_email": "cert@ncsc.gov.bh",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -32,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "cert@ncsc.gov.bh; passive findings only; Northern/Southern councils and agencies route the same way; stc Bahrain VOC is business-only (watchlist, not a public program)"
   },
   {
@@ -41,9 +40,9 @@
     "country_code": "BH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.rain.com/en/support/articles/10765767-responsible-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.rain.com/",
+    "policy_url": "https://www.rain.com/en/support/articles/10765767-responsible-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bugs@rain.com",
     "securitytxt_url": null,
@@ -68,7 +67,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Rain, a cryptocurrency exchange licensed in Bahrain, publishes a responsible disclosure policy covering its website, mobile apps and infrastructure. Findings are reported to bugs@rain.com, and Rain promises fair compensation in BTC for qualifying discoveries, with no published amounts and a response time of at least 30 business days. Third-party and DDoS findings are out of scope."
   },
   {
@@ -77,9 +75,9 @@
     "country_code": "BH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://security.sirati.bh/",
-    "policy_url": null,
     "organization_url": "https://sirati.bh/",
+    "policy_url": "https://security.sirati.bh/",
+    "program_url": null,
     "contact_url": "https://security.sirati.bh/",
     "contact_email": "security@sirati.bh",
     "securitytxt_url": null,
@@ -104,7 +102,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Sirati, a Bahraini enterprise AI company, runs a security portal at security.sirati.bh with a vulnerability report form, an encrypted channel and a bug-tracking system. Researchers can also email security@sirati.bh. The portal does not publish safe-harbour, reward or recognition terms."
   }
 ]

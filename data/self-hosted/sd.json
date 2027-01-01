@@ -5,9 +5,9 @@
     "country_code": "SD",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://nilehealth.gov.sd/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://nilehealth.gov.sd/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://nilehealth.gov.sd/.well-known/security.txt",
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Government domain security.txt; conflict context applies; passive findings only, never active testing."
   },
   {
@@ -40,9 +39,9 @@
     "country_code": "SD",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://nileplaning.gov.sd/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://nileplaning.gov.sd/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://nileplaning.gov.sd/.well-known/security.txt",
@@ -66,7 +65,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Government domain security.txt; conflict context applies; passive findings only, never active testing."
   },
   {
@@ -75,9 +73,9 @@
     "country_code": "SD",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://sca.gov.sd/ar/report-vulnerability",
-    "policy_url": null,
     "organization_url": "https://sca.gov.sd/",
+    "policy_url": "https://sca.gov.sd/ar/report-vulnerability",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -102,7 +100,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "⚠️ Not clearly open to foreign researchers; the report form requires a name matching an ID card plus a mobile number (no explicit foreign ban found). Dedicated vulnerability-report form (URL/IP, severity, impact, reproduction steps) handled confidentially; ⚠️ civil war; no active testing"
   },
   {
@@ -111,9 +108,9 @@
     "country_code": "SD",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.cert.sd",
-    "policy_url": null,
     "organization_url": "https://www.cert.sd/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incident@cert.sd",
     "securitytxt_url": null,
@@ -137,7 +134,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; FIRST member (host TPRA), incident@cert.sd; wartime operational status uncertain; passive-findings channel"
   },
   {
@@ -146,9 +142,9 @@
     "country_code": "SD",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://sudanconsulate-aswan.gov.sd/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://sudanconsulate-aswan.gov.sd/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://sudanconsulate-aswan.gov.sd/.well-known/security.txt",
@@ -172,7 +168,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Consulate security.txt; conflict context applies; passive findings only, never active testing."
   }
 ]

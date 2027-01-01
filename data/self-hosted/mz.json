@@ -4,9 +4,10 @@
     "name": "CERT-MZ",
     "country_code": "MZ",
     "category": "national_government",
-    "official_url": "https://cert.mz/",
-    "policy_url": "https://cert.mz/rfc2350",
+    "program_type": "passive",
     "organization_url": "https://cert.mz/",
+    "policy_url": "https://cert.mz/rfc2350",
+    "program_url": null,
     "contact_url": "https://cert.mz/incidente",
     "contact_email": "incident@cert.mz",
     "securitytxt_url": "https://cert.mz/.well-known/security.txt",
@@ -33,9 +34,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "CERT-MZ is an independent national CSIRT in Maputo, Mozambique, with an RFC 2350 profile and a Portuguese-language incident page that explicitly accepts reports of vulnerabilities in Mozambican systems. Reports go to incident@cert.mz and are handled confidentially in business hours. No testing authorization is given; the team acts in an advisory and coordination role only.",
-    "program_type": "passive"
+    "notes": "CERT-MZ is an independent national CSIRT in Maputo, Mozambique, with an RFC 2350 profile and a Portuguese-language incident page that explicitly accepts reports of vulnerabilities in Mozambican systems. Reports go to incident@cert.mz and are handled confidentially in business hours. No testing authorization is given; the team acts in an advisory and coordination role only."
   },
   {
     "id": "mz-csirt-gov",
@@ -43,9 +42,9 @@
     "country_code": "MZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://csirt.gov.mz",
-    "policy_url": null,
     "organization_url": "https://csirt.gov.mz/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -69,7 +68,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Government CSIRT reporting channel; national cybersecurity incident response contact; secure operational contact."
   },
   {
@@ -78,9 +76,9 @@
     "country_code": "MZ",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://cminsaca.gov.mz/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://cminsaca.gov.mz/.well-known/security.txt",
@@ -104,7 +102,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; municipal security.txt with Gmail contact (verify live); passive-findings channel"
   },
   {
@@ -113,9 +110,9 @@
     "country_code": "MZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "http://ncsirt.mz/wp-content/uploads/2025/08/RFC-2350.pdf",
-    "policy_url": null,
     "organization_url": "https://ncsirt.mz/",
+    "policy_url": "http://ncsirt.mz/wp-content/uploads/2025/08/RFC-2350.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "reportar@csirt.mz",
     "securitytxt_url": null,
@@ -139,7 +136,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "national CSIRT (INTIC) RFC 2350 profile: incident coordination for state entities/critical infrastructure, incident notifications to reportar@csirt.mz; \"Vulnerável\" is only an incident type; no vulnerability-disclosure coordination service or safe harbor; passive-findings channel"
   },
   {
@@ -148,9 +144,9 @@
     "country_code": "MZ",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://cmcpemba.gov.mz/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://cmcpemba.gov.mz/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://cmcpemba.gov.mz/.well-known/security.txt",
@@ -174,7 +170,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; municipal security.txt with Gmail contact (aggregator-sourced, verify live); passive-findings channel"
   }
 ]

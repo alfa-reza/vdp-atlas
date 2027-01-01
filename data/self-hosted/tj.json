@@ -4,9 +4,10 @@
     "name": "CERT.TJ",
     "country_code": "TJ",
     "category": "national_government",
-    "official_url": "https://cert.tj/",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": "https://cert.tj/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@cert.tj",
     "securitytxt_url": null,
@@ -32,8 +33,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "CERT.TJ is the national computer emergency response team for the Tajik Internet segment. Its official site asks incidents to be reported by e-mail to info@cert.tj and lists phone +992 44 610 53 53. No disclosure policy, reward or safe-harbor statement is published.",
-    "program_type": "passive"
+    "notes": "CERT.TJ is the national computer emergency response team for the Tajik Internet segment. Its official site asks incidents to be reported by e-mail to info@cert.tj and lists phone +992 44 610 53 53. No disclosure policy, reward or safe-harbor statement is published."
   }
 ]

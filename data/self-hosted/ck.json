@@ -5,9 +5,9 @@
     "country_code": "CK",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.pmoffice.gov.ck/our-work/ict/",
-    "policy_url": "https://www.pmoffice.gov.ck/our-work/national-security/",
     "organization_url": "https://www.pmoffice.gov.ck/",
+    "policy_url": "https://www.pmoffice.gov.ck/our-work/national-security/",
+    "program_url": "https://www.pmoffice.gov.ck/our-work/ict/",
     "contact_url": null,
     "contact_email": "pmoffice@cookislands.gov.ck",
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The ICT Division of the Office of the Prime Minister provides security oversight of government IT infrastructure. No dedicated security-reporting address is published; the office contact is pmoffice@cookislands.gov.ck. The National Security page publishes the Cook Islands Cyber Security Policy 2024."
   }
 ]

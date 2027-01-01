@@ -5,9 +5,9 @@
     "country_code": "SZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://ncsirt.org.sz/page.php?p=public-advisories",
-    "policy_url": null,
     "organization_url": "https://ncsirt.org.sz/",
+    "policy_url": "https://ncsirt.org.sz/page.php?p=public-advisories",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; national CIRT under ESCCOM, fast advisories; passive-findings channel"
   }
 ]

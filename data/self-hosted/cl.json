@@ -5,10 +5,10 @@
     "country_code": "CL",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://anci.gob.cl/noticias/obligacion-de-reportar/",
-    "policy_url": null,
     "organization_url": "https://anci.gob.cl/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://anci.gob.cl/noticias/obligacion-de-reportar/",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -34,7 +34,6 @@
       "description": "local eligibility restrictions (see notes)"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; reporting portal requires Chilean Clave Única, foreign researchers effectively blocked; use contingency channel or report to the asset owner"
   },
   {
@@ -43,9 +42,9 @@
     "country_code": "CL",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.astrum.company/legal/seguridad/",
-    "policy_url": null,
     "organization_url": "https://www.astrum.company/",
+    "policy_url": "https://www.astrum.company/legal/seguridad/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "hola@astrum.company",
     "securitytxt_url": null,
@@ -69,7 +68,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": true,
     "notes": "public credit with researcher consent; policy dated 20 Jul 2026, small company; hola@astrum.company"
   },
   {
@@ -77,9 +75,10 @@
     "name": "Fintual",
     "country_code": "CL",
     "category": "company",
-    "official_url": "https://fintual.com/security-policy.txt",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://fintual.com/",
+    "policy_url": "https://fintual.com/security-policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@fintual.com",
     "securitytxt_url": null,
@@ -105,9 +104,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Fintual, a Chilean investment fintech, runs a self-hosted bug bounty described in a plain-text policy at fintual.com. Reports go to security@fintual.com in English or Spanish, and the scope covers fintual.cl, fintual.mx, fintual.com and related domains.",
-    "program_type": "active"
+    "notes": "Fintual, a Chilean investment fintech, runs a self-hosted bug bounty described in a plain-text policy at fintual.com. Reports go to security@fintual.com in English or Spanish, and the scope covers fintual.cl, fintual.mx, fintual.com and related domains."
   },
   {
     "id": "cl-ilustre-municipalidad-de-rancagua-ciberseguridad",
@@ -115,9 +112,9 @@
     "country_code": "CL",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://munirancagua.gob.cl/ciberseguridad",
-    "policy_url": null,
     "organization_url": "https://munirancagua.gob.cl/",
+    "policy_url": "https://munirancagua.gob.cl/ciberseguridad",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ciberseguridad@rancagua.cl",
     "securitytxt_url": null,
@@ -141,7 +138,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive reporting channel, not a coordinated disclosure policy. The page asks citizens to report possible security incidents, fraud attempts or misuse of the municipality's name to ciberseguridad@rancagua.cl. No scope, testing authorization, disclosure timeline or recognition is published. Do not assume authorization to test."
   },
   {
@@ -150,9 +146,9 @@
     "country_code": "CL",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://keeptap.cl/legal/seguridad",
-    "policy_url": null,
     "organization_url": "https://keeptap.cl/",
+    "policy_url": "https://keeptap.cl/legal/seguridad",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -176,7 +172,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "discretionary acknowledgment with researcher consent; permission-first: good-faith analysis allowed on own accounts/data but no non-litigation promise"
   },
   {
@@ -184,9 +179,10 @@
     "name": "Pontificia Universidad Católica de Chile (UC)",
     "country_code": "CL",
     "category": "university",
-    "official_url": "https://ciberseguridad.informatica.uc.cl/reportar-y-recuperar/reportar-incidente-seguridad/",
-    "policy_url": "https://ciberseguridad.informatica.uc.cl/",
+    "program_type": "passive",
     "organization_url": "https://www.uc.cl/",
+    "policy_url": "https://ciberseguridad.informatica.uc.cl/",
+    "program_url": "https://ciberseguridad.informatica.uc.cl/reportar-y-recuperar/reportar-incidente-seguridad/",
     "contact_url": "https://mesadeservicios.uc.cl",
     "contact_email": null,
     "securitytxt_url": null,
@@ -213,9 +209,7 @@
       "description": "Reports are filed through the UC service desk with a UC account and the channel is aimed at the university community (students, academics, staff and third parties)."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "The Pontificia Universidad Católica de Chile documents how to report security incidents and vulnerabilities affecting its systems and information. Intake is the Mesa de Servicios portal, reachable by web or phone, and requires a UC account. No testing authorization or reward is stated.",
-    "program_type": "passive"
+    "notes": "The Pontificia Universidad Católica de Chile documents how to report security incidents and vulnerabilities affecting its systems and information. Intake is the Mesa de Servicios portal, reachable by web or phone, and requires a UC account. No testing authorization or reward is stated."
   },
   {
     "id": "cl-universidad-adolfo-ib-ez-ide-cit-security-txt",
@@ -223,9 +217,9 @@
     "country_code": "CL",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://ide.cit.uai.cl/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://ide.cit.uai.cl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://ide.cit.uai.cl/.well-known/security.txt",
@@ -250,7 +244,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official security.txt of the university's geospatial data infrastructure (IDE CIT), valid until 2027-11-01. Policy and Acknowledgments point to https://ide.cit.uai.cl/guia-tecnica, which is a technical interoperability guide rather than a disclosure policy. Contact-only channel."
   },
   {
@@ -259,10 +252,10 @@
     "country_code": "CL",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://vti.uchile.cl/incidentes/",
-    "policy_url": null,
     "organization_url": "https://www.uchile.cl/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://vti.uchile.cl/incidentes/",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -285,43 +278,41 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. report form open to anyone; permission first"
   },
   {
+    "id": "cl-universidad-san-sebastian",
+    "name": "Universidad San Sebastián",
+    "country_code": "CL",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://www.uss.cl/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "ciber.incidente@uss.cl",
+    "securitytxt_url": "https://www.uss.cl/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uss.cl"
+    ],
     "channels": [
       "email",
       "security_txt"
     ],
-    "contact_email": "ciber.incidente@uss.cl",
-    "contact_url": null,
-    "country_code": "CL",
-    "domains": [
-      "uss.cl"
-    ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "cl-universidad-san-sebastian",
-    "languages": [
-      "ES"
-    ],
-    "name": "Universidad San Sebastián",
-    "notes": "Institutional security.txt served at /.well-known/ from Universidad San Sebastián in Chile, with a cyber-incident mailbox in Spanish. The file canonical field names https://www.uss.cl/security.txt, which currently returns 404. No policy is linked, so safe-harbor and reward terms are not published.",
-    "official_url": "https://www.uss.cl/",
-    "pgp_key_url": null,
-    "policy_url": null,
-    "organization_url": "https://www.uss.cl/",
-    "program_type": "passive",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "unknown"
     ],
-    "restriction": null,
     "reward": "unknown",
     "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": "https://www.uss.cl/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "Institutional security.txt served at /.well-known/ from Universidad San Sebastián in Chile, with a cyber-incident mailbox in Spanish. The file canonical field names https://www.uss.cl/security.txt, which currently returns 404. No policy is linked, so safe-harbor and reward terms are not published."
   }
 ]

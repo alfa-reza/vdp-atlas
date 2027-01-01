@@ -5,9 +5,9 @@
     "country_code": "LR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.globalitfirm.net/security.html",
-    "policy_url": null,
     "organization_url": "https://www.globalitfirm.net/",
+    "policy_url": "https://www.globalitfirm.net/security.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": true,
     "notes": "credit on request; research deemed authorized, will state authorization to third parties; ack 5 workdays"
   }
 ]

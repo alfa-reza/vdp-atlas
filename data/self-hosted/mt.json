@@ -4,9 +4,10 @@
     "name": "Bookify Malta",
     "country_code": "MT",
     "category": "company",
-    "official_url": "https://bookify.mt/legal/vulnerability-disclosure/",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://bookify.mt/",
+    "policy_url": "https://bookify.mt/legal/vulnerability-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "legal@bookify.mt",
     "securitytxt_url": null,
@@ -31,9 +32,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": true,
-    "notes": "Maltese salon booking software (Christian Azzopardi trading as Bookify Malta, Qala, Gozo). Vulnerability Disclosure Policy v1.0 of August 2026: report by email to legal@bookify.mt, acknowledgement within 72 hours. No monetary bounty, public acknowledgement on request.",
-    "program_type": "active"
+    "notes": "Maltese salon booking software (Christian Azzopardi trading as Bookify Malta, Qala, Gozo). Vulnerability Disclosure Policy v1.0 of August 2026: report by email to legal@bookify.mt, acknowledgement within 72 hours. No monetary bounty, public acknowledgement on request."
   },
   {
     "id": "mt-malta-government-via-govmtcsirt",
@@ -41,9 +40,9 @@
     "country_code": "MT",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://maltaschoolgames.gov.mt/vulnerability-disclosure/",
-    "policy_url": null,
     "organization_url": "https://maltaschoolgames.gov.mt/",
+    "policy_url": "https://maltaschoolgames.gov.mt/vulnerability-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "govmtCSIRT@gov.mt",
     "securitytxt_url": null,
@@ -67,7 +66,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. coordinated publication after remediation, no Hall of Fame; response ≤5 workdays, assessment ≤10 workdays, remediation 90/180/365 days by severity; scope only government systems publishing a security.txt; verify the target domain first; real contact details required (not anonymous)"
   },
   {
@@ -75,9 +73,10 @@
     "name": "VF Empire Corp Ltd",
     "country_code": "MT",
     "category": "company",
-    "official_url": "https://vfempire.com/legal/security-policy",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://vfempire.com/",
+    "policy_url": "https://vfempire.com/legal/security-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@vfempire.com",
     "securitytxt_url": "https://vfempire.com/.well-known/security.txt",
@@ -104,8 +103,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": true,
-    "notes": "Maltese software house (Gozo). Vulnerability disclosure policy effective 15 September 2026, linked from security.txt (RFC 9116) and covering its products, GitHub repositories and vfempire.com. Reports to info@vfempire.com, response within 24 hours; reporters credited in public post-mortems unless they ask to stay anonymous. No bounty.",
-    "program_type": "active"
+    "notes": "Maltese software house (Gozo). Vulnerability disclosure policy effective 15 September 2026, linked from security.txt (RFC 9116) and covering its products, GitHub repositories and vfempire.com. Reports to info@vfempire.com, response within 24 hours; reporters credited in public post-mortems unless they ask to stay anonymous. No bounty."
   }
 ]

@@ -5,9 +5,9 @@
     "country_code": "EE",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://apollokino.ee/",
-    "policy_url": null,
     "organization_url": "https://www.apollokino.ee/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@apollogroup.ee",
     "securitytxt_url": "https://apollokino.ee/.well-known/security.txt",
@@ -34,7 +34,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Estonian Apollo Group cinema domains in Estonia and Latvia share one group security contact. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -43,9 +42,9 @@
     "country_code": "EE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://ca.bigbank.eu/security",
-    "policy_url": null,
     "organization_url": "https://ca.bigbank.eu/",
+    "policy_url": "https://ca.bigbank.eu/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -72,7 +71,6 @@
     ],
     "restriction": null,
     "source": "public-bugbounty-programs",
-    "featured_beginner": false,
     "notes": "Bigbank's security.txt links a responsible disclosure policy at ca.bigbank.eu/security with reports to security@bigbank.eu and a public hall of fame, though the policy page returned empty content."
   },
   {
@@ -81,9 +79,9 @@
     "country_code": "EE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.breeze.pm/vulnerability-disclosure",
-    "policy_url": null,
     "organization_url": "https://www.breeze.pm/",
+    "policy_url": "https://www.breeze.pm/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@breeze.pm",
     "securitytxt_url": "https://breeze.pm/.well-known/security.txt",
@@ -108,7 +106,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Operated by Template OU in Tallinn, Estonia, despite the .pm domain. No bounty, fee, or swag. Automated scanner output is ignored."
   },
   {
@@ -117,10 +114,10 @@
     "country_code": "EE",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee",
-    "policy_url": null,
     "organization_url": "https://www.ria.ee/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.ria.ee/en/cyber-security/handling-cyber-incidents-cert-ee",
     "contact_email": "cert@cert.ee",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -144,7 +141,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. CERT-EE (under RIA) is Estonia's designated national CVD coordinator (ENISA list Sep 2026) and .ee CSIRT; cert@cert.ee 24/7 (PGP); verify detailed public CVD policy (scope/timelines/safe harbor) live before active testing."
   },
   {
@@ -152,9 +148,10 @@
     "name": "Coop Pank",
     "country_code": "EE",
     "category": "company",
-    "official_url": "https://www.cooppank.ee/",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": "https://www.cooppank.ee/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bug@cooppank.ee",
     "securitytxt_url": "https://www.cooppank.ee/.well-known/security.txt",
@@ -179,9 +176,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Coop Pank publishes an RFC 9116 security.txt with a dedicated security mailbox (bug@cooppank.ee) and a PGP key. No public vulnerability disclosure policy page was found, so safe-harbor terms are unknown.",
-    "program_type": "passive"
+    "notes": "Coop Pank publishes an RFC 9116 security.txt with a dedicated security mailbox (bug@cooppank.ee) and a PGP key. No public vulnerability disclosure policy page was found, so safe-harbor terms are unknown."
   },
   {
     "id": "ee-cryptee",
@@ -189,9 +184,9 @@
     "country_code": "EE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://github.com/cryptee/web-client/blob/v3/security.md",
-    "policy_url": null,
     "organization_url": "https://crypt.ee/",
+    "policy_url": "https://github.com/cryptee/web-client/blob/v3/security.md",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@crypt.ee",
     "securitytxt_url": "https://crypt.ee/.well-known/security.txt",
@@ -216,7 +211,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Encrypted cloud storage service with a public vulnerability disclosure policy inviting security research on its live and beta web apps within the stated scope, with an acknowledgments page."
   },
   {
@@ -225,9 +219,9 @@
     "country_code": "EE",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://eans.ee/",
-    "policy_url": null,
     "organization_url": "https://eans.ee/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "information.security@eans.ee",
     "securitytxt_url": "https://eans.ee/.well-known/security.txt",
@@ -253,7 +247,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Estonian air navigation service provider publishing a security.txt with an information security mailbox and an acknowledgements file. Reporting contact only; no testing permission is stated."
   },
   {
@@ -262,9 +255,9 @@
     "country_code": "EE",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.evr.ee/et/",
-    "policy_url": null,
     "organization_url": "https://www.evr.ee/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "infosec@evr.ee",
     "securitytxt_url": "https://evr.ee/.well-known/security.txt",
@@ -289,7 +282,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Estonian railway infrastructure company publishing a security.txt with an information security mailbox. Reporting contact only; no testing permission is stated."
   },
   {
@@ -298,9 +290,9 @@
     "country_code": "EE",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://delfi.ee/",
-    "policy_url": null,
     "organization_url": "https://www.delfi.ee/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@egrupp.ee",
     "securitytxt_url": "https://delfi.ee/.well-known/security.txt",
@@ -333,7 +325,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Estonian media group whose Delfi, Ekspress and Eesti Päevaleht domains share one group security mailbox via security.txt. Reporting contact only; no testing permission is stated."
   },
   {
@@ -342,9 +333,9 @@
     "country_code": "EE",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.enefit.ee/",
-    "policy_url": null,
     "organization_url": "https://www.enefit.ee/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@enefit.com",
     "securitytxt_url": "https://www.enefit.ee/.well-known/security.txt",
@@ -371,7 +362,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Estonian energy group whose Estonian and Lithuanian Enefit domains and energia.ee share one group security mailbox via security.txt. Reporting contact only; no testing permission is stated."
   },
   {
@@ -380,9 +370,9 @@
     "country_code": "EE",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.err.ee/",
-    "policy_url": null,
     "organization_url": "https://www.err.ee/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@err.ee",
     "securitytxt_url": "https://err.ee/.well-known/security.txt",
@@ -408,7 +398,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Estonian public broadcaster publishing a security.txt with an obfuscated security contact address. Reporting contact only; no testing permission is stated."
   },
   {
@@ -417,9 +406,9 @@
     "country_code": "EE",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://forum.ee/",
-    "policy_url": null,
     "organization_url": "https://forum.ee/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@forum.ee",
     "securitytxt_url": "https://forum.ee/.well-known/security.txt",
@@ -444,7 +433,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt for Forum.ee; no testing authorization is stated."
   },
   {
@@ -452,9 +440,10 @@
     "name": "LHV Bank AS",
     "country_code": "EE",
     "category": "company",
-    "official_url": "https://www.lhv.ee/en/vulnerability-disclosure",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://www.lhv.ee/",
+    "policy_url": "https://www.lhv.ee/en/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": "https://www.lhv.ee/en/security",
     "contact_email": "security@lhv.ee",
     "securitytxt_url": "https://www.lhv.ee/.well-known/security.txt",
@@ -480,9 +469,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "LHV Bank AS publishes a vulnerability disclosure policy, a security.txt and an embedded PGP key. Testing is authorized for publicly accessible services under the rules in the policy; DoS, access to other users' data, social engineering and malware are prohibited. LHV says it does not run a public bug bounty and that acknowledgement, including any financial reward, is discretionary.",
-    "program_type": "active"
+    "notes": "LHV Bank AS publishes a vulnerability disclosure policy, a security.txt and an embedded PGP key. Testing is authorized for publicly accessible services under the rules in the policy; DoS, access to other users' data, social engineering and malware are prohibited. LHV says it does not run a public bug bounty and that acknowledgement, including any financial reward, is discretionary."
   },
   {
     "id": "ee-metalstorm",
@@ -490,9 +477,9 @@
     "country_code": "EE",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://metalstorm.net/admin/security.php",
-    "policy_url": null,
     "organization_url": "https://metalstorm.net/",
+    "policy_url": "https://metalstorm.net/admin/security.php",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@metalstorm.net",
     "securitytxt_url": "https://metalstorm.net/.well-known/security.txt",
@@ -519,7 +506,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact and linked security policy published in security.txt; reporting channel only, no testing permission is stated in the evidence reviewed."
   },
   {
@@ -528,9 +514,9 @@
     "country_code": "EE",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://nns.ee/",
-    "policy_url": null,
     "organization_url": "https://nns.ee/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://nns.ee/blog/contact/",
     "contact_email": null,
     "securitytxt_url": "https://nns.ee/.well-known/security.txt",
@@ -556,7 +542,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Personal site security contact form published in security.txt; reporting channel only, no testing permission is stated."
   },
   {
@@ -565,9 +550,9 @@
     "country_code": "EE",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://pulmad.ee/",
-    "policy_url": null,
     "organization_url": "https://pulmad.ee/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "virgo@showcase.ee",
     "securitytxt_url": "https://pulmad.ee/.well-known/security.txt",
@@ -592,7 +577,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing permission is stated."
   },
   {
@@ -600,9 +584,10 @@
     "name": "SEB Pank",
     "country_code": "EE",
     "category": "company",
-    "official_url": "https://www.seb.ee/en/vulnerability-reporting",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": null,
+    "policy_url": "https://www.seb.ee/en/vulnerability-reporting",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability.reporting@seb.ee",
     "securitytxt_url": null,
@@ -627,18 +612,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "SEB Pank's vulnerability reporting page accepts reports by email with an optional PGP key and allows anonymous reports. The page states that discovering vulnerabilities does not excuse unlawful activity and that SEB pays no financial reward. No safe-harbor statement is given.",
-    "program_type": "passive"
+    "notes": "SEB Pank's vulnerability reporting page accepts reports by email with an optional PGP key and allows anonymous reports. The page states that discovering vulnerabilities does not excuse unlawful activity and that SEB pays no financial reward. No safe-harbor statement is given."
   },
   {
     "id": "ee-swedbank",
     "name": "Swedbank",
     "country_code": "EE",
     "category": "company",
-    "official_url": "https://www.swedbank.ee/",
-    "policy_url": "https://www.swedbank.se/om-oss/sakerhet/report-a-security-flaw.html",
+    "program_type": "passive",
     "organization_url": "https://www.swedbank.ee/",
+    "policy_url": "https://www.swedbank.se/om-oss/sakerhet/report-a-security-flaw.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "responsible-disclosure@swedbank.com",
     "securitytxt_url": "https://www.swedbank.ee/.well-known/security.txt",
@@ -666,9 +650,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Group-wide vulnerability disclosure page of Swedbank (Swedish parent site) with the address responsible-disclosure@swedbank.com and a PGP key. Identical security.txt files are published on swedbank.ee, swedbank.lv and swedbank.lt. Anonymous reports are accepted, but the page makes no safe-harbor or reward commitment.",
-    "program_type": "passive"
+    "notes": "Group-wide vulnerability disclosure page of Swedbank (Swedish parent site) with the address responsible-disclosure@swedbank.com and a PGP key. Identical security.txt files are published on swedbank.ee, swedbank.lv and swedbank.lt. Anonymous reports are accepted, but the page makes no safe-harbor or reward commitment."
   },
   {
     "id": "ee-tallinna-sadam",
@@ -676,9 +658,9 @@
     "country_code": "EE",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ts.ee/",
-    "policy_url": null,
     "organization_url": "https://www.ts.ee/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc+securitytxt@ts.ee",
     "securitytxt_url": "https://ts.ee/.well-known/security.txt",
@@ -705,7 +687,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting contact via security.txt for Tallinna Sadam, the Port of Tallinn, with a PGP key and acknowledgements page; no testing permission stated."
   },
   {
@@ -714,9 +695,9 @@
     "country_code": "EE",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.valimised.ee/",
-    "policy_url": null,
     "organization_url": "https://www.valimised.ee/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@valimised.ee",
     "securitytxt_url": "https://www.valimised.ee/.well-known/security.txt",
@@ -743,7 +724,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting contact via security.txt for the Estonian elections website; no testing permission stated."
   },
   {
@@ -752,9 +732,9 @@
     "country_code": "EE",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://zone.ee/",
-    "policy_url": null,
     "organization_url": "https://www.zone.ee/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@zone.ee",
     "securitytxt_url": "https://zone.ee/.well-known/security.txt",
@@ -781,7 +761,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting contact via security.txt for the Estonian Zone.ee service; no testing permission stated."
   }
 ]

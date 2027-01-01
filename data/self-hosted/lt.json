@@ -5,9 +5,9 @@
     "country_code": "LT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://auksciausiapavara.lt/",
-    "policy_url": null,
     "organization_url": "https://auksciausiapavara.lt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@auksciausiapavara.lt",
     "securitytxt_url": "https://auksciausiapavara.lt/.well-known/security.txt",
@@ -33,7 +33,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Auto service company in Kaunas, Lithuania. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -42,9 +41,9 @@
     "country_code": "LT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://autoaibe.lt/",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@autoaibe.lt",
     "securitytxt_url": "https://autoaibe.lt/.well-known/security.txt",
@@ -69,7 +68,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Lithuanian company domain. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -78,9 +76,9 @@
     "country_code": "LT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://barbora.lt/",
-    "policy_url": null,
     "organization_url": "https://barbora.lt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@barbora.lt",
     "securitytxt_url": "https://barbora.lt/.well-known/security.txt",
@@ -106,7 +104,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Lithuanian online grocery Barbora; the Lithuanian and Latvian domains share one security contact. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -115,9 +112,9 @@
     "country_code": "LT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.bite.lt/atsakingas-atskleidimas",
-    "policy_url": null,
     "organization_url": "https://www.bite.lt/",
+    "policy_url": "https://www.bite.lt/atsakingas-atskleidimas",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "disclosure@bite.lt",
     "securitytxt_url": "https://www.bite.lt/security.txt",
@@ -144,7 +141,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Bite Group responsible disclosure program covering Lithuania and Latvia, with scoped vulnerability search and rewards."
   },
   {
@@ -153,9 +149,9 @@
     "country_code": "LT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://ignitisgrupe.lt/kontaktai",
-    "policy_url": null,
     "organization_url": "https://ignitisgrupe.lt/",
+    "policy_url": "https://ignitisgrupe.lt/kontaktai",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@ignitis.lt",
     "securitytxt_url": "https://ignitis.lt/security.txt",
@@ -182,7 +178,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ignitis group contacts page asks that information security incidents be reported to soc@ignitis.lt (PGP available); no testing authorization is stated."
   },
   {
@@ -191,9 +186,9 @@
     "country_code": "LT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.maxima.lt/",
-    "policy_url": null,
     "organization_url": "https://www.maxima.lt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@franmax.eu",
     "securitytxt_url": "https://www.maxima.lt/.well-known/security.txt",
@@ -221,7 +216,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt for the Maxima group, covering maxima.lt and maxima.ee through the group SOC; no testing authorization is stated."
   },
   {
@@ -230,9 +224,9 @@
     "country_code": "LT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://mesdarom.lt/",
-    "policy_url": null,
     "organization_url": "https://mesdarom.lt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "komunikacija@mesdarom.lt",
     "securitytxt_url": "https://mesdarom.lt/.well-known/security.txt",
@@ -258,7 +252,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt for Mes darom; no testing authorization is stated."
   },
   {
@@ -267,9 +260,9 @@
     "country_code": "LT",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.nksc.lt/pranesti-spraga.html",
-    "policy_url": null,
     "organization_url": "https://www.nksc.lt/",
+    "policy_url": "https://www.nksc.lt/pranesti-spraga.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@nksc.lt",
     "securitytxt_url": null,
@@ -295,7 +288,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. National CVD channel: report vulnerabilities to NKSC and the affected organisation within 24 hours, public disclosure only after 90 days; report via the responsible-disclosure form or cert@nksc.lt (PGP); manual/passive methods preferred, stop once a flaw is confirmed."
   },
   {
@@ -304,9 +296,9 @@
     "country_code": "LT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.olybet.lt/",
-    "policy_url": null,
     "organization_url": "https://www.olybet.lt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ltroleheadofitdevelopment@oc.eu",
     "securitytxt_url": "https://www.olybet.lt/.well-known/security.txt",
@@ -332,7 +324,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -341,9 +332,9 @@
     "country_code": "LT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.pasvalys.lt/",
-    "policy_url": null,
     "organization_url": "https://www.pasvalys.lt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "emilis.trinskis@pasvalys.lt",
     "securitytxt_url": "https://www.pasvalys.lt/.well-known/security.txt",
@@ -368,7 +359,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing permission is stated."
   },
   {
@@ -377,9 +367,9 @@
     "country_code": "LT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://scoris.lt/",
-    "policy_url": null,
     "organization_url": "https://scoris.lt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "antanas@scoris.lt",
     "securitytxt_url": "https://scoris.lt/.well-known/security.txt",
@@ -405,7 +395,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing permission is stated."
   },
   {
@@ -413,9 +402,10 @@
     "name": "SEB bankas",
     "country_code": "LT",
     "category": "company",
-    "official_url": "https://www.seb.lt/en/vulnerability-reporting",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": null,
+    "policy_url": "https://www.seb.lt/en/vulnerability-reporting",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability.reporting@seb.lt",
     "securitytxt_url": null,
@@ -440,9 +430,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "SEB bankas's vulnerability reporting page accepts reports by email with an optional PGP key and allows anonymous reports. The page states that discovering vulnerabilities does not excuse unlawful activity and that SEB pays no financial reward. No safe-harbor statement is given; a Lithuanian-language version of the page is also published.",
-    "program_type": "passive"
+    "notes": "SEB bankas's vulnerability reporting page accepts reports by email with an optional PGP key and allows anonymous reports. The page states that discovering vulnerabilities does not excuse unlawful activity and that SEB pays no financial reward. No safe-harbor statement is given; a Lithuanian-language version of the page is also published."
   },
   {
     "id": "lt-spectrocoin",
@@ -450,9 +438,9 @@
     "country_code": "LT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://spectrocoin.com/bug-bounty.html",
-    "policy_url": null,
     "organization_url": "https://spectrocoin.com/",
+    "policy_url": "https://spectrocoin.com/bug-bounty.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "technical@spectrocoin.com",
     "securitytxt_url": null,
@@ -476,7 +464,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Published payouts up to USD 15,000. Check the official policy for current scope and rules."
   },
   {
@@ -485,9 +472,9 @@
     "country_code": "LT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.first.org/members/teams/vcg",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": "https://www.first.org/members/teams/vcg",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@vilnius.lt",
     "securitytxt_url": null,
@@ -512,7 +499,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. no Hall of Fame verified; city CSIRT for *.vilnius.lt, mailboxes monitored continuously; csirt@vilnius.lt; active testing only inside the official paid competition (see PAID); passive-findings channel"
   },
   {
@@ -521,9 +507,9 @@
     "country_code": "LT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://litnet.lt/en/about-litnet/structure/",
-    "policy_url": null,
     "organization_url": "https://litnet.lt/",
+    "policy_url": "https://litnet.lt/en/about-litnet/structure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@vu.lt",
     "securitytxt_url": null,
@@ -548,7 +534,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; abuse contact only (cert@vu.lt via RIPE, weak verification); confirm on official vu.lt page first"
   }
 ]

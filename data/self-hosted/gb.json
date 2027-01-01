@@ -5,9 +5,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.ace-learning.org.uk/vulnerability-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://www.ace-learning.org.uk/",
+    "policy_url": "https://www.ace-learning.org.uk/vulnerability-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ace-learning.org.uk",
     "securitytxt_url": null,
@@ -34,7 +34,6 @@
       "description": "Active security or penetration testing requires prior written permission; the policy covers good-faith reporting of found vulnerabilities"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "public thanks on request after fix; good-faith reports under the policy \"will not seek legal action or refer you to the police\", but active/penetration testing needs prior written permission; passive findings are the safe route; ack ≤5 workdays, triage ≤10, fix target ≤90 days; security@ace-learning.org.uk; small trust (3 sites); pupil data = safeguarding; stop and report immediately"
   },
   {
@@ -43,9 +42,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.agsairports.co.uk/report-a-vulnerability/",
-    "policy_url": null,
     "organization_url": "https://www.agsairports.co.uk/",
+    "policy_url": "https://www.agsairports.co.uk/report-a-vulnerability/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -69,7 +68,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Operator of Aberdeen, Glasgow and Southampton airports; 5-working-day response, 10-day triage aim; no DoS, no TLS/header reports, no compensation demands. No participant limit stated."
   },
   {
@@ -78,9 +76,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ans.co.uk/wp-content/uploads/2024/01/POL-ANS-Vulnerability-Disclosure-Policy.pdf",
-    "policy_url": null,
     "organization_url": "https://www.ans.co.uk/",
+    "policy_url": "https://www.ans.co.uk/wp-content/uploads/2024/01/POL-ANS-Vulnerability-Disclosure-Policy.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.ukfast.co.uk/security.txt",
@@ -105,7 +103,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Vulnerability disclosure policy published as a PDF, formerly UKFast."
   },
   {
@@ -114,9 +111,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://argyll-bute.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.argyll-bute.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://argyll-bute.gov.uk/.well-known/security.txt",
@@ -140,7 +137,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. none stated (NCSC baseline); (updated 2026-12-04, expires 2027-03-04) via BigBlueDoor; Scottish island/west-coast council; passive-findings channel"
   },
   {
@@ -149,9 +145,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://developer.arm.com/support/arm-security-updates/report-security-vulnerabilities",
-    "policy_url": null,
     "organization_url": "https://www.arm.com/",
+    "policy_url": "https://developer.arm.com/support/arm-security-updates/report-security-vulnerabilities",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "arm-security@arm.com",
     "securitytxt_url": null,
@@ -175,7 +171,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK semiconductor IP company headquartered in Cambridge with a vulnerability reporting page."
   },
   {
@@ -184,9 +179,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.barnsleyhospital.nhs.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.barnsleyhospital.nhs.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.barnsleyhospital.nhs.uk/.well-known/security.txt",
@@ -210,7 +205,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. via Big Blue Door; NCSC baseline; ⚠️ health data"
   },
   {
@@ -219,9 +213,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.bbc.com/backstage/security-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://www.bbc.com/",
+    "policy_url": "https://www.bbc.com/backstage/security-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "mailo:security@bbc.co.uk",
     "securitytxt_url": null,
@@ -245,7 +239,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK public broadcaster headquartered in London; listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -254,9 +247,9 @@
     "country_code": "GB",
     "category": "university",
     "program_type": "active",
-    "official_url": "https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://cert.bournemouth.ac.uk/",
+    "policy_url": "https://cert.bournemouth.ac.uk/hall-of-fame/bu-cert-responsible-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@bournemouth.ac.uk",
     "securitytxt_url": null,
@@ -281,7 +274,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "reclassified from passive: official BU-CERT responsible-disclosure policy with a Hall of Fame (PGP 2C6D A0B7 2E35 7954 E883 5E6E 5F9D 8113 8D21 C5ED). The policy reserves BU-CERT's right to accept or reject reports and its safe-harbor wording is unconfirmed; email permission first before any active testing"
   },
   {
@@ -290,9 +282,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.britishgas.co.uk/global-maintenance/responsible-disclosure.html",
-    "policy_url": null,
     "organization_url": "https://www.britishgas.co.uk/",
+    "policy_url": "https://www.britishgas.co.uk/global-maintenance/responsible-disclosure.html",
+    "program_url": null,
     "contact_url": "https://www.britishgas.co.uk/global-maintenance/responsible-disclosure.html",
     "contact_email": null,
     "securitytxt_url": null,
@@ -316,7 +308,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK energy supplier with a responsible disclosure page. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -325,9 +316,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.bl.uk/.well-known/VDP-Policy.txt",
-    "policy_url": null,
     "organization_url": "https://www.bl.uk/",
+    "policy_url": "https://www.bl.uk/.well-known/VDP-Policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -351,7 +342,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise."
   },
   {
@@ -360,9 +350,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.brunel.ac.uk/about/administration/vulnerability-reporting",
-    "policy_url": null,
     "organization_url": "https://www.brunel.ac.uk/",
+    "policy_url": "https://www.brunel.ac.uk/about/administration/vulnerability-reporting",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability@brunel.ac.uk",
     "securitytxt_url": null,
@@ -386,7 +376,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "intranet HoF (weak public credit); response 5 workdays"
   },
   {
@@ -394,9 +383,10 @@
     "name": "BT Group (incl. EE)",
     "country_code": "GB",
     "category": "company",
-    "official_url": "https://www.bt.com/about/contact-bt/responsible-disclosure",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://www.bt.com/",
+    "policy_url": "https://www.bt.com/about/contact-bt/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "btcertcc@bt.com",
     "securitytxt_url": "https://www.bt.com/.well-known/security.txt",
@@ -423,9 +413,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "BT Group (including EE, Plusnet and Openreach) runs a responsible disclosure policy with a web reporting form and a 90-day resolution aim. No paid bounty; reporters of confirmed vulnerabilities are recognised in BT's Hall of Fame with their consent.",
-    "program_type": "active"
+    "notes": "BT Group (including EE, Plusnet and Openreach) runs a responsible disclosure policy with a web reporting form and a 90-day resolution aim. No paid bounty; reporters of confirmed vulnerabilities are recognised in BT's Hall of Fame with their consent."
   },
   {
     "id": "gb-calderdale-council",
@@ -433,9 +421,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://new.calderdale.gov.uk/council/data/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://new.calderdale.gov.uk/",
+    "policy_url": "https://new.calderdale.gov.uk/council/data/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ithelpdesk@calderdale.gov.uk",
     "securitytxt_url": null,
@@ -459,7 +447,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. ithelpdesk@calderdale.gov.uk; NCSC baseline; SLA 5/10 days; security.txt expired 2026-08-18"
   },
   {
@@ -468,9 +455,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://calproof.co.uk/legal/security/",
-    "policy_url": null,
     "organization_url": "https://calproof.co.uk/",
+    "policy_url": "https://calproof.co.uk/legal/security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@calproof.co.uk",
     "securitytxt_url": null,
@@ -494,7 +481,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security page invites vulnerability reports by email with coordinated disclosure and a bug bounty section; do not access other customer data or disrupt the service while testing. Check the official policy for current scope and reward terms."
   },
   {
@@ -503,9 +489,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.camden.gov.uk/",
-    "policy_url": null,
     "organization_url": "https://www.camden.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://vulnerability-reporting.service.security.gov.uk/submit",
     "contact_email": null,
     "securitytxt_url": "https://www.camden.gov.uk/.well-known/security.txt",
@@ -529,7 +515,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Camden Council (London borough) security.txt at www.camden.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2030-01-01, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by Cloudflare challenge page. The council's own vulnerability disclosure info page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries."
   },
   {
@@ -538,9 +523,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://causewaycoastandglens.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://causewaycoastandglens.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://causewaycoastandglens.gov.uk/.well-known/security.txt",
@@ -564,7 +549,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt contact for incidental findings only."
   },
   {
@@ -573,9 +557,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.ccw.org.uk/vulnerability-reporting/",
-    "policy_url": null,
     "organization_url": "https://www.ccw.org.uk/",
+    "policy_url": "https://www.ccw.org.uk/vulnerability-reporting/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -599,7 +583,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no HoF promised; coordinated disclosure welcomed; response ≤5 workdays, triage ≤10; HackerOne embedded form; small web surface (consumer body, not operator)"
   },
   {
@@ -608,9 +591,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.centrica.com/site-tools/security/",
-    "policy_url": null,
     "organization_url": "https://www.centrica.com/",
+    "policy_url": "https://www.centrica.com/site-tools/security/",
+    "program_url": null,
     "contact_url": "https://www.centrica.com/site-tools/security/",
     "contact_email": null,
     "securitytxt_url": null,
@@ -634,7 +617,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Centrica is a UK energy and services company headquartered in Windsor; listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -643,9 +625,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.childcare.co.uk/responsible-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.childcare.co.uk/",
+    "policy_url": "https://www.childcare.co.uk/responsible-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@childcare.co.uk",
     "securitytxt_url": null,
@@ -669,7 +651,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK childcare marketplace with a responsible disclosure policy; listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -678,9 +659,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://christleton-pc.gov.uk/vulnerability-disclosure-policy/",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": "https://christleton-pc.gov.uk/vulnerability-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "clerk@christleton-pc.gov.uk",
     "securitytxt_url": null,
@@ -704,7 +685,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. Small local parish council; SLA 10/10 days; confirm reporting email via clerk@christleton-pc.gov.uk"
   },
   {
@@ -713,9 +693,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.wolverhampton.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.wolverhampton.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.wolverhampton.gov.uk/.well-known/security.txt",
@@ -739,7 +719,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. via Big Blue Door; NCSC baseline"
   },
   {
@@ -748,9 +727,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.york.gov.uk/security",
-    "policy_url": null,
     "organization_url": "https://www.york.gov.uk/",
+    "policy_url": "https://www.york.gov.uk/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -774,7 +753,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive reporting channel without active testing permission."
   },
   {
@@ -783,9 +761,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://clamxav.com/.well-known/vulnerability_disclosure_policy.txt",
-    "policy_url": null,
     "organization_url": "https://clamxav.com/",
+    "policy_url": "https://clamxav.com/.well-known/vulnerability_disclosure_policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@clamxav.com",
     "securitytxt_url": null,
@@ -809,7 +787,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "ClamXav is a UK macOS antivirus vendor publishing a vulnerability disclosure policy."
   },
   {
@@ -818,9 +795,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.claromentis.com/responsible-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://www.claromentis.com/",
+    "policy_url": "https://www.claromentis.com/responsible-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@claromentis.com",
     "securitytxt_url": null,
@@ -844,7 +821,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Claromentis is a UK-based intranet and workplace software vendor that publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -852,9 +828,10 @@
     "name": "Co-op Group",
     "country_code": "GB",
     "category": "company",
-    "official_url": "https://www.coop.co.uk/terms/vulnerability-disclosure",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": "https://www.coop.co.uk/",
+    "policy_url": "https://www.coop.co.uk/terms/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability.disclosure@coop.co.uk",
     "securitytxt_url": "https://www.coop.co.uk/.well-known/security.txt",
@@ -879,9 +856,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Policy states the Co-op does not operate a bug bounty or reward programme and is unable to offer recognition or rewards; reports go to vulnerability.disclosure@coop.co.uk (also in security.txt).",
-    "program_type": "passive"
+    "notes": "Policy states the Co-op does not operate a bug bounty or reward programme and is unable to offer recognition or rewards; reports go to vulnerability.disclosure@coop.co.uk (also in security.txt)."
   },
   {
     "id": "gb-co-operative-bank",
@@ -889,9 +864,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.co-operativebank.co.uk/global/security/responsible-security-disclosure",
-    "policy_url": null,
     "organization_url": "https://www.co-operativebank.co.uk/",
+    "policy_url": "https://www.co-operativebank.co.uk/global/security/responsible-security-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "securitydisclosures@co-operativebank.co.uk",
     "securitytxt_url": null,
@@ -915,7 +890,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK cooperative bank with a responsible security disclosure page."
   },
   {
@@ -924,9 +898,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://coggle.it/security",
-    "policy_url": null,
     "organization_url": "https://coggle.it/",
+    "policy_url": "https://coggle.it/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@coggle.it",
     "securitytxt_url": "https://coggle.it/.well-known/security.txt",
@@ -954,7 +928,6 @@
       "description": "Security scanning is stated for Coggle customers and must be non-disruptive."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Coggle security policy invites issue reports with full reproduction details to security@coggle.it and states customers may run their own non-disruptive security scanning against coggle.it. No safe harbor is stated."
   },
   {
@@ -963,9 +936,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://complify.io/security/disclosure",
-    "policy_url": null,
     "organization_url": "https://complify.io/",
+    "policy_url": "https://complify.io/security/disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@complify.io",
     "securitytxt_url": "https://complify.io/.well-known/security.txt",
@@ -991,7 +964,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reports in English or Turkish; automated scanning outside the rules is not permitted."
   },
   {
@@ -1000,9 +972,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.contensis.com/security",
-    "policy_url": null,
     "organization_url": "https://www.contensis.com/",
+    "policy_url": "https://www.contensis.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@contensis.com",
     "securitytxt_url": null,
@@ -1026,7 +998,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Contensis is a UK content management system provider with a dedicated security page."
   },
   {
@@ -1035,9 +1006,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.coventry.gov.uk/websites-social-media/vulnerability-policy/print",
-    "policy_url": null,
     "organization_url": "https://www.coventry.gov.uk/",
+    "policy_url": "https://www.coventry.gov.uk/websites-social-media/vulnerability-policy/print",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability@coventry.gov.uk",
     "securitytxt_url": null,
@@ -1061,7 +1032,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "welcomes non-exploitative findings (security headers, weak TLS); very beginner-friendly"
   },
   {
@@ -1070,9 +1040,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://cryptograb.io/",
-    "policy_url": null,
     "organization_url": "https://cryptograb.io/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@cryptograb.io",
     "securitytxt_url": "https://cryptograb.io/.well-known/security.txt",
@@ -1098,7 +1068,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1106,9 +1075,10 @@
     "name": "Darktrace",
     "country_code": "GB",
     "category": "company",
-    "official_url": "https://www.darktrace.com/legal/vulnerability-disclosure-policy",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://www.darktrace.com/",
+    "policy_url": "https://www.darktrace.com/legal/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability-disclosure@darktrace.com",
     "securitytxt_url": "https://www.darktrace.com/.well-known/security.txt",
@@ -1133,9 +1103,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Cambridge-based Darktrace promises full credit in release notes and no legal action for in-scope reports (Darktrace appliances and sensors are the listed scope); initial contact by email, secure methods can follow. Policy body is a linked PDF.",
-    "program_type": "active"
+    "notes": "Cambridge-based Darktrace promises full credit in release notes and no legal action for in-scope reports (Darktrace appliances and sensors are the listed scope); initial contact by email, secure methods can follow. Policy body is a linked PDF."
   },
   {
     "id": "gb-dartmoor-national-park-authority",
@@ -1143,9 +1111,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.dartmoor.gov.uk/about-us/terms-and-conditions/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.dartmoor.gov.uk/",
+    "policy_url": "https://www.dartmoor.gov.uk/about-us/terms-and-conditions/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "dataprotectionofficer@dartmoor.gov.uk",
     "securitytxt_url": null,
@@ -1169,7 +1137,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. coordinated disclosure welcomed, no thanks page stated; own NCSC-style policy, direct DPO contact (dataprotectionofficer@dartmoor.gov.uk); small authority, narrow web surface; security.txt lacks an Expires field"
   },
   {
@@ -1178,9 +1145,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://en.datocapital.com/report-security-issue.html",
-    "policy_url": null,
     "organization_url": "https://en.datocapital.com/",
+    "policy_url": "https://en.datocapital.com/report-security-issue.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@datocapital.com",
     "securitytxt_url": null,
@@ -1204,7 +1171,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Dato Capital is a UK-headquartered business information provider with a security issue reporting page."
   },
   {
@@ -1212,9 +1178,10 @@
     "name": "Deliveroo",
     "country_code": "GB",
     "category": "company",
-    "official_url": "https://deliveroo.co.uk/.well-known/security.txt",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": "https://deliveroo.co.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://security-report.deliveroo.net/vulnerability-report",
     "contact_email": "reports.vulnerability@deliveroo.com",
     "securitytxt_url": "https://deliveroo.co.uk/.well-known/security.txt",
@@ -1242,9 +1209,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Deliveroo publishes a live security.txt (read 2026-12-09) listing reports.vulnerability@deliveroo.com and a PGP key on security-report.deliveroo.net; no public policy page was reachable, so safe harbor and rewards are unknown.",
-    "program_type": "passive"
+    "notes": "Deliveroo publishes a live security.txt (read 2026-12-09) listing reports.vulnerability@deliveroo.com and a PGP key on security-report.deliveroo.net; no public policy page was reachable, so safe harbor and rewards are unknown."
   },
   {
     "id": "gb-deltatre",
@@ -1252,9 +1217,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.deltatre.com/coordinated-vulnerability-disclosure",
-    "policy_url": null,
     "organization_url": "https://www.deltatre.com/",
+    "policy_url": "https://www.deltatre.com/coordinated-vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@deltatre.com",
     "securitytxt_url": null,
@@ -1278,7 +1243,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Deltatre is a sports media technology company headquartered in London with a coordinated vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)."
   },
   {
@@ -1287,9 +1251,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.finance-ni.gov.uk/vulnerability-disclosure",
-    "policy_url": null,
     "organization_url": "https://www.finance-ni.gov.uk/",
+    "policy_url": "https://www.finance-ni.gov.uk/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -1314,7 +1278,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. HackerOne (NCC Group triage); 13 NI domains in scope"
   },
   {
@@ -1323,9 +1286,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.derby.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.derby.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@derby.gov.uk",
     "securitytxt_url": "https://www.derby.gov.uk/.well-known/security.txt",
@@ -1350,7 +1313,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. security@derby.gov.uk; NCSC baseline"
   },
   {
@@ -1359,9 +1321,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.dssw.co.uk/readme/security/",
-    "policy_url": null,
     "organization_url": "https://www.dssw.co.uk/",
+    "policy_url": "https://www.dssw.co.uk/readme/security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@dssw.co.uk",
     "securitytxt_url": null,
@@ -1385,7 +1347,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Security disclosure page for the UK software developer DssW."
   },
   {
@@ -1394,9 +1355,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.easyhotel.com/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.easyhotel.com/",
+    "policy_url": "https://www.easyhotel.com/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@easyhotel.com",
     "securitytxt_url": "https://easyhotel.com/.well-known/security.txt",
@@ -1421,7 +1382,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "easyHotel is a UK budget hotel chain with a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)."
   },
   {
@@ -1430,9 +1390,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://legal.efficientether.co.uk/vulnerability-disclosure-policy.html",
-    "policy_url": null,
     "organization_url": "https://efficientether.co.uk/",
+    "policy_url": "https://legal.efficientether.co.uk/vulnerability-disclosure-policy.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@efficientether.co.uk",
     "securitytxt_url": "https://legal.efficientether.co.uk/.well-known/security.txt",
@@ -1457,7 +1417,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Coordinated disclosure policy for EfficientEther products; test only against your own installations, tenants, accounts and data; credit if wished."
   },
   {
@@ -1466,9 +1425,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://elite-software.co.uk/",
-    "policy_url": null,
     "organization_url": "https://elite-software.co.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://support.eliteenterprisesoftware.com/help/3296607452",
     "contact_email": "security@eliteenterprisesoftware.com",
     "securitytxt_url": "https://elite-software.co.uk/.well-known/security.txt",
@@ -1495,7 +1454,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "UK software reseller; security.txt contact and hall of fame published (security.txt expired 2025-12-31); no testing authorization read, reporting only."
   },
   {
@@ -1504,9 +1462,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://elvie.com/pages/security",
-    "policy_url": null,
     "organization_url": "https://elvie.com/",
+    "policy_url": "https://elvie.com/pages/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@elvie.com",
     "securitytxt_url": null,
@@ -1530,7 +1488,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "London femtech company Elvie publishes a dedicated security research and responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -1539,9 +1496,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.ebi.ac.uk/security/",
-    "policy_url": null,
     "organization_url": "https://www.ebi.ac.uk/",
+    "policy_url": "https://www.ebi.ac.uk/security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@ebi.ac.uk",
     "securitytxt_url": null,
@@ -1565,7 +1522,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. active Hall of Fame with LinkedIn/GitHub links (Indonesian researchers proven); ack ≤3 workdays; large bioinformatics surface; delete any retrieved data ≤1 month after resolution"
   },
   {
@@ -1574,9 +1530,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.eppingforestdc.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.eppingforestdc.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.eppingforestdc.gov.uk/.well-known/security.txt",
@@ -1600,7 +1556,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. via CivicUK; no written SLA"
   },
   {
@@ -1609,9 +1564,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.erewash.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.erewash.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@erewash.gov.uk",
     "securitytxt_url": "https://www.erewash.gov.uk/.well-known/security.txt",
@@ -1636,7 +1591,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. cybersecurity@erewash.gov.uk; NCSC baseline"
   },
   {
@@ -1645,9 +1599,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.essex.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.essex.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.essex.gov.uk/.well-known/security.txt",
@@ -1671,7 +1625,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. none stated (NCSC baseline); security.txt via BigBlueDoor, valid to 2027-02-21; large county; relatively higher attention, still unpaid; passive-findings channel"
   },
   {
@@ -1680,9 +1633,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.fyxer.com/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.fyxer.com/",
+    "policy_url": "https://www.fyxer.com/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@fyxer.com",
     "securitytxt_url": null,
@@ -1708,7 +1661,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "In scope: fyxer.com and app.fyxer.com. AI generated unvalidated reports may receive no response."
   },
   {
@@ -1716,9 +1668,10 @@
     "name": "GameChanger360",
     "country_code": "GB",
     "category": "company",
-    "official_url": "https://gamechanger360.co.uk/legal/vulnerability-disclosure",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://gamechanger360.co.uk/",
+    "policy_url": "https://gamechanger360.co.uk/legal/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@gamechanger360.co.uk",
     "securitytxt_url": null,
@@ -1742,9 +1695,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "UK govtech company with a detailed self-hosted disclosure policy covering its website; scope questions can be sent to security@gamechanger360.co.uk before testing. No monetary reward offered.",
-    "program_type": "active"
+    "notes": "UK govtech company with a detailed self-hosted disclosure policy covering its website; scope questions can be sent to security@gamechanger360.co.uk before testing. No monetary reward offered."
   },
   {
     "id": "gb-gc3-ncsc-government-vulnerability-reporting-service",
@@ -1752,9 +1703,9 @@
     "country_code": "GB",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://vulnerability-reporting.service.security.gov.uk/",
-    "policy_url": null,
     "organization_url": "https://vulnerability-reporting.service.security.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -1778,7 +1729,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. acknowledgement page on request; UK-wide route that reports to other government system owners on the researcher's behalf; the official path for parish/town council and small public-body findings; response ≤5 workdays, triage ≤10 workdays"
   },
   {
@@ -1787,9 +1737,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://gear4music.se/",
-    "policy_url": null,
     "organization_url": "https://www.gear4music.se/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@gear4music.com",
     "securitytxt_url": "https://gear4music.se/.well-known/security.txt",
@@ -1816,7 +1766,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt for Gear4music; no testing authorization stated."
   },
   {
@@ -1825,9 +1774,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://global.com/bug-bounty-policy/",
-    "policy_url": null,
     "organization_url": "https://global.com/",
+    "policy_url": "https://global.com/bug-bounty-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bugbounty@global.com",
     "securitytxt_url": null,
@@ -1851,7 +1800,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK media and entertainment company with a bug bounty policy; listed in diodb as full safe harbor (unverified)."
   },
   {
@@ -1860,9 +1808,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.guysandstthomas.nhs.uk/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.guysandstthomas.nhs.uk/",
+    "policy_url": "https://www.guysandstthomas.nhs.uk/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "gstt.informationsecurityteam@nhs.net",
     "securitytxt_url": null,
@@ -1886,7 +1834,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. gstt.informationsecurityteam@nhs.net; slow SLA 10/20 days; ⚠️ health data"
   },
   {
@@ -1895,9 +1842,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.hampshire-pcc.gov.uk/transparency/policy-and-governance/report-a-vulnerability-on-a-hampshire-pcc-domain-or-subdomain",
-    "policy_url": null,
     "organization_url": "https://www.hampshire-pcc.gov.uk/",
+    "policy_url": "https://www.hampshire-pcc.gov.uk/transparency/policy-and-governance/report-a-vulnerability-on-a-hampshire-pcc-domain-or-subdomain",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "opcc.comms@hampshire.police.uk",
     "securitytxt_url": null,
@@ -1921,7 +1868,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. opcc.comms@hampshire.police.uk; coordinated disclosure after fix; policy from 2022"
   },
   {
@@ -1930,9 +1876,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.harlow.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.harlow.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it.security@harlow.gov.uk",
     "securitytxt_url": "https://www.harlow.gov.uk/.well-known/security.txt",
@@ -1957,44 +1903,42 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. it.security@harlow.gov.uk; NCSC baseline"
   },
   {
+    "id": "gb-heriot-watt-university",
+    "name": "Heriot-Watt University",
+    "country_code": "GB",
     "category": "university",
+    "program_type": "active",
+    "organization_url": "https://www.hw.ac.uk/",
+    "policy_url": "https://www.hw.ac.uk/vulnerability-reporting",
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "ISHelp@hw.ac.uk",
+    "securitytxt_url": "https://hw.ac.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "hw.ac.uk"
+    ],
     "channels": [
       "email",
       "security_txt"
     ],
-    "contact_email": "ISHelp@hw.ac.uk",
-    "contact_url": null,
-    "country_code": "GB",
-    "domains": [
-      "hw.ac.uk"
-    ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "gb-heriot-watt-university",
-    "languages": [
-      "EN"
-    ],
-    "name": "Heriot-Watt University",
-    "notes": "Heriot-Watt publishes a vulnerability reporting policy reached from its security.txt. The policy offers no monetary rewards and explicitly does not give permission to act inconsistently with the law, so there is no safe-harbor promise. Reports go to ISHelp@hw.ac.uk.",
-    "official_url": "https://www.hw.ac.uk/",
-    "pgp_key_url": null,
-    "policy_url": "https://www.hw.ac.uk/vulnerability-reporting",
-    "organization_url": "https://www.hw.ac.uk/",
-    "program_type": "active",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
     "reward": "none",
     "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": "https://hw.ac.uk/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "Heriot-Watt publishes a vulnerability reporting policy reached from its security.txt. The policy offers no monetary rewards and explicitly does not give permission to act inconsistently with the law, so there is no safe-harbor promise. Reports go to ISHelp@hw.ac.uk."
   },
   {
     "id": "gb-hermes-parcelnet",
@@ -2002,9 +1946,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.myhermes.co.uk/responsible-disclosure-policy",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": "https://www.myhermes.co.uk/responsible-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "infosec@hermes-europe.co.uk",
     "securitytxt_url": null,
@@ -2028,7 +1972,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK parcel delivery company Hermes responsible disclosure policy."
   },
   {
@@ -2037,9 +1980,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.hindawi.com/responsible-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://www.hindawi.com/",
+    "policy_url": "https://www.hindawi.com/responsible-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "technology@hindawi.com",
     "securitytxt_url": null,
@@ -2063,7 +2006,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK-based open access publisher with a responsible disclosure policy."
   },
   {
@@ -2072,9 +2014,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.historicenvironment.scot/policies/vulnerability-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://www.historicenvironment.scot/",
+    "policy_url": "https://www.historicenvironment.scot/policies/vulnerability-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -2098,7 +2040,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "VDP with explicit safe harbor protecting good faith research."
   },
   {
@@ -2107,9 +2048,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.hivehome.com/security",
-    "policy_url": null,
     "organization_url": "https://www.hivehome.com/",
+    "policy_url": "https://www.hivehome.com/security",
+    "program_url": null,
     "contact_url": "https://www.hivehome.com/security",
     "contact_email": null,
     "securitytxt_url": null,
@@ -2133,7 +2074,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK smart home brand with a security page. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -2142,9 +2082,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.idoxgroup.com/.well-known/Idox-Group-Vulnerability-Disclosure-Policy.pdf",
-    "policy_url": null,
     "organization_url": "https://www.idoxgroup.com/",
+    "policy_url": "https://www.idoxgroup.com/.well-known/Idox-Group-Vulnerability-Disclosure-Policy.pdf",
+    "program_url": null,
     "contact_url": "https://forms.office.com/e/y2Tn7cubST",
     "contact_email": null,
     "securitytxt_url": null,
@@ -2168,7 +2108,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Acknowledgement target 5 days. Check the official policy for current scope and rules."
   },
   {
@@ -2177,9 +2116,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.ihg.com/content/us/en/customer-care/privacy-and-cookie-center/responsible-disclosure",
-    "policy_url": null,
     "organization_url": "https://www.ihg.com/",
+    "policy_url": "https://www.ihg.com/content/us/en/customer-care/privacy-and-cookie-center/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "responsibledisclosure@ihg.com",
     "securitytxt_url": null,
@@ -2203,7 +2142,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "IHG Hotels & Resorts is a global hotel company headquartered in the United Kingdom with a responsible disclosure page."
   },
   {
@@ -2212,9 +2150,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.iwm.org.uk/corporate/policies/vulnerability-reporting",
-    "policy_url": null,
     "organization_url": "https://www.iwm.org.uk/",
+    "policy_url": "https://www.iwm.org.uk/corporate/policies/vulnerability-reporting",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -2238,7 +2176,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise."
   },
   {
@@ -2247,9 +2184,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.ativion.com/security",
-    "policy_url": null,
     "organization_url": "https://www.ativion.com/",
+    "policy_url": "https://www.ativion.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@imperosoftware.com",
     "securitytxt_url": null,
@@ -2273,7 +2210,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK-based education software vendor with a dedicated vulnerability reporting page."
   },
   {
@@ -2281,9 +2217,10 @@
     "name": "IoT Technologies",
     "country_code": "GB",
     "category": "company",
-    "official_url": "https://iottechnologies.co.uk/vulnerability-disclosure-policy",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://iottechnologies.co.uk/",
+    "policy_url": "https://iottechnologies.co.uk/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@iottechnologies.co.uk",
     "securitytxt_url": null,
@@ -2307,9 +2244,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "UK IoT security company; reports by email with encrypted submission available on request. Explicitly states it runs no bug bounty and pays no rewards, fees or gifts.",
-    "program_type": "active"
+    "notes": "UK IoT security company; reports by email with encrypted submission available on request. Explicitly states it runs no bug bounty and pays no rewards, fees or gifts."
   },
   {
     "id": "gb-islington-council",
@@ -2317,9 +2252,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.islington.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.islington.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@islington.gov.uk",
     "securitytxt_url": "https://www.islington.gov.uk/.well-known/security.txt",
@@ -2344,7 +2279,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. cybersecurity@islington.gov.uk; NCSC baseline"
   },
   {
@@ -2353,10 +2287,10 @@
     "country_code": "GB",
     "category": "open_source",
     "program_type": "passive",
-    "official_url": "https://www.jamieweb.net/contact/",
-    "policy_url": null,
     "organization_url": "https://www.jamieweb.net/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.jamieweb.net/contact/",
     "contact_email": "security@jamieweb.net",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -2379,7 +2313,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Jamieweb is a personal security-focused site that offers only a contact page and security email as its disclosure channel."
   },
   {
@@ -2388,9 +2321,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.jisc.ac.uk/contact/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.jisc.ac.uk/",
+    "policy_url": "https://www.jisc.ac.uk/contact/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability@jisc.ac.uk",
     "securitytxt_url": null,
@@ -2414,7 +2347,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK education and research network Jisc vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)."
   },
   {
@@ -2423,9 +2355,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://business.jtglobal.com/responsible-disclosure/",
-    "policy_url": null,
     "organization_url": "https://www.jtglobal.com/",
+    "policy_url": "https://business.jtglobal.com/responsible-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "disclosure@jtglobal.com",
     "securitytxt_url": null,
@@ -2449,7 +2381,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "JT Group is a telecom and IoT provider with a dedicated responsible disclosure policy."
   },
   {
@@ -2458,9 +2389,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://kynekt.id/legal-page/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://kynekt.id/",
+    "policy_url": "https://kynekt.id/legal-page/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": "https://kynekt.id/contact",
     "contact_email": "security@kynekt.id",
     "securitytxt_url": null,
@@ -2486,7 +2417,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Indonesian technology company Kynekt with a public vulnerability disclosure policy."
   },
   {
@@ -2495,9 +2425,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.lancashire.gov.uk/",
-    "policy_url": "https://clickweb.lancashire.gov.uk/?pageid=30225&siteid=5495",
     "organization_url": "https://clickweb.lancashire.gov.uk/",
+    "policy_url": "https://clickweb.lancashire.gov.uk/?pageid=30225&siteid=5495",
+    "program_url": null,
     "contact_url": "https://vulnerability-reporting.service.security.gov.uk/submit",
     "contact_email": null,
     "securitytxt_url": "https://www.lancashire.gov.uk/.well-known/security.txt",
@@ -2522,7 +2452,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Lancashire County Council security.txt confirmed via meweapps.com index (score 41, status 'Found, issues', CVD policy: No, expires 2028-01-01, tested 2026-11-30). Direct curl blocked by Cloudflare. ICT Security Policy page (clickweb.lancashire.gov.uk) opened and read - contains general ICT policy only, no VDP content, no safe harbor. Council redirects to central UK GC3 vulnerability reporting service. Passive, safe_harbor none."
   },
   {
@@ -2531,9 +2460,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.leicester.gov.uk/",
-    "policy_url": null,
     "organization_url": "https://www.leicester.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://bigbluedoor.net/contact",
     "contact_email": "security@bigbluedoor.net",
     "securitytxt_url": "https://www.leicester.gov.uk/.well-known/security.txt",
@@ -2558,81 +2487,78 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Leicester City Council security.txt successfully fetched via curl and read. Contents: contact via https://bigbluedoor.net/contact and mailto:security@bigbluedoor.net (third-party web agency - Big Blue Door); policy points to NCSC GitHub UK-Government-Vulnerability-Disclosure-Policy.md template. Council does NOT publish its own independent VDP policy page on leicester.gov.uk; the only policy reference is the NCSC template. Contact is a third-party agency, not an official council endpoint. Recorded as passive with safe_harbor none. Real, verified security.txt file, but disclosure setup is outsourced to a third-party agency using the NCSC template."
   },
   {
-    "category": "university",
-    "channels": [
-      "email",
-      "security_txt"
-    ],
-    "contact_email": "security@londonmet.ac.uk",
-    "contact_url": null,
+    "id": "gb-london-metropolitan-university",
+    "name": "London Metropolitan University",
     "country_code": "GB",
+    "category": "university",
+    "program_type": "active",
+    "organization_url": "https://www.londonmet.ac.uk/",
+    "policy_url": "https://www.londonmet.ac.uk/.well-known/svr.html",
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "security@londonmet.ac.uk",
+    "securitytxt_url": "https://www.londonmet.ac.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.londonmet.ac.uk/.well-known/credits.txt",
     "domains": [
       "londonmet.ac.uk",
       "lmu.ac.uk"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": "https://www.londonmet.ac.uk/.well-known/credits.txt",
-    "id": "gb-london-metropolitan-university",
-    "languages": [
-      "EN"
+    "channels": [
+      "email",
+      "security_txt"
     ],
-    "name": "London Metropolitan University",
-    "notes": "The university publishes its own ITS Security Vulnerability Reporting Policy with a credits page. The policy states it offers no monetary rewards and does not give permission to act inconsistently with the law, so there is no safe-harbor promise. In scope are londonmet.ac.uk and lmu.ac.uk.",
-    "official_url": "https://www.londonmet.ac.uk/",
-    "pgp_key_url": null,
-    "policy_url": "https://www.londonmet.ac.uk/.well-known/svr.html",
-    "organization_url": "https://www.londonmet.ac.uk/",
-    "program_type": "active",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "thanks"
     ],
-    "restriction": null,
     "reward": "none",
     "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": "https://www.londonmet.ac.uk/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "The university publishes its own ITS Security Vulnerability Reporting Policy with a credits page. The policy states it offers no monetary rewards and does not give permission to act inconsistently with the law, so there is no safe-harbor promise. In scope are londonmet.ac.uk and lmu.ac.uk."
   },
   {
+    "id": "gb-manchester-city-council",
+    "name": "Manchester City Council",
+    "country_code": "GB",
     "category": "subnational_government",
+    "program_type": "passive",
+    "organization_url": "https://www.manchester.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": null,
+    "securitytxt_url": "https://www.manchester.gov.uk/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "manchester.gov.uk"
+    ],
     "channels": [
       "form",
       "security_txt"
     ],
-    "contact_email": null,
-    "contact_url": null,
-    "country_code": "GB",
-    "domains": [
-      "manchester.gov.uk"
-    ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "gb-manchester-city-council",
-    "languages": [
-      "EN"
-    ],
-    "name": "Manchester City Council",
-    "notes": "Official vulnerability disclosure policy read directly at the security.txt path; reports ask for the affected website, IP or page, a description and benign non-destructive reproduction steps; response within 5 working days, triage aim 10 working days; monetary rewards not offered; submission uses a HackerOne embedded form linked from the self-published policy, so contact_url is null; no defined testing scope or explicit testing invitation, passive-findings channel",
-    "official_url": "https://www.manchester.gov.uk/",
-    "pgp_key_url": null,
-    "policy_url": "https://www.manchester.gov.uk/.well-known/security.txt",
-    "organization_url": "https://www.manchester.gov.uk/",
-    "program_type": "passive",
+    "safe_harbor": "partial",
+    "safe_harbor_evidence": "However, if legal action is initiated by a third party against you and you have complied with this policy, we can take steps to make it known that your actions were conducted in compliance with this policy.",
     "recognition": [
       "none"
     ],
-    "restriction": null,
     "reward": "none",
     "reward_details": null,
-    "safe_harbor": "partial",
-    "safe_harbor_evidence": "However, if legal action is initiated by a third party against you and you have complied with this policy, we can take steps to make it known that your actions were conducted in compliance with this policy.",
-    "securitytxt_url": "https://www.manchester.gov.uk/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "Official vulnerability disclosure policy read directly at the security.txt path; reports ask for the affected website, IP or page, a description and benign non-destructive reproduction steps; response within 5 working days, triage aim 10 working days; monetary rewards not offered; submission uses a HackerOne embedded form linked from the self-published policy, so contact_url is null; no defined testing scope or explicit testing invitation, passive-findings channel"
   },
   {
     "id": "gb-merton-council",
@@ -2640,9 +2566,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.merton.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.merton.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.merton.gov.uk/.well-known/security.txt",
@@ -2666,7 +2592,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. via Big Blue Door; NCSC baseline"
   },
   {
@@ -2675,9 +2600,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.midlothian.gov.uk/info/200285/access_to_information/884/report_an_online_security_vulnerability",
-    "policy_url": null,
     "organization_url": "https://www.midlothian.gov.uk/",
+    "policy_url": "https://www.midlothian.gov.uk/info/200285/access_to_information/884/report_an_online_security_vulnerability",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -2702,7 +2627,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. HackerOne (SC3); SLA 5/10 days"
   },
   {
@@ -2711,9 +2635,9 @@
     "country_code": "GB",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://mojdigital.blog.gov.uk/vulnerability-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://www.gov.uk/government/organisations/ministry-of-justice",
+    "policy_url": "https://mojdigital.blog.gov.uk/vulnerability-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity+vulnerabilitydisclosure@digital.justice.gov.uk",
     "securitytxt_url": null,
@@ -2737,7 +2661,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "The UK Ministry of Justice publishes a vulnerability disclosure policy through its MoJ Digital blog. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -2746,9 +2669,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.nfuonline.com/nfu-terms-and-conditions-library/nfu-vulnerability-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://www.nfuonline.com/",
+    "policy_url": "https://www.nfuonline.com/nfu-terms-and-conditions-library/nfu-vulnerability-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "itsupport@nfu.org.uk",
     "securitytxt_url": null,
@@ -2772,7 +2695,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Corporate VDP with disclosure guidelines, without explicit safe harbor or non-prosecution commitment."
   },
   {
@@ -2781,9 +2703,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://nrscotland.gov.uk/security.txt",
-    "policy_url": null,
     "organization_url": "https://nrscotland.gov.uk/",
+    "policy_url": "https://nrscotland.gov.uk/security.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -2807,7 +2729,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. none stated (NCSC baseline); devolved archives/registration agency, small public web surface; security.txt at root /security.txt, Teams-relay contact; keep the first message non-sensitive; passive-findings channel"
   },
   {
@@ -2816,9 +2737,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability",
-    "policy_url": null,
     "organization_url": "https://www.nationwide.co.uk/",
+    "policy_url": "https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -2842,7 +2763,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "discretionary public recognition, no fixed HoF; passive findings only / ask first; post-auth flows need UK account; take report email from live security.txt"
   },
   {
@@ -2851,9 +2771,9 @@
     "country_code": "GB",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.ncsc.gov.uk/vulnerability-reporting",
-    "policy_url": null,
     "organization_url": "https://www.ncsc.gov.uk/",
+    "policy_url": "https://www.ncsc.gov.uk/vulnerability-reporting",
+    "program_url": null,
     "contact_url": "https://www.ncsc.gov.uk/vulnerability-reporting",
     "contact_email": null,
     "securitytxt_url": null,
@@ -2877,7 +2797,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK National Cyber Security Centre with a vulnerability reporting page."
   },
   {
@@ -2886,9 +2805,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.newforestnpa.gov.uk/",
+    "policy_url": "https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -2913,7 +2832,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. HackerOne; SLA 5/10 days; very small body"
   },
   {
@@ -2922,9 +2840,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.newark-sherwooddc.gov.uk/council-elections/strategies-policies-plans/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.newark-sherwooddc.gov.uk/",
+    "policy_url": "https://www.newark-sherwooddc.gov.uk/council-elections/strategies-policies-plans/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@newark-sherwooddc.gov.uk",
     "securitytxt_url": null,
@@ -2948,7 +2866,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. security@newark-sherwooddc.gov.uk; NCSC baseline; SLA 5/10 days"
   },
   {
@@ -2957,9 +2874,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.news.co.uk/vulnerability-disclosure/",
-    "policy_url": null,
     "organization_url": "https://www.news.co.uk/",
+    "policy_url": "https://www.news.co.uk/vulnerability-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "responsible-disclosure@news.co.uk",
     "securitytxt_url": null,
@@ -2983,7 +2900,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "News UK, a British media company, publishes a responsible disclosure policy for news.co.uk."
   },
   {
@@ -2992,9 +2908,9 @@
     "country_code": "GB",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.england.nhs.uk/security-vulnerability-disclosure/",
-    "policy_url": null,
     "organization_url": "https://www.england.nhs.uk/",
+    "policy_url": "https://www.england.nhs.uk/security-vulnerability-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -3019,7 +2935,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. ⚠️ Testing prohibited; passive/incidental findings only. HackerOne profile recognition."
   },
   {
@@ -3028,9 +2943,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.scot.nhs.uk/vulnerability-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://www.scot.nhs.uk/",
+    "policy_url": "https://www.scot.nhs.uk/vulnerability-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -3054,7 +2969,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "NHS Scotland VDP with explicit safe harbor."
   },
   {
@@ -3063,9 +2977,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.noctula.org/en/security/disclosure",
-    "policy_url": null,
     "organization_url": "https://www.noctula.org/",
+    "policy_url": "https://www.noctula.org/en/security/disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@noctula.org",
     "securitytxt_url": "https://www.noctula.org/.well-known/security.txt",
@@ -3090,7 +3004,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK-based risk intelligence SaaS provider with a security disclosure page. Listed in diodb as full safe harbor (unverified)."
   },
   {
@@ -3099,9 +3012,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.northlincs.gov.uk/site/vulnerability-reporting/",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": "https://www.northlincs.gov.uk/site/vulnerability-reporting/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -3125,7 +3038,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "VDP with 5-working-day response and 10-working-day triage target; no monetary rewards. Policy states it does not grant permission for unlawful acts and contains no explicit safe harbor promise. Destructive scanning, disruption, social engineering and compensation demands prohibited."
   },
   {
@@ -3134,9 +3046,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.northyorkmoors.org.uk/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.northyorkmoors.org.uk/",
+    "policy_url": "https://www.northyorkmoors.org.uk/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -3160,7 +3072,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. coordinated disclosure after fix; own NCSC-style policy; exact security.txt contact not yet retrieved; check /.well-known/security.txt live before reporting"
   },
   {
@@ -3169,9 +3080,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://intl.nothing.tech/pages/vulnerability-report",
-    "policy_url": null,
     "organization_url": "https://intl.nothing.tech/",
+    "policy_url": "https://intl.nothing.tech/pages/vulnerability-report",
+    "program_url": null,
     "contact_url": "https://nothing.tech/pages/contact-support",
     "contact_email": "g_feedback@nothing.tech",
     "securitytxt_url": null,
@@ -3196,7 +3107,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Nothing Technology is a London-based consumer electronics company with a vulnerability reporting page."
   },
   {
@@ -3205,9 +3115,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://your.oceanbottle.co/responsible-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://oceanbottle.co/",
+    "policy_url": "https://your.oceanbottle.co/responsible-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "responsible.disclosure@oceanbottle.co",
     "securitytxt_url": "https://weareocean.co/security.txt",
@@ -3233,7 +3143,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Policy welcomes well-intentioned ethical researchers to identify and investigate security issues in Ocean Bottle platforms and services, with rules of engagement and a stop-and-ask rule after the first issue; no paid bug bounty and no safe harbor stated. security.txt contact is security@weareocean.co."
   },
   {
@@ -3242,9 +3151,9 @@
     "country_code": "GB",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.orr.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.orr.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@orr.gov.uk",
     "securitytxt_url": "https://www.orr.gov.uk/.well-known/security.txt",
@@ -3269,7 +3178,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt."
   },
   {
@@ -3278,9 +3186,9 @@
     "country_code": "GB",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.ofwat.gov.uk/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.ofwat.gov.uk/",
+    "policy_url": "https://www.ofwat.gov.uk/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "OfwatSecurity@ofwat.gov.uk",
     "securitytxt_url": null,
@@ -3304,7 +3212,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK water regulator Ofwat. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -3313,9 +3220,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://onsecurity.io/",
-    "policy_url": null,
     "organization_url": "https://onsecurity.io/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "infosec@onsecurity.co.uk",
     "securitytxt_url": "https://onsecurity.io/.well-known/security.txt",
@@ -3340,7 +3247,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "OnSecurity is a UK pentesting firm whose security.txt lists an infosec contact. Reporting channel only; no permission to test is stated."
   },
   {
@@ -3349,9 +3255,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://oviva.com/uk/en/security/",
-    "policy_url": null,
     "organization_url": "https://oviva.com/",
+    "policy_url": "https://oviva.com/uk/en/security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@oviva.com",
     "securitytxt_url": null,
@@ -3375,7 +3281,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK digital health company with a dedicated security page on its UK site."
   },
   {
@@ -3384,9 +3289,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.michaelpage.ch/",
-    "policy_url": null,
     "organization_url": "https://www.michaelpage.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.michaelpage.ch/.well-known/security.txt",
@@ -3410,7 +3315,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only, with the mailbox obfuscated in the file and expired 2024-10-09; no testing permission is stated."
   },
   {
@@ -3419,9 +3323,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.peakdistrict.gov.uk/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.peakdistrict.gov.uk/",
+    "policy_url": "https://www.peakdistrict.gov.uk/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "reporting@peakdistrict.gov.uk",
     "securitytxt_url": null,
@@ -3445,7 +3349,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. coordinated disclosure after fix; own policy, dedicated reporting@peakdistrict.gov.uk mailbox; security.txt expires 2026-12-31; check renewal in 2027"
   },
   {
@@ -3454,9 +3357,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.pentair.com/en-us/legal/responsible-disclosure.html",
-    "policy_url": null,
     "organization_url": "https://www.pentair.com/",
+    "policy_url": "https://www.pentair.com/en-us/legal/responsible-disclosure.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ResponsibleDisclosure@Pentair.com",
     "securitytxt_url": null,
@@ -3480,7 +3383,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Pentair is a UK-headquartered water treatment company with a responsible disclosure page. Listed in diodb as full safe harbor (unverified)."
   },
   {
@@ -3489,9 +3391,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.pitchero.com/security-policy",
-    "policy_url": null,
     "organization_url": "https://www.pitchero.com/",
+    "policy_url": "https://www.pitchero.com/security-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@pitchero.com",
     "securitytxt_url": null,
@@ -3515,7 +3417,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK sports club management platform with a public security policy. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -3523,9 +3424,10 @@
     "name": "Quarterwise",
     "country_code": "GB",
     "category": "company",
-    "official_url": "https://quarterwise.co.uk/security/disclosure",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://quarterwise.co.uk/",
+    "policy_url": "https://quarterwise.co.uk/security/disclosure",
+    "program_url": null,
     "contact_url": "https://quarterwise.co.uk/security/report",
     "contact_email": "security@quarterwise.co.uk",
     "securitytxt_url": null,
@@ -3550,9 +3452,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "UK fintech for HMRC-related tax tools with a self-hosted policy: report via its security report form or email; credit is requested per researcher preference and rewards are paid by severity.",
-    "program_type": "active"
+    "notes": "UK fintech for HMRC-related tax tools with a self-hosted policy: report via its security report form or email; credit is requested per researcher preference and rewards are paid by severity."
   },
   {
     "id": "gb-ranktide",
@@ -3560,9 +3460,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://ranktide.io/security",
-    "policy_url": null,
     "organization_url": "https://ranktide.io/",
+    "policy_url": "https://ranktide.io/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ranktide.io",
     "securitytxt_url": null,
@@ -3586,7 +3486,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ranktide is an SEO tracking tool with a security policy, testing guidelines, and safe harbour; no paid bounty."
   },
   {
@@ -3595,9 +3494,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.reading.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.reading.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.reading.gov.uk/.well-known/security.txt",
@@ -3621,7 +3520,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. via Big Blue Door; NCSC baseline"
   },
   {
@@ -3630,9 +3528,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://recognisebank.co.uk/responsible-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://recognisebank.co.uk/",
+    "policy_url": "https://recognisebank.co.uk/responsible-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -3656,7 +3554,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "UK challenger bank; internet-facing services in scope; PGP key offered. No participant limit."
   },
   {
@@ -3665,9 +3562,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.red-gate.com/trust/privacy-notice/",
-    "policy_url": null,
     "organization_url": "https://www.red-gate.com/",
+    "policy_url": "https://www.red-gate.com/trust/privacy-notice/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@red-gate.com",
     "securitytxt_url": null,
@@ -3691,7 +3588,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Security issue reporting described in the privacy notice; PGP available."
   },
   {
@@ -3700,9 +3596,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://rodmena.com/trust/#disclosure",
-    "policy_url": null,
     "organization_url": "https://rodmena.com/",
+    "policy_url": "https://rodmena.com/trust/#disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@rodmena.co.uk",
     "securitytxt_url": "https://rodmena.com/.well-known/security.txt",
@@ -3728,7 +3624,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "UK software company; trust centre lists security@rodmena.co.uk as security contact. No testing authorization is verified in evidence, report findings only."
   },
   {
@@ -3737,9 +3632,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://personal.rbs.co.uk/personal/security-centre/responsible-disclosure.html",
-    "policy_url": null,
     "organization_url": "https://www.rbs.co.uk/",
+    "policy_url": "https://personal.rbs.co.uk/personal/security-centre/responsible-disclosure.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security.disclosures@rbs.co.uk",
     "securitytxt_url": null,
@@ -3763,7 +3658,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Royal Bank of Scotland, a UK bank, publishes a responsible disclosure policy through its security centre."
   },
   {
@@ -3772,9 +3666,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://scopekit.co.uk/vulnerability-disclosure/",
-    "policy_url": null,
     "organization_url": "https://scopekit.co.uk/",
+    "policy_url": "https://scopekit.co.uk/vulnerability-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@scopekit.co.uk",
     "securitytxt_url": "https://scopekit.co.uk/.well-known/security.txt",
@@ -3800,7 +3694,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Scope covers scopekit.co.uk, app.scopekit.co.uk and the iOS/Android apps; test only with accounts you own or have permission to use, ask for a test account if needed. Acknowledgement within 3 working days."
   },
   {
@@ -3809,9 +3702,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.gov.scot/publications/vulnerability-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://www.gov.scot/",
+    "policy_url": "https://www.gov.scot/publications/vulnerability-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -3836,7 +3729,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. HackerOne; SLA 5/10 days; SC3 route covers Scottish public-sector sites"
   },
   {
@@ -3845,9 +3737,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.parliament.scot/about/how-parliament-works/policies/vulnerability-reporting",
-    "policy_url": null,
     "organization_url": "https://www.parliament.scot/",
+    "policy_url": "https://www.parliament.scot/about/how-parliament-works/policies/vulnerability-reporting",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -3872,7 +3764,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Parliamentary VDP using a HackerOne reporting form, without an explicit non-prosecution or safe harbor commitment in its policy."
   },
   {
@@ -3881,9 +3772,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://pensions.gov.scot/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://pensions.gov.scot/",
+    "policy_url": "https://pensions.gov.scot/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -3907,7 +3798,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. fastest acknowledgement (24 working hours); small agency"
   },
   {
@@ -3916,9 +3806,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://senedd.wales/vulnerability-reporting",
-    "policy_url": null,
     "organization_url": "https://senedd.wales/",
+    "policy_url": "https://senedd.wales/vulnerability-reporting",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -3943,7 +3833,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. HackerOne; SLA 5/10 days"
   },
   {
@@ -3952,9 +3841,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.sheffieldchildrens.nhs.uk/report-a-vulnerability/",
-    "policy_url": null,
     "organization_url": "https://www.sheffieldchildrens.nhs.uk/",
+    "policy_url": "https://www.sheffieldchildrens.nhs.uk/report-a-vulnerability/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -3979,7 +3868,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. coordinated disclosure after fix, no Hall of Fame stated; trust's own policy; exploitable reports via HackerOne, response ≤5 workdays, assessment ≤10; ⚠️ children's health data; minimal PoC, never access patient data"
   },
   {
@@ -3988,9 +3876,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.sheffield.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.sheffield.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@sheffield.gov.uk",
     "securitytxt_url": "https://www.sheffield.gov.uk/.well-known/security.txt",
@@ -4015,7 +3903,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. website via Big Blue Door; other systems security@sheffield.gov.uk; NCSC baseline"
   },
   {
@@ -4024,9 +3911,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.shell.com/about-us/our-values/shell-global-helpline/responsible-disclosure-policy.html",
-    "policy_url": null,
     "organization_url": "https://www.shell.com/",
+    "policy_url": "https://www.shell.com/about-us/our-values/shell-global-helpline/responsible-disclosure-policy.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@shell.com",
     "securitytxt_url": null,
@@ -4050,7 +3937,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Multinational energy company headquartered in the United Kingdom with a responsible disclosure policy."
   },
   {
@@ -4059,9 +3945,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.simplybusiness.com/responsible-disclosure/",
-    "policy_url": null,
     "organization_url": "https://www.simplybusiness.com/",
+    "policy_url": "https://www.simplybusiness.com/responsible-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bugreports@simplybusiness.co.uk",
     "securitytxt_url": null,
@@ -4085,7 +3971,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK-based small business insurance provider with a responsible disclosure page."
   },
   {
@@ -4094,9 +3979,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.sky.ch/",
-    "policy_url": null,
     "organization_url": "https://www.sky.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.sky.com/help/articles/responsible-disclosure",
     "contact_email": null,
     "securitytxt_url": "https://www.sky.ch/security.txt",
@@ -4121,7 +4006,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Sky.ch security.txt points to the Sky responsible disclosure contact page; reporting only, no testing permission stated in evidence."
   },
   {
@@ -4129,9 +4013,10 @@
     "name": "Smart Communications (SmartComms SC Limited)",
     "country_code": "GB",
     "category": "company",
-    "official_url": "https://www.smartcommunications.com/",
-    "policy_url": "https://www.smartcommunications.com/smart-communications-security-vulnerability-disclosure-policy/",
+    "program_type": "active",
     "organization_url": "https://www.smartcommunications.com/",
+    "policy_url": "https://www.smartcommunications.com/smart-communications-security-vulnerability-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security_disclosures@smartcommunications.com",
     "securitytxt_url": "https://www.smartcommunications.com/.well-known/security.txt",
@@ -4156,9 +4041,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "SmartComms SC Limited (registered in England) publishes a vulnerability disclosure policy and an RFC 9116 security.txt. Reports go to security_disclosures@smartcommunications.com. No monetary rewards. The policy does not authorize testing; it only says the company may make a compliant researcher's position known if a third party takes legal action. No hall of fame.",
-    "program_type": "active"
+    "notes": "SmartComms SC Limited (registered in England) publishes a vulnerability disclosure policy and an RFC 9116 security.txt. Reports go to security_disclosures@smartcommunications.com. No monetary rewards. The policy does not authorize testing; it only says the company may make a compliant researcher's position known if a third party takes legal action. No hall of fame."
   },
   {
     "id": "gb-smile",
@@ -4166,9 +4049,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.smile.co.uk/global/security/responsible-security-disclosure",
-    "policy_url": null,
     "organization_url": "https://www.smile.co.uk/",
+    "policy_url": "https://www.smile.co.uk/global/security/responsible-security-disclosure",
+    "program_url": null,
     "contact_url": "https://www.smile.co.uk/global/security/responsible-security-disclosure",
     "contact_email": null,
     "securitytxt_url": null,
@@ -4192,7 +4075,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK bank Smile with a responsible security disclosure page."
   },
   {
@@ -4201,9 +4083,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.somerset.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.somerset.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@somerset.gov.uk",
     "securitytxt_url": "https://www.somerset.gov.uk/.well-known/security.txt",
@@ -4228,7 +4110,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. cybersecurity@somerset.gov.uk; NCSC baseline"
   },
   {
@@ -4237,9 +4118,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.southkesteven.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.southkesteven.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.southkesteven.gov.uk/.well-known/security.txt",
@@ -4263,7 +4144,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. via Big Blue Door; NCSC baseline"
   },
   {
@@ -4272,9 +4152,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.sstaffs.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.sstaffs.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.sstaffs.gov.uk/.well-known/security.txt",
@@ -4298,7 +4178,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. none stated (NCSC baseline); small district council via BigBlueDoor, valid to 2027-02-18; low-competition profile; passive-findings channel"
   },
   {
@@ -4307,9 +4186,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.southwark.gov.uk/",
-    "policy_url": null,
     "organization_url": "https://www.southwark.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://vulnerability-reporting.service.security.gov.uk/submit",
     "contact_email": null,
     "securitytxt_url": "https://www.southwark.gov.uk/.well-known/security.txt",
@@ -4333,7 +4212,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Southwark Council (London borough) security.txt at www.southwark.gov.uk/.well-known/security.txt was confirmed to exist via meweapps.com index (score 64, status 'Found, issues', CVD policy: Yes, expires 2027-02-18, tested 2026-11-30). Direct curl/webfetch of the security.txt and official policy pages was blocked by CloudFront WAF (403). The council's own cyber security page could not be opened (403). The council redirects to the central UK Government Cyber Coordination Centre (GC3) vulnerability reporting service for intake. Classification passive because the page could not be read to confirm testing authorisation; safe_harbor unknown. NOT a duplicate of existing.tsv entries."
   },
   {
@@ -4342,9 +4220,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.starlingbank.com/security/disclosure/",
-    "policy_url": null,
     "organization_url": "https://www.starlingbank.com/",
+    "policy_url": "https://www.starlingbank.com/security/disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "disclosure@starlingbank.com",
     "securitytxt_url": null,
@@ -4368,7 +4246,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK digital bank publishing a dedicated vulnerability disclosure page."
   },
   {
@@ -4377,9 +4254,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.surevine.com/responsible-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://surevine.com/",
+    "policy_url": "https://www.surevine.com/responsible-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@surevine.com",
     "securitytxt_url": null,
@@ -4403,7 +4280,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK secure collaboration software company with a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -4411,9 +4287,10 @@
     "name": "swiftRMS",
     "country_code": "GB",
     "category": "company",
-    "official_url": "https://swiftrms.co.uk/security-policy",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://swiftrms.co.uk/",
+    "policy_url": "https://swiftrms.co.uk/security-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@swiftrms.co.uk",
     "securitytxt_url": null,
@@ -4437,9 +4314,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "UK software-as-a-service provider for housing repair management; reports by email, public credit on request, no paid bug bounty.",
-    "program_type": "active"
+    "notes": "UK software-as-a-service provider for housing repair management; reports by email, public credit on request, no paid bug bounty."
   },
   {
     "id": "gb-synthesia",
@@ -4447,10 +4322,10 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://help.synthesia.io/en/articles/7182166-how-can-i-contact-synthesia",
-    "policy_url": null,
     "organization_url": "https://www.synthesia.io/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://help.synthesia.io/en/articles/7182166-how-can-i-contact-synthesia",
     "contact_email": "security@synthesia.io",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -4473,7 +4348,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "No testing authorization is stated; report only findings you already have. The help article invites vulnerability reports to the security team."
   },
   {
@@ -4481,9 +4355,10 @@
     "name": "Tesco Insurance",
     "country_code": "GB",
     "category": "company",
-    "official_url": "https://www.tescoinsurance.com/security/disclosure/",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://www.tescoinsurance.com/",
+    "policy_url": "https://www.tescoinsurance.com/security/disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "SecurityDisclosure@tescoims.com",
     "securitytxt_url": null,
@@ -4507,9 +4382,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Vulnerability Disclosure Programme for Tesco Insurance assets; reports with all relevant information go to SecurityDisclosure@tescoims.com. Page verified live 2026-12-09; no bounty or safe-harbor statement found on the page.",
-    "program_type": "active"
+    "notes": "Vulnerability Disclosure Programme for Tesco Insurance assets; reports with all relevant information go to SecurityDisclosure@tescoims.com. Page verified live 2026-12-09; no bounty or safe-harbor statement found on the page."
   },
   {
     "id": "gb-the-alan-turing-institute",
@@ -4517,9 +4390,9 @@
     "country_code": "GB",
     "category": "university",
     "program_type": "active",
-    "official_url": "https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.turing.ac.uk/",
+    "policy_url": "https://www.turing.ac.uk/turing-policy-statement-legal/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -4543,7 +4416,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": true,
     "notes": "Scope: Institute-owned websites, systems and services (third-party platforms excluded). \"The institute will not pursue any legal action against individuals who discover and report security vulnerabilities in good faith and in accordance with this policy.\" Acknowledges receipt within 7 working days; no NDA required; no bug bounty. Public acknowledgement with consent."
   },
   {
@@ -4552,9 +4424,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.thg.com/security-issues",
-    "policy_url": null,
     "organization_url": "https://www.thg.com/",
+    "policy_url": "https://www.thg.com/security-issues",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "securitybugs@thehutgroup.com",
     "securitytxt_url": null,
@@ -4578,7 +4450,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "British e-commerce group headquartered in Manchester with a bounty page and PGP key."
   },
   {
@@ -4587,9 +4458,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt",
-    "policy_url": null,
     "organization_url": "https://www.nationalarchives.gov.uk/",
+    "policy_url": "https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -4613,7 +4484,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise."
   },
   {
@@ -4622,9 +4492,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.national-lottery.co.uk/security",
-    "policy_url": null,
     "organization_url": "https://www.national-lottery.co.uk/",
+    "policy_url": "https://www.national-lottery.co.uk/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@national-lottery.co.uk",
     "securitytxt_url": null,
@@ -4648,7 +4518,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "UK National Lottery operator with a security page."
   },
   {
@@ -4657,9 +4526,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.wallacecollection.org/vulnerability-reporting/",
-    "policy_url": null,
     "organization_url": "https://www.wallacecollection.org/",
+    "policy_url": "https://www.wallacecollection.org/vulnerability-reporting/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -4683,7 +4552,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "VDP using NCSC-style template offering third-party compliance confirmation without a first-party non-prosecution promise."
   },
   {
@@ -4692,9 +4560,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://tribepad.b-cdn.net/app/uploads/2025/09/Vulnerability-Disclosure-Program.pdf",
-    "policy_url": null,
     "organization_url": "https://tribepad.b-cdn.net/",
+    "policy_url": "https://tribepad.b-cdn.net/app/uploads/2025/09/Vulnerability-Disclosure-Program.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@tribepad.com",
     "securitytxt_url": null,
@@ -4718,7 +4586,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Acknowledgement target 2 days. Check the official policy for current scope and rules."
   },
   {
@@ -4727,9 +4594,9 @@
     "country_code": "GB",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.gov.uk/help/report-vulnerability",
-    "policy_url": null,
     "organization_url": "https://www.gov.uk/",
+    "policy_url": "https://www.gov.uk/help/report-vulnerability",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -4754,7 +4621,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. official policy for GOV.UK domains whose security.txt points here; reports via HackerOne with written rules of engagement (ack ≤5 workdays, assessment ≤10); explicitly no bug-bounty reward; coordinated disclosure/publication after fix; public thanks page at vdp.cabinetoffice.gov.uk/thanks.txt"
   },
   {
@@ -4763,9 +4629,9 @@
     "country_code": "GB",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.admiralty.co.uk/vulnerability-reporting",
-    "policy_url": null,
     "organization_url": "https://www.admiralty.co.uk/",
+    "policy_url": "https://www.admiralty.co.uk/vulnerability-reporting",
+    "program_url": null,
     "contact_url": "https://www.admiralty.co.uk/vulnerability-reporting",
     "contact_email": null,
     "securitytxt_url": "https://www.admiralty.co.uk/.well-known/security.txt",
@@ -4790,7 +4656,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Disclosure policy for UKHO systems including Admiralty websites; reports go through the submission channel linked on the policy page and no monetary rewards are offered. Check the official policy for current scope and rules."
   },
   {
@@ -4799,9 +4664,9 @@
     "country_code": "GB",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system",
-    "policy_url": null,
     "organization_url": "https://www.gov.uk/",
+    "policy_url": "https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -4825,7 +4690,6 @@
     ],
     "restriction": null,
     "source": "public-bugbounty-programs",
-    "featured_beginner": false,
     "notes": "GOV.UK guidance for reporting vulnerabilities on Ministry of Defence systems routes reports via the HackerOne portal, promises no prosecution for good-faith researchers acting in accordance with the policy, and explicitly offers no monetary rewards."
   },
   {
@@ -4834,9 +4698,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.parliament.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.parliament.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.parliament.uk/.well-known/security.txt",
@@ -4861,7 +4725,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. HackerOne form across *.parliament.uk; terms on the form; read before testing"
   },
   {
@@ -4870,9 +4733,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://help.chi.ac.uk/docs/vulnerability-responsible-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://chi.ac.uk/",
+    "policy_url": "https://help.chi.ac.uk/docs/vulnerability-responsible-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "SecOps@chi.ac.uk",
     "securitytxt_url": null,
@@ -4896,43 +4759,41 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "University VDP with responsible disclosure terms but no non-prosecution pledge or safe harbor."
   },
   {
-    "category": "university",
-    "channels": [
-      "email"
-    ],
-    "contact_email": "Vulnerability.Reporting@ed.ac.uk",
-    "contact_url": null,
+    "id": "gb-university-of-edinburgh",
+    "name": "University of Edinburgh",
     "country_code": "GB",
+    "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://www.ed.ac.uk/",
+    "policy_url": "https://infosec.ed.ac.uk/responsible-disclosure-of-vulnerabilities",
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "Vulnerability.Reporting@ed.ac.uk",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
     "domains": [
       "ed.ac.uk"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "gb-university-of-edinburgh",
-    "languages": [
-      "EN"
+    "channels": [
+      "email"
     ],
-    "name": "University of Edinburgh",
-    "notes": "Short responsible-disclosure page with an email intake; it does not state safe harbor or testing authorization.",
-    "official_url": "https://infosec.ed.ac.uk/responsible-disclosure-of-vulnerabilities",
-    "pgp_key_url": null,
-    "policy_url": null,
-    "organization_url": "https://www.ed.ac.uk/",
-    "program_type": "passive",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
     "reward": "none",
     "reward_details": "No reward: the page says it cannot operate a bug bounty scheme.",
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": null,
-    "source": "vdp-atlas"
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "Short responsible-disclosure page with an email intake; it does not state safe harbor or testing authorization."
   },
   {
     "id": "gb-university-of-sheffield",
@@ -4940,9 +4801,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://sheffield.ac.uk/it-services/security-vulnerability-disclosure",
-    "policy_url": null,
     "organization_url": "https://sheffield.ac.uk/",
+    "policy_url": "https://sheffield.ac.uk/it-services/security-vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info-security@sheffield.ac.uk",
     "securitytxt_url": null,
@@ -4966,7 +4827,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "public credit (37 names); ack ≤5 workdays; ⚠️ automated scanners banned; stop after first vuln"
   },
   {
@@ -4974,9 +4834,10 @@
     "name": "University of Warwick",
     "country_code": "GB",
     "category": "university",
-    "official_url": "https://warwick.ac.uk/.well-known/security.txt",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": "https://warwick.ac.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "CSIIRT@warwick.ac.uk",
     "securitytxt_url": "https://warwick.ac.uk/.well-known/security.txt",
@@ -5001,9 +4862,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "University of Warwick publishes a security.txt (Expires 2027-02-28) directing reports to the WAR-CSIIRT team by email, with a published PGP key. No standalone vulnerability disclosure policy page was found at verification time.",
-    "program_type": "passive"
+    "notes": "University of Warwick publishes a security.txt (Expires 2027-02-28) directing reports to the WAR-CSIIRT team by email, with a published PGP key. No standalone vulnerability disclosure policy page was found at verification time."
   },
   {
     "id": "gb-university-of-york",
@@ -5011,9 +4870,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/",
-    "policy_url": null,
     "organization_url": "https://www.york.ac.uk/",
+    "policy_url": "https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@york.ac.uk",
     "securitytxt_url": null,
@@ -5037,7 +4896,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "University VDP with explicit safe harbor and hall of fame."
   },
   {
@@ -5046,9 +4904,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://usecure.io/security/testing-policy",
-    "policy_url": null,
     "organization_url": "https://usecure.io/",
+    "policy_url": "https://usecure.io/security/testing-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@usecure.io",
     "securitytxt_url": "https://usecure.io/.well-known/security.txt",
@@ -5076,7 +4934,6 @@
       "description": "No security testing of usecure systems without prior written approval from usecure"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "No testing authorization is stated; report only findings you already have. Testing without prior written approval is not authorised; customers may request approval by email."
   },
   {
@@ -5085,9 +4942,9 @@
     "country_code": "GB",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://utonomy.co.uk/cvd-policy/",
-    "policy_url": null,
     "organization_url": "https://utonomy.co.uk/",
+    "policy_url": "https://utonomy.co.uk/cvd-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@utonomy.co.uk",
     "securitytxt_url": null,
@@ -5111,7 +4968,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Gas grid technology company with a coordinated vulnerability disclosure policy and explicit safe harbour; reporter credit only with consent and not generally public."
   },
   {
@@ -5120,9 +4976,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.whitehorsedc.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.whitehorsedc.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.whitehorsedc.gov.uk/.well-known/security.txt",
@@ -5146,7 +5002,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. via CivicUK; no written SLA"
   },
   {
@@ -5155,9 +5010,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://wealden.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@wealden.gov.uk",
     "securitytxt_url": "https://wealden.gov.uk/.well-known/security.txt",
@@ -5182,7 +5037,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. security@wealden.gov.uk; NCSC baseline"
   },
   {
@@ -5191,9 +5045,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.gov.wales/report-vulnerability-welsh-government-system",
-    "policy_url": null,
     "organization_url": "https://www.gov.wales/",
+    "policy_url": "https://www.gov.wales/report-vulnerability-welsh-government-system",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -5218,7 +5072,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. HackerOne profile feedback as recognition; SLA 5/10 days"
   },
   {
@@ -5227,9 +5080,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm",
-    "policy_url": null,
     "organization_url": "https://www.westsuffolk.gov.uk/",
+    "policy_url": "https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cyber.security@westsuffolk.gov.uk",
     "securitytxt_url": null,
@@ -5255,7 +5108,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. HackerOne + cyber.security@westsuffolk.gov.uk; SLA 5/10 days"
   },
   {
@@ -5264,9 +5116,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.westyorksfire.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.westyorksfire.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.westyorksfire.gov.uk/.well-known/security.txt",
@@ -5290,7 +5142,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. none stated (NCSC baseline); verified fire service (via BigBlueDoor); security.txt lacks Expires/Last-Updated fields; passive-findings channel"
   },
   {
@@ -5299,9 +5150,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.westminster.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.westminster.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.westminster.gov.uk/.well-known/security.txt",
@@ -5325,7 +5176,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. via web agency Big Blue Door; NCSC baseline"
   },
   {
@@ -5334,9 +5184,9 @@
     "country_code": "GB",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.worcestershire.gov.uk/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.worcestershire.gov.uk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@worcestershire.gov.uk",
     "securitytxt_url": "https://www.worcestershire.gov.uk/.well-known/security.txt",
@@ -5361,7 +5211,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. none stated (NCSC baseline); council's own cybersecurity@worcestershire.gov.uk mailbox (not an agency), valid to 2027-02-21; passive-findings channel"
   }
 ]

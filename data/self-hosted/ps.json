@@ -5,9 +5,9 @@
     "country_code": "PS",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.pma.ps/news/--ml6bbpwu",
-    "policy_url": null,
     "organization_url": "https://www.pma.ps/",
+    "policy_url": "https://www.pma.ps/news/--ml6bbpwu",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -32,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Regulator. In October 2025 it formed a banking-sector cybersecurity monitoring/response advisory team toward a national CSIRT; 2022 instructions require banks and payment firms to report incidents. No public VDP. No national CERT is listed by FIRST. Passive only; do not test bank infrastructure."
   },
   {
@@ -41,9 +40,9 @@
     "country_code": "PS",
     "category": "university",
     "program_type": "active",
-    "official_url": "https://security.ppu.edu/vulnerability-disclosure",
-    "policy_url": null,
     "organization_url": "https://ppu.edu/",
+    "policy_url": "https://security.ppu.edu/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": "https://security.ppu.edu/contact",
     "contact_email": "direc-infosec@ppu.edu",
     "securitytxt_url": null,
@@ -71,7 +70,6 @@
       "description": "Penetration testing or vulnerability scanning must not be performed without prior coordination and written approval from the Information Security Department."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The PPU Information Security Department runs a public vulnerability disclosure program for public PPU web services, portals and applications, accepting reports without university sign-in. Reports can be submitted through the public form or by email to direc-infosec@ppu.edu, with acknowledgment within 3 business days and triage within 10. Active penetration testing or scanning requires prior written approval, and no bounty or recognition program is published."
   }
 ]

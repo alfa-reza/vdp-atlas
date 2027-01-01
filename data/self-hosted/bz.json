@@ -5,9 +5,9 @@
     "country_code": "BZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.tasbelize.com/tas_policy/security-responsible-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://www.tasbelize.com/",
+    "policy_url": "https://www.tasbelize.com/tas_policy/security-responsible-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "discretionary public recognition with researcher consent; weak safe harbor (\"generally seek to resolve cooperatively\"); permission-first: request written scope/authorization and recognition terms before testing"
   }
 ]

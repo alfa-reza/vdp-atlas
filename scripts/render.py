@@ -243,6 +243,24 @@ def hosted_entry_icons(e: dict) -> list[str]:
     return _dedup_icons(icons)
 
 
+def primary_self_link(p: dict) -> str:
+    """Derive the headline link from the stored URL roles.
+
+    Prefer the live policy, then a separate program landing page, then the
+    reporting/contact page and security.txt. Email-only entries link to the
+    mailbox; the organization homepage is only a last-resort headline and
+    never implies authorized testing scope.
+    """
+    for field in ("policy_url", "program_url", "contact_url", "securitytxt_url"):
+        value = present_str(p.get(field))
+        if value:
+            return value
+    email = present_str(p.get("contact_email"))
+    if email:
+        return f"mailto:{email}"
+    return present_str(p.get("organization_url"))
+
+
 def render_self_entry(
     p: dict,
     country_en: str,
@@ -262,7 +280,7 @@ def render_self_entry(
     """
     ui_doc = _get_ui(lang, root, ui)
     dname = clean_display_name(p["name"], country_en, is_global)
-    headline = link(dname, present_str(p.get("official_url")))
+    headline = link(dname, primary_self_link(p))
     icons = self_entry_icons(p, lang)
     parts = [headline]
     if icons:

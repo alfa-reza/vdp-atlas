@@ -37,7 +37,7 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [CEDIA CSIRT](https://www.investigacionsalud.gob.ec/socializacion-de-servicios/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-- [CERT Radical (Grupo Radical)](https://www.gruporadical.com/servicios/cert) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [CERT Radical (Grupo Radical)](https://www.gruporadical.com/RFC-2350-espanol.pdf) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Universities & institutions (1)
 
 ### Passive reporting channels (1)

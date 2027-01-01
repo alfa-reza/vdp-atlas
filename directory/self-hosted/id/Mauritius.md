@@ -21,7 +21,7 @@
 - [CERT-MU / NCVD](https://tmkh.govmu.org/misp/?page_id=4761)
 ## Perusahaan & platform (1)
 
-- [Mauritius Telecom Vulnerability Disclosure Policy](https://www.myt.mu/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)">
+- [Mauritius Telecom Vulnerability Disclosure Policy](https://www.myt.mu/vulnerability-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Surat apresiasi" title="Surat apresiasi"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)">
   - Laporan harus berasal dari orang perseorangan, bukan robot atau AI; penggunaan alat otomatis harus diungkapkan. Pengujian terbatas pada akun milik peneliti sendiri atau dengan izin eksplisit pemilik akun.
 
 ---

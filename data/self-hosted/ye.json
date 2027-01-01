@@ -5,9 +5,9 @@
     "country_code": "YE",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.mtit.gov.ye/",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": "https://www.mtit.gov.ye/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "⚠ WARNING. Conflict zone. The ministry publishes a cybersecurity initiative but no VDP, scope, safe harbour or SLA. No testing. Passive contact only; do not send sensitive data. A national cyber conference page exists at ncsc.ye."
   }
 ]

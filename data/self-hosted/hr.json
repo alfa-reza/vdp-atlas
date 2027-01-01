@@ -5,9 +5,9 @@
     "country_code": "HR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.aprovex.ai/responsible-disclosure/",
-    "policy_url": null,
     "organization_url": "https://www.aprovex.ai/",
+    "policy_url": "https://www.aprovex.ai/responsible-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@aprovex.ai",
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Norvexis Technologies d.o.o. of Rijeka, Croatia runs this responsible disclosure policy for APROVEX web properties; no bug bounty or payment entitlement."
   },
   {
@@ -40,9 +39,9 @@
     "country_code": "HR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.infobip.com/security-trust-center/cvd-policy",
-    "policy_url": null,
     "organization_url": "https://www.infobip.com/",
+    "policy_url": "https://www.infobip.com/security-trust-center/cvd-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bugbounty@infobip.com",
     "securitytxt_url": "https://www.infobip.com/.well-known/security.txt",
@@ -71,7 +70,6 @@
       "description": "Researchers must request an invitation to the Bugcrowd submission platform by email before reporting."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Scope covers publicly accessible Infobip products, domains, APIs and public-facing services; internal systems are excluded."
   },
   {
@@ -80,10 +78,10 @@
     "country_code": "HR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cert.hr/en/prijava-incidenta/",
-    "policy_url": null,
     "organization_url": "https://cert.hr/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://cert.hr/en/prijava-incidenta/",
     "contact_email": "incident@cert.hr",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -107,7 +105,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; CERT.hr officially routes state bodies and local/regional self-government units to NCSC-HR; the official path for grad/županija assets; incident@cert.hr; passive-findings channel"
   },
   {
@@ -115,9 +112,10 @@
     "name": "Resilix d.o.o.",
     "country_code": "HR",
     "category": "company",
-    "official_url": "https://www.resilix.hr/",
-    "policy_url": "https://www.resilix.hr/odgovorno-prijavljivanje",
+    "program_type": "active",
     "organization_url": "https://www.resilix.hr/",
+    "policy_url": "https://www.resilix.hr/odgovorno-prijavljivanje",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@resilix.hr",
     "securitytxt_url": "https://www.resilix.hr/.well-known/security.txt",
@@ -143,18 +141,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Croatian cybersecurity consultancy based in Bjelovar. Its responsible disclosure page and RFC 9116 security.txt promise no legal action against good-faith researchers, public thanks and no cash rewards.",
-    "program_type": "active"
+    "notes": "Croatian cybersecurity consultancy based in Bjelovar. Its responsible disclosure page and RFC 9116 security.txt promise no legal action against good-faith researchers, public thanks and no cash rewards."
   },
   {
     "id": "hr-zagrebacka-banka",
     "name": "Zagrebačka banka",
     "country_code": "HR",
     "category": "company",
-    "official_url": "https://www.zaba.hr/",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": "https://www.zaba.hr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@unicreditgroup.zaba.hr",
     "securitytxt_url": "https://www.zaba.hr/.well-known/security.txt",
@@ -180,8 +177,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Croatian bank in the UniCredit group. A security.txt served with an HTML wrapper lists a security email, an encryption key URL and a 2027 expiry, but no disclosure policy, safe harbor or reward.",
-    "program_type": "passive"
+    "notes": "Croatian bank in the UniCredit group. A security.txt served with an HTML wrapper lists a security email, an encryption key URL and a 2027 expiry, but no disclosure policy, safe harbor or reward."
   }
 ]

@@ -27,7 +27,7 @@
   - constituency is entities based in Andorra and persons in Andorra
 ## Companies & platforms (1)
 
-- [BlackDogs CSIRT Andorra (BD-CSIRT-AD)](https://blackdogs.io/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [BlackDogs CSIRT Andorra (BD-CSIRT-AD)](https://blackdogs.io/csirt/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/ad.json`](../../../data/self-hosted/ad.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

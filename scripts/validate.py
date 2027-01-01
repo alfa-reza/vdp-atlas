@@ -88,7 +88,8 @@ def normalize_url_for_equality(url: str) -> str:
     netloc = host + (f":{port}" if port else "")
     path = parsed.path.rstrip("/")
     query = f"?{parsed.query}" if parsed.query else ""
-    return f"{netloc}{path}{query}"
+    fragment = f"#{parsed.fragment}" if parsed.fragment else ""
+    return f"{netloc}{path}{query}{fragment}"
 
 
 def validate_all(data_dir: pathlib.Path) -> list[str]:
@@ -130,12 +131,19 @@ def validate_all(data_dir: pathlib.Path) -> list[str]:
         if not ID_RE.match(pid) or pid in seen_ids:
             errors.append(f"programs[{idx}]: invalid or duplicate id {pid!r}")
         seen_ids.add(pid)
-        off_u = p.get("official_url")
-        if off_u:
-            norm_u = re.sub(r"^https?://(www\.)?", "", off_u.strip().lower()).rstrip("/")
-            if norm_u in seen_urls:
-                errors.append(f"programs[{pid}]: duplicate official_url {off_u!r}")
-            seen_urls.add(norm_u)
+        # Duplicate detection uses the full link set. A shared organization
+        # homepage, policy, or reporting portal alone is not a unique
+        # program identifier: related entries may legitimately share one.
+        link_key = tuple(
+            normalize_url_for_equality(p[field]) if p.get(field) else None
+            for field in (
+                "organization_url", "policy_url", "program_url",
+                "contact_url", "securitytxt_url",
+            )
+        ) + ((p.get("contact_email") or "").strip().lower() or None,)
+        if any(link_key) and link_key in seen_urls:
+            errors.append(f"programs[{pid}]: duplicate program link set")
+        seen_urls.add(link_key)
         if p.get("country_code") not in country_codes:
             errors.append(f"programs[{pid}]: unknown country_code {p.get('country_code')}")
         if p.get("category") not in VALID_CATEGORIES:
@@ -146,16 +154,14 @@ def validate_all(data_dir: pathlib.Path) -> list[str]:
                 errors.append(f"programs[{pid}]: missing program_type (required: active|passive)")
             else:
                 errors.append(f"programs[{pid}]: invalid program_type {ptype!r}")
-        if ptype == "passive" and p.get("featured_beginner"):
-            errors.append(f"programs[{pid}]: passive program cannot be featured_beginner")
-        for url_field in ("official_url", "policy_url", "organization_url", "contact_url", "securitytxt_url", "hall_of_fame_url", "pgp_key_url"):
+        for url_field in ("organization_url", "policy_url", "program_url", "contact_url", "securitytxt_url", "hall_of_fame_url", "pgp_key_url"):
             url_val = p.get(url_field)
             if not url_val:
                 continue
             host = host_of_url(url_val)
             if not is_platform_host(host):
                 continue
-            if host and host.endswith("raw.githubusercontent.com") and url_field in ("official_url", "policy_url"):
+            if host and host.endswith("raw.githubusercontent.com") and url_field in ("policy_url", "program_url"):
                 continue
             errors.append(f"programs[{pid}]: {url_field} points at platform host {host} ({url_val})")
         for dom in p.get("domains") or []:
@@ -178,48 +184,60 @@ def validate_all(data_dir: pathlib.Path) -> list[str]:
             # raw.githubusercontent.com is tolerated only for the two open-source
             # entries whose official/policy URL is a raw security policy file.
             raw_ok = host.endswith("raw.githubusercontent.com") and (
-                host_of_url(p.get("official_url") or "") == host
-                or host_of_url(p.get("policy_url") or "") == host
+                host_of_url(p.get("policy_url") or "") == host
+                or host_of_url(p.get("program_url") or "") == host
             )
             if raw_ok:
                 continue
             errors.append(f"programs[{pid}]: domains[] contains platform host {host}")
-        if off_u:
-            off_host = host_of_url(off_u)
-            if off_host and off_host.startswith("www."):
-                off_host = off_host[4:]
-            off_parts = off_host.split(".") if off_host else []
-            if off_parts and off_parts[0].startswith("w"):
+        for link_field in ("organization_url", "policy_url", "program_url"):
+            link_u = p.get(link_field)
+            if not link_u:
+                continue
+            link_host = host_of_url(link_u)
+            if link_host and link_host.startswith("www."):
+                link_host = link_host[4:]
+            link_parts = link_host.split(".") if link_host else []
+            if link_parts and link_parts[0].startswith("w"):
                 for dom in p.get("domains") or []:
                     d_parts = (dom or "").strip().lower().split(".")
                     if (
-                        len(d_parts) == len(off_parts)
-                        and d_parts[1:] == off_parts[1:]
-                        and d_parts[0] == off_parts[0][1:]
+                        len(d_parts) == len(link_parts)
+                        and d_parts[1:] == link_parts[1:]
+                        and d_parts[0] == link_parts[0][1:]
                     ):
                         errors.append(
                             f"programs[{pid}]: domain {dom!r} appears to be a w-truncated "
-                            f"form of official_url host {off_host!r}"
+                            f"form of {link_field} host {link_host!r}"
                         )
         c_em = p.get("contact_email")
         if c_em and "@" in c_em:
             email_domain = c_em.rsplit("@", 1)[1].strip().lower()
             if is_platform_host(email_domain):
                 errors.append(f"programs[{pid}]: contact_email domain is platform host {email_domain}")
-        off_u = p.get("official_url")
-        if off_u is not None:
-            if not URL_RE.match(off_u):
-                errors.append(f"programs[{pid}]: invalid official_url {off_u!r}")
-        elif not c_em:
-            errors.append(f"programs[{pid}]: must provide either official_url or contact_email")
-        policy_u = p.get("policy_url")
-        if (isinstance(off_u, str) and isinstance(policy_u, str) and off_u and policy_u
-                and normalize_url_for_equality(off_u) == normalize_url_for_equality(policy_u)):
+        direct_links = (
+            p.get("policy_url"), p.get("program_url"), p.get("contact_url"),
+            p.get("securitytxt_url"), c_em, p.get("organization_url"),
+        )
+        if not any(direct_links):
             errors.append(
-                f"programs[{pid}]: policy_url duplicates official_url; "
-                "use null when there is no distinct policy URL"
+                f"programs[{pid}]: must provide a policy, program, contact, "
+                "security.txt, or contact_email link"
             )
-        for url_field in ("policy_url", "organization_url", "contact_url", "securitytxt_url", "hall_of_fame_url", "pgp_key_url"):
+        program_u = p.get("program_url")
+        for other_field in ("policy_url", "organization_url", "contact_url", "securitytxt_url"):
+            other_u = p.get(other_field)
+            if (
+                isinstance(program_u, str) and isinstance(other_u, str)
+                and program_u and other_u
+                and normalize_url_for_equality(program_u)
+                == normalize_url_for_equality(other_u)
+            ):
+                errors.append(
+                    f"programs[{pid}]: program_url duplicates {other_field}; "
+                    "keep only the more specific field"
+                )
+        for url_field in ("organization_url", "policy_url", "program_url", "contact_url", "securitytxt_url", "hall_of_fame_url", "pgp_key_url"):
             url_val = p.get(url_field)
             if url_val is None:
                 continue
@@ -260,9 +278,6 @@ def validate_all(data_dir: pathlib.Path) -> list[str]:
             errors.append(f"programs[{pid}]: invalid source {p.get('source')}")
         if not isinstance(p.get("notes"), str):
             errors.append(f"programs[{pid}]: notes must be a canonical English string")
-        if p.get("featured_beginner"):
-            if p.get("safe_harbor") != "explicit":
-                errors.append(f"programs[{pid}]: featured_beginner must have explicit safe_harbor")
 
     seen_dnt = set()
     for idx, d in enumerate(dnt):
@@ -673,6 +688,5 @@ if __name__ == "__main__":
     print("  By category:", dict(Counter(p["category"] for p in progs)))
     print("  By source:", dict(Counter(p["source"] for p in progs)))
     print("  By safe_harbor:", dict(Counter(p["safe_harbor"] for p in progs)))
-    print("  Featured beginner:", sum(1 for p in progs if p.get("featured_beginner")))
     print("  Do-not-test warnings:", len(dnt))
     print("  Locales validated:", locales)

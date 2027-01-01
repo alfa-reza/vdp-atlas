@@ -5,9 +5,9 @@
     "country_code": "SC",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.cert-sc.sc/rfc-2350/",
-    "policy_url": null,
     "organization_url": "https://www.cert-sc.sc/",
+    "policy_url": "https://www.cert-sc.sc/rfc-2350/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; launched Jul 2025, incident form available; passive-findings channel"
   }
 ]

@@ -5,9 +5,9 @@
     "country_code": "PT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://autarquias.azores.gov.pt/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@azores.gov.pt",
     "securitytxt_url": "https://autarquias.azores.gov.pt/.well-known/security.txt",
@@ -33,7 +33,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. no recognition promised; regional security.txt covering autarquias + regional portals; soc@azores.gov.pt; ⚠️ security.txt expired 2025-11-27; confirm the mailbox is monitored before sending details; passive-findings channel"
   },
   {
@@ -42,9 +41,9 @@
     "country_code": "PT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.aeportugal.pt/",
-    "policy_url": null,
     "organization_url": "https://www.aeportugal.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "oscar.azevedo@aeportugal.pt",
     "securitytxt_url": "https://www.aeportugal.pt/.well-known/security.txt",
@@ -70,7 +69,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive reporting channel only via security.txt email contact. No testing authorization is stated."
   },
   {
@@ -79,9 +77,9 @@
     "country_code": "PT",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://apambiente.pt/",
-    "policy_url": null,
     "organization_url": "https://apambiente.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "postmaster@apambiente.pt",
     "securitytxt_url": "https://apambiente.pt/.well-known/security.txt",
@@ -106,7 +104,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting contact in a PGP-signed security.txt; no testing permission is stated."
   },
   {
@@ -114,9 +111,10 @@
     "name": "Altice Labs",
     "country_code": "PT",
     "category": "company",
-    "official_url": "https://www.alticelabs.com/vdp/",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://www.alticelabs.com/",
+    "policy_url": "https://www.alticelabs.com/vdp/",
+    "program_url": null,
     "contact_url": "https://www.alticelabs.com/vdp-submit",
     "contact_email": null,
     "securitytxt_url": null,
@@ -140,9 +138,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Technology arm of the Altice group in Portugal (Aveiro). Coordinated Vulnerability Disclosure Policy covering products, software and services developed by Altice Labs; reports via the form at alticelabs.com/vdp-submit. The policy lists prohibited activities but makes no explicit safe-harbor commitment.",
-    "program_type": "active"
+    "notes": "Technology arm of the Altice group in Portugal (Aveiro). Coordinated Vulnerability Disclosure Policy covering products, software and services developed by Altice Labs; reports via the form at alticelabs.com/vdp-submit. The policy lists prohibited activities but makes no explicit safe-harbor commitment."
   },
   {
     "id": "pt-arditi",
@@ -150,9 +146,9 @@
     "country_code": "PT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://arditi.pt/",
-    "policy_url": null,
     "organization_url": "https://www.arditi.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "noc@arditi.pt",
     "securitytxt_url": "https://arditi.pt/.well-known/security.txt",
@@ -177,7 +173,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting contact via security.txt; no testing permission is stated."
   },
   {
@@ -186,9 +181,9 @@
     "country_code": "PT",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "http://www.cncs.gov.pt/docs/1782487642.pdf",
-    "policy_url": null,
     "organization_url": "https://www.cncs.gov.pt/",
+    "policy_url": "https://www.cncs.gov.pt/docs/1782487642.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@cert.pt",
     "securitytxt_url": null,
@@ -212,7 +207,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. CERT.PT is Portugal's national CVD coordinator: accepts vulnerability notifications from anyone, acts as trusted intermediary with vendors/entities, anonymity on request, ack ≤72h, public disclosure after 90 days (software) / 180 days (hardware); public policy states safe harbor terms; cert@cert.pt."
   },
   {
@@ -221,9 +215,9 @@
     "country_code": "PT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://cm-portimao.pt/",
-    "policy_url": null,
     "organization_url": "https://cm-portimao.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://cm-portimao.pt",
     "contact_email": null,
     "securitytxt_url": "https://cm-portimao.pt/.well-known/security.txt",
@@ -248,7 +242,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive reporting channel only via security.txt pointing to the municipal site (security.txt expired 2026-10-15 but still served). No testing authorization is stated."
   },
   {
@@ -257,9 +250,9 @@
     "country_code": "PT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://guimaraesdigital.pt/",
-    "policy_url": null,
     "organization_url": "https://guimaraesdigital.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "miguel.magalhaes@gmail.com",
     "securitytxt_url": "https://guimaraesdigital.pt/.well-known/security.txt",
@@ -284,7 +277,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Local news site for Guimaraes publishing a security.txt reporting contact (a personal Gmail mailbox). No disclosure policy is published and no testing is authorized; report findings only."
   },
   {
@@ -293,9 +285,9 @@
     "country_code": "PT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ibet.pt/",
-    "policy_url": null,
     "organization_url": "https://www.ibet.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security.report@ibet.pt",
     "securitytxt_url": "https://ibet.pt/.well-known/security.txt",
@@ -321,7 +313,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Biopharmaceutical R&D institute publishing a security.txt contact at security.report@ibet.pt (a second contact, services@eae.pt, is also listed). No disclosure policy is published and no testing is authorized; report findings only."
   },
   {
@@ -330,9 +321,9 @@
     "country_code": "PT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.imaginando.pt/",
-    "policy_url": null,
     "organization_url": "https://www.imaginando.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@imaginando.pt",
     "securitytxt_url": "https://www.imaginando.pt/.well-known/security.txt",
@@ -358,7 +349,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Music and visual production software company in Braga. Its security.txt gives security@imaginando.pt and explicitly states it does not run a bug bounty programme and does not pay for reports. No testing is authorized; report findings only."
   },
   {
@@ -367,9 +357,9 @@
     "country_code": "PT",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.infraestruturasdeportugal.pt/security-policy-en",
-    "policy_url": null,
     "organization_url": "https://www.infraestruturasdeportugal.pt/",
+    "policy_url": "https://www.infraestruturasdeportugal.pt/security-policy-en",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@iptelecom.pt",
     "securitytxt_url": "https://www.infraestruturasdeportugal.pt/.well-known/security.txt",
@@ -395,7 +385,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Group security.txt lists a CSIRT contact, hall of fame, and policy links for Infraestruturas de Portugal; the policy text was not read, so no testing permission is claimed."
   },
   {
@@ -404,9 +393,9 @@
     "country_code": "PT",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://iniav.pt/",
-    "policy_url": null,
     "organization_url": "https://iniav.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "geral@iniav.pt",
     "securitytxt_url": "https://iniav.pt/.well-known/security.txt",
@@ -432,7 +421,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Portuguese public agricultural and veterinary research institute publishing a security.txt that points to its general mailbox, geral@iniav.pt. No disclosure policy is published and no testing is authorized; report findings only."
   },
   {
@@ -441,9 +429,9 @@
     "country_code": "PT",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.hidrografico.pt/.well-known/security-policy.txt",
-    "policy_url": null,
     "organization_url": "https://www.hidrografico.pt/",
+    "policy_url": "https://www.hidrografico.pt/.well-known/security-policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@hidrografico.pt",
     "securitytxt_url": "https://www.hidrografico.pt/.well-known/security.txt",
@@ -470,7 +458,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Portuguese Navy hydrographic institute and state laboratory. PGP-signed responsible disclosure policy in Portuguese and English covering hidrografico.pt and subdomains; reports by email, PGP encryption offered, testing to be limited to the minimum necessary, public hall of fame with researcher consent. No safe harbor commitment is stated."
   },
   {
@@ -479,9 +466,9 @@
     "country_code": "PT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://ipb.pt",
-    "policy_url": null,
     "organization_url": "https://ipb.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "report.csirt@ipb.pt",
     "securitytxt_url": "https://ipb.pt/.well-known/security.txt",
@@ -508,7 +495,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The Polytechnic Institute of Bragança publishes a PGP-signed RFC 9116 security.txt: report.csirt@ipb.pt for incident response and csirt@ipb.pt as general contact, with a published encryption key. No policy page or safe harbor text is included."
   },
   {
@@ -517,9 +503,9 @@
     "country_code": "PT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://ips.pt/",
-    "policy_url": null,
     "organization_url": "https://ips.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "report@csirt.ips.pt",
     "securitytxt_url": "https://ips.pt/security.txt",
@@ -545,7 +531,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive CSIRT reporting contact via security.txt; no testing permission is stated."
   },
   {
@@ -554,9 +539,9 @@
     "country_code": "PT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.ipv.pt/csirtipv",
-    "policy_url": null,
     "organization_url": "https://www.ipv.pt/",
+    "policy_url": "https://www.ipv.pt/csirtipv",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@sc.ipv.pt",
     "securitytxt_url": null,
@@ -581,7 +566,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "permission first"
   },
   {
@@ -590,9 +574,9 @@
     "country_code": "PT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://lip.pt/",
-    "policy_url": null,
     "organization_url": "https://lip.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@lip.pt",
     "securitytxt_url": "https://lip.pt/.well-known/security.txt",
@@ -618,7 +602,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Portuguese particle physics laboratory with poles in Coimbra, Lisbon and Minho. Its security.txt lists security@lip.pt for reports, with Portuguese and English preferred. No policy or testing authorization is published, so this is a reporting contact only and does not permit testing."
   },
   {
@@ -627,9 +610,9 @@
     "country_code": "PT",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.lnec.pt/",
-    "policy_url": null,
     "organization_url": "https://www.lnec.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "lnec@lnec.pt",
     "securitytxt_url": "https://www.lnec.pt/.well-known/security.txt",
@@ -655,7 +638,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "LNEC, based in Lisbon, publishes a security.txt listing the general mailbox lnec@lnec.pt, with Portuguese and English preferred and an expiry of 2026-12-17 in the fetched file. No policy or testing authorization is published, so this is a reporting contact only and does not permit testing."
   },
   {
@@ -664,9 +646,9 @@
     "country_code": "PT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.madeira.gov.pt/gcpd/",
-    "policy_url": null,
     "organization_url": "https://www.madeira.gov.pt/",
+    "policy_url": "https://www.madeira.gov.pt/gcpd/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "gcpd@madeira.gov.pt",
     "securitytxt_url": null,
@@ -690,7 +672,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; regional digital-compliance/cybersecurity office; gcpd@madeira.gov.pt; weak channel; CERT.PT remains the main route; passive-findings channel"
   },
   {
@@ -698,9 +679,10 @@
     "name": "MC (MCretail, SGPS, S.A. / Sonae MC)",
     "country_code": "PT",
     "category": "company",
-    "official_url": "https://mc.sonae.pt/divulgacao-responsavel-de-vulnerabilidades/",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://mc.sonae.pt/",
+    "policy_url": "https://mc.sonae.pt/divulgacao-responsavel-de-vulnerabilidades/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "rvd@mc.pt",
     "securitytxt_url": null,
@@ -738,9 +720,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": true,
-    "notes": "Portuguese retail group (Continente supermarkets and other brands). Reports by email to rvd@mc.pt in Portuguese or English, PGP key available (fingerprint CFAD33CFBE9F567E6ABF60D6AF94843AA68B876E6). The policy explicitly states it is not a bug bounty programme. Scope covers the MC brand web services listed on the page.",
-    "program_type": "active"
+    "notes": "Portuguese retail group (Continente supermarkets and other brands). Reports by email to rvd@mc.pt in Portuguese or English, PGP key available (fingerprint CFAD33CFBE9F567E6ABF60D6AF94843AA68B876E6). The policy explicitly states it is not a bug bounty programme. Scope covers the MC brand web services listed on the page."
   },
   {
     "id": "pt-moto",
@@ -748,9 +728,9 @@
     "country_code": "PT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://auto.moto.pt/",
-    "policy_url": null,
     "organization_url": "https://auto.moto.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "apoio@moto.pt",
     "securitytxt_url": "https://auto.moto.pt/.well-known/security.txt",
@@ -777,7 +757,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting contact via security.txt; no testing permission is stated."
   },
   {
@@ -786,10 +765,10 @@
     "country_code": "PT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://form.jotform.com/231852291963361",
-    "policy_url": null,
     "organization_url": "https://www.jotform.com/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://form.jotform.com/231852291963361",
     "contact_email": "tic.incidentes@cm-braga.pt",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -813,7 +792,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; municipal incident-communication form; tic.incidentes@cm-braga.pt (from the official CISIC form PDF; linking page on cm-braga.pt not found; verify live); passive-findings channel"
   },
   {
@@ -822,9 +800,9 @@
     "country_code": "PT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities",
-    "policy_url": null,
     "organization_url": "https://www.nos.pt/",
+    "policy_url": "https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities",
+    "program_url": null,
     "contact_url": "https://www.nos.pt/.well-known/security.txt",
     "contact_email": "sec.rvd@nos.pt",
     "securitytxt_url": "https://www.nos.pt/.well-known/security.txt",
@@ -851,7 +829,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "NOS Comunicações, a Portuguese media and telecommunications company, runs a public vulnerability disclosure program. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -860,9 +837,9 @@
     "country_code": "PT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://omd.pt/",
-    "policy_url": null,
     "organization_url": "https://www.omd.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sistemas@omd.pt",
     "securitytxt_url": "https://omd.pt/.well-known/security.txt",
@@ -887,7 +864,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt for Ordem dos Médicos; no testing permission is stated."
   },
   {
@@ -896,9 +872,9 @@
     "country_code": "PT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ren.pt/pt-pt/csirt/rfc-2350",
-    "policy_url": null,
     "organization_url": "https://www.ren.pt/",
+    "policy_url": "https://www.ren.pt/pt-pt/csirt/rfc-2350",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@ren.pt",
     "securitytxt_url": "https://www.ren.pt/.well-known/security.txt",
@@ -925,7 +901,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "REN Security Operations Centre RFC 2350 page gives soc@ren.pt for cybersecurity incident notification; reporting channel only, with no testing permission stated."
   },
   {
@@ -934,9 +909,9 @@
     "country_code": "PT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://rcgoncalves.pt/",
-    "policy_url": null,
     "organization_url": "https://rcgoncalves.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "rcgoncalves.pt@gmail.com",
     "securitytxt_url": "https://rcgoncalves.pt/.well-known/security.txt",
@@ -961,7 +936,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting contact in the security.txt of this personal site, with a PGP key; the file expired on 2022-01-01 and no testing permission is stated."
   },
   {
@@ -969,9 +943,10 @@
     "name": "TAP Air Portugal",
     "country_code": "PT",
     "category": "company",
-    "official_url": "https://www.flytap.com/",
-    "policy_url": "https://www.flytap.com/en-gb/vulnerability-disclosure-policy",
+    "program_type": "passive",
     "organization_url": "https://www.flytap.com/",
+    "policy_url": "https://www.flytap.com/en-gb/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vdr@tap.pt",
     "securitytxt_url": null,
@@ -999,9 +974,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Portugal's flag carrier. Self-published VDP at flytap.com covering flytap.com, tapairportugal.com, tap.pt and related domains. Reports by email to vdr@tap.pt (PGP encouraged) or via the linked form. No financial rewards; TAP may name reporters as a reference with approval. No safe-harbor commitment.",
-    "program_type": "passive"
+    "notes": "Portugal's flag carrier. Self-published VDP at flytap.com covering flytap.com, tapairportugal.com, tap.pt and related domains. Reports by email to vdr@tap.pt (PGP encouraged) or via the linked form. No financial rewards; TAP may name reporters as a reference with approval. No safe-harbor commitment."
   },
   {
     "id": "pt-tugatech",
@@ -1009,9 +982,9 @@
     "country_code": "PT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://tugatech.com.pt/",
-    "policy_url": null,
     "organization_url": "https://tugatech.com.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@tugatech.com.pt",
     "securitytxt_url": "https://tugatech.com.pt/.well-known/security.txt",
@@ -1037,7 +1010,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt for TugaTech; no testing permission is stated."
   },
   {
@@ -1046,9 +1018,9 @@
     "country_code": "PT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://ubi.pt",
-    "policy_url": null,
     "organization_url": "https://www.ubi.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@ubi.pt",
     "securitytxt_url": "https://ubi.pt/.well-known/security.txt",
@@ -1073,7 +1045,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The University of Beira Interior publishes a minimal security.txt directing reports to its CSIRT at csirt@ubi.pt. No policy or safe harbor text is included."
   },
   {
@@ -1082,9 +1053,9 @@
     "country_code": "PT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.ua.pt",
-    "policy_url": null,
     "organization_url": "https://www.ua.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@ua.pt",
     "securitytxt_url": "https://www.ua.pt/.well-known/security.txt",
@@ -1110,7 +1081,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt published by the University of Aveiro routes reports to its CSIRT at csirt@ua.pt, with a PGP encryption key and Portuguese/English as preferred languages. No policy page or safe harbor text is included."
   },
   {
@@ -1119,14 +1089,20 @@
     "country_code": "PT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.uc.pt/",
-    "policy_url": "https://www.uc.pt/ucframework/",
     "organization_url": "https://www.uc.pt/",
+    "policy_url": "https://www.uc.pt/ucframework/",
+    "program_url": null,
     "contact_url": "https://www.uc.pt/ucframework/",
     "contact_email": null,
     "securitytxt_url": "https://www.uc.pt/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
     "domains": [
       "uc.pt"
+    ],
+    "channels": [
+      "form",
+      "security_txt"
     ],
     "safe_harbor": "unknown",
     "safe_harbor_evidence": null,
@@ -1141,14 +1117,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "notes": "Reporting contact only; no testing authorization is stated.",
-    "channels": [
-      "form",
-      "security_txt"
-    ],
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "featured_beginner": false
+    "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
     "id": "pt-universidade-de-vora",
@@ -1156,9 +1125,9 @@
     "country_code": "PT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://uevora.pt/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.uevora.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@uevora.pt",
     "securitytxt_url": "https://uevora.pt/.well-known/security.txt",
@@ -1184,7 +1153,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Contact csirt@uevora.pt; expires 2030-06-30. Contact channel only, no policy or testing permission."
   },
   {
@@ -1193,9 +1161,9 @@
     "country_code": "PT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://uac.pt/",
-    "policy_url": null,
     "organization_url": "https://uac.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://uac.pt/pt-pt/suporte-informatico#contactos-e-hor-rio-de-atendimento",
     "contact_email": null,
     "securitytxt_url": "https://uac.pt/.well-known/security.txt",
@@ -1221,7 +1189,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists the IT support contact page. No testing authorization is stated."
   },
   {
@@ -1230,9 +1197,9 @@
     "country_code": "PT",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://csirt.ipg.pt/vdp/",
-    "policy_url": null,
     "organization_url": "https://csirt.ipg.pt/",
+    "policy_url": "https://csirt.ipg.pt/vdp/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -1257,7 +1224,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "CSIRT vulnerability disclosure policy with explicit safe harbor and official recommendation letters."
   },
   {
@@ -1266,9 +1232,9 @@
     "country_code": "PT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://univiseu.pt/csirt-ipv/",
-    "policy_url": null,
     "organization_url": "https://univiseu.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://univiseu.pt/csirt-ipv/",
     "contact_email": "csirt@sc.ipv.pt",
     "securitytxt_url": "https://univiseu.pt/.well-known/security.txt",
@@ -1295,7 +1261,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "CSIRT page lists incident response contacts for the university. No testing authorization is stated."
   },
   {
@@ -1304,9 +1269,9 @@
     "country_code": "PT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.upt.pt/",
-    "policy_url": null,
     "organization_url": "https://www.upt.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@upt.pt",
     "securitytxt_url": "https://www.upt.pt/security.txt",
@@ -1331,7 +1296,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting contact via security.txt; no testing permission is stated."
   },
   {
@@ -1340,9 +1304,9 @@
     "country_code": "PT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://virtualdata.pt/",
-    "policy_url": null,
     "organization_url": "https://virtualdata.pt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "paulo.barros@virtualdata.pt",
     "securitytxt_url": "https://virtualdata.pt/.well-known/security.txt",
@@ -1367,7 +1331,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists an email contact. No testing authorization is stated."
   },
   {
@@ -1376,9 +1339,9 @@
     "country_code": "PT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.worten.es/",
-    "policy_url": null,
     "organization_url": "https://www.worten.es/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "rvd@worten.pt",
     "securitytxt_url": "https://worten.es/.well-known/security.txt",
@@ -1408,7 +1371,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The worten.es and zaask.es security.txt files share the Worten group contact rvd@worten.pt, the group acknowledgments page and PGP key, so they are recorded as one group entry. No testing permission is stated; treat this as a reporting channel only."
   }
 ]

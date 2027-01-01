@@ -5,9 +5,9 @@
     "country_code": "CN",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://security.alibaba.com/",
-    "policy_url": null,
     "organization_url": "https://www.alibaba.com/",
+    "policy_url": "https://security.alibaba.com/",
+    "program_url": null,
     "contact_url": "https://security.alibaba.com/online/submit",
     "contact_email": "security@service.alibaba.com",
     "securitytxt_url": null,
@@ -33,7 +33,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Alibaba Security Response Center; an account is required and the policy is not a licence to test."
   },
   {
@@ -42,9 +41,9 @@
     "country_code": "CN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://security.bytedance.com/src/",
-    "policy_url": null,
     "organization_url": "https://www.bytedance.com/",
+    "policy_url": "https://security.bytedance.com/src/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@bytedance.com",
     "securitytxt_url": null,
@@ -70,7 +69,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "ByteDance Security Response Center for products in China; bounties up to CNY 200,000 per vulnerability."
   },
   {
@@ -79,9 +77,9 @@
     "country_code": "CN",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.cert.org.cn/portal/gycncert/lxwm/A001007002index_1.htm",
-    "policy_url": null,
     "organization_url": "https://www.cert.org.cn/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.cert.org.cn/portal/gycncert/lxwm/A001007002index_1.htm",
     "contact_email": "cncert@cert.org.cn",
     "securitytxt_url": null,
@@ -107,44 +105,42 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National CERT contact page with Chinese and English phone lines, fax and email for reporting cybersecurity incidents."
   },
   {
+    "id": "cn-fudan-university",
+    "name": "Fudan University",
+    "country_code": "CN",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://fudan.edu.cn/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://ecampus.fudan.edu.cn/0d/c4/c33384a789956/page.htm",
+    "contact_email": "urp@fudan.edu.cn",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "fudan.edu.cn"
+    ],
     "channels": [
       "email",
       "other"
     ],
-    "contact_email": "urp@fudan.edu.cn",
-    "contact_url": "https://ecampus.fudan.edu.cn/0d/c4/c33384a789956/page.htm",
-    "country_code": "CN",
-    "domains": [
-      "fudan.edu.cn"
-    ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "cn-fudan-university",
-    "languages": [
-      "ZH"
-    ],
-    "name": "Fudan University",
-    "notes": "Fudan's IT office notice accepts reports about Fudan information systems from teachers, students, or any organization or individual by phone (021-65643555) or email. It promises to verify reports, follow up remediation and thank/commend valid reporters. No testing authorization or safe harbour is stated.",
-    "official_url": "https://ecampus.fudan.edu.cn/0d/c4/c33384a789956/page.htm",
-    "pgp_key_url": null,
-    "policy_url": null,
-    "organization_url": "https://fudan.edu.cn/",
-    "program_type": "passive",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "thanks"
     ],
-    "restriction": null,
     "reward": "none",
     "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": null,
-    "source": "vdp-atlas"
+    "languages": [
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "Fudan's IT office notice accepts reports about Fudan information systems from teachers, students, or any organization or individual by phone (021-65643555) or email. It promises to verify reports, follow up remediation and thank/commend valid reporters. No testing authorization or safe harbour is stated."
   },
   {
     "id": "cn-guangdong-cncert-branch",
@@ -152,9 +148,9 @@
     "country_code": "CN",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.cert.org.cn/portal/yjtx/cncertfzx/A001006009index_1.htm",
-    "policy_url": null,
     "organization_url": "https://www.cert.org.cn/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.cert.org.cn/portal/yjtx/cncertfzx/A001006009index_1.htm",
     "contact_email": "gd@cert.org.cn",
     "securitytxt_url": null,
@@ -177,7 +173,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Guangdong branch of CNCERT; phone 020-85651919, fax 020-85557770 and email published in the CNCERT branch contact directory."
   },
   {
@@ -186,9 +181,9 @@
     "country_code": "CN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://security.meituan.com/",
-    "policy_url": null,
     "organization_url": "https://www.meituan.com/",
+    "policy_url": "https://security.meituan.com/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -213,43 +208,41 @@
     ],
     "restriction": null,
     "source": "public-bugbounty-programs",
-    "featured_beginner": false,
     "notes": "Meituan Security Response Center accepts reports via its portal for meituan.com, dianping.com and related properties, pays cash/security-coin rewards and publishes a monthly honor board."
   },
   {
-    "category": "university",
-    "channels": [
-      "portal"
-    ],
-    "contact_email": null,
-    "contact_url": "https://src.njupt.edu.cn/user.php?m=user&c=post&a=add",
+    "id": "cn-nanjing-university-of-posts-and-telecommunications-src",
+    "name": "Nanjing University of Posts and Telecommunications Security Response Center (NJUPT SRC)",
     "country_code": "CN",
+    "category": "university",
+    "program_type": "active",
+    "organization_url": "https://src.njupt.edu.cn/",
+    "policy_url": "https://src.njupt.edu.cn/index.php?a=view&c=page&id=2&m=",
+    "program_url": null,
+    "contact_url": "https://src.njupt.edu.cn/user.php?m=user&c=post&a=add",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://src.njupt.edu.cn/index.php?m=&c=hall&a=index",
     "domains": [
       "njupt.edu.cn"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": "https://src.njupt.edu.cn/index.php?m=&c=hall&a=index",
-    "id": "cn-nanjing-university-of-posts-and-telecommunications-src",
-    "languages": [
-      "ZH"
+    "channels": [
+      "portal"
     ],
-    "name": "Nanjing University of Posts and Telecommunications Security Response Center (NJUPT SRC)",
-    "notes": "NJUPT SRC is described as a vulnerability reporting platform serving the education sector. Submission requires an account; the published scoring policy ranks findings 0-15 and awards security coins for a gift exchange, with a public contribution leaderboard.",
-    "official_url": "https://src.njupt.edu.cn/",
-    "pgp_key_url": null,
-    "policy_url": "https://src.njupt.edu.cn/index.php?a=view&c=page&id=2&m=",
-    "organization_url": "https://src.njupt.edu.cn/",
-    "program_type": "active",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "leaderboard"
     ],
-    "restriction": null,
     "reward": "token",
     "reward_details": "Reports earn security coins that can be exchanged for gifts in the gift center; no cash amounts are published.",
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": null,
-    "source": "vdp-atlas"
+    "languages": [
+      "ZH"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "NJUPT SRC is described as a vulnerability reporting platform serving the education sector. Submission requires an account; the published scoring policy ranks findings 0-15 and awards security coins for a gift exchange, with a public contribution leaderboard."
   },
   {
     "id": "cn-oppo",
@@ -257,9 +250,9 @@
     "country_code": "CN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://security.oppo.com/en/",
-    "policy_url": null,
     "organization_url": "https://www.oppo.com/",
+    "policy_url": "https://security.oppo.com/en/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -283,7 +276,6 @@
     ],
     "restriction": null,
     "source": "public-bugbounty-programs",
-    "featured_beginner": false,
     "notes": "OPPO Security Center (OSRC) is the portal for reporting OPPO product vulnerabilities across domains such as oppo.com and coloros.com, scores rewards in USD/points and publishes a monthly hall of fame."
   },
   {
@@ -292,9 +284,9 @@
     "country_code": "CN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://en.security.tencent.com/",
-    "policy_url": "https://en.security.tencent.com/index.php/policy",
     "organization_url": "https://www.tencent.com/",
+    "policy_url": "https://en.security.tencent.com/index.php/policy",
+    "program_url": "https://en.security.tencent.com/",
     "contact_url": "https://en.security.tencent.com/index.php/Report",
     "contact_email": "security@tencent.com",
     "securitytxt_url": null,
@@ -320,7 +312,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Tencent Security Response Center bounty; an account is required to submit."
   },
   {
@@ -329,9 +320,9 @@
     "country_code": "CN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://security.unionpay.com/",
-    "policy_url": null,
     "organization_url": "https://www.unionpay.com/",
+    "policy_url": "https://security.unionpay.com/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -355,7 +346,6 @@
     ],
     "restriction": null,
     "source": "public-bugbounty-programs",
-    "featured_beginner": false,
     "notes": "China UnionPay's USRC portal in Chinese announces time-limited high-risk challenges and reward campaigns, indicating a paid vulnerability reward program, though no safe harbor text was visible on the live home page."
   },
   {
@@ -364,9 +354,9 @@
     "country_code": "CN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://security.vivo.com.cn/#/home",
-    "policy_url": null,
     "organization_url": "https://www.vivo.com.cn/",
+    "policy_url": "https://security.vivo.com.cn/#/home",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -390,46 +380,44 @@
     ],
     "restriction": null,
     "source": "public-bugbounty-programs",
-    "featured_beginner": false,
     "notes": "vivo's Chinese SRC portal shows points and physical-gift rewards with monthly settlement, but its live notice says new vulnerability submissions are paused from 2026-09-11 during a platform upgrade while existing reports continue to be processed."
   },
   {
-    "category": "university",
-    "channels": [
-      "other"
-    ],
-    "contact_email": null,
-    "contact_url": "https://xxzx.xupt.edu.cn/info/1088/1827.htm",
+    "id": "cn-xi-an-university-of-posts-and-telecommunications",
+    "name": "Xi'an University of Posts and Telecommunications (XUPT)",
     "country_code": "CN",
+    "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://www.xupt.edu.cn/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://xxzx.xupt.edu.cn/info/1088/1827.htm",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
     "domains": [
       "xupt.edu.cn"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "cn-xi-an-university-of-posts-and-telecommunications",
-    "languages": [
-      "ZH"
+    "channels": [
+      "other"
     ],
-    "name": "Xi'an University of Posts and Telecommunications (XUPT)",
-    "notes": "XUPT's Information Network Center accepts vulnerability and risk reports from campus units, faculty and students by phone (029-88166121). It handles verification and remediation. The page is a service description, not a public VDP, and states no safe harbour.",
-    "official_url": "https://xxzx.xupt.edu.cn/info/1088/1827.htm",
-    "pgp_key_url": null,
-    "policy_url": null,
-    "organization_url": "https://www.xupt.edu.cn/",
-    "program_type": "passive",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "ZH"
     ],
     "restriction": {
       "type": "students_staff",
       "description": "The service targets campus units, faculty and students only: \"服务对象：校内单位、教职工、学生\"."
     },
-    "reward": "none",
-    "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": null,
-    "source": "vdp-atlas"
+    "source": "vdp-atlas",
+    "notes": "XUPT's Information Network Center accepts vulnerability and risk reports from campus units, faculty and students by phone (029-88166121). It handles verification and remediation. The page is a service description, not a public VDP, and states no safe harbour."
   },
   {
     "id": "cn-zte",
@@ -437,9 +425,9 @@
     "country_code": "CN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.zte.com.cn/global/about/trust-center/ztepsirt.html",
-    "policy_url": null,
     "organization_url": "https://www.zte.com.cn/",
+    "policy_url": "https://www.zte.com.cn/global/about/trust-center/ztepsirt.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "psirt@zte.com.cn",
     "securitytxt_url": null,
@@ -464,7 +452,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Acknowledgement target 1 days. Check the official policy for current scope and rules."
   }
 ]

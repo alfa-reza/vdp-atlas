@@ -5,9 +5,9 @@
     "country_code": "MU",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://tmkh.govmu.org/misp/?page_id=4761",
-    "policy_url": null,
     "organization_url": "https://tmkh.govmu.org/",
+    "policy_url": "https://tmkh.govmu.org/misp/?page_id=4761",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability@cert.govmu.org",
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. formal National Coordinated Vulnerability Disclosure (NCVD) framework open to researchers, organisations, and individuals; but findings must be obtained lawfully/authorised: ⚠️ unauthorised scanning or active testing is not permitted under this framework (passive findings only); vulnerability@cert.govmu.org"
   },
   {
@@ -39,9 +38,10 @@
     "name": "Mauritius Telecom Vulnerability Disclosure Policy",
     "country_code": "MU",
     "category": "company",
-    "official_url": "https://www.myt.mu/",
-    "policy_url": "https://www.myt.mu/vulnerability-disclosure-policy",
+    "program_type": "active",
     "organization_url": null,
+    "policy_url": "https://www.myt.mu/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "securityreporting@telecom.mu",
     "securitytxt_url": null,
@@ -70,8 +70,6 @@
       "description": "Reports must come from a natural person, not a robot or AI; use of automated tools must be disclosed. Testing is limited to accounts the researcher owns or has the account holder's explicit permission to test."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Vulnerability disclosure policy of Mauritius Telecom Group for its public-facing websites, exposed APIs and mobile applications; report to securityreporting@telecom.mu. No bug bounty or hall of fame; MT acknowledges reports within 24 hours and aims to resolve issues within 90 days or less. Partners and employees are excluded from the policy.",
-    "program_type": "active"
+    "notes": "Vulnerability disclosure policy of Mauritius Telecom Group for its public-facing websites, exposed APIs and mobile applications; report to securityreporting@telecom.mu. No bug bounty or hall of fame; MT acknowledges reports within 24 hours and aims to resolve issues within 90 days or less. Partners and employees are excluded from the policy."
   }
 ]

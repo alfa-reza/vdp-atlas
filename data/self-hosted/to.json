@@ -5,9 +5,9 @@
     "country_code": "TO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.cert.gov.to",
-    "policy_url": null,
     "organization_url": "https://cert.gov.to/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "report@cert.gov.to",
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; report@cert.gov.to; mandate includes application/hardware vulnerabilities; passive-findings channel"
   }
 ]

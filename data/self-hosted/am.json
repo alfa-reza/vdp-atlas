@@ -5,10 +5,10 @@
     "country_code": "AM",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://am-cert.am/report",
-    "policy_url": null,
     "organization_url": "https://am-cert.am/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://am-cert.am/report",
     "contact_email": "cert@am-cert.am",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; cert@am-cert.am; FIRST/TF-CSIRT-accredited, critical-infrastructure constituency; passive-findings channel"
   },
   {
@@ -40,9 +39,9 @@
     "country_code": "AM",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://keri.am/",
-    "policy_url": "https://keri.am/en/security",
     "organization_url": "https://keri.am/",
+    "policy_url": "https://keri.am/en/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@keri.am",
     "securitytxt_url": null,
@@ -66,7 +65,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Food delivery platform; short responsible-disclosure note asks reporters not to publish personal data or secrets. No safe-harbor statement."
   },
   {
@@ -75,9 +73,9 @@
     "country_code": "AM",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://stp.am/",
-    "policy_url": "https://stp.am/trust/",
     "organization_url": "https://stp.am/",
+    "policy_url": "https://stp.am/trust/",
+    "program_url": null,
     "contact_url": "https://stp.am/contact/",
     "contact_email": "website@stp.am",
     "securitytxt_url": "https://stp.am/.well-known/security.txt",
@@ -104,7 +102,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt invites reports; the trust page describes security practice but sets no testing rules or safe harbor."
   }
 ]

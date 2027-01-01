@@ -5,10 +5,10 @@
     "country_code": "PL",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://bezpieczenstwo.agh.edu.pl/en/contact#c44278",
-    "policy_url": null,
     "organization_url": "https://www.agh.edu.pl/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://bezpieczenstwo.agh.edu.pl/en/contact#c44278",
     "contact_email": "security@agh.edu.pl",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -32,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "official Centre for Information Security contact page (AGH CSIRT is TF-CSIRT-listed since 29 Jun 2026; also bezpieczenstwo@agh.edu.pl). Permission first: an aggregator claims a self-hosted disclosure program scoped to agh.edu.pl, but that is unconfirmed on official pages; verify live before treating this as a testing-allowed VDP"
   },
   {
@@ -41,9 +40,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://android.com.pl/.well-known/security-policy.txt",
-    "policy_url": null,
     "organization_url": "https://android.com.pl/",
+    "policy_url": "https://android.com.pl/.well-known/security-policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@android.com.pl",
     "securitytxt_url": "https://android.com.pl/.well-known/security.txt",
@@ -69,7 +68,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Policy welcomes vulnerability reports with proof of concept but does not authorize testing and offers no financial rewards."
   },
   {
@@ -78,9 +76,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.atomstore.pl/",
-    "policy_url": null,
     "organization_url": "https://www.atomstore.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@atomstore.pl",
     "securitytxt_url": "https://www.atomstore.pl/.well-known/security.txt",
@@ -106,7 +104,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -115,9 +112,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://avlab.pl/",
-    "policy_url": null,
     "organization_url": "https://avlab.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "kontakt@avlab.pl",
     "securitytxt_url": "https://avlab.pl/security.txt",
@@ -143,7 +140,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -152,9 +148,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://bielsko.biala.pl/",
-    "policy_url": null,
     "organization_url": "https://bielsko.biala.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@bielsko.biala.pl",
     "securitytxt_url": "https://bielsko.biala.pl/.well-known/security.txt",
@@ -179,7 +175,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Regional portal for Bielsko-Biala. Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -188,9 +183,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://bitcoin.pl/",
-    "policy_url": null,
     "organization_url": "https://bitcoin.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "redakcja@bitcoin.pl",
     "securitytxt_url": "https://bitcoin.pl/.well-known/security.txt",
@@ -216,7 +211,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -225,9 +219,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.bookero.pl/polityka-zglaszania-podatnosci",
-    "policy_url": null,
     "organization_url": "https://www.bookero.pl/",
+    "policy_url": "https://www.bookero.pl/polityka-zglaszania-podatnosci",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@bookero.pl",
     "securitytxt_url": "https://bookero.pl/.well-known/security.txt",
@@ -253,7 +247,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Coordinated disclosure policy invites safe searching on the public plugin code, own installation or own account, with a no-claims assurance limited to SAFI STUDIO."
   },
   {
@@ -262,9 +255,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://bricoman.pl/",
-    "policy_url": null,
     "organization_url": "https://www.bricoman.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@bricoman.pl",
     "securitytxt_url": "https://www.bricoman.pl/.well-known/security.txt",
@@ -290,7 +283,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -299,9 +291,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://bugbug.io/",
-    "policy_url": null,
     "organization_url": "https://bugbug.io/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@bugbug.io",
     "securitytxt_url": "https://bugbug.io/.well-known/security.txt",
@@ -327,7 +319,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Info inbox listed in security.txt. Reporting contact only; no testing permission is stated."
   },
   {
@@ -336,9 +327,9 @@
     "country_code": "PL",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.busko.pl/",
-    "policy_url": null,
     "organization_url": "https://www.busko.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@umig.busko.pl",
     "securitytxt_url": "https://www.busko.pl/.well-known/security.txt",
@@ -363,7 +354,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -372,9 +362,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://cdrinfo.pl/",
-    "policy_url": null,
     "organization_url": "https://cdrinfo.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "redakcja@cdrinfo.pl",
     "securitytxt_url": "https://cdrinfo.pl/security.txt",
@@ -399,7 +389,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -408,9 +397,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ceneo.pl/",
-    "policy_url": null,
     "organization_url": "https://www.ceneo.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ceneo.pl",
     "securitytxt_url": "https://www.ceneo.pl/.well-known/security.txt",
@@ -436,7 +425,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Published security.txt expired in 2023 but the contacts remain listed. Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -445,9 +433,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://ceo.com.pl/",
-    "policy_url": null,
     "organization_url": "https://ceo.com.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "press@ceo.com.pl",
     "securitytxt_url": "https://ceo.com.pl/.well-known/security.txt",
@@ -472,7 +460,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -481,9 +468,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.certum.pl/.well-known/vdp.pdf",
-    "policy_url": null,
     "organization_url": "https://www.certum.pl/",
+    "policy_url": "https://www.certum.pl/.well-known/vdp.pdf",
+    "program_url": null,
     "contact_url": "https://www.certum.pl/pl/bezpieczenstwo-podatnosci-kontakt/",
     "contact_email": null,
     "securitytxt_url": "https://www.certum.pl/.well-known/security.txt",
@@ -509,7 +496,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Vulnerability disclosure policy authorizes good-faith security research on listed SimplySign and SmartSign systems, with explicit safe harbor and form reporting."
   },
   {
@@ -518,9 +504,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://chatazagadek.pl/",
-    "policy_url": null,
     "organization_url": "https://chatazagadek.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "faktury@hoplandia.pl",
     "securitytxt_url": "https://chatazagadek.pl/.well-known/security.txt",
@@ -545,7 +531,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -554,9 +539,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://columbusenergy.pl/",
-    "policy_url": null,
     "organization_url": "https://columbusenergy.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@columbusenergy.pl",
     "securitytxt_url": "https://columbusenergy.pl/.well-known/security.txt",
@@ -582,7 +567,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -591,9 +575,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://empikbilety.pl/",
-    "policy_url": null,
     "organization_url": "https://www.empikfoto.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it_security@empik.com",
     "securitytxt_url": "https://empikbilety.pl/.well-known/security.txt",
@@ -622,7 +606,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Empik group IT security contact on Empik Bilety. Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -631,9 +614,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://avans.pl/",
-    "policy_url": null,
     "organization_url": "https://www.avans.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "disclosure@enp.pl",
     "securitytxt_url": "https://avans.pl/.well-known/security.txt",
@@ -660,7 +643,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Shared disclosure contact for Avans and Electro.pl. Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -669,9 +651,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://esky.pl/",
-    "policy_url": null,
     "organization_url": "https://www.esky.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@esky.com",
     "securitytxt_url": "https://esky.pl/.well-known/security.txt",
@@ -699,7 +681,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "eSky publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
@@ -708,9 +689,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://forbes.pl/",
-    "policy_url": null,
     "organization_url": "https://www.forbes.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@ringieraxelspringer.pl",
     "securitytxt_url": "https://www.forbes.pl/.well-known/security.txt",
@@ -736,7 +717,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Forbes Polska security.txt lists the Ringier Axel Springer Polska abuse contact. No policy inviting security testing was found, so no testing authorization is stated."
   },
   {
@@ -745,9 +725,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://fundigic.com/#polityka-komunikacji",
-    "policy_url": null,
     "organization_url": "https://fundigic.com/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@fundigic.com",
     "securitytxt_url": null,
@@ -774,7 +754,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Fundigic, a managed security provider, asks external teams and researchers to report threats or vulnerabilities affecting its clients to security@fundigic.com. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -783,9 +762,9 @@
     "country_code": "PL",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://cert.pl/posts/2026/11/bug-bounty/",
-    "policy_url": null,
     "organization_url": "https://cert.pl/",
+    "policy_url": "https://cert.pl/posts/2026/11/bug-bounty/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -814,7 +793,6 @@
       "description": "residents only (PESEL + Polish tax residency + Polish bank account required)"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Municipal bug bounty run via CERT Polska platform hack.cert.pl with PLN 1M reward pool."
   },
   {
@@ -823,9 +801,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://holding.wp.pl/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.wp.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@grupawp.pl",
     "securitytxt_url": "https://holding.wp.pl/.well-known/security.txt",
@@ -858,7 +836,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Grupa WP security.txt reporting contact only, reached via penzion.cz; no testing authorization is stated."
   },
   {
@@ -867,9 +844,9 @@
     "country_code": "PL",
     "category": "open_source",
     "program_type": "passive",
-    "official_url": "https://gust.org.pl/",
-    "policy_url": null,
     "organization_url": "https://www.gust.org.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@gust.org.pl",
     "securitytxt_url": "https://gust.org.pl/.well-known/security.txt",
@@ -895,7 +872,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Polish TeX Users Group security.txt contact; the file expiry date 2026-03-31 has passed. No policy inviting security testing was found, so no testing authorization is stated."
   },
   {
@@ -904,9 +880,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://helion.pl/",
-    "policy_url": null,
     "organization_url": "https://helion.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@helion.pl",
     "securitytxt_url": "https://bezdroza.pl/.well-known/security.txt",
@@ -935,7 +911,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Shared Helion security contact on Bezdroza and Ebookpoint. Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -944,9 +919,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://home.pl/",
-    "policy_url": null,
     "organization_url": "https://home.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@home.pl",
     "securitytxt_url": "https://home.pl/.well-known/security.txt",
@@ -972,7 +947,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "home.pl hosting provider security.txt contact. No policy inviting security testing was found, so no testing authorization is stated."
   },
   {
@@ -981,9 +955,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://jakdojade.pl/",
-    "policy_url": null,
     "organization_url": "https://jakdojade.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@jakdojade.pl",
     "securitytxt_url": "https://jakdojade.pl/.well-known/security.txt",
@@ -1009,7 +983,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Jakdojade publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
@@ -1018,9 +991,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://kalbi.pl/",
-    "policy_url": null,
     "organization_url": "https://www.kalbi.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "kontakt@kalbi.pl",
     "securitytxt_url": "https://www.kalbi.pl/.well-known/security.txt",
@@ -1046,7 +1019,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt only. No permission to test is stated."
   },
   {
@@ -1055,10 +1027,10 @@
     "country_code": "PL",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://whitehats.pwr.edu.pl/contact-us/",
-    "policy_url": null,
     "organization_url": "https://whitehats.pwr.edu.pl/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://whitehats.pwr.edu.pl/contact-us/",
     "contact_email": "kn.whitehats@pwr.edu.pl",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -1081,7 +1053,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Student security group reporting channel (kn.whitehats@pwr.edu.pl). Asks for affected URL, discovery time, evidence and PoC; can forward anonymously; the reporter may be named to the responsible portal if they wish. No testing authorization or safe-harbor statement."
   },
   {
@@ -1090,9 +1061,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://koleo.pl/",
-    "policy_url": null,
     "organization_url": "https://koleo.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admins@koleo.pl",
     "securitytxt_url": "https://koleo.pl/security.txt",
@@ -1118,7 +1089,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "KOLEO publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
@@ -1127,9 +1097,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://kostbet.pl/",
-    "policy_url": null,
     "organization_url": "https://kostbet.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ds@dawidsobieraj.pl",
     "securitytxt_url": "https://kostbet.pl/.well-known/security.txt",
@@ -1154,7 +1124,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt only. No permission to test is stated."
   },
   {
@@ -1163,9 +1132,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://kupbilecik.pl/",
-    "policy_url": null,
     "organization_url": "https://www.kupbilecik.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@kupbilecik.pl",
     "securitytxt_url": "https://kupbilecik.pl/.well-known/security.txt",
@@ -1191,7 +1160,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt only. No permission to test is stated."
   },
   {
@@ -1200,9 +1168,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://mapa-turystyczna.pl/",
-    "policy_url": null,
     "organization_url": "https://mapa-turystyczna.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@mapa-turystyczna.pl",
     "securitytxt_url": "https://mapa-turystyczna.pl/.well-known/security.txt",
@@ -1227,7 +1195,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt only. No permission to test is stated."
   },
   {
@@ -1236,9 +1203,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.mbank.pl/pdf/inne/cert-mbank-rfc2350.pdf",
-    "policy_url": null,
     "organization_url": "https://www.mbank.pl/",
+    "policy_url": "https://www.mbank.pl/pdf/inne/cert-mbank-rfc2350.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@mbank.pl",
     "securitytxt_url": "https://www.mbank.pl/.well-known/security.txt",
@@ -1265,7 +1232,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "CERT mBank reporting contact published in security.txt with an RFC 2350 profile. No permission to test is stated in the readable evidence."
   },
   {
@@ -1274,9 +1240,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://mediaexpert.pl/",
-    "policy_url": null,
     "organization_url": "https://www.mediaexpert.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "disclosure@enp.pl",
     "securitytxt_url": "https://mediaexpert.pl/.well-known/security.txt",
@@ -1302,7 +1268,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt only. No permission to test is stated."
   },
   {
@@ -1311,9 +1276,9 @@
     "country_code": "PL",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://muzhp.pl/",
-    "policy_url": null,
     "organization_url": "https://muzhp.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@muzhp.pl",
     "securitytxt_url": "https://muzhp.pl/.well-known/security.txt",
@@ -1339,7 +1304,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt only. No permission to test is stated."
   },
   {
@@ -1348,9 +1312,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://najlepsibukmacherzy.pl/",
-    "policy_url": null,
     "organization_url": "https://najlepsibukmacherzy.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@netpositive.pl",
     "securitytxt_url": "https://najlepsibukmacherzy.pl/.well-known/security.txt",
@@ -1376,7 +1340,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt only. No permission to test is stated."
   },
   {
@@ -1385,9 +1348,9 @@
     "country_code": "PL",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://dns.pl/",
-    "policy_url": null,
     "organization_url": "https://dns.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "securitytxt@nask.pl",
     "securitytxt_url": "https://www.nask.pl/.well-known/security.txt",
@@ -1414,7 +1377,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "NASK operates the .pl domain registry at dns.pl. Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -1423,9 +1385,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://neonet.pl/",
-    "policy_url": null,
     "organization_url": "https://www.neonet.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@x-kom.pl",
     "securitytxt_url": "https://www.neonet.pl/.well-known/security.txt",
@@ -1451,7 +1413,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact at parent x-kom published in security.txt. No permission to test is stated."
   },
   {
@@ -1460,9 +1421,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://niebezpiecznik.pl/",
-    "policy_url": null,
     "organization_url": "https://niebezpiecznik.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@niebezpiecznik.pl",
     "securitytxt_url": "https://niebezpiecznik.pl/.well-known/security.txt",
@@ -1487,7 +1448,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Niebezpiecznik.pl publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
@@ -1496,9 +1456,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://nodea.io/en/",
-    "policy_url": null,
     "organization_url": "https://nodea.io/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bok@nodea.pl",
     "securitytxt_url": "https://nodea.io/.well-known/security.txt",
@@ -1524,7 +1484,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Nodea is a Polish cloud provider whose security.txt lists a security contact. Reporting channel only; no permission to test is stated."
   },
   {
@@ -1533,9 +1492,9 @@
     "country_code": "PL",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://opi.org.pl/czym-sie-zajmujemy/oprogramowanie/bezpieczenstwo-w-systemach/",
-    "policy_url": null,
     "organization_url": "https://opi.org.pl/",
+    "policy_url": "https://opi.org.pl/czym-sie-zajmujemy/oprogramowanie/bezpieczenstwo-w-systemach/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@opi.org.pl",
     "securitytxt_url": "https://opi.org.pl/.well-known/security.txt",
@@ -1561,7 +1520,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "State research institute page asking anyone who noticed a vulnerability in its systems to email the security team. No testing permission is stated."
   },
   {
@@ -1570,9 +1528,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://pcpm.org.pl/",
-    "policy_url": null,
     "organization_url": "https://pcpm.org.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@pcpm.org.pl",
     "securitytxt_url": "https://pcpm.org.pl/.well-known/security.txt",
@@ -1598,7 +1556,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact for the Polish Center for International Aid foundation. No testing permission is stated."
   },
   {
@@ -1607,9 +1564,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://pesa.pl/en/pesa-vulnerability-disclosure-programme/",
-    "policy_url": null,
     "organization_url": "https://pesa.pl/",
+    "policy_url": "https://pesa.pl/en/pesa-vulnerability-disclosure-programme/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@pesa.pl",
     "securitytxt_url": null,
@@ -1635,7 +1592,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Vulnerability disclosure programme encourages researchers to report vulnerabilities in PESA products, with security testing authorized only for products explicitly in the policy scope."
   },
   {
@@ -1644,9 +1600,9 @@
     "country_code": "PL",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://cert.pl/en/cvd",
-    "policy_url": null,
     "organization_url": "https://cert.pl/",
+    "policy_url": "https://cert.pl/en/cvd",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cvd@cert.pl",
     "securitytxt_url": null,
@@ -1672,7 +1628,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "coordination; CVE possible for multi-system software"
   },
   {
@@ -1681,9 +1636,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://dziennikbaltycki.pl/",
-    "policy_url": null,
     "organization_url": "https://dziennikbaltycki.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "secvul@polskapress.pl",
     "securitytxt_url": "https://dziennikbaltycki.pl/.well-known/security.txt",
@@ -1743,7 +1698,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Shared Polska Press security contact across its regional news sites; published security.txt expired at the end of 2025. Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -1752,9 +1706,9 @@
     "country_code": "PL",
     "category": "university",
     "program_type": "active",
-    "official_url": "https://hackpp.put.poznan.pl/",
-    "policy_url": null,
     "organization_url": "https://hackpp.put.poznan.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "hackpp@put.poznan.pl",
     "securitytxt_url": null,
@@ -1778,7 +1732,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "\"Jeśli zidentyfikujesz błąd bezpieczeństwa - wynagrodzimy Ci to!\" Rewards are risk-based; a 3-month internship is offered to PUT students for serious bugs. First reporter only; testing limited to PUT systems/domains; DoS, social engineering, brute force and data extraction prohibited; no public disclosure without approval. Reports to hackpp@put.poznan.pl (24/7)."
   },
   {
@@ -1787,9 +1740,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.radiowroclaw.pl/",
-    "policy_url": null,
     "organization_url": "https://www.radiowroclaw.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@radiowroclaw.pl",
     "securitytxt_url": "https://radiowroclaw.pl/.well-known/security.txt",
@@ -1817,7 +1770,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact for Radio Wrocław and Radio RAM. No testing permission is stated."
   },
   {
@@ -1826,9 +1778,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://rankomat.pl/",
-    "policy_url": null,
     "organization_url": "https://rankomat.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@rankomat.pl",
     "securitytxt_url": "https://rankomat.pl/.well-known/security.txt",
@@ -1854,7 +1806,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Rankomat.pl publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
@@ -1863,9 +1814,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ringieraxelspringer.pl/",
-    "policy_url": null,
     "organization_url": "https://ringieraxelspringer.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@ringieraxelspringer.pl",
     "securitytxt_url": "https://www.auto-swiat.pl/.well-known/security.txt",
@@ -1903,7 +1854,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Shared group security contact for Auto Swiat and Business Insider Polska. Security.txt contact only; no testing authorization is stated."
   },
   {
@@ -1912,9 +1862,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.rmf.fm/security-policy.txt",
-    "policy_url": null,
     "organization_url": "https://www.rmf.fm/",
+    "policy_url": "https://www.rmf.fm/security-policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "issue@rmf.fm",
     "securitytxt_url": "https://rmf24.pl/security.txt",
@@ -1943,7 +1893,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "RMF security policy text gives contacts for technical issues and states that no bug bounty or vulnerability disclosure policy is offered. No testing permission is stated."
   },
   {
@@ -1952,9 +1901,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://saascity.io/security",
-    "policy_url": null,
     "organization_url": "https://saascity.io/",
+    "policy_url": "https://saascity.io/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@saascity.io",
     "securitytxt_url": "https://saascity.io/.well-known/security.txt",
@@ -1980,7 +1929,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "SaaSCity is a SaaS directory with a vulnerability reporting policy, safe harbor for good faith research, and credit; no paid bounty."
   },
   {
@@ -1989,9 +1937,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://skupszop.pl/",
-    "policy_url": null,
     "organization_url": "https://skupszop.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://skupszop.pl/informacje-o-firmie-s-1",
     "contact_email": "incydenty@skupszop.pl",
     "securitytxt_url": "https://skupszop.pl/.well-known/security.txt",
@@ -2016,7 +1964,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt incident reporting contact for the SkupSzop.pl bookshop. No testing permission is stated."
   },
   {
@@ -2025,9 +1972,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://swiatczytnikow.pl/",
-    "policy_url": null,
     "organization_url": "https://swiatczytnikow.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "rd@webaudit.pl",
     "securitytxt_url": "https://swiatczytnikow.pl/.well-known/security.txt",
@@ -2053,7 +2000,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization is stated."
   },
   {
@@ -2062,9 +2008,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.syskonf.pl/",
-    "policy_url": null,
     "organization_url": "https://www.syskonf.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@netventure.pl",
     "securitytxt_url": "https://www.syskonf.pl/.well-known/security.txt",
@@ -2090,7 +2036,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt invites vulnerability reports for Syskonf services and applications by email; no testing authorization is stated."
   },
   {
@@ -2099,9 +2044,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://tatara.com.pl/",
-    "policy_url": null,
     "organization_url": "https://tatara.com.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://tatara.com.pl/kontakt/",
     "contact_email": null,
     "securitytxt_url": "https://tatara.com.pl/.well-known/security.txt",
@@ -2127,7 +2072,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Tatara publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
@@ -2136,9 +2080,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://tsh.io/",
-    "policy_url": null,
     "organization_url": "https://tsh.io/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webtesting@tsh.io",
     "securitytxt_url": "https://tsh.io/.well-known/security.txt",
@@ -2164,7 +2108,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "No testing authorization is stated; report only findings you already have. A web testing contact is published in security.txt."
   },
   {
@@ -2173,9 +2116,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.tim.pl/",
-    "policy_url": null,
     "organization_url": "https://www.tim.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sklep.pomoc@tim.pl",
     "securitytxt_url": "https://www.tim.pl/.well-known/security.txt",
@@ -2201,7 +2144,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "TIM publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
@@ -2210,9 +2152,9 @@
     "country_code": "PL",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.uzc.edu.pl/en/bezpieczenstwo",
-    "policy_url": null,
     "organization_url": "https://www.uzc.edu.pl/",
+    "policy_url": "https://www.uzc.edu.pl/en/bezpieczenstwo",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@uzc.edu.pl",
     "securitytxt_url": null,
@@ -2237,7 +2179,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "acknowledgment publishable with consent; very new institution"
   },
   {
@@ -2246,9 +2187,9 @@
     "country_code": "PL",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://uokik.gov.pl/",
-    "policy_url": "https://csirt.gov.pl/cee/cyber-security-incident-report/978,Cyber-security-incident-reporting.html",
     "organization_url": "https://uokik.gov.pl/",
+    "policy_url": "https://csirt.gov.pl/cee/cyber-security-incident-report/978,Cyber-security-incident-reporting.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@uokik.gov.pl",
     "securitytxt_url": "https://uokik.gov.pl/.well-known/security.txt",
@@ -2275,7 +2216,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "UOKiK security.txt lists a general webmaster contact and directs IT incidents to CSIRT GOV (incydent@csirt.gov.pl); no testing authorization is stated."
   },
   {
@@ -2284,9 +2224,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.urbanity.pl/",
-    "policy_url": null,
     "organization_url": "https://www.urbanity.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@urbanity.pl",
     "securitytxt_url": "https://www.urbanity.pl/.well-known/security.txt",
@@ -2311,7 +2251,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Urbanity.pl publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
@@ -2320,9 +2259,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://verseo.pl/",
-    "policy_url": null,
     "organization_url": "https://verseo.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@verseo.pl",
     "securitytxt_url": "https://verseo.pl/.well-known/security.txt",
@@ -2348,7 +2287,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization is stated."
   },
   {
@@ -2357,9 +2295,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://webdisk.io/vdp",
-    "policy_url": null,
     "organization_url": "https://webdisk.io/",
+    "policy_url": "https://webdisk.io/vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@webdisk.io",
     "securitytxt_url": "https://webdisk.io/.well-known/security.txt",
@@ -2386,7 +2324,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Scope covers webdisk.pl, webdisk.io, panels and applications; customer data and services are out of scope and no monetary rewards are paid."
   },
   {
@@ -2395,9 +2332,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.x-kom.pl/",
-    "policy_url": null,
     "organization_url": "https://www.x-kom.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@x-kom.pl",
     "securitytxt_url": "https://www.x-kom.pl/.well-known/security.txt",
@@ -2423,7 +2360,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "x-kom publishes a security.txt reporting contact. No testing authorization is stated."
   },
   {
@@ -2432,9 +2368,9 @@
     "country_code": "PL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://zaufanatrzeciastrona.pl/",
-    "policy_url": null,
     "organization_url": "https://zaufanatrzeciastrona.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "adam@zaufanatrzeciastrona.pl",
     "securitytxt_url": "https://zaufanatrzeciastrona.pl/.well-known/security.txt",
@@ -2460,7 +2396,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt with a PGP key; no testing authorization is stated."
   },
   {
@@ -2469,9 +2404,9 @@
     "country_code": "PL",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://zory.pl/",
-    "policy_url": null,
     "organization_url": "https://www.zory.pl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "at@um.zory.pl",
     "securitytxt_url": "https://zory.pl/.well-known/security.txt",
@@ -2496,7 +2431,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Miasto Żory publishes a security.txt reporting contact. No testing authorization is stated."
   }
 ]

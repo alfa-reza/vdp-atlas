@@ -5,9 +5,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://a-trust.at/",
-    "policy_url": null,
     "organization_url": "https://a-trust.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "technik@a-trust.at",
     "securitytxt_url": "https://a-trust.at/.well-known/security.txt",
@@ -32,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "A-Trust publishes a security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -41,9 +40,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://adsimple.at/",
-    "policy_url": null,
     "organization_url": "https://www.adsimple.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "office@adsimple.at",
     "securitytxt_url": "https://adsimple.at/.well-known/security.txt",
@@ -69,7 +68,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "adsimple publishes a security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -78,9 +76,9 @@
     "country_code": "AT",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.aekktn.at/security-policy/",
-    "policy_url": null,
     "organization_url": "https://www.aekktn.at/",
+    "policy_url": "https://www.aekktn.at/security-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.aekktn.at/.well-known/security.txt",
@@ -106,7 +104,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The Carinthian medical chamber welcomes ethical, non-destructive probing for security issues and states it has no bug bounty program; the reporting address is listed in its security.txt."
   },
   {
@@ -115,9 +112,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://ait.ac.at/",
-    "policy_url": null,
     "organization_url": "https://www.ait.ac.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@ait.ac.at",
     "securitytxt_url": "https://ait.ac.at/.well-known/security.txt",
@@ -143,7 +140,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "AIT publishes a security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -152,9 +148,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ankoe.at/",
-    "policy_url": null,
     "organization_url": "https://www.ankoe.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "informationssicherheit@ankoe.at",
     "securitytxt_url": "https://www.ankoe.at/.well-known/security.txt",
@@ -181,7 +177,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "ANKÖ publishes a security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -190,9 +185,9 @@
     "country_code": "AT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.bruckneruni.ac.at/",
-    "policy_url": null,
     "organization_url": "https://www.bruckneruni.ac.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@bruckneruni.at",
     "securitytxt_url": "https://www.bruckneruni.ac.at/.well-known/security.txt",
@@ -219,7 +214,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Anton Bruckner Privatuniversität publishes a security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -228,9 +222,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ara.at/",
-    "policy_url": null,
     "organization_url": "https://www.ara.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it-service@ara.at",
     "securitytxt_url": "https://www.ara.at/.well-known/security.txt",
@@ -256,7 +250,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "ARA publishes a security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -265,9 +258,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://asyl.at/",
-    "policy_url": null,
     "organization_url": "https://asyl.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@bugtrace.net",
     "securitytxt_url": "https://asyl.at/.well-known/security.txt",
@@ -293,7 +286,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "asylkoordination österreich publishes a security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -302,9 +294,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.apg.at/",
-    "policy_url": null,
     "organization_url": "https://www.apg.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "securitytxt-atri@apg.at",
     "securitytxt_url": "https://www.apg.at/.well-known/security.txt",
@@ -330,7 +322,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian Power Grid publishes a security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -339,9 +330,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://bank99.at/responsible-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://bank99.at/",
+    "policy_url": "https://bank99.at/responsible-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "responsible.disclosure@bank99.at",
     "securitytxt_url": "https://bank99.at/.well-known/security.txt",
@@ -367,7 +358,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "bank99 promotes responsible security research and publishes rules for testing and reporting vulnerabilities, with an acknowledgments page and PGP key."
   },
   {
@@ -376,10 +366,10 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://konzern.oebb.at/en/contact/informationssicherheit",
-    "policy_url": null,
     "organization_url": "https://konzern.oebb.at/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://konzern.oebb.at/en/contact/informationssicherheit",
     "contact_email": "security@oebb.at",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -403,7 +393,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian Federal Railways group. The page is the Security Operations Center reporting channel and asks that it be used only for security vulnerabilities/incidents, not customer service. No participant limit stated."
   },
   {
@@ -412,9 +401,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bdo.at/",
-    "policy_url": null,
     "organization_url": "https://www.bdo.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@bdo.at",
     "securitytxt_url": "https://www.bdo.at/.well-known/security.txt",
@@ -440,7 +429,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "BDO publishes a security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -449,9 +437,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bellaflora.at/",
-    "policy_url": null,
     "organization_url": "https://www.bellaflora.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@green-solutions.com",
     "securitytxt_url": "https://bellaflora.at/.well-known/security.txt",
@@ -477,7 +465,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "bellaflora publishes a security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -486,9 +473,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bfi-ooe.at/",
-    "policy_url": null,
     "organization_url": "https://www.bfi-ooe.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ciso@expertis.at",
     "securitytxt_url": "https://www.bfi-ooe.at/.well-known/security.txt",
@@ -514,7 +501,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "BFI OÖ publishes a security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -523,9 +509,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bks.at/",
-    "policy_url": null,
     "organization_url": "https://www.bks.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bks@bks.at",
     "securitytxt_url": "https://www.bks.at/.well-known/security.txt",
@@ -551,7 +537,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "BKS Bank publishes a security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -560,9 +545,9 @@
     "country_code": "AT",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.bundeskanzleramt.gv.at/themen/cybersicherheit/ansprechstellen.html",
-    "policy_url": null,
     "organization_url": "https://www.bundeskanzleramt.gv.at/",
+    "policy_url": "https://www.bundeskanzleramt.gv.at/themen/cybersicherheit/ansprechstellen.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersicherheit@bka.gv.at",
     "securitytxt_url": "https://www.bundeskanzleramt.gv.at/.well-known/security.txt",
@@ -590,7 +575,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The Austrian Federal Chancellery page lists cybersecurity contact points including GovCERT Austria; no testing authorization is stated."
   },
   {
@@ -599,9 +583,9 @@
     "country_code": "AT",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.bmi.gv.at/security-policy/",
-    "policy_url": null,
     "organization_url": "https://www.bmi.gv.at/",
+    "policy_url": "https://www.bmi.gv.at/security-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@dsn.gv.at",
     "securitytxt_url": "https://www.bundeskriminalamt.at/.well-known/security.txt",
@@ -633,7 +617,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austria's Federal Ministry of the Interior runs a CVD policy allowing vulnerability research on listed in-scope domains with explicit safe harbor and no financial rewards."
   },
   {
@@ -642,9 +625,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.glueckimjob.cal-group.at/responsible-disclosure",
-    "policy_url": null,
     "organization_url": "https://www.glueckimjob.cal-group.at/",
+    "policy_url": "https://www.glueckimjob.cal-group.at/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "disclosure@cal.at",
     "securitytxt_url": null,
@@ -669,7 +652,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The group responsible disclosure policy invites reports of discovered vulnerabilities and explicitly is not an invitation to actively test its network; no testing authorization is stated."
   },
   {
@@ -678,9 +660,9 @@
     "country_code": "AT",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cert.at/de/ueber-uns/rfc2350/",
-    "policy_url": null,
     "organization_url": "https://www.cert.at/",
+    "policy_url": "https://cert.at/de/ueber-uns/rfc2350/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "team@cert.at",
     "securitytxt_url": null,
@@ -704,7 +686,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "CERT.at is Austria's national computer emergency response team and its RFC 2350 page explains how to report incidents."
   },
   {
@@ -713,9 +694,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.dmaa.at/",
-    "policy_url": null,
     "organization_url": "https://www.dmaa.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tb@szenario.design",
     "securitytxt_url": "https://www.dmaa.at/.well-known/security.txt",
@@ -740,7 +721,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Vienna architecture firm. security.txt lists a contact, PGP key and hall of fame; the linked security policy returned 404. Reporting channel only; no authorization to test is stated."
   },
   {
@@ -749,9 +729,9 @@
     "country_code": "AT",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.elda.at/",
-    "policy_url": null,
     "organization_url": "https://www.elda.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "reports-svcert@sozialversicherung.at",
     "securitytxt_url": "https://www.elda.at/.well-known/security.txt",
@@ -778,7 +758,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian social insurance electronic data exchange service; security.txt routes reports to SV-CERT. Reporting channel only; no authorization to test is stated."
   },
   {
@@ -787,9 +766,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.energiedirect.at/",
-    "policy_url": null,
     "organization_url": "https://www.energiedirect.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@gesagt-getan.at",
     "securitytxt_url": "https://energiedirect.at/.well-known/security.txt",
@@ -815,7 +794,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian energy supplier with a security.txt contact. Reporting channel only; no authorization to test is stated."
   },
   {
@@ -824,9 +802,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.eversports.de/",
-    "policy_url": null,
     "organization_url": "https://www.eversports.de/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@eversports.com",
     "securitytxt_url": "https://eversports.de/.well-known/security.txt",
@@ -852,7 +830,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for Eversports via security.txt; no testing authorization stated."
   },
   {
@@ -861,9 +838,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://exxpress.at/",
-    "policy_url": null,
     "organization_url": "https://exxpress.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@exxpress.at",
     "securitytxt_url": "https://exxpress.at/.well-known/security.txt",
@@ -889,7 +866,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "eXXpress publishes a security.txt responsible disclosure contact with a listed scope; the linked policy page currently returns 404 and no testing authorization or safe harbor is stated."
   },
   {
@@ -898,9 +874,9 @@
     "country_code": "AT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.fhv.at/",
-    "policy_url": null,
     "organization_url": "https://www.fhv.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@fhv.at",
     "securitytxt_url": "https://www.fhv.at/security.txt",
@@ -926,7 +902,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "University of applied sciences in Vorarlberg with a security.txt contact and PGP key link. Reporting channel only; no authorization to test is stated."
   },
   {
@@ -935,9 +910,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.fluxiom.com/security",
-    "policy_url": null,
     "organization_url": "https://www.fluxiom.com/",
+    "policy_url": "https://www.fluxiom.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@fluxiom.com",
     "securitytxt_url": null,
@@ -961,7 +936,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Fluxiom is a Vienna-based digital asset management SaaS by Wollzelle with a security contact page."
   },
   {
@@ -970,9 +944,9 @@
     "country_code": "AT",
     "category": "open_source",
     "program_type": "passive",
-    "official_url": "https://funkfeuer.at/",
-    "policy_url": null,
     "organization_url": "https://funkfeuer.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@funkfeuer.at",
     "securitytxt_url": "https://funkfeuer.at/.well-known/security.txt",
@@ -998,7 +972,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Non-commercial community network initiative with a security.txt contact. Reporting channel only; no authorization to test is stated."
   },
   {
@@ -1007,9 +980,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.futureweb.at/",
-    "policy_url": null,
     "organization_url": "https://www.futureweb.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "helpdesk@futureweb.at",
     "securitytxt_url": "https://futureweb.at/.well-known/security.txt",
@@ -1036,7 +1009,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian web hosting provider with security.txt contacts. Reporting channel only; no authorization to test is stated."
   },
   {
@@ -1045,9 +1017,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.gaijin.at/en/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.gaijin.at/",
+    "policy_url": "https://www.gaijin.at/en/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "web@gaijin.at",
     "securitytxt_url": "https://gaijin.at/.well-known/security.txt",
@@ -1073,7 +1045,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Vulnerability disclosure policy for confidential email reports, with prohibited actions and no compensation. Reporting channel only; no authorization to test is stated."
   },
   {
@@ -1082,9 +1053,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://gleap.io/",
-    "policy_url": null,
     "organization_url": "https://gleap.io/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "privacy@gleap.ai",
     "securitytxt_url": "https://www.gleap.ai/.well-known/security.txt",
@@ -1110,7 +1081,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1119,9 +1089,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.hargassner.com/at-de/",
-    "policy_url": null,
     "organization_url": "https://www.hargassner.com/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "product_security@hargassner.at",
     "securitytxt_url": "https://www.hargassner.com/.well-known/security.txt",
@@ -1148,7 +1118,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian heating technology company; security.txt gives a product security contact, while the linked policy URL is the terms page. Reporting channel only; no authorization to test is stated."
   },
   {
@@ -1157,9 +1126,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.heute.at/",
-    "policy_url": null,
     "organization_url": "https://www.heute.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@heute.at",
     "securitytxt_url": "https://www.heute.at/.well-known/security.txt",
@@ -1185,7 +1154,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian news outlet with a security.txt contact. Reporting channel only; no authorization to test is stated."
   },
   {
@@ -1194,9 +1162,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.hot.at/",
-    "policy_url": null,
     "organization_url": "https://www.hot.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@hot.at",
     "securitytxt_url": "https://www.hot.at/.well-known/security.txt",
@@ -1222,7 +1190,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian mobile provider HoT with a security.txt contact. Reporting channel only; no authorization to test is stated."
   },
   {
@@ -1231,9 +1198,9 @@
     "country_code": "AT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://htu.at/",
-    "policy_url": null,
     "organization_url": "https://htu.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@htu.at",
     "securitytxt_url": "https://htu.at/.well-known/security.txt",
@@ -1258,7 +1225,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Student union at TU Wien with a security.txt contact. Reporting channel only; no authorization to test is stated."
   },
   {
@@ -1267,9 +1233,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.idm-energie.at/sicherheitsluecken-melden/",
-    "policy_url": null,
     "organization_url": "https://www.idm-energie.at/",
+    "policy_url": "https://www.idm-energie.at/sicherheitsluecken-melden/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "team@idm-energie.at",
     "securitytxt_url": "https://idm-energie.at/.well-known/security.txt",
@@ -1295,7 +1261,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Coordinated vulnerability disclosure policy for iDM products and digital systems, with a stated safe harbor for good faith reports within the policy. Reporting channel only; no authorization to test is stated."
   },
   {
@@ -1304,9 +1269,9 @@
     "country_code": "AT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://iqoqi.at/",
-    "policy_url": null,
     "organization_url": "https://iqoqi.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@iqoqi.at",
     "securitytxt_url": "https://iqoqi.at/.well-known/security.txt",
@@ -1332,7 +1297,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt contact only. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -1341,9 +1305,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.jobs.at/",
-    "policy_url": null,
     "organization_url": "https://www.jobs.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@jobs.at",
     "securitytxt_url": "https://www.jobs.at/.well-known/security.txt",
@@ -1368,7 +1332,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt contact only. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -1377,9 +1340,9 @@
     "country_code": "AT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.jku.at/",
-    "policy_url": null,
     "organization_url": "https://www.jku.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@jku.at",
     "securitytxt_url": "https://www.jku.at/.well-known/security.txt",
@@ -1405,7 +1368,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt contact only. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -1414,9 +1376,9 @@
     "country_code": "AT",
     "category": "open_source",
     "program_type": "passive",
-    "official_url": "https://karl-voit.at/",
-    "policy_url": null,
     "organization_url": "https://karl-voit.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "http://karl-voit.at/about/",
     "contact_email": null,
     "securitytxt_url": "https://karl-voit.at/security.txt",
@@ -1441,7 +1403,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt contact only. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -1450,9 +1411,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.karriere.at/",
-    "policy_url": null,
     "organization_url": "https://www.karriere.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@karriere.at",
     "securitytxt_url": "https://www.karriere.at/.well-known/security.txt",
@@ -1478,7 +1439,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt contact only. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -1487,9 +1447,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.kleinezeitung.at/",
-    "policy_url": null,
     "organization_url": "https://www.kleinezeitung.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@kleinezeitung.at",
     "securitytxt_url": "https://www.kleinezeitung.at/.well-known/security.txt",
@@ -1516,7 +1476,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt contact only. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -1525,9 +1484,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.kletterzentrum-innsbruck.at/",
-    "policy_url": null,
     "organization_url": "https://www.kletterzentrum-innsbruck.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "flo@kletterzentrum-innsbruck.at",
     "securitytxt_url": "https://kletterzentrum-innsbruck.at/.well-known/security.txt",
@@ -1553,7 +1512,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt contact only. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -1562,9 +1520,9 @@
     "country_code": "AT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.kug.ac.at/",
-    "policy_url": null,
     "organization_url": "https://www.kug.ac.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "helpdesk@kug.ac.at",
     "securitytxt_url": "https://www.kug.ac.at/.well-known/security.txt",
@@ -1591,7 +1549,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt contact only. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -1600,9 +1557,9 @@
     "country_code": "AT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://noel.gv.at/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://noel.gv.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://noel.gv.at/.well-known/security.txt",
@@ -1626,7 +1583,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "contact-only; ⚠️ \"low-effort reports such as AI slop might be ignored\"; manual verification + visual PoC required"
   },
   {
@@ -1635,9 +1591,9 @@
     "country_code": "AT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://ooe.gv.at/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://ooe.gv.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "Security@ooe.gv.at",
     "securitytxt_url": "https://ooe.gv.at/.well-known/security.txt",
@@ -1662,7 +1618,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security@ooe.gv.at; contact-only; passive findings"
   },
   {
@@ -1671,9 +1626,9 @@
     "country_code": "AT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://tirol.gv.at/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.tirol.gv.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.dvt.at/kontakt/",
     "contact_email": null,
     "securitytxt_url": "https://tirol.gv.at/.well-known/security.txt",
@@ -1698,7 +1653,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "via DVT; contact-only; passive findings"
   },
   {
@@ -1707,9 +1661,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.latini.at/",
-    "policy_url": null,
     "organization_url": "https://www.latini.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "office@latini.at",
     "securitytxt_url": "https://www.latini.at/.well-known/security.txt",
@@ -1735,7 +1689,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "latini publishes a security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1744,9 +1697,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://legalweb.io/",
-    "policy_url": null,
     "organization_url": "https://legalweb.io/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://legalweb.io/support/",
     "contact_email": null,
     "securitytxt_url": "https://legalweb.io/.well-known/security.txt",
@@ -1771,7 +1724,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Support contact published in security.txt. Reporting channel only. No permission for security testing is stated."
   },
   {
@@ -1780,9 +1732,9 @@
     "country_code": "AT",
     "category": "open_source",
     "program_type": "passive",
-    "official_url": "https://www.linuxtage.at/",
-    "policy_url": null,
     "organization_url": "https://www.linuxtage.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@linuxtage.at",
     "securitytxt_url": "https://www.linuxtage.at/.well-known/security.txt",
@@ -1808,7 +1760,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt contact only. The file states no rewards or compensation are offered. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -1817,9 +1768,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://linzag.at/",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "securityalerts@linzag.at",
     "securitytxt_url": "https://linzag.at/.well-known/security.txt",
@@ -1844,7 +1795,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt contact only. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -1853,9 +1803,9 @@
     "country_code": "AT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.unileoben.ac.at/",
-    "policy_url": null,
     "organization_url": "https://www.unileoben.ac.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it-sicherheit@unileoben.ac.at",
     "securitytxt_url": "https://unileoben.ac.at/.well-known/security.txt",
@@ -1881,7 +1831,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "University IT security contact in security.txt. Reporting contact only; no authorization for security testing is stated."
   },
   {
@@ -1890,9 +1839,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.nessus.at/",
-    "policy_url": null,
     "organization_url": "https://www.nessus.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.nessus.at/en/contact/",
     "contact_email": "support@nessus.at",
     "securitytxt_url": "https://nessus.at/.well-known/security.txt",
@@ -1918,7 +1867,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt contact only. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -1927,9 +1875,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.netzwerk-bgf.at/",
-    "policy_url": null,
     "organization_url": "https://www.netzwerk-bgf.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "reports-svcert@sozialversicherung.at",
     "securitytxt_url": "https://www.netzwerk-bgf.at/.well-known/security.txt",
@@ -1956,7 +1904,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt contact only. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -1965,9 +1912,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.newsflix.at/",
-    "policy_url": null,
     "organization_url": "https://www.newsflix.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "app@heute.at",
     "securitytxt_url": "https://www.newsflix.at/.well-known/security.txt",
@@ -1993,7 +1940,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt contact only. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -2002,9 +1948,9 @@
     "country_code": "AT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.landesgesundheitsagentur.at/fileadmin/media_data/Dateien/NOELGA/rfc2350_noelga_v2.txt",
-    "policy_url": null,
     "organization_url": "https://www.landesgesundheitsagentur.at/",
+    "policy_url": "https://www.landesgesundheitsagentur.at/fileadmin/media_data/Dateien/NOELGA/rfc2350_noelga_v2.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@noe-lga.at",
     "securitytxt_url": null,
@@ -2030,7 +1976,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The Lower Austria health agency SOC publishes an RFC 2350 description and takes incident reports by email; no testing authorization is stated."
   },
   {
@@ -2039,9 +1984,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://nuki.io/legal/security-updates",
-    "policy_url": null,
     "organization_url": "https://nuki.io/",
+    "policy_url": "https://nuki.io/legal/security-updates",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "responsible-disclosure@nuki.io",
     "securitytxt_url": "https://nuki.io/.well-known/security.txt",
@@ -2067,7 +2012,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Nuki makes smart locks and publishes a responsible disclosure contact on its security updates page. Reporting channel only; no permission to test is stated."
   },
   {
@@ -2076,9 +2020,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://obdev.at/cve/vulnerability-disclosure-policy.html",
-    "policy_url": null,
     "organization_url": "https://obdev.at/",
+    "policy_url": "https://obdev.at/cve/vulnerability-disclosure-policy.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@obdev.at",
     "securitytxt_url": "https://obdev.at/.well-known/security.txt",
@@ -2105,7 +2049,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Vulnerability disclosure policy encouraging responsible research on obdev.at and downloadable software, with explicit safe harbor, CVE assignment as CNA for its own products, and recognition in release notes. Keep details confidential for at least 90 days or until fixed."
   },
   {
@@ -2114,9 +2057,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.staatsdruckerei.at/responsible-vulnerability/",
-    "policy_url": null,
     "organization_url": "https://www.staatsdruckerei.at/",
+    "policy_url": "https://www.staatsdruckerei.at/responsible-vulnerability/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@staatsdruckerei.at",
     "securitytxt_url": null,
@@ -2140,7 +2083,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "recognition + symbolic gifts for qualified reports, no financial bounty; state printing house (identity documents); online services with a security.txt only, physical ID products out of scope; csirt@staatsdruckerei.at; first email must not include reproduction details; a secure channel is set up after"
   },
   {
@@ -2149,9 +2091,9 @@
     "country_code": "AT",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.oegk.at/",
-    "policy_url": null,
     "organization_url": "https://www.oegk.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "reports-svcert@sozialversicherung.at",
     "securitytxt_url": "https://www.oegk.at/.well-known/security.txt",
@@ -2179,7 +2121,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian health insurance fund; security.txt routes reports to SV-CERT. Reporting channel only; no authorization to test is stated."
   },
   {
@@ -2188,9 +2129,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.lotterien.at/responsible-disclosure-1-1",
-    "policy_url": null,
     "organization_url": "https://www.lotterien.at/",
+    "policy_url": "https://www.lotterien.at/responsible-disclosure-1-1",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "disclosure@cal.at",
     "securitytxt_url": null,
@@ -2217,7 +2158,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Responsible disclosure page for reporting discovered weaknesses. It states the policy is not an invitation to actively scan the corporate network, so no testing authorization is given."
   },
   {
@@ -2226,9 +2166,9 @@
     "country_code": "AT",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.oenb.at/en/serviceportal/responsible-disclosure.html",
-    "policy_url": null,
     "organization_url": "https://www.oenb.at/",
+    "policy_url": "https://www.oenb.at/en/serviceportal/responsible-disclosure.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "Disclosure@oenb.at",
     "securitytxt_url": "https://www.oenb.at/docroot/security.txt",
@@ -2254,7 +2194,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austria's central bank. Its signed security.txt lists a disclosure mailbox and links a responsible disclosure policy; the policy text was not in the evidence, so no testing authorization is claimed. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -2263,9 +2202,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.post.at/",
-    "policy_url": null,
     "organization_url": "https://www.post.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.post.at/en/p/c/csirt-rfc-2350",
     "contact_email": null,
     "securitytxt_url": "https://www.post.at/.well-known/security.txt",
@@ -2291,7 +2230,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian postal and logistics company. Security.txt points to its CSIRT RFC 2350 page as the contact. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -2300,9 +2238,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.omv.at/",
-    "policy_url": null,
     "organization_url": "https://www.omv.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@omv.com",
     "securitytxt_url": "https://www.omv.at/.well-known/security.txt",
@@ -2330,7 +2268,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian site of OMV. Security.txt lists only a security mailbox, with no policy or preferred languages. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -2339,9 +2276,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://der.orf.at/vdp100.html",
-    "policy_url": null,
     "organization_url": "https://orf.at/",
+    "policy_url": "https://der.orf.at/vdp100.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ciso@orf.at",
     "securitytxt_url": null,
@@ -2366,7 +2303,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Acknowledgement target 3 days. Check the official policy for current scope and rules."
   },
   {
@@ -2375,9 +2311,9 @@
     "country_code": "AT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.phst.at/",
-    "policy_url": null,
     "organization_url": "https://www.phst.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@phst.at",
     "securitytxt_url": "https://www.phst.at/.well-known/security.txt",
@@ -2403,7 +2339,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "University college of teacher education in Styria. Security.txt lists security and office mailboxes, with no policy page. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -2412,9 +2347,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://playlists.at/",
-    "policy_url": null,
     "organization_url": "https://playlists.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://playlists.at/youtube/imprint/",
     "contact_email": null,
     "securitytxt_url": "https://playlists.at/.well-known/security.txt",
@@ -2439,7 +2374,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Small YouTube playlist tool. Security.txt invites security reports via the imprint contact page and lists no mailbox or policy. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -2448,9 +2382,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://security-report.porscheinformatik.com/security-reporting-policy/",
-    "policy_url": null,
     "organization_url": "https://www.porscheinformatik.com/",
+    "policy_url": "https://security-report.porscheinformatik.com/security-reporting-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security-report@porscheinformatik.com",
     "securitytxt_url": "https://security-report.porscheinformatik.com/security.txt",
@@ -2477,7 +2411,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Porsche Holding Salzburg IT unit serving Porsche Austria and Porsche Bank domains. Its reporting policy welcomes vulnerability reports by email and sets reporting guidelines, but does not invite testing. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -2486,9 +2419,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.promomasters.at/",
-    "policy_url": null,
     "organization_url": "https://www.promomasters.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.promomasters.at/kontakt/",
     "contact_email": "michael.kohlfuerst@promomasters.at",
     "securitytxt_url": "https://www.promomasters.at/.well-known/security.txt",
@@ -2514,7 +2447,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian SEO agency in Salzburg, Villach and Vienna. Signed security.txt lists a named mailbox, contact page and PGP key. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -2523,10 +2455,10 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://pve.proxmox.com/wiki/Security_Reporting",
-    "policy_url": null,
     "organization_url": "https://proxmox.com/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://pve.proxmox.com/wiki/Security_Reporting",
     "contact_email": "security@proxmox.com",
     "securitytxt_url": null,
     "pgp_key_url": "https://enterprise.proxmox.com/debian/security-report.gpg.pub",
@@ -2550,7 +2482,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Acknowledgement target 1 days. Check the official policy for current scope and rules."
   },
   {
@@ -2559,9 +2490,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://shoppingnord.at/",
-    "policy_url": null,
     "organization_url": "https://shoppingnord.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "shopping-nord@kovac-management.at",
     "securitytxt_url": "https://shoppingnord.at/.well-known/security.txt",
@@ -2587,7 +2518,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Shopping centre in Graz operated by EKZ Shopping Nord GmbH with Kovac Management. Security.txt lists a management mailbox; its policy link leads to a legal notices page, not a security policy. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -2596,9 +2526,9 @@
     "country_code": "AT",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.sozialversicherung.at/",
-    "policy_url": null,
     "organization_url": "https://www.sozialversicherung.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "reports-svcert@sozialversicherung.at",
     "securitytxt_url": "https://www.sozialversicherung.at/.well-known/security.txt",
@@ -2626,7 +2556,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian social insurance portal and carriers (including the health insurance fund and pension insurance) share one SV-CERT reporting mailbox in identical security.txt files; grouped as one entry. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -2635,9 +2564,9 @@
     "country_code": "AT",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://auva.at/",
-    "policy_url": null,
     "organization_url": "https://auva.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "reports-svcert@sozialversicherung.at",
     "securitytxt_url": "https://auva.at/.well-known/security.txt",
@@ -2665,7 +2594,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Sozialversicherung CERT publishes a security.txt reporting contact only; no testing authorization is stated. The same contact covers AUVA, BVAEB, and chipkarte.at."
   },
   {
@@ -2674,9 +2602,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.sparkasse.at/sicherheitscenter-en/report-potential-security-vulnerability",
-    "policy_url": null,
     "organization_url": "https://www.sparkasse.at/",
+    "policy_url": "https://www.sparkasse.at/sicherheitscenter-en/report-potential-security-vulnerability",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "responsible-disclosure@scert.at",
     "securitytxt_url": null,
@@ -2701,7 +2629,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Sparkasse Austria responsible disclosure policy with explicit safe harbor assurance."
   },
   {
@@ -2710,9 +2637,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.spusu.at/",
-    "policy_url": null,
     "organization_url": "https://www.spusu.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@massresponse.com",
     "securitytxt_url": "https://www.spusu.at/security.txt",
@@ -2738,7 +2665,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian mobile operator spusu. Security.txt lists the operator abuse mailbox at Mass Response as the contact. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -2747,9 +2673,9 @@
     "country_code": "AT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.hall-in-tirol.at/",
-    "policy_url": null,
     "organization_url": "https://www.hall-in-tirol.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "stadtamt@stadthall.at",
     "securitytxt_url": "https://www.hall-in-tirol.at/.well-known/security.txt",
@@ -2774,45 +2700,43 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Municipality of Hall in Tirol with a security.txt contact at the city office. Reporting channel only; no authorization to test is stated."
   },
   {
+    "id": "at-stadt-wels",
+    "name": "Stadt Wels",
+    "country_code": "AT",
     "category": "subnational_government",
+    "program_type": "passive",
+    "organization_url": "https://www.wels.gv.at/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "security@wels.gv.at",
+    "securitytxt_url": "https://www.wels.gv.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "wels.gv.at"
+    ],
     "channels": [
       "email",
       "security_txt"
     ],
-    "contact_email": "security@wels.gv.at",
-    "contact_url": null,
-    "country_code": "AT",
-    "domains": [
-      "wels.gv.at"
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "at-stadt-wels",
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "DE",
       "EN"
     ],
-    "name": "Stadt Wels",
-    "notes": "security.txt read directly on the official domain; dedicated security mailbox security@wels.gv.at, file valid until 2027-11-30; no policy page, testing invitation or safe harbor promise in the file; passive-findings channel",
-    "official_url": "https://www.wels.gv.at",
-    "pgp_key_url": null,
-    "policy_url": "https://www.wels.gv.at/.well-known/security.txt",
-    "organization_url": "https://www.wels.gv.at/",
-    "program_type": "passive",
-    "recognition": [
-      "none"
-    ],
     "restriction": null,
-    "reward": "none",
-    "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": "https://www.wels.gv.at/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "source": "vdp-atlas",
+    "notes": "security.txt read directly on the official domain; dedicated security mailbox security@wels.gv.at, file valid until 2027-11-30; no policy page, testing invitation or safe harbor promise in the file; passive-findings channel"
   },
   {
     "id": "at-stoppt-die-rechten",
@@ -2820,9 +2744,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.stopptdierechten.at/",
-    "policy_url": null,
     "organization_url": "https://www.stopptdierechten.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@stopptdierechten.at",
     "securitytxt_url": "https://stopptdierechten.at/.well-known/security.txt",
@@ -2848,7 +2772,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian antifascist documentation website. Security.txt lists only the webmaster mailbox. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -2857,9 +2780,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://studo.com/at/security",
-    "policy_url": null,
     "organization_url": "https://studo.com/",
+    "policy_url": "https://studo.com/at/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@moshbit.com",
     "securitytxt_url": null,
@@ -2883,7 +2806,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Austrian student app maker with a security page. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -2892,9 +2814,9 @@
     "country_code": "AT",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.svs.at/",
-    "policy_url": null,
     "organization_url": "https://www.svs.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "reports-svcert@sozialversicherung.at",
     "securitytxt_url": "https://www.svs.at/.well-known/security.txt",
@@ -2921,7 +2843,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian social insurance institution for the self-employed; SV-CERT reporting contact in security.txt. Reporting contact only; no authorization for security testing is stated."
   },
   {
@@ -2930,9 +2851,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.treatsoft.at/",
-    "policy_url": null,
     "organization_url": "https://www.treatsoft.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@treatsoft.at",
     "securitytxt_url": "https://www.treatsoft.at/security.txt",
@@ -2958,82 +2879,79 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Austrian practice software for therapists; support contact in security.txt. Reporting contact only; no authorization for security testing is stated."
   },
   {
-    "category": "university",
-    "channels": [
-      "security_txt",
-      "email"
-    ],
-    "contact_email": "cert@tugraz.at",
-    "contact_url": null,
+    "id": "at-tu-graz",
+    "name": "TU Graz (Graz University of Technology)",
     "country_code": "AT",
+    "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://tugraz.at/",
+    "policy_url": null,
+    "program_url": "https://security.tugraz.at/",
+    "contact_url": null,
+    "contact_email": "cert@tugraz.at",
+    "securitytxt_url": "https://www.tugraz.at/.well-known/security.txt",
+    "pgp_key_url": "https://security.tugraz.at/cert.pem",
+    "hall_of_fame_url": null,
     "domains": [
       "tugraz.at"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "at-tu-graz",
-    "languages": [
-      "DE",
-      "EN"
-    ],
-    "name": "TU Graz (Graz University of Technology)",
-    "notes": "The tugraz.at security.txt (Expires 2028) lists cert@tugraz.at, a CERT phone number and an encryption certificate. The ZID IT-Security page was read; it gives general security-policy guidance and links to CERT.at but publishes no vulnerability disclosure program.",
-    "official_url": "https://security.tugraz.at/",
-    "pgp_key_url": "https://security.tugraz.at/cert.pem",
-    "policy_url": null,
-    "organization_url": "https://tugraz.at/",
-    "program_type": "passive",
-    "recognition": [
-      "none"
-    ],
-    "restriction": null,
-    "reward": "unknown",
-    "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": "https://www.tugraz.at/.well-known/security.txt",
-    "source": "vdp-atlas"
-  },
-  {
-    "category": "university",
     "channels": [
       "security_txt",
       "email"
     ],
-    "contact_email": "security@tuwien.ac.at",
-    "contact_url": "https://www.tuwien.at/en/tu-wien/organisation/central-divisions/information-security",
-    "country_code": "AT",
-    "domains": [
-      "tuwien.at"
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "at-tu-wien",
+    "reward": "unknown",
+    "reward_details": null,
     "languages": [
       "DE",
       "EN"
     ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "The tugraz.at security.txt (Expires 2028) lists cert@tugraz.at, a CERT phone number and an encryption certificate. The ZID IT-Security page was read; it gives general security-policy guidance and links to CERT.at but publishes no vulnerability disclosure program."
+  },
+  {
+    "id": "at-tu-wien",
     "name": "TU Wien",
-    "notes": "The Information Security page lists the ISMS policies and the CISO, and a live security.txt publishes security@tuwien.ac.at. A staff mailing list named bugbounty exists but is a staff list, not a public program.",
-    "official_url": "https://www.tuwien.at/en/tu-wien/organisation/central-divisions/information-security",
-    "pgp_key_url": null,
-    "policy_url": null,
-    "organization_url": "https://www.tuwien.at/",
+    "country_code": "AT",
+    "category": "university",
     "program_type": "passive",
+    "organization_url": "https://www.tuwien.at/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.tuwien.at/en/tu-wien/organisation/central-divisions/information-security",
+    "contact_email": "security@tuwien.ac.at",
+    "securitytxt_url": "https://www.tuwien.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "tuwien.at"
+    ],
+    "channels": [
+      "security_txt",
+      "email"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
     "reward": "none",
     "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": "https://www.tuwien.at/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "The Information Security page lists the ISMS policies and the CISO, and a live security.txt publishes security@tuwien.ac.at. A staff mailing list named bugbounty exists but is a staff list, not a public program."
   },
   {
     "id": "at-universitaet-innsbruck",
@@ -3041,9 +2959,9 @@
     "country_code": "AT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.uibk.ac.at/de/",
-    "policy_url": null,
     "organization_url": "https://www.uibk.ac.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.uibk.ac.at/de/zid/informationssicherheit/",
     "contact_email": "informationsecurity@uibk.ac.at",
     "securitytxt_url": "https://uibk.ac.at/.well-known/security.txt",
@@ -3069,7 +2987,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "University information security contact in security.txt. Reporting contact only; no authorization for security testing is stated."
   },
   {
@@ -3078,9 +2995,9 @@
     "country_code": "AT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.plus.ac.at/",
-    "policy_url": null,
     "organization_url": "https://www.plus.ac.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.plus.ac.at/security",
     "contact_email": null,
     "securitytxt_url": "https://www.plus.ac.at/.well-known/security.txt",
@@ -3107,45 +3024,43 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt points to the university security contact page. Reporting contact only; no authorization for security testing is stated."
   },
   {
+    "id": "at-university-of-vienna",
+    "name": "University of Vienna",
+    "country_code": "AT",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://www.univie.ac.at/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "security.zid@univie.ac.at",
+    "securitytxt_url": "https://www.univie.ac.at/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "univie.ac.at"
+    ],
     "channels": [
       "security_txt",
       "email"
     ],
-    "contact_email": "security.zid@univie.ac.at",
-    "contact_url": null,
-    "country_code": "AT",
-    "domains": [
-      "univie.ac.at"
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "at-university-of-vienna",
+    "reward": "unknown",
+    "reward_details": null,
     "languages": [
       "DE",
       "EN"
     ],
-    "name": "University of Vienna",
-    "notes": "The University of Vienna publishes a PGP-signed security.txt (Expires 2031-02-01) with Contact security.zid@univie.ac.at. No public vulnerability disclosure policy or testing authorization is linked.",
-    "official_url": "https://www.univie.ac.at/",
-    "pgp_key_url": null,
-    "policy_url": null,
-    "organization_url": "https://www.univie.ac.at/",
-    "program_type": "passive",
-    "recognition": [
-      "none"
-    ],
     "restriction": null,
-    "reward": "unknown",
-    "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": "https://www.univie.ac.at/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "source": "vdp-atlas",
+    "notes": "The University of Vienna publishes a PGP-signed security.txt (Expires 2031-02-01) with Contact security.zid@univie.ac.at. No public vulnerability disclosure policy or testing authorization is linked."
   },
   {
     "id": "at-ustp-st-p-lten",
@@ -3153,9 +3068,9 @@
     "country_code": "AT",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.ustp.at/en/security-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.ustp.at/",
+    "policy_url": "https://www.ustp.at/en/security-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security+disclosure@ustp.at",
     "securitytxt_url": null,
@@ -3179,7 +3094,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "⚠️ Policy states it is not a binding waiver; new program."
   },
   {
@@ -3188,9 +3102,9 @@
     "country_code": "AT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://digitales.wien.gv.at/en/wiencert/",
-    "policy_url": null,
     "organization_url": "https://www.wien.gv.at/",
+    "policy_url": null,
+    "program_url": "https://digitales.wien.gv.at/en/wiencert/",
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -3217,7 +3131,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "city CERT contact (PGP published); no policy text"
   },
   {
@@ -3226,9 +3139,9 @@
     "country_code": "AT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://vobs.at/home",
-    "policy_url": null,
     "organization_url": "https://vobs.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@vobs.at",
     "securitytxt_url": "https://vobs.at/.well-known/security.txt",
@@ -3254,7 +3167,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Vorarlberg education service; webmaster contact in security.txt. Reporting contact only; no authorization for security testing is stated."
   },
   {
@@ -3263,9 +3175,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://vpnoe.at/",
-    "policy_url": null,
     "organization_url": "https://vpnoe.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vp.direkt@vpnoe.at",
     "securitytxt_url": "https://vpnoe.at/.well-known/security.txt",
@@ -3291,7 +3203,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Lower Austria People's Party; office contact in security.txt. Reporting contact only; no authorization for security testing is stated."
   },
   {
@@ -3300,9 +3211,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.wienerstadtwerke.at/",
-    "policy_url": null,
     "organization_url": "https://www.wienerstadtwerke.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it-security@wienerstadtwerke.at",
     "securitytxt_url": "https://www.wienerstadtwerke.at/.well-known/security.txt",
@@ -3328,7 +3239,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Vienna municipal utility group; IT security contact in security.txt, linked policy URL is the privacy notice. Reporting contact only; no authorization for security testing is stated."
   },
   {
@@ -3337,9 +3247,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.wienerstaedtische.at/online-sicherheit/responsible-disclosure.html",
-    "policy_url": null,
     "organization_url": "https://www.wienerstaedtische.at/",
+    "policy_url": "https://www.wienerstaedtische.at/online-sicherheit/responsible-disclosure.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security2026@wienerstaedtische.at",
     "securitytxt_url": "https://www.wienerstaedtische.at/.well-known/security.txt",
@@ -3366,7 +3276,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Responsible disclosure policy for reporting discovered vulnerabilities; automated or extensive testing is barred and no reward is offered. Reporting contact only; no authorization for security testing is stated."
   },
   {
@@ -3375,9 +3284,9 @@
     "country_code": "AT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://wiiw.ac.at/",
-    "policy_url": null,
     "organization_url": "https://wiiw.ac.at/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it-security@wiiw.ac.at",
     "securitytxt_url": "https://wiiw.ac.at/.well-known/security.txt",
@@ -3403,7 +3312,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Vienna economic research institute; IT security contact in security.txt. Reporting contact only; no authorization for security testing is stated."
   },
   {
@@ -3412,9 +3320,9 @@
     "country_code": "AT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.world4you.com/unternehmen/it-sicherheit",
-    "policy_url": null,
     "organization_url": "https://www.world4you.com/",
+    "policy_url": "https://www.world4you.com/unternehmen/it-sicherheit",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@world4you.com",
     "securitytxt_url": null,
@@ -3439,7 +3347,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Acknowledgement target 1 days. Check the official policy for current scope and rules."
   }
 ]

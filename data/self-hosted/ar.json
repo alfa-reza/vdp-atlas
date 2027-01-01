@@ -5,9 +5,9 @@
     "country_code": "AR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://servicioscf.arca.gob.ar/vdp/",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": "https://servicioscf.arca.gob.ar/vdp/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,44 +31,42 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Minimal intake. The page only offers a vulnerability report form for ARCA services; anonymous reports are possible with an alias and an email. No scope, safe harbor, disclosure timeline or recognition is published. Treat as a notification channel, not an authorized testing program."
   },
   {
+    "id": "ar-ariu-csirt",
+    "name": "CSIRT de ARIU (Asociación de Redes de Interconexión Universitaria)",
+    "country_code": "AR",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://riu.edu.ar/",
+    "policy_url": "https://riu.edu.ar/csirt-ciberseguridad/",
+    "program_url": null,
+    "contact_url": "https://riu.edu.ar/reporte-incidente/",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "riu.edu.ar"
+    ],
     "channels": [
       "form",
       "cert"
     ],
-    "contact_email": null,
-    "contact_url": "https://riu.edu.ar/reporte-incidente/",
-    "country_code": "AR",
-    "domains": [
-      "riu.edu.ar"
-    ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "ar-ariu-csirt",
-    "languages": [
-      "ES"
-    ],
-    "name": "CSIRT de ARIU (Asociación de Redes de Interconexión Universitaria)",
-    "notes": "CSIRT of ARIU, the association that runs the EDU.AR domain and interconnects Argentine national universities. The CSIRT page says its target community is the education system using EDU.AR domains, national universities and organisations on AS4270; incident reports are filed through an access-request form on the reporte-incidente page. An RFC 2350 profile is linked. No safe harbor or reward is stated.",
-    "official_url": "https://riu.edu.ar/csirt-ciberseguridad/",
-    "pgp_key_url": null,
-    "policy_url": null,
-    "organization_url": "https://riu.edu.ar/",
-    "program_type": "passive",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
     "reward": "none",
     "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": null,
-    "source": "vdp-atlas"
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "CSIRT of ARIU, the association that runs the EDU.AR domain and interconnects Argentine national universities. The CSIRT page says its target community is the education system using EDU.AR domains, national universities and organisations on AS4270; incident reports are filed through an access-request form on the reporte-incidente page. An RFC 2350 profile is linked. No safe harbor or reward is stated."
   },
   {
     "id": "ar-ba-csirt-caba",
@@ -76,9 +74,9 @@
     "country_code": "AR",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://buenosaires.gob.ar/jefatura-de-gabinete/centro-de-ciberseguridad/quienes-somos-y-que-hacemos",
-    "policy_url": null,
     "organization_url": "https://buenosaires.gob.ar/",
+    "policy_url": "https://buenosaires.gob.ar/jefatura-de-gabinete/centro-de-ciberseguridad/quienes-somos-y-que-hacemos",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ciberseguridad@ba-csirt.gob.ar",
     "securitytxt_url": null,
@@ -102,7 +100,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "ciberseguridad@ba-csirt.gob.ar; permission-first channel; passive findings only"
   },
   {
@@ -111,9 +108,9 @@
     "country_code": "AR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.boldt.com.ar/category/uncategorised/",
-    "policy_url": null,
     "organization_url": "https://www.boldt.com.ar/",
+    "policy_url": "https://www.boldt.com.ar/category/uncategorised/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -137,7 +134,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "⚠️ Testing prohibited; passive/incidental findings only. no recognition promised; passive findings only: vulnerability scanning explicitly out of scope, explicitly no economic reward; provincial lottery-systems operator; do not test actively"
   },
   {
@@ -146,10 +142,10 @@
     "country_code": "AR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.argentina.gob.ar/jefatura/innovacion-publica/ssetic/direccion-nacional-ciberseguridad/cert-ar/reportar-un-incidente",
-    "policy_url": null,
     "organization_url": "https://www.argentina.gob.ar/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.argentina.gob.ar/jefatura/innovacion-publica/ssetic/direccion-nacional-ciberseguridad/cert-ar/reportar-un-incidente",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -172,7 +168,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; public form accepts vulnerability findings, anonymous reporting possible; best government channel in South America track"
   },
   {
@@ -181,9 +176,9 @@
     "country_code": "AR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.cert.unlp.edu.ar/",
-    "policy_url": null,
     "organization_url": "https://www.cert.unlp.edu.ar/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -207,7 +202,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "University CSIRT for unlp.edu.ar (IPv4 163.10.0.0/16, IPv6 2800:340::/32, ASN 5692). It accepts reports of vulnerabilities in software and protocols from anyone who believes they detected an incident. No VDP terms, scope authorization or safe harbor are published; this is a passive incident channel."
   },
   {
@@ -216,9 +210,9 @@
     "country_code": "AR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://cobratia.com/seguridad/",
-    "policy_url": null,
     "organization_url": "https://cobratia.com/",
+    "policy_url": "https://cobratia.com/seguridad/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -242,7 +236,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "request written credit; multi-tenant billing/CRM SaaS with security.txt; check security.txt live for SLA/recognition"
   },
   {
@@ -251,9 +244,9 @@
     "country_code": "AR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://csirtcordoba.ar/",
-    "policy_url": null,
     "organization_url": "https://csirtcordoba.ar/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -277,7 +270,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "public email not found; permission-first channel"
   },
   {
@@ -286,9 +278,9 @@
     "country_code": "AR",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://csirt-nqn.neuquen.gov.ar/",
-    "policy_url": null,
     "organization_url": "https://csirt-nqn.neuquen.gov.ar/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -312,7 +304,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "incident form oriented to provincial agencies; permission-first channel"
   },
   {
@@ -321,9 +312,9 @@
     "country_code": "AR",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.ciberseguridad.gba.gob.ar/",
-    "policy_url": null,
     "organization_url": "https://www.ciberseguridad.gba.gob.ar/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -347,44 +338,42 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "portal content unverified (429); permission-first channel"
   },
   {
+    "id": "ar-csirt-unc",
+    "name": "CSIRT UNC (Universidad Nacional de Córdoba)",
+    "country_code": "AR",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://csirt.unc.edu.ar/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://csirt.unc.edu.ar/",
+    "contact_email": "incidentes@csirt.unc.edu.ar",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unc.edu.ar"
+    ],
     "channels": [
       "email",
       "cert"
     ],
-    "contact_email": "incidentes@csirt.unc.edu.ar",
-    "contact_url": "https://csirt.unc.edu.ar/",
-    "country_code": "AR",
-    "domains": [
-      "unc.edu.ar"
-    ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "ar-csirt-unc",
-    "languages": [
-      "ES"
-    ],
-    "name": "CSIRT UNC (Universidad Nacional de Córdoba)",
-    "notes": "CSIRT of the Universidad Nacional de Córdoba. Its reporting page says anyone who believes they detected a cybersecurity incident linked to a UNC IT service can report it by email to incidentes@csirt.unc.edu.ar. No safe harbor, reward or recognition is stated.",
-    "official_url": "https://csirt.unc.edu.ar/",
-    "pgp_key_url": null,
-    "policy_url": null,
-    "organization_url": "https://csirt.unc.edu.ar/",
-    "program_type": "passive",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
     "reward": "none",
     "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": null,
-    "source": "vdp-atlas"
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "CSIRT of the Universidad Nacional de Córdoba. Its reporting page says anyone who believes they detected a cybersecurity incident linked to a UNC IT service can report it by email to incidentes@csirt.unc.edu.ar. No safe harbor, reward or recognition is stated."
   },
   {
     "id": "ar-entre-r-os-direcci-n-general-de-inform-tica",
@@ -392,10 +381,10 @@
     "country_code": "AR",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://portal.entrerios.gov.ar/modernizacion/informatica/ps/seguridad/1410",
-    "policy_url": null,
     "organization_url": "https://entrerios.gov.ar/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://portal.entrerios.gov.ar/modernizacion/informatica/ps/seguridad/1410",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -418,7 +407,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; provincial, internally oriented; permission-first"
   },
   {
@@ -426,9 +414,10 @@
     "name": "Flybondi",
     "country_code": "AR",
     "category": "company",
-    "official_url": "https://flybondi.com",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "engineering-security@flybondi.com",
     "securitytxt_url": "https://flybondi.com/.well-known/security.txt",
@@ -454,9 +443,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Institutional RFC 9116 file served at /.well-known/security.txt with a real engineering security contact and preferred languages es, en. No public policy page was found. The Expires field (2025-12-02) is in the past, so the file is stale, but it is still served live.",
-    "program_type": "passive"
+    "notes": "Institutional RFC 9116 file served at /.well-known/security.txt with a real engineering security contact and preferred languages es, en. No public policy page was found. The Expires field (2025-12-02) is in the past, so the file is stale, but it is still served live."
   },
   {
     "id": "ar-invgate",
@@ -464,9 +451,9 @@
     "country_code": "AR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.invgate.com/vulnerability-disclosure",
-    "policy_url": null,
     "organization_url": "https://invgate.com/",
+    "policy_url": "https://www.invgate.com/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -491,7 +478,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "product-changelog credit; demo account provided; verify triage SLA live"
   },
   {
@@ -499,9 +485,10 @@
     "name": "Lemon Cash",
     "country_code": "AR",
     "category": "company",
-    "official_url": "https://lemon.me",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": "https://lemon.me/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecuri@lemon.me",
     "securitytxt_url": "https://lemon.me/.well-known/security.txt",
@@ -526,9 +513,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Lemon Cash, an Argentine crypto wallet, publishes an institutional security.txt with an email contact and asks researchers to use the exclusive subject BugBounty. The file has no Policy or safe-harbor clause, so no testing authorization is claimed.",
-    "program_type": "passive"
+    "notes": "Lemon Cash, an Argentine crypto wallet, publishes an institutional security.txt with an email contact and asks researchers to use the exclusive subject BugBounty. The file has no Policy or safe-harbor clause, so no testing authorization is claimed."
   },
   {
     "id": "ar-mendoza-province",
@@ -536,9 +521,9 @@
     "country_code": "AR",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://boe.mendoza.gov.ar/publico/pdf_pedido/2ca2e0a960c54303b4071b193e8a3b30131ab86d08",
-    "policy_url": null,
     "organization_url": "https://boe.mendoza.gov.ar/",
+    "policy_url": "https://boe.mendoza.gov.ar/publico/pdf_pedido/2ca2e0a960c54303b4071b193e8a3b30131ab86d08",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -562,7 +547,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "⚠️ Testing prohibited; channel not yet active. Program is not yet active (~13 Dec 2026) and no public reporting channel (form, email, or security.txt) is live yet; do not test."
   },
   {
@@ -571,9 +555,9 @@
     "country_code": "AR",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://ostigerlab.com/seguridad.php",
-    "policy_url": null,
     "organization_url": "https://ostigerlab.com/",
+    "policy_url": "https://ostigerlab.com/seguridad.php",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ostigerlab.com",
     "securitytxt_url": null,
@@ -600,7 +584,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official security policy with response SLAs and multiple recognition forms, but no explicit legal safe harbor clause."
   },
   {
@@ -608,9 +591,10 @@
     "name": "RENOVA SA (Grupo Viterra)",
     "country_code": "AR",
     "category": "company",
-    "official_url": "https://renova.com.ar/",
-    "policy_url": "https://renova.com.ar/assets/files/document-es.pdf",
+    "program_type": "active",
     "organization_url": "https://renova.com.ar/",
+    "policy_url": "https://renova.com.ar/assets/files/document-es.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -635,9 +619,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "RENOVA SA publishes its own responsible disclosure document as a PDF and routes submissions to a Zerocopter-hosted form. The policy commits to legal non-action when its guidelines are followed, allows anonymous reports, and offers public credit as a collaborator.",
-    "program_type": "active"
+    "notes": "RENOVA SA publishes its own responsible disclosure document as a PDF and routes submissions to a Zerocopter-hosted form. The policy commits to legal non-action when its guidelines are followed, allows anonymous reports, and offers public credit as a collaborator."
   },
   {
     "id": "ar-tech-del-fuego",
@@ -645,9 +627,9 @@
     "country_code": "AR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.techdelfuego.com/legal/divulgacion/",
-    "policy_url": null,
     "organization_url": "https://www.techdelfuego.com/",
+    "policy_url": "https://www.techdelfuego.com/legal/divulgacion/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -671,80 +653,77 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "public recognition with consent; non-prosecution guarantee; ack ≤5 workdays"
   },
   {
+    "id": "ar-udesa-security-txt",
+    "name": "Universidad de San Andrés",
+    "country_code": "AR",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://www.udesa.edu.ar/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "dpizzoli@udesa.edu.ar",
+    "securitytxt_url": "https://www.udesa.edu.ar/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "udesa.edu.ar"
+    ],
     "channels": [
       "security_txt",
       "email"
     ],
-    "contact_email": "dpizzoli@udesa.edu.ar",
-    "contact_url": null,
-    "country_code": "AR",
-    "domains": [
-      "udesa.edu.ar"
-    ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "ar-udesa-security-txt",
-    "languages": [
-      "ES"
-    ],
-    "name": "Universidad de San Andrés",
-    "notes": "Institutional security.txt (RFC 9116) published on the Universidad de San Andrés domain. It lists dpizzoli@udesa.edu.ar as the contact and expires on 2027-10-19. No policy, safe harbor, reward or recognition is stated.",
-    "official_url": "https://www.udesa.edu.ar/",
-    "pgp_key_url": null,
-    "policy_url": null,
-    "organization_url": "https://www.udesa.edu.ar/",
-    "program_type": "passive",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
     "reward": "none",
     "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": "https://www.udesa.edu.ar/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "Institutional security.txt (RFC 9116) published on the Universidad de San Andrés domain. It lists dpizzoli@udesa.edu.ar as the contact and expires on 2027-10-19. No policy, safe harbor, reward or recognition is stated."
   },
   {
+    "id": "ar-uncoma-ciberseguridad",
+    "name": "Ciberseguridad UNCo (Universidad Nacional del Comahue)",
+    "country_code": "AR",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://ciberseguridad.uncoma.edu.ar/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://ciberseguridad.uncoma.edu.ar/index.php/reportar-un-incidente-informatico/",
+    "contact_email": "ciberseguridad@central.uncoma.edu.ar",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "uncoma.edu.ar"
+    ],
     "channels": [
       "email",
       "cert"
     ],
-    "contact_email": "ciberseguridad@central.uncoma.edu.ar",
-    "contact_url": "https://ciberseguridad.uncoma.edu.ar/index.php/reportar-un-incidente-informatico/",
-    "country_code": "AR",
-    "domains": [
-      "uncoma.edu.ar"
-    ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "ar-uncoma-ciberseguridad",
-    "languages": [
-      "ES"
-    ],
-    "name": "Ciberseguridad UNCo (Universidad Nacional del Comahue)",
-    "notes": "Cybersecurity area of the Universidad Nacional del Comahue. The site publishes security advisories and asks that computer incidents be reported to ciberseguridad@central.uncoma.edu.ar or by phone at +54 9299 4490317. No safe harbor, reward or recognition is stated.",
-    "official_url": "https://ciberseguridad.uncoma.edu.ar/",
-    "pgp_key_url": null,
-    "policy_url": null,
-    "organization_url": "https://ciberseguridad.uncoma.edu.ar/",
-    "program_type": "passive",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
     "reward": "none",
     "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": null,
-    "source": "vdp-atlas"
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "Cybersecurity area of the Universidad Nacional del Comahue. The site publishes security advisories and asks that computer incidents be reported to ciberseguridad@central.uncoma.edu.ar or by phone at +54 9299 4490317. No safe harbor, reward or recognition is stated."
   },
   {
     "id": "ar-vanthal",
@@ -752,9 +731,9 @@
     "country_code": "AR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://vanthal.com/seguridad/divulgacion",
-    "policy_url": null,
     "organization_url": "https://vanthal.com/",
+    "policy_url": "https://vanthal.com/seguridad/divulgacion",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contacto@vanthal.com",
     "securitytxt_url": "https://vanthal.com/.well-known/security.txt",
@@ -780,7 +759,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Argentine business management platform for SMEs with a Spanish-language disclosure page. Listed in diodb as full safe harbor (unverified)."
   }
 ]

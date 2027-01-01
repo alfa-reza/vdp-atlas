@@ -5,9 +5,9 @@
     "country_code": "AE",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.adpolice.gov.ae/en/ContactUs",
-    "policy_url": null,
     "organization_url": "https://www.adpolice.gov.ae/",
+    "policy_url": null,
+    "program_url": "https://www.adpolice.gov.ae/en/ContactUs",
     "contact_url": "https://aman.adpolice.gov.ae/",
     "contact_email": "aman@adpolice.gov.ae",
     "securitytxt_url": null,
@@ -34,7 +34,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The official contact page lists the Aman Service (phone 8002626, aman@adpolice.gov.ae) for security and cybercrime reports. This is an incident-reporting channel, not an authorised vulnerability testing programme."
   },
   {
@@ -43,9 +42,9 @@
     "country_code": "AE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.alabrishtechnologies.ae/responsible-disclosure",
-    "policy_url": null,
     "organization_url": "https://www.alabrishtechnologies.ae/",
+    "policy_url": "https://www.alabrishtechnologies.ae/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -71,7 +70,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Responsible disclosure program with public credit."
   },
   {
@@ -80,9 +78,9 @@
     "country_code": "AE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://security.careem.com/guidelines",
-    "policy_url": null,
     "organization_url": "https://www.careem.com/",
+    "policy_url": "https://security.careem.com/guidelines",
+    "program_url": null,
     "contact_url": "https://security.careem.com/report",
     "contact_email": null,
     "securitytxt_url": null,
@@ -110,7 +108,6 @@
       "description": "Public disclosure requires prior written consent from Careem, and reported information must stay confidential for five years."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Careem runs a Vulnerability Disclosure Program at security.careem.com covering *.careem.com, *.careem-engineering.com, *.careem-internal.com and its Android and iOS apps. Reports are submitted through the report form on the site, and contributing researchers are acknowledged in a Hall of Fame. No reward or safe-harbor statement is published, and public disclosure needs Careem's prior written consent."
   },
   {
@@ -119,9 +116,9 @@
     "country_code": "AE",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://centralbank.ae/en/our-operations/risk-management/cyber-security-centre-of-excellence-1/vulnerability-disclosure-programme/",
-    "policy_url": "https://centralbank.ae/media/po2ogubl/cbuae-vulnerability-program-a4-e.pdf",
     "organization_url": "https://centralbank.ae/",
+    "policy_url": "https://centralbank.ae/media/po2ogubl/cbuae-vulnerability-program-a4-e.pdf",
+    "program_url": "https://centralbank.ae/en/our-operations/risk-management/cyber-security-centre-of-excellence-1/vulnerability-disclosure-programme/",
     "contact_url": null,
     "contact_email": "information.security@cbuae.gov.ae",
     "securitytxt_url": null,
@@ -148,7 +145,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The Central Bank of the UAE runs a Vulnerability Disclosure Programme covering *.centralbank.ae and *.cbuae.gov.ae. Reports go to information.security@cbuae.gov.ae or the online form on the VDP page, with receipt acknowledged within three business days. The linked policy PDF grants legal safe harbor for research that follows its rules; no reward or public recognition is offered."
   },
   {
@@ -157,9 +153,9 @@
     "country_code": "AE",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy",
-    "policy_url": "https://csc.gov.ae/documents/38662/489269/National+Vulnerability+Disclosure+Policy+V1.0.pdf/1924c1d9-bc96-4aa3-87e3-aa21528fffe3?t=1758541813558",
     "organization_url": "https://u.ae/",
+    "policy_url": "https://csc.gov.ae/documents/38662/489269/National+Vulnerability+Disclosure+Policy+V1.0.pdf/1924c1d9-bc96-4aa3-87e3-aa21528fffe3?t=1758541813558",
+    "program_url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Vulnerability-Disclosure-Policy",
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -188,7 +184,6 @@
       "description": "Only qualified and approved testers registered on the CSC VDP platform may test enrolled UAE entities; testing outside the policy is illegal under UAE cybercrime law. Rewards are non-monetary recognition."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "UAE national vulnerability disclosure framework (September 2025, v1.0) run by the Cyber Security Council. Testers register and are approved on the CSC VDP platform (bugbounty.ae), then test enrolled UAE entities under strict ethical-testing rules; disclosure is solely at the discretion of the CSC and the impacted entity. Recognition is non-monetary."
   },
   {
@@ -197,9 +192,9 @@
     "country_code": "AE",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://dabssecurity.ae/terms/#responsible-disclosure",
-    "policy_url": null,
     "organization_url": "https://dabssecurity.ae/",
+    "policy_url": "https://dabssecurity.ae/terms/#responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@dabssecurity.ae",
     "securitytxt_url": "https://dabssecurity.ae/.well-known/security.txt",
@@ -228,7 +223,6 @@
       "description": "Vulnerability scans and penetration tests require prior written permission."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact in Ajman, United Arab Emirates. This is not permission to test; scans and penetration tests need prior written permission."
   },
   {
@@ -237,10 +231,10 @@
     "country_code": "AE",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.desc.gov.ae/incident-reporting/",
-    "policy_url": null,
     "organization_url": "https://www.desc.gov.ae/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.desc.gov.ae/incident-reporting/",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -265,7 +259,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Dubai government incident-reporting page. Cybercrimes are reported to the Dubai Police eCrime portal at ecrimehub.gov.ae; no vulnerability testing scope or safe harbour is published. The portal itself could not be opened by this checker."
   },
   {
@@ -274,9 +267,9 @@
     "country_code": "AE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.emiratesnbd.com/en/security-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.emiratesnbd.com/",
+    "policy_url": "https://www.emiratesnbd.com/en/security-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vdp@emiratesnbd.com",
     "securitytxt_url": "https://www.emiratesnbd.com/.well-known/security.txt",
@@ -305,7 +298,6 @@
       "description": "Security researchers are prohibited from publicly disclosing vulnerabilities without the prior written consent of the Emirates NBD Security team."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Emirates NBD Group publishes a security disclosure policy for *.emiratesnbd.com, *.emiratetesislamic.com and other domains it manages, with reports sent to vdp@emiratesnbd.com; a security.txt with a PGP key is also published. The bank states that it does not currently offer a paid bug bounty, and public disclosure requires prior written consent. Policy-compliant research is described as authorized."
   },
   {
@@ -314,9 +306,9 @@
     "country_code": "AE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://etisalat.ae/.well-known/security.txt",
-    "policy_url": "https://app.bugbounty.ae/cvd/etisalat/1B79vxZ01U3BUPw7ytev9R",
     "organization_url": "https://etisalat.ae/",
+    "policy_url": "https://app.bugbounty.ae/cvd/etisalat/1B79vxZ01U3BUPw7ytev9R",
+    "program_url": null,
     "contact_url": "https://app.bugbounty.ae/cvd/etisalat/1B79vxZ01U3BUPw7ytev9R",
     "contact_email": "info@bugbounty.ae",
     "securitytxt_url": "https://etisalat.ae/.well-known/security.txt",
@@ -344,7 +336,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "e& (Etisalat UAE) publishes an RFC 9116 security.txt on eand.ae that points researchers to a coordinated vulnerability disclosure program on the UAE national bug bounty platform (app.bugbounty.ae) and to info@bugbounty.ae. The program page is a JavaScript-only application that could not be read, so its scope, reward and safe-harbor terms are not confirmed here."
   },
   {
@@ -353,9 +344,9 @@
     "country_code": "AE",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://hr-attendance-report.ai.gcgra.gov.ae/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@gcgra.gov.ae",
     "securitytxt_url": "https://hr-attendance-report.ai.gcgra.gov.ae/.well-known/security.txt",
@@ -381,7 +372,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The UAE General Commercial Gaming Regulatory Authority publishes a security.txt on one of its application hosts naming security@gcgra.gov.ae and a PGP key at gcgra.gov.ae. The listed policy is only the authority's privacy policy. No safe harbor, recognition or reward is stated."
   },
   {
@@ -390,9 +380,9 @@
     "country_code": "AE",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://kerah.ae/acceptable-use#aup-security-testing",
-    "policy_url": null,
     "organization_url": "https://kerah.ae/",
+    "policy_url": "https://kerah.ae/acceptable-use#aup-security-testing",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@kerah.ae",
     "securitytxt_url": "https://kerah.ae/.well-known/security.txt",
@@ -421,7 +411,6 @@
       "description": "Active testing needs Kerah's prior written authorisation; publishing a finding needs a separate written agreement."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "UAE software engineering firm. Its acceptable use policy welcomes private good-faith vulnerability reports by email but states reporting does not authorise testing. No testing authorization is granted; obtain prior written authorisation first."
   },
   {
@@ -430,9 +419,9 @@
     "country_code": "AE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.majidalfuttaim.com/en/responsible-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.majidalfuttaim.com/",
+    "policy_url": "https://www.majidalfuttaim.com/en/responsible-disclosure-policy",
+    "program_url": null,
     "contact_url": "https://www.majidalfuttaim.com/en/responsible-disclosure-policy",
     "contact_email": null,
     "securitytxt_url": null,
@@ -456,7 +445,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Majid Al Futtaim, the Dubai-based retail and leisure group, runs a responsible disclosure policy and offers a bounty."
   },
   {
@@ -465,9 +453,9 @@
     "country_code": "AE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://mowazaf.com/security/disclosure/",
-    "policy_url": null,
     "organization_url": "https://mowazaf.com/",
+    "policy_url": "https://mowazaf.com/security/disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -491,7 +479,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "public credit after fix (on request); own test companies only"
   },
   {
@@ -500,9 +487,9 @@
     "country_code": "AE",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://namlcftc.gov.ae/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://namlcftc.gov.ae/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "INFO@AMLCTF.GOV.AE",
     "securitytxt_url": "https://namlcftc.gov.ae/.well-known/security.txt",
@@ -529,7 +516,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The security.txt of the UAE National Anti-Money Laundering and Counter-Terrorism Financing Committee's secretariat points to INFO@AMLCTF.GOV.AE and lists the site's privacy policy as its policy. It states no safe harbor, recognition or reward."
   },
   {
@@ -538,9 +524,9 @@
     "country_code": "AE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.noon.com/uae-en/security/",
-    "policy_url": null,
     "organization_url": "https://www.noon.com/",
+    "policy_url": "https://www.noon.com/uae-en/security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "appsec@noon.com",
     "securitytxt_url": null,
@@ -568,7 +554,6 @@
       "description": "Findings must stay confidential until noon has had time to resolve them, and public acknowledgment happens only with the researcher's permission."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "noon runs a Responsible Disclosure Policy for *.noon.com and *.sivvi.com, excluding third-party subdomains. Reports go to appsec@noon.com; high-severity reproducible bugs are eligible for rewards, valid critical or high reports may get a private HackerOne invitation, and researchers can be listed in the public Hall of Fame. The policy says noon may take legal recourse for unlawful exploitation and publishes no safe-harbor statement."
   },
   {
@@ -577,9 +562,9 @@
     "country_code": "AE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://novalink.technology",
-    "policy_url": null,
     "organization_url": "https://novalink.technology/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -605,7 +590,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "public HoF + LinkedIn recommendation letters + CVE coordination; paid bounty planned Q1 2027 (enter before it gets crowded)"
   },
   {
@@ -614,9 +598,9 @@
     "country_code": "AE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://pwnedlabs.io/security-policy",
-    "policy_url": null,
     "organization_url": "https://pwnedlabs.io/",
+    "policy_url": "https://pwnedlabs.io/security-policy",
+    "program_url": null,
     "contact_url": "https://pwnedlabs.io/contact",
     "contact_email": "security@pwnedlabs.io",
     "securitytxt_url": "https://app.pwnedlabs.io/.well-known/security.txt",
@@ -641,7 +625,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Pwned Labs is a cloud security training platform with a disclosure policy, safe harbor, and credit for findings; no paid bounty."
   },
   {
@@ -650,9 +633,9 @@
     "country_code": "AE",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://tdra.gov.ae/en/Services/report-a-cyber-incident",
-    "policy_url": null,
     "organization_url": "https://tdra.gov.ae/",
+    "policy_url": null,
+    "program_url": "https://tdra.gov.ae/en/Services/report-a-cyber-incident",
     "contact_url": "https://digital.tdra.gov.ae/en/my-requests/Service?code=RI",
     "contact_email": null,
     "securitytxt_url": null,
@@ -680,7 +663,6 @@
       "description": "The cyber incident response service is for government entities only and requires a UAE Pass login."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "aeCERT is the UAE national computer emergency response team, run by TDRA, and offers incident remediation, IoC analysis and takedown support for fraudulent or malicious websites. Incidents are reported through TDRA's digital portal with UAE Pass, or by calling 800 12. The online service is aimed at government entities, and no vulnerability disclosure policy, safe harbor or reward is published on the pages read."
   },
   {
@@ -689,9 +671,9 @@
     "country_code": "AE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://wio.io/vulnerability-disclosure-program",
-    "policy_url": null,
     "organization_url": "https://wio.io/",
+    "policy_url": "https://wio.io/vulnerability-disclosure-program",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "RVD@wio.io",
     "securitytxt_url": null,
@@ -718,7 +700,6 @@
       "description": "No public disclosure until a fix has been made available and communicated to affected customers."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Wio Bank PJSC, a digital bank headquartered in Abu Dhabi, publishes a VDP covering *.wio.io and its official mobile apps. Reports go to RVD@wio.io or the embedded HackerOne form; the bank states no reward and promises not to pursue legal action for policy-compliant research. Public disclosure should wait until a fix has been communicated to affected customers."
   },
   {
@@ -727,9 +708,9 @@
     "country_code": "AE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.zand.ae/en/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.zand.ae/",
+    "policy_url": "https://www.zand.ae/en/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@zand.ae",
     "securitytxt_url": null,
@@ -757,7 +738,6 @@
       "description": "No public disclosure without explicit written authorization from ZAND Bank and an agreed coordinated disclosure timeline."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Zand Bank PJSC, a UAE digital bank, publishes a vulnerability disclosure policy for *.zand.ae websites, portals, APIs and mobile apps, with reports sent to security@zand.ae. The policy has a dedicated Safe Harbor section and states that no paid bug bounty is currently operated, though contributors are acknowledged by email. Public disclosure requires written authorization from the bank."
   }
 ]

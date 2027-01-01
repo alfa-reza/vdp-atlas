@@ -4,9 +4,10 @@
     "name": "2degrees Coordinated Vulnerability Disclosure",
     "country_code": "NZ",
     "category": "company",
-    "official_url": "https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://www.2degrees.nz/",
+    "policy_url": "https://www.2degrees.nz/termsofuse/general/coordinated-vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sec.notify@2degrees.nz",
     "securitytxt_url": "https://www.2degrees.nz/.well-known/security.txt",
@@ -31,9 +32,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": true,
-    "notes": "2degrees coordinated vulnerability disclosure policy, based on the NZITF guidelines. Reports go to sec.notify@2degrees.nz and the domain publishes an RFC 9116 security.txt with a PGP key. The policy promises not to sue or refer researchers to law enforcement when reports are made in good faith and given reasonable time before disclosure. Acknowledgement is by name on the policy page; no money is offered.",
-    "program_type": "active"
+    "notes": "2degrees coordinated vulnerability disclosure policy, based on the NZITF guidelines. Reports go to sec.notify@2degrees.nz and the domain publishes an RFC 9116 security.txt with a PGP key. The policy promises not to sue or refer researchers to law enforcement when reports are made in good faith and given reasonable time before disclosure. Acknowledgement is by name on the policy page; no money is offered."
   },
   {
     "id": "nz-air-new-zealand",
@@ -41,9 +40,9 @@
     "country_code": "NZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.airnewzealand.com/",
+    "policy_url": "https://www.airnewzealand.com/cyber-security-vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -67,7 +66,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Airline; large listed scope of airnewzealand.* domains and Airpoints/Grabaseat properties; acknowledgement target 3 business days; PGP on request. No participant limit or AI rules stated."
   },
   {
@@ -75,9 +73,10 @@
     "name": "ASB Bank Responsible Disclosure Programme",
     "country_code": "NZ",
     "category": "company",
-    "official_url": "https://www.asb.co.nz/banking-with-asb/vulnerability-disclosure-program.html",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://www.asb.co.nz/",
+    "policy_url": "https://www.asb.co.nz/banking-with-asb/vulnerability-disclosure-program.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability@asb.co.nz",
     "securitytxt_url": null,
@@ -101,45 +100,42 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "ASB Bank responsible disclosure programme. Reports go by email to vulnerability@asb.co.nz; researchers may report anonymously or under a pseudonym. A PGP key is offered for encrypted email. ASB states it does not compensate reporters, and the page contains no safe-harbour commitment, though it says security research on its products and services is encouraged.",
-    "program_type": "active"
+    "notes": "ASB Bank responsible disclosure programme. Reports go by email to vulnerability@asb.co.nz; researchers may report anonymously or under a pseudonym. A PGP key is offered for encrypted email. ASB states it does not compensate reporters, and the page contains no safe-harbour commitment, though it says security research on its products and services is encouraged."
   },
   {
+    "id": "nz-bay-of-plenty-regional-council",
+    "name": "Bay of Plenty Regional Council",
+    "country_code": "NZ",
     "category": "subnational_government",
+    "program_type": "passive",
+    "organization_url": "https://www.boprc.govt.nz/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "security@boprc.govt.nz",
+    "securitytxt_url": "https://www.boprc.govt.nz/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "boprc.govt.nz"
+    ],
     "channels": [
       "email",
       "security_txt"
     ],
-    "contact_email": "security@boprc.govt.nz",
-    "contact_url": null,
-    "country_code": "NZ",
-    "domains": [
-      "boprc.govt.nz"
-    ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "nz-bay-of-plenty-regional-council",
-    "languages": [
-      "EN"
-    ],
-    "name": "Bay of Plenty Regional Council",
-    "notes": "security.txt read directly on the official domain; security contact security@boprc.govt.nz plus a phone contact, with no policy page, testing invitation or safe harbor promise in the file; passive-findings channel",
-    "official_url": "https://www.boprc.govt.nz",
-    "pgp_key_url": null,
-    "policy_url": "https://www.boprc.govt.nz/.well-known/security.txt",
-    "organization_url": "https://www.boprc.govt.nz/",
-    "program_type": "passive",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
     "reward": "none",
     "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": "https://www.boprc.govt.nz/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "security.txt read directly on the official domain; security contact security@boprc.govt.nz plus a phone contact, with no policy page, testing invitation or safe harbor promise in the file; passive-findings channel"
   },
   {
     "id": "nz-ciso360ai",
@@ -147,9 +143,9 @@
     "country_code": "NZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://ciso360.ai/legal/security",
-    "policy_url": null,
     "organization_url": "https://ciso360.ai/",
+    "policy_url": "https://ciso360.ai/legal/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ciso360.ai",
     "securitytxt_url": "https://ciso360.ai/.well-known/security.txt",
@@ -175,7 +171,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Provider alterSec Limited (NZBN registered) trades as CISO360AI; policy authorizes good-faith research on ciso360.ai and ciso360.net under New Zealand law."
   },
   {
@@ -184,9 +179,9 @@
     "country_code": "NZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://fenko.nz/security/",
-    "policy_url": null,
     "organization_url": "https://fenko.nz/",
+    "policy_url": "https://fenko.nz/security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@fenko.nz",
     "securitytxt_url": "https://fenko.nz/.well-known/security.txt",
@@ -212,7 +207,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Vulnerability disclosure policy covering fenko.nz, riskyplugins.com, and Fenko products; no paid bug bounty, credit on request. Reports are encrypted with an age or SSH key, not PGP."
   },
   {
@@ -221,9 +215,9 @@
     "country_code": "NZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.fisherpaykel.com",
-    "policy_url": null,
     "organization_url": "https://www.fisherpaykel.com/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "is@fisherpaykel.com",
     "securitytxt_url": "https://www.fisherpaykel.com/.well-known/security.txt",
@@ -248,7 +242,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt publishes an information-security email address and an OpenPGP key. No policy page, scope or safe-harbour statement is published."
   },
   {
@@ -257,9 +250,9 @@
     "country_code": "NZ",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.gcsb.govt.nz/responsible-disclosure-guidelines",
-    "policy_url": null,
     "organization_url": "https://www.gcsb.govt.nz/",
+    "policy_url": "https://www.gcsb.govt.nz/responsible-disclosure-guidelines",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "web@nzic.govt.nz",
     "securitytxt_url": "https://www.gcsb.govt.nz/.well-known/security.txt",
@@ -287,7 +280,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Responsible Disclosure Guidelines for NZIC websites including gcsb.govt.nz, nzic.govt.nz, nzsis.govt.nz and protectivesecurity.govt.nz. Reports in English by email; acknowledgement within seven days. Third-party hosted services and other agencies are out of scope."
   },
   {
@@ -296,9 +288,9 @@
     "country_code": "NZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.geekzone.co.nz/content.asp?contentid=105",
-    "policy_url": null,
     "organization_url": "https://www.geekzone.co.nz/",
+    "policy_url": "https://www.geekzone.co.nz/content.asp?contentid=105",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@geekzone.co.nz",
     "securitytxt_url": "https://www.geekzone.co.nz/.well-known/security.txt",
@@ -323,7 +315,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -332,9 +323,9 @@
     "country_code": "NZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.genesisenergy.co.nz",
-    "policy_url": null,
     "organization_url": "https://www.genesisenergy.co.nz/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@genesisenergy.co.nz",
     "securitytxt_url": "https://www.genesisenergy.co.nz/.well-known/security.txt",
@@ -359,7 +350,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt publishes a security contact email only; no policy, scope or reward information is published."
   },
   {
@@ -368,9 +358,9 @@
     "country_code": "NZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.heartland.co.nz",
-    "policy_url": "https://www.heartland.co.nz/fraud-scams-and-security/online-security",
     "organization_url": null,
+    "policy_url": "https://www.heartland.co.nz/fraud-scams-and-security/online-security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@heartland.co.nz",
     "securitytxt_url": "https://www.heartland.co.nz/.well-known/security.txt",
@@ -395,7 +385,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a security email and phone. The linked online-security page explains how to report suspicious activity, not a testing programme; no scope or safe harbour is published."
   },
   {
@@ -404,9 +393,9 @@
     "country_code": "NZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://isomate.io/en/security-hall-of-fame-2/",
-    "policy_url": null,
     "organization_url": "https://isomate.io/",
+    "policy_url": "https://isomate.io/en/security-hall-of-fame-2/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@isomate.io",
     "securitytxt_url": null,
@@ -430,7 +419,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security hall of fame with safe harbor for authorized good-faith research and possible discretionary retroactive rewards."
   },
   {
@@ -438,9 +426,10 @@
     "name": "Kiwibank Responsible Disclosure Programme",
     "country_code": "NZ",
     "category": "company",
-    "official_url": "https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": "https://www.kiwibank.co.nz/",
+    "policy_url": "https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/",
+    "program_url": null,
     "contact_url": "https://www.kiwibank.co.nz/help/online-banking/security/responsible-disclosure-programme/#report-a-vulnerability",
     "contact_email": null,
     "securitytxt_url": null,
@@ -464,9 +453,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Kiwibank responsible disclosure programme, covering kiwibank.co.nz and the Kiwibank mobile apps. Reports are submitted through the online form linked from the policy page. Kiwibank promises to acknowledge reports within 10 business days, offers no bug bounty or financial incentive, and the page has no safe-harbour statement.",
-    "program_type": "passive"
+    "notes": "Kiwibank responsible disclosure programme, covering kiwibank.co.nz and the Kiwibank mobile apps. Reports are submitted through the online form linked from the policy page. Kiwibank promises to acknowledge reports within 10 business days, offers no bug bounty or financial incentive, and the page has no safe-harbour statement."
   },
   {
     "id": "nz-loans-cashconverters-co-nz",
@@ -474,9 +461,9 @@
     "country_code": "NZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://loans.cashconverters.co.nz/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://loans.cashconverters.co.nz/",
+    "policy_url": "https://loans.cashconverters.co.nz/.well-known/security.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "appdev@cashconverters.co.nz",
     "securitytxt_url": null,
@@ -500,7 +487,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "New Zealand lending arm of Cash Converters with a security policy."
   },
   {
@@ -508,9 +494,10 @@
     "name": "Ministry of Education (New Zealand)",
     "country_code": "NZ",
     "category": "national_government",
-    "official_url": "https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://www.education.govt.nz/",
+    "policy_url": "https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards",
+    "program_url": null,
     "contact_url": "https://www.education.govt.nz/our-work/about-us/contact-us/responsible-disclosure-standards",
     "contact_email": "security.reports@education.govt.nz",
     "securitytxt_url": "https://www.education.govt.nz/security.txt",
@@ -536,18 +523,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Ministry of Education responsible disclosure standards: report to security.reports@education.govt.nz. The security.txt states there is no bug bounty and no financial rewards; contributors can be recognised in the hall of fame or with a letter of acknowledgement.",
-    "program_type": "active"
+    "notes": "Ministry of Education responsible disclosure standards: report to security.reports@education.govt.nz. The security.txt states there is no bug bounty and no financial rewards; contributors can be recognised in the hall of fame or with a letter of acknowledgement."
   },
   {
     "id": "nz-ministry-of-health",
     "name": "Ministry of Health (New Zealand), Manatu Hauora",
     "country_code": "NZ",
     "category": "national_government",
-    "official_url": "https://health.govt.nz/.well-known/security.txt",
-    "policy_url": "https://www.health.govt.nz/about-this-site/responsible-disclosure-guidelines",
+    "program_type": "passive",
     "organization_url": null,
+    "policy_url": "https://www.health.govt.nz/about-this-site/responsible-disclosure-guidelines",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability-disclosures@health.govt.nz",
     "securitytxt_url": "https://health.govt.nz/.well-known/security.txt",
@@ -572,9 +558,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Ministry of Health security.txt directs reports to vulnerability-disclosures@health.govt.nz and cites its responsible disclosure guidelines. The guidelines page returned HTTP 403 to automated clients, so its terms could not be read.",
-    "program_type": "passive"
+    "notes": "Ministry of Health security.txt directs reports to vulnerability-disclosures@health.govt.nz and cites its responsible disclosure guidelines. The guidelines page returned HTTP 403 to automated clients, so its terms could not be read."
   },
   {
     "id": "nz-moviexchange",
@@ -582,9 +566,9 @@
     "country_code": "NZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://moviexchange.com/responsible-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://www.moviexchange.com/",
+    "policy_url": "https://moviexchange.com/responsible-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@movieXchange.com",
     "securitytxt_url": null,
@@ -608,7 +592,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "New Zealand cinema software company under Vista Group with a responsible disclosure policy. Listed in diodb as full safe harbor (unverified)."
   },
   {
@@ -617,9 +600,9 @@
     "country_code": "NZ",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "http://msd.govt.nz/about-msd-and-our-work/tools/responsible-disclosure-guidelines.html",
-    "policy_url": null,
     "organization_url": "https://msd.govt.nz/",
+    "policy_url": "http://msd.govt.nz/about-msd-and-our-work/tools/responsible-disclosure-guidelines.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it_security@msd.govt.nz",
     "securitytxt_url": null,
@@ -643,7 +626,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "New Zealand Ministry of Social Development. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -652,9 +634,9 @@
     "country_code": "NZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/",
-    "policy_url": null,
     "organization_url": "https://www.ncsc.govt.nz/",
+    "policy_url": "https://www.ncsc.govt.nz/protect-your-organisation/how-to-report-a-vulnerability/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -678,7 +660,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "intermediary to vendors, anonymous possible; open the official policy page directly in a browser to confirm full terms before relying on details"
   },
   {
@@ -687,9 +668,9 @@
     "country_code": "NZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://internetnz.nz/report-a-vulnerability/",
-    "policy_url": null,
     "organization_url": "https://internetnz.nz/",
+    "policy_url": "https://internetnz.nz/report-a-vulnerability/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@internetnz.net.nz",
     "securitytxt_url": null,
@@ -713,7 +694,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Operator of the .nz country-code registry with a published vulnerability disclosure policy. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -721,9 +701,10 @@
     "name": "NZITF Coordinated Disclosure",
     "country_code": "NZ",
     "category": "national_government",
-    "official_url": "https://nzitf.org.nz/coordinated-disclosure",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": "https://nzitf.org.nz/",
+    "policy_url": "https://nzitf.org.nz/coordinated-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "disclosure@nzitf.org.nz",
     "securitytxt_url": null,
@@ -747,9 +728,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "NZITF (New Zealand Internet Task Force) coordinated disclosure service. It accepts vulnerability reports by email at disclosure@nzitf.org.nz (PGP key available) and provides a coordination route for getting them to affected organisations. It is an industry coordination channel, not a CERT or incident response team, and it does not grant safe harbour itself.",
-    "program_type": "passive"
+    "notes": "NZITF (New Zealand Internet Task Force) coordinated disclosure service. It accepts vulnerability reports by email at disclosure@nzitf.org.nz (PGP key available) and provides a coordination route for getting them to affected organisations. It is an industry coordination channel, not a CERT or incident response team, and it does not grant safe harbour itself."
   },
   {
     "id": "nz-pushpay",
@@ -757,9 +736,9 @@
     "country_code": "NZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.pushpay.com",
-    "policy_url": null,
     "organization_url": "https://pushpay.com/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@pushpay.com",
     "securitytxt_url": "https://www.pushpay.com/.well-known/security.txt",
@@ -784,7 +763,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt gives a security email and states that Pushpay does not pay bug bounties."
   },
   {
@@ -792,9 +770,10 @@
     "name": "Reserve Bank of New Zealand (RBNZ) Responsible Disclosure",
     "country_code": "NZ",
     "category": "national_government",
-    "official_url": "https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://cofr.govt.nz/",
+    "policy_url": "https://www.rbnz.govt.nz/about-our-site/responsible-disclosure-guidelines",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@rbnz.govt.nz",
     "securitytxt_url": null,
@@ -820,9 +799,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": true,
-    "notes": "Reserve Bank of New Zealand responsible disclosure guidelines. Scope is rbnz.govt.nz, bankdashboard.rbnz.govt.nz and cofr.govt.nz. Reports go by email to info@rbnz.govt.nz; the page commits to an initial confirmation within seven days and says no legal action will be taken if the guidelines are followed. Recognition may be a letter of acknowledgement; no monetary reward is offered.",
-    "program_type": "active"
+    "notes": "Reserve Bank of New Zealand responsible disclosure guidelines. Scope is rbnz.govt.nz, bankdashboard.rbnz.govt.nz and cofr.govt.nz. Reports go by email to info@rbnz.govt.nz; the page commits to an initial confirmation within seven days and says no legal action will be taken if the guidelines are followed. Recognition may be a letter of acknowledgement; no monetary reward is offered."
   },
   {
     "id": "nz-sky-tv",
@@ -830,9 +807,9 @@
     "country_code": "NZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://help.sky.co.nz/s/coordinated-vulnerability",
-    "policy_url": null,
     "organization_url": "https://www.sky.co.nz/",
+    "policy_url": "https://help.sky.co.nz/s/coordinated-vulnerability",
+    "program_url": null,
     "contact_url": "https://skytv.custhelp.com/app/answers/detail/a_id/1797/~/responsible-disclosure-guidelines",
     "contact_email": null,
     "securitytxt_url": null,
@@ -856,7 +833,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "New Zealand pay television broadcaster with responsible disclosure guidelines hosted on its customer help site."
   },
   {
@@ -865,9 +841,9 @@
     "country_code": "NZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.trademe.co.nz",
-    "policy_url": null,
     "organization_url": "https://www.trademe.co.nz/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sitesecurity@trademe.co.nz",
     "securitytxt_url": "https://www.trademe.co.nz/.well-known/security.txt",
@@ -892,7 +868,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt publishes a security contact and PGP key only; no disclosure policy or programme terms are published."
   },
   {
@@ -901,9 +876,9 @@
     "country_code": "NZ",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability",
-    "policy_url": null,
     "organization_url": "https://www.canterbury.ac.nz/",
+    "policy_url": "https://www.canterbury.ac.nz/life/safety-and-security/cyber-security/reporting-a-cyber-security-incident/report-a-security-vulnerability",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -928,7 +903,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Bugcrowd; HoF (100 names); confirm exact engagement URL live"
   },
   {
@@ -937,9 +911,9 @@
     "country_code": "NZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.vend.com/responsible-disclosure-policy.txt",
-    "policy_url": null,
     "organization_url": "https://vend.com/",
+    "policy_url": "https://www.vend.com/responsible-disclosure-policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "responsible-disclosure@vend.com",
     "securitytxt_url": "https://www.vend.com/.well-known/security.txt",
@@ -970,7 +944,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Responsible Disclosure Policy covering *.vend.com, *.finn.no, *.dba.dk, *.bilbasen.dk, *.blocket.se, *.tori.fi and *.oikotie.fi. No money or swag; recognition in the Security Hall of Fame."
   }
 ]

@@ -5,10 +5,10 @@
     "country_code": "SR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://csirt.sr/contact/",
-    "policy_url": null,
     "organization_url": "https://csirt.sr/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://csirt.sr/contact/",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -32,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National CSIRT contact form for cybercrime/incident reports. The site says the platform is still being built. No VDP terms, scope, safe harbor or recognition are published."
   }
 ]

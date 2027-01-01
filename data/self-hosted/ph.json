@@ -5,9 +5,9 @@
     "country_code": "PH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.adb.org/who-we-are/cybersecurity",
-    "policy_url": null,
     "organization_url": "https://www.adb.org/",
+    "policy_url": "https://www.adb.org/who-we-are/cybersecurity",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,44 +31,42 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. Security Researcher Hall of Fame (name + brief finding description); cooperation framework without an explicit non-prosecution promise; follow the limits literally; confirm ≤5 workdays; PGP required; long out-of-scope list; Manila HQ, high institutional public credit; confirm the reporting email live"
   },
   {
     "id": "ph-ateneo-de-manila-udpo-security-incident",
     "name": "Ateneo de Manila University - University Data Protection Office",
+    "country_code": "PH",
     "category": "university",
-    "official_url": "https://ateneo.edu/central/udpo/faqs/security-incidents",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": "https://www.ateneo.edu/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://ateneo.edu/central/udpo/faqs/security-incidents",
     "contact_email": "alert.udpo@ateneo.edu",
     "securitytxt_url": null,
+    "pgp_key_url": null,
     "hall_of_fame_url": null,
+    "domains": [
+      "ateneo.edu"
+    ],
     "channels": [
       "form",
       "email"
     ],
-    "domains": [
-      "ateneo.edu"
-    ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
-    "notes": "The University Data Protection Office and its Security Incident Response Team accept reports of security incidents and data breaches through a public Contact Form and alert.udpo@ateneo.edu (complaints; info.udpo@ateneo.edu for inquiries). This is an incident-reporting channel, not an authorization to test systems; no vulnerability disclosure policy or bug bounty was found.",
-    "featured_beginner": false,
-    "country_code": "PH",
-    "pgp_key_url": null,
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "EN"
     ],
+    "restriction": null,
     "source": "vdp-atlas",
-    "program_type": "passive"
+    "notes": "The University Data Protection Office and its Security Incident Response Team accept reports of security incidents and data breaches through a public Contact Form and alert.udpo@ateneo.edu (complaints; info.udpo@ateneo.edu for inquiries). This is an incident-reporting channel, not an authorization to test systems; no vulnerability disclosure policy or bug bounty was found."
   },
   {
     "id": "ph-bago-city-water-district",
@@ -76,9 +74,9 @@
     "country_code": "PH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://bagocitywd.gov.ph/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://bagocitywd.gov.ph/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://bagocitywd.gov.ph/.well-known/security.txt",
@@ -102,7 +100,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Gmail contact (weak professionalism signal)"
   },
   {
@@ -111,9 +108,9 @@
     "country_code": "PH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://davao-water.gov.ph/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://davao-water.gov.ph/.well-known/security.txt",
@@ -137,7 +134,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "infosec contact"
   },
   {
@@ -146,9 +142,9 @@
     "country_code": "PH",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://doe.gov.ph/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://doe.gov.ph/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://doe.gov.ph/.well-known/security.txt",
@@ -172,48 +168,46 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; verified security.txt (expires 2027-07-01); passive-findings channel"
   },
   {
     "id": "ph-dict-vulnerability-disclosure-safe-harbor-bug-bounty",
     "name": "DICT Vulnerability Disclosure Initiative, Safe Harbor, and Bug Bounty Program",
+    "country_code": "PH",
     "category": "national_government",
-    "official_url": "https://dict.gov.ph/",
-    "policy_url": "https://cms-cdn.e.gov.ph/DICT/pdf/Department%20Circular%20No%20HRA-002%20s%202026.pdf",
+    "program_type": "active",
     "organization_url": "https://dict.gov.ph/",
+    "policy_url": "https://cms-cdn.e.gov.ph/DICT/pdf/Department%20Circular%20No%20HRA-002%20s%202026.pdf",
+    "program_url": null,
     "contact_url": "https://cms-cdn.e.gov.ph/DICT/pdf/%5BSigned%5D_VDP%20Guidelines.pdf",
     "contact_email": "cert-ph@dict.gov.ph",
     "securitytxt_url": null,
+    "pgp_key_url": null,
     "hall_of_fame_url": null,
+    "domains": [
+      "dict.gov.ph"
+    ],
     "channels": [
       "portal",
       "email"
     ],
-    "domains": [
-      "dict.gov.ph"
-    ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "Researchers acting in good faith shall not be subject to administrative, civil, or criminal liability under RA 10175, RA 10173, or other relevant laws, provided that: a. They test only declared in-scope systems; b. No unauthorized data exfiltration, alteration, or service disruption occurs; c. Vulnerabilities are reported responsibly and privately to DICT or the authorized entity; and d. No public disclosure occurs prior to resolution or express permission.",
-    "reward": "discretionary",
-    "reward_details": "Monetary incentives are determined and disbursed by each participating entity. Recognition ranges from acknowledgment and a Hall of Fame mention to a Certificate of Recognition, with Certificate + Hall of Fame for critical findings.",
     "recognition": [
       "certificate",
       "hall_of_fame"
+    ],
+    "reward": "discretionary",
+    "reward_details": "Monetary incentives are determined and disbursed by each participating entity. Recognition ranges from acknowledgment and a Hall of Fame mention to a Certificate of Recognition, with Certificate + Hall of Fame for critical findings.",
+    "languages": [
+      "EN"
     ],
     "restriction": {
       "type": "id_required",
       "description": "Cash rewards require DICT Know Your Contributor (KYC) verification: a valid government-issued ID, verified contact details, and a signed Researcher Participation Agreement (plus NBI Clearance for the private bug bounty program). Reports without KYC still receive non-monetary recognition."
     },
-    "notes": "National program run by the DICT Cybersecurity Bureau (PMO) with CERT-PH as implementing unit. The VDPP portal URL has not been publicly announced yet; in the meantime reports and incident concerns can be sent to CERT-PH at cert-ph@dict.gov.ph. It applies to national government agencies, GOCCs, GFIs, SUCs, critical information infrastructure operators, and enrolled private entities.",
-    "featured_beginner": false,
-    "country_code": "PH",
-    "pgp_key_url": null,
-    "languages": [
-      "EN"
-    ],
     "source": "vdp-atlas",
-    "program_type": "active"
+    "notes": "National program run by the DICT Cybersecurity Bureau (PMO) with CERT-PH as implementing unit. The VDPP portal URL has not been publicly announced yet; in the meantime reports and incident concerns can be sent to CERT-PH at cert-ph@dict.gov.ph. It applies to national government agencies, GOCCs, GFIs, SUCs, critical information infrastructure operators, and enrolled private entities."
   },
   {
     "id": "ph-gcash",
@@ -221,9 +215,9 @@
     "country_code": "PH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://gcash.com/vulnerability-disclosure-program-policy",
-    "policy_url": null,
     "organization_url": "https://gcash.com/",
+    "policy_url": "https://gcash.com/vulnerability-disclosure-program-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -248,7 +242,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. HackerOne thanks (19 hackers); launched Nov 2026, 127 reports/90 days"
   },
   {
@@ -257,9 +250,9 @@
     "country_code": "PH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://ictc.iligan.gov.ph/iims/cirs/",
-    "policy_url": null,
     "organization_url": "https://ictc.iligan.gov.ph/",
+    "policy_url": null,
+    "program_url": "https://ictc.iligan.gov.ph/iims/cirs/",
     "contact_url": "https://ictc.iligan.gov.ph/iims/cirs/report.php",
     "contact_email": null,
     "securitytxt_url": null,
@@ -283,7 +276,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Cyber incident reporting portal run by the Iligan City Information and Communications Technology Center. Citizens and city employees can report phishing, malware, ransomware, data breaches, unauthorised access and similar incidents without an account; reports are handled confidentially under the Data Privacy Act."
   },
   {
@@ -292,10 +284,10 @@
     "country_code": "PH",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.ncert.gov.ph/submit-an-incident/",
-    "policy_url": null,
     "organization_url": "https://ncert.gov.ph/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.ncert.gov.ph/submit-an-incident/",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -319,7 +311,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The national CERT under the DICT Cybersecurity Bureau accepts incident reports (check the live page for current email and phone contacts). NCERT also publishes advisories. No public VDP terms, safe harbor, HoF or bounty are stated."
   },
   {
@@ -328,9 +319,9 @@
     "country_code": "PH",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://pcssd.gov.ph/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://pcssd.gov.ph/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://pcssd.gov.ph/contact",
     "contact_email": null,
     "securitytxt_url": "https://pcssd.gov.ph/.well-known/security.txt",
@@ -355,7 +346,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; security.txt pointing to pcssd.gov.ph/contact (aggregator-sourced; verify live); small sports-scuba body; passive-findings channel"
   },
   {
@@ -364,9 +354,9 @@
     "country_code": "PH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://unc.edu.ph/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://unc.edu.ph/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://unc.edu.ph/.well-known/security.txt",
@@ -390,7 +380,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; security.txt per aggregator only (unc.edu.ph); verify live before reporting; passive-findings channel"
   },
   {
@@ -399,9 +388,9 @@
     "country_code": "PH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://privacy.upd.edu.ph/privacy-policy-for-students-parents-and-guardians-2/",
-    "policy_url": null,
     "organization_url": "https://privacy.upd.edu.ph/",
+    "policy_url": "https://privacy.upd.edu.ph/privacy-policy-for-students-parents-and-guardians-2/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "dpo.updiliman@up.edu.ph",
     "securitytxt_url": null,
@@ -425,7 +414,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. no recognition promised; passive-findings channel; privacy-incident channel open to anyone (dpo.updiliman@up.edu.ph); incident reporting, not a vuln VDP"
   },
   {
@@ -434,9 +422,9 @@
     "country_code": "PH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://upmin.edu.ph/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://upmin.edu.ph/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://upmin.edu.ph/.well-known/security.txt",
@@ -460,7 +448,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; security.txt per aggregator only (upmin.edu.ph); verify live before reporting; passive-findings channel"
   },
   {
@@ -469,10 +456,10 @@
     "country_code": "PH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://nocontact.valenzuela.gov.ph/security.txt",
-    "policy_url": null,
     "organization_url": "https://valenzuela.gov.ph/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://nocontact.valenzuela.gov.ph/security.txt",
     "contact_email": "nocontact@valenzula.gov.ph",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -497,7 +484,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Local government security.txt that welcomes responsible disclosure from human researchers but explicitly forbids automated, AI-driven or scripted scanning without prior written authorization. Researchers are asked to contact the published address (as written: nocontact@valenzula.gov.ph) before any testing beyond passive observation."
   }
 ]

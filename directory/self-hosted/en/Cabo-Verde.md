@@ -21,7 +21,7 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [CSIRT RTPE / NOSi](https://nosi.cv/en/web/guest/w/operationalization-of-the-soc-and-csirt-rtpe) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-- [CSIRT-RTPE (Cabo Verde)](https://csirt.gov.cv/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [CSIRT-RTPE (Cabo Verde)](https://csirt.gov.cv/rfc2350) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/cv.json`](../../../data/self-hosted/cv.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

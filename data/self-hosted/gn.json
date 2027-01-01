@@ -5,9 +5,9 @@
     "country_code": "GN",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://anssi.gov.gn",
-    "policy_url": null,
     "organization_url": "https://anssi.gov.gn/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incident.gncert@anssi.gov.gn",
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; incident.gncert@anssi.gov.gn, DjamaSutura platform; passive-findings channel"
   },
   {
@@ -40,9 +39,9 @@
     "country_code": "GN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.sadikou.com/politique-vulnerabilites",
-    "policy_url": null,
     "organization_url": "https://www.sadikou.com/",
+    "policy_url": "https://www.sadikou.com/politique-vulnerabilites",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "camara.mamy@arpt.gov.gn",
     "securitytxt_url": null,
@@ -66,7 +65,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": ""
   }
 ]

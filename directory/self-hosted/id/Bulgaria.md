@@ -30,7 +30,7 @@
   - Hanya untuk demonstrasi: tanpa DoS, tanpa manipulasi atau kehilangan data, dan temuan tidak boleh dibagikan ke pihak ketiga; keamanan fisik, social engineering, DDoS, spam/phishing, dan sistem khusus pelanggan di luar cakupan.
 ## Universitas & institusi (1)
 
-- [University of Economics - Varna](https://ue-varna.bg/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
+- [University of Economics - Varna](https://bugbounty.ue-varna.bg/#bugSection) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/bg.json`](../../../data/self-hosted/bg.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

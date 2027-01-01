@@ -5,10 +5,10 @@
     "country_code": "KH",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.camcert.gov.kh/en/report-incident/",
-    "policy_url": null,
     "organization_url": "https://www.camcert.gov.kh/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.camcert.gov.kh/en/report-incident/",
     "contact_email": "incident@camcert.gov.kh",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; incident@camcert.gov.kh, report-incident page on camcert.gov.kh (verify live); under the Ministry of Posts and Telecommunications; passive-findings channel"
   },
   {
@@ -40,9 +39,9 @@
     "country_code": "KH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.truemoney.com.kh/company/terms-and-conditions/vulnerability-disclosure-program/",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": "https://www.truemoney.com.kh/company/terms-and-conditions/vulnerability-disclosure-program/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -66,7 +65,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Hall of Fame and/or exclusive swag; ack ≤7 workdays; regional group scope (*.truemoney.*, *.ascendmoney.io, *.ascendcorp.com); ⚠️ public disclosure banned and report rights assigned; public credit proof is their HoF entry, ask for written HoF confirmation when reporting; confirm the reporting email live"
   }
 ]

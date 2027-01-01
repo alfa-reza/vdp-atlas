@@ -5,9 +5,9 @@
     "country_code": "SK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.agel.sk/index.html",
-    "policy_url": null,
     "organization_url": "https://www.agel.sk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bezpecnost@agel.sk",
     "securitytxt_url": "https://www.agel.sk/.well-known/security.txt",
@@ -35,7 +35,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Slovak healthcare provider publishing a security.txt contact only; the file expired on 2023-12-31. No testing authorization is stated."
   },
   {
@@ -44,9 +43,9 @@
     "country_code": "SK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://amaterky.sk/",
-    "policy_url": null,
     "organization_url": "https://amaterky.sk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@amaterky.sk",
     "securitytxt_url": "https://amaterky.sk/security.txt",
@@ -72,7 +71,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Slovak online classifieds site publishing a security.txt contact only. No testing authorization is stated."
   },
   {
@@ -81,9 +79,9 @@
     "country_code": "SK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://online.asbis.sk/",
-    "policy_url": null,
     "organization_url": "https://asbis.sk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it@asbis.sk",
     "securitytxt_url": "https://asbis.sk/.well-known/security.txt",
@@ -110,7 +108,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Slovak IT distributor publishing a security.txt contact with a PGP key only. No testing authorization is stated."
   },
   {
@@ -119,9 +116,9 @@
     "country_code": "SK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bart.sk/",
-    "policy_url": null,
     "organization_url": "https://www.bart.sk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.bart.sk/nahlasenie-problemu",
     "contact_email": "abuse@bart.sk",
     "securitytxt_url": "https://www.bart.sk/.well-known/security.txt",
@@ -148,7 +145,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Slovak digital product studio publishing a problem report form and an abuse contact in security.txt. No testing authorization is stated."
   },
   {
@@ -157,9 +153,9 @@
     "country_code": "SK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://bezkecov.sk/",
-    "policy_url": null,
     "organization_url": "https://bezkecov.sk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://bezkecov.sk/kontakt/",
     "contact_email": null,
     "securitytxt_url": "https://bezkecov.sk/.well-known/security.txt",
@@ -186,7 +182,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact page published in security.txt for reporting issues to Bezkecov.sk; no invitation or permission for security testing is stated."
   },
   {
@@ -195,9 +190,9 @@
     "country_code": "SK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.biznisweb.sk/",
-    "policy_url": null,
     "organization_url": "https://www.biznisweb.sk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@floxcloud.net",
     "securitytxt_url": "https://www.biznisweb.sk/security.txt",
@@ -226,7 +221,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Slovak e-shop platform publishing a security.txt contact at floxcloud.net only. No testing authorization is stated."
   },
   {
@@ -235,9 +229,9 @@
     "country_code": "SK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://cottoncloud.sk/",
-    "policy_url": null,
     "organization_url": "https://cottoncloud.sk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://cottoncloud.sk/kontakt/",
     "contact_email": "ahoj@cottoncloud.sk",
     "securitytxt_url": "https://cottoncloud.sk/.well-known/security.txt",
@@ -263,7 +257,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "CottonCloud publishes a security.txt responsible disclosure contact at ahoj@cottoncloud.sk; no testing authorization is stated."
   },
   {
@@ -271,9 +264,10 @@
     "name": "CSIRT.SK",
     "country_code": "SK",
     "category": "national_government",
-    "official_url": "https://csirt.sk/",
-    "policy_url": "https://csirt.sk/nahlasit-zranitelnost.html",
+    "program_type": "passive",
     "organization_url": "https://csirt.sk/",
+    "policy_url": "https://csirt.sk/nahlasit-zranitelnost.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incident@csirt.sk",
     "securitytxt_url": "https://csirt.sk/.well-known/security.txt",
@@ -303,9 +297,7 @@
       "description": "Reporting is intended for public administration IT systems (ITVS) and CSIRT.SK services."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Governmental CSIRT for the Slovak public administration. Vulnerabilities are reported by email to incident@csirt.sk with the subject 'Nahlásenie zraniteľnosti v systéme ITVS' under Act 95/2019 (Section 23a). PGP encryption is supported.",
-    "program_type": "passive"
+    "notes": "Governmental CSIRT for the Slovak public administration. Vulnerabilities are reported by email to incident@csirt.sk with the subject 'Nahlásenie zraniteľnosti v systéme ITVS' under Act 95/2019 (Section 23a). PGP encryption is supported."
   },
   {
     "id": "sk-dennik-n",
@@ -313,9 +305,9 @@
     "country_code": "SK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://dennikn.sk/",
-    "policy_url": null,
     "organization_url": "https://dennikn.sk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@dennikn.sk",
     "securitytxt_url": "https://dennikn.sk/.well-known/security.txt",
@@ -342,7 +334,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -351,9 +342,9 @@
     "country_code": "SK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://euro-financie.sk/",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "raska@euro-financie.sk",
     "securitytxt_url": "https://euro-financie.sk/.well-known/security.txt",
@@ -378,7 +369,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -387,9 +377,9 @@
     "country_code": "SK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.festanca.sk/",
-    "policy_url": null,
     "organization_url": "https://www.festanca.sk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@studiotem.com",
     "securitytxt_url": "https://www.festanca.sk/.well-known/security.txt",
@@ -415,7 +405,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The Fest Anca festival site publishes a security.txt reporting contact at its developer Studio TEM (security@studiotem.com); no testing authorization is stated."
   },
   {
@@ -424,9 +413,9 @@
     "country_code": "SK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.martinus.cz/",
-    "policy_url": null,
     "organization_url": "https://www.martinus.cz/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@martinus.sk",
     "securitytxt_url": "https://www.martinus.cz/.well-known/security.txt",
@@ -454,7 +443,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Slovak operator Martinus; Czech storefront domain included. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -463,9 +451,9 @@
     "country_code": "SK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://okay.sk/",
-    "policy_url": null,
     "organization_url": "https://okay.sk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ahoj@okay.sk",
     "securitytxt_url": "https://okay.sk/.well-known/security.txt",
@@ -491,7 +479,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Slovak cashback service operated by vratko s.r.o.; its security.txt lists ahoj@okay.sk for security reports. This is a reporting channel only and no testing authorization is stated."
   },
   {
@@ -500,9 +487,9 @@
     "country_code": "SK",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.portalvs.sk/",
-    "policy_url": null,
     "organization_url": "https://www.portalvs.sk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@portalvs.sk",
     "securitytxt_url": "https://www.portalvs.sk/.well-known/security.txt",
@@ -530,7 +517,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -539,9 +525,9 @@
     "country_code": "SK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.postovabanka.sk/",
-    "policy_url": null,
     "organization_url": "https://www.postovabanka.sk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@pabk.sk",
     "securitytxt_url": "https://www.postovabanka.sk/.well-known/security.txt",
@@ -567,7 +553,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Slovak bank; its security.txt lists security@pabk.sk and a PGP key for security reports. This is a reporting channel only and no testing authorization is stated."
   },
   {
@@ -576,9 +561,9 @@
     "country_code": "SK",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.sk-cert.sk/en/vulnerability-reporting-guideline/index.html",
-    "policy_url": null,
     "organization_url": "https://www.sk-cert.sk/",
+    "policy_url": "https://www.sk-cert.sk/en/vulnerability-reporting-guideline/index.html",
+    "program_url": null,
     "contact_url": "https://www.sk-cert.sk/en/tips-and-tricks/report-an-incident/index.html",
     "contact_email": null,
     "securitytxt_url": null,
@@ -604,7 +589,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "SK-CERT sits under the National Security Authority and publishes a Responsible Vulnerability Disclosure Guideline plus an incident reporting form."
   },
   {
@@ -612,9 +596,10 @@
     "name": "Slovak Telekom Bug Bounty",
     "country_code": "SK",
     "category": "company",
-    "official_url": "https://www.telekom.sk/wiki/ostatne/program-bug-bounty",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://www.telekom.sk/",
+    "policy_url": "https://www.telekom.sk/wiki/ostatne/program-bug-bounty",
+    "program_url": null,
     "contact_url": "https://www.telekom.sk/wiki/ostatne/program-bug-bounty",
     "contact_email": "bugbounty@telekom.sk",
     "securitytxt_url": null,
@@ -641,9 +626,7 @@
       "description": "Open to anyone aged 18 or older except current or former employees of Deutsche Telekom group companies and their relatives; scope is the www.telekom.sk portal."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Self-hosted public bug bounty run by Slovak Telekom for the www.telekom.sk portal. Reports go by email to bugbounty@telekom.sk with a PoC; successful researchers are listed in the program's Hall of Fame. The published rules contain no formal legal safe-harbor clause.",
-    "program_type": "active"
+    "notes": "Self-hosted public bug bounty run by Slovak Telekom for the www.telekom.sk portal. Reports go by email to bugbounty@telekom.sk with a PoC; successful researchers are listed in the program's Hall of Fame. The published rules contain no formal legal safe-harbor clause."
   },
   {
     "id": "sk-slovenska-sporitelna",
@@ -651,9 +634,9 @@
     "country_code": "SK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.slsp.sk/",
-    "policy_url": null,
     "organization_url": "https://www.slsp.sk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@slsp.sk",
     "securitytxt_url": "https://www.slsp.sk/.well-known/security.txt",
@@ -680,7 +663,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Slovak bank; its security.txt lists the general contact info@slsp.sk, although the file expired on 2024-01-31. This is a reporting channel only and no testing authorization is stated."
   },
   {
@@ -689,9 +671,9 @@
     "country_code": "SK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.worki.sk/",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@worki.sk",
     "securitytxt_url": "https://www.worki.sk/.well-known/security.txt",
@@ -718,7 +700,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt (expired 2024-10-16) for reporting issues to Worki.sk; no invitation or permission for security testing is stated."
   },
   {
@@ -727,9 +708,9 @@
     "country_code": "SK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.zsdis.sk/",
-    "policy_url": null,
     "organization_url": "https://www.zsdis.sk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cyber-security@zsdis.sk",
     "securitytxt_url": "https://www.zsdis.sk/.well-known/security.txt",
@@ -756,7 +737,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in a signed security.txt for reporting issues to Západoslovenská distribučná; no invitation or permission for security testing is stated."
   }
 ]

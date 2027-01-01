@@ -4,9 +4,10 @@
     "name": "A1 Srbija",
     "country_code": "RS",
     "category": "company",
-    "official_url": "https://a1.rs/",
-    "policy_url": "https://a1.rs/o-a1/o_nama/odgovorno-obelodanjivanje",
+    "program_type": "active",
     "organization_url": "https://a1.rs/",
+    "policy_url": "https://a1.rs/o-a1/o_nama/odgovorno-obelodanjivanje",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "responsible.disclosure@a1.group",
     "securitytxt_url": null,
@@ -31,18 +32,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Serbian mobile operator. Its responsible disclosure page, in Serbian, offers an email contact and PGP fingerprint shared across A1 Group and states that no reward is promised.",
-    "program_type": "active"
+    "notes": "Serbian mobile operator. Its responsible disclosure page, in Serbian, offers an email contact and PGP fingerprint shared across A1 Group and states that no reward is promised."
   },
   {
     "id": "rs-rnids",
     "name": "RNIDS (Serbian National Internet Domain Registry)",
     "country_code": "RS",
     "category": "national_government",
-    "official_url": "https://www.rnids.rs/",
-    "policy_url": "https://www.rnids.rs/en/security-policy",
+    "program_type": "active",
     "organization_url": "https://www.rnids.rs/",
+    "policy_url": "https://www.rnids.rs/en/security-policy",
+    "program_url": null,
     "contact_url": "https://www.rnids.rs/en/contact",
     "contact_email": "security@rnids.rs",
     "securitytxt_url": "https://www.rnids.rs/.well-known/security.txt",
@@ -68,9 +68,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Registry of the .rs and .срб national domains. Publishes an RFC 9116 security.txt and a coordinated disclosure policy with a legal safe harbor section; reports go to security@rnids.rs.",
-    "program_type": "active"
+    "notes": "Registry of the .rs and .срб national domains. Publishes an RFC 9116 security.txt and a coordinated disclosure policy with a legal safe harbor section; reports go to security@rnids.rs."
   },
   {
     "id": "rs-srb-cert-govcert-rs",
@@ -78,9 +76,9 @@
     "country_code": "RS",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.cert.rs/en/cesto-postavljana-pitanja.html",
-    "policy_url": null,
     "organization_url": "https://www.cert.rs/",
+    "policy_url": "https://www.cert.rs/en/cesto-postavljana-pitanja.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@cert.rs",
     "securitytxt_url": null,
@@ -106,7 +104,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; \"ICT systems of special importance\" explicitly include local/provincial self-government units; 24/7 incident form + info@cert.rs, GOVCERT.RS cert@gov.rs for gov.rs systems; passive-findings channel"
   }
 ]

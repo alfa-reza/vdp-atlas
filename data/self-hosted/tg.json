@@ -5,9 +5,9 @@
     "country_code": "TG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://ancy.gouv.tg",
-    "policy_url": null,
     "organization_url": "https://ancy.gouv.tg/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incidents@cert.tg",
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; incidents@cert.tg, FIRST member; passive-findings channel"
   },
   {
@@ -40,9 +39,9 @@
     "country_code": "TG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://numerique.gouv.tg/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://numerique.gouv.tg/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://numerique.gouv.tg/.well-known/security.txt",
@@ -67,7 +66,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; shared contact across ministries; policy page still under construction; passive-findings channel"
   }
 ]

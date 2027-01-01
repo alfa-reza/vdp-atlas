@@ -4,9 +4,10 @@
     "name": "CERT-GOV-MD / STISC",
     "country_code": "MD",
     "category": "national_government",
-    "official_url": "https://stisc.gov.md/ro/cert-gov-md",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": null,
+    "policy_url": null,
+    "program_url": "https://stisc.gov.md/ro/cert-gov-md",
     "contact_url": "https://stisc.gov.md/ro/raspuns-la-incidente",
     "contact_email": "incidents@cert.gov.md",
     "securitytxt_url": null,
@@ -32,18 +33,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Governmental CERT operated by the Information Technology and Cyber Security Service (STISC). Incidents can be reported by email to incidents@cert.gov.md or through the reporting form; PGP encryption and an emergency phone line are offered.",
-    "program_type": "passive"
+    "notes": "Governmental CERT operated by the Information Technology and Cyber Security Service (STISC). Incidents can be reported by email to incidents@cert.gov.md or through the reporting form; PGP encryption and an emergency phone line are offered."
   },
   {
     "id": "md-md-cert",
     "name": "MD-CERT (RENAM)",
     "country_code": "MD",
     "category": "national_government",
-    "official_url": "https://cert.md/",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": "https://cert.md/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://cert.md/submit-an-incident/",
     "contact_email": null,
     "securitytxt_url": null,
@@ -70,9 +70,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "CERT of the Moldovan research and education network (RENAM). Incident reports are accepted through a public web form; the team handles computer-security incidents affecting network resources in Moldova, primarily research and education users.",
-    "program_type": "passive"
+    "notes": "CERT of the Moldovan research and education network (RENAM). Incident reports are accepted through a public web form; the team handles computer-security incidents affecting network resources in Moldova, primarily research and education users."
   },
   {
     "id": "md-ncsc-md-asc",
@@ -80,9 +78,9 @@
     "country_code": "MD",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://asc.gov.md",
-    "policy_url": null,
     "organization_url": "https://asc.gov.md/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@asc.gov.md",
     "securitytxt_url": null,
@@ -110,7 +108,6 @@
       "description": "registered-researcher route requires registration, certification, and authorized testing only"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National cybersecurity center reporting contact; vulnerability coordination channel; operational security reporting."
   }
 ]

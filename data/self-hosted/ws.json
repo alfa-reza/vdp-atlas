@@ -5,9 +5,9 @@
     "country_code": "WS",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://samcert.gov.ws/",
-    "policy_url": null,
     "organization_url": "https://samcert.gov.ws/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; advisories active in 2026; contact email redacted in sources; take it from the live site; passive-findings channel"
   }
 ]

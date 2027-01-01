@@ -5,9 +5,9 @@
     "country_code": "SL",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.nccc.gov.sl",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": "https://www.nccc.gov.sl",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; verify reporting email on official page (two variants in press); passive-findings channel"
   },
   {
@@ -40,9 +39,9 @@
     "country_code": "SL",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://citizens.wan.gov.sl/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://citizens.wan.gov.sl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://citizens.wan.gov.sl/.well-known/security.txt",
@@ -66,7 +65,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "acknowledgments page exists, activity unverified; government services portal; open the policy page directly in a browser before acting; do not test actively until safe harbor is confirmed; passive-findings channel"
   }
 ]

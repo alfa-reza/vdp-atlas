@@ -5,9 +5,9 @@
     "country_code": "MC",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://amsn.gouv.mc/CERT-MC",
-    "policy_url": null,
     "organization_url": "https://amsn.gouv.mc/",
+    "policy_url": "https://amsn.gouv.mc/CERT-MC",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert-mc@gouv.mc",
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; national CERT for government/vital operators; cert-mc@gouv.mc; passive-findings channel"
   }
 ]

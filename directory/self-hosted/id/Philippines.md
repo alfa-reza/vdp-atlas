@@ -20,7 +20,7 @@
 
 ## Pemerintah pusat (4)
 
-- [DICT Vulnerability Disclosure Initiative, Safe Harbor, and Bug Bounty Program](https://dict.gov.ph/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Sertifikat" title="Sertifikat"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)">
+- [DICT Vulnerability Disclosure Initiative, Safe Harbor, and Bug Bounty Program](https://cms-cdn.e.gov.ph/DICT/pdf/Department%20Circular%20No%20HRA-002%20s%202026.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Sertifikat" title="Sertifikat"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)">
   - Hadiah uang memerlukan verifikasi Know Your Contributor (KYC) DICT: ID resmi pemerintah yang valid, data kontak terverifikasi, dan Researcher Participation Agreement yang ditandatangani (ditambah NBI Clearance untuk program bug bounty privat). Laporan tanpa KYC tetap menerima pengakuan non-uang.
 ### Kontak pelaporan pasif (3)
 
@@ -29,7 +29,7 @@
 
 - [Department of Energy](https://doe.gov.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [National Computer Emergency Response Team (NCERT / CERT-PH) incident submission](https://www.ncert.gov.ph/submit-an-incident/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-- [PCSSD](https://pcssd.gov.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [PCSSD](https://pcssd.gov.ph/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Pemerintah daerah (4)
 
 ### Kontak pelaporan pasif (4)

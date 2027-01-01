@@ -93,8 +93,9 @@ def normalize_platform_entry(e: dict, kind: str, langs: list[str]) -> dict:
         "dataset": "external" if is_external else "platform_hosted",
         "verified": False,
         "submission_state": e.get("submission_state"),
-        "official_url": e.get("program_url") or "",
+        "organization_url": e.get("website") or "",
         "policy_url": e.get("policy_url") or "",
+        "program_url": e.get("program_url") or "",
         "contact_url": e.get("disclosure_url") or "",
         "contact_email": e.get("contact_email") or "",
         "securitytxt_url": "",
@@ -110,7 +111,6 @@ def normalize_platform_entry(e: dict, kind: str, langs: list[str]) -> dict:
         "languages": ["unknown"],
         "restriction": None,
         "source": "platform_scraper",
-        "featured_beginner": False,
         "notes": {code: "" for code in langs},
         "platform_listing": dict(e),
     }
@@ -163,7 +163,8 @@ def filter_programs(programs: list[dict], cfg: Config) -> list[dict]:
             else:
                 notes_text = ""
             hay = " ".join([
-                p.get("id") or "", p.get("name") or "", p.get("official_url") or "",
+                p.get("id") or "", p.get("name") or "", p.get("organization_url") or "",
+                p.get("policy_url") or "", p.get("program_url") or "", p.get("contact_url") or "",
                 " ".join(p.get("domains") or []), notes_text,
             ]).lower()
             if q not in hay:
@@ -340,9 +341,9 @@ def _program_flat_row(
     row.update({
         "category": p.get("category", "company"),
         "program_type": p.get("program_type", ""),
-        "official_url": p.get("official_url") or (None if for_sqlite else ""),
-        "policy_url": p.get("policy_url") or (None if for_sqlite else ""),
         "organization_url": p.get("organization_url") or (None if for_sqlite else ""),
+        "policy_url": p.get("policy_url") or (None if for_sqlite else ""),
+        "program_url": p.get("program_url") or (None if for_sqlite else ""),
         "contact_url": p.get("contact_url") or (None if for_sqlite else ""),
         "contact_email": p.get("contact_email") or (None if for_sqlite else ""),
         "securitytxt_url": p.get("securitytxt_url") or (None if for_sqlite else ""),
@@ -374,7 +375,6 @@ def _program_flat_row(
         row["restriction"] = r_val or (None if for_sqlite else "")
 
     row["source"] = p.get("source", "")
-    row["featured_beginner"] = (1 if p.get("featured_beginner") else 0) if for_sqlite else ("true" if p.get("featured_beginner") else "false")
 
     if lang == "all":
         n_en = _pick(notes, "en") or ""
@@ -428,7 +428,7 @@ def export_sqlite(
         c_cols = "name TEXT NOT NULL"
         p_loc_cols = (
             "reward_details TEXT, languages_json TEXT NOT NULL, restriction_type TEXT, restriction TEXT, "
-            "source TEXT NOT NULL, featured_beginner INTEGER NOT NULL, notes TEXT NOT NULL"
+            "source TEXT NOT NULL, notes TEXT NOT NULL"
         )
         d_cols = "summary TEXT NOT NULL"
         v_country = "c.name AS country_name"
@@ -438,7 +438,7 @@ def export_sqlite(
             ", ".join(f"{_quote_identifier(f'reward_details_{code}')} TEXT" for code in langs)
             + ", languages_json TEXT NOT NULL, restriction_type TEXT, "
             + ", ".join(f"{_quote_identifier(f'restriction_{code}')} TEXT" for code in langs)
-            + ", source TEXT NOT NULL, featured_beginner INTEGER NOT NULL, "
+            + ", source TEXT NOT NULL, "
             + ", ".join(f"{_quote_identifier(f'notes_{code}')} TEXT NOT NULL" for code in langs)
         )
         d_cols = ", ".join(f"{_quote_identifier(f'summary_{code}')} TEXT NOT NULL" for code in langs)
@@ -452,7 +452,7 @@ def export_sqlite(
         CREATE TABLE programs (
             id TEXT PRIMARY KEY, name TEXT NOT NULL,
             country_code TEXT NOT NULL REFERENCES countries(country_code),
-            category TEXT NOT NULL, program_type TEXT NOT NULL, official_url TEXT, policy_url TEXT, organization_url TEXT, contact_url TEXT,
+            category TEXT NOT NULL, program_type TEXT NOT NULL, organization_url TEXT, policy_url TEXT, program_url TEXT, contact_url TEXT,
             contact_email TEXT, securitytxt_url TEXT, pgp_key_url TEXT, hall_of_fame_url TEXT,
             domains_json TEXT NOT NULL, channels_json TEXT NOT NULL, safe_harbor TEXT NOT NULL,
             safe_harbor_evidence TEXT, recognition_json TEXT NOT NULL, reward TEXT NOT NULL,

@@ -5,9 +5,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://9z.ro/",
-    "policy_url": null,
     "organization_url": "https://9z.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "office@9z.ro",
     "securitytxt_url": "https://9z.ro/.well-known/security.txt",
@@ -32,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for 9z via security.txt; no testing authorization stated."
   },
   {
@@ -41,9 +40,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://aeroportcraiova.ro/",
-    "policy_url": null,
     "organization_url": "https://aeroportcraiova.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "marian@conceptweb.ro",
     "securitytxt_url": "https://aeroportcraiova.ro/.well-known/security.txt",
@@ -69,7 +68,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for Aeroport International Craiova via security.txt; no testing authorization stated."
   },
   {
@@ -78,9 +76,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.alistmagazine.ro/",
-    "policy_url": null,
     "organization_url": "https://www.alistmagazine.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "alex@2shark.ro",
     "securitytxt_url": "https://alistmagazine.ro/.well-known/security.txt",
@@ -105,7 +103,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for Alist Magazine via security.txt; no testing authorization stated."
   },
   {
@@ -114,9 +111,9 @@
     "country_code": "RO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://ancpi.ro/",
-    "policy_url": null,
     "organization_url": "https://ancpi.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "alerts@ancpi.ro",
     "securitytxt_url": "https://ancpi.ro/.well-known/security.txt",
@@ -141,7 +138,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for Agenția Națională de Cadastru și Publicitate Imobiliară via security.txt; no testing authorization stated."
   },
   {
@@ -150,9 +146,9 @@
     "country_code": "RO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://avp.ro/",
-    "policy_url": null,
     "organization_url": "https://avp.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "avpinfo@avp.ro",
     "securitytxt_url": "https://avp.ro/.well-known/security.txt",
@@ -178,7 +174,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for Instituția Avocatul Poporului via security.txt; no testing authorization stated."
   },
   {
@@ -187,9 +182,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.bancatransilvania.ro/responsible-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.bancatransilvania.ro/",
+    "policy_url": "https://www.bancatransilvania.ro/responsible-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -214,7 +209,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Largest Romanian bank; scope = services in AS34184 and AS34358; 60-day fix commitment; PGP key 0x6F077A29C359A429. No participant limit."
   },
   {
@@ -223,9 +217,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bb-shop.ro/",
-    "policy_url": null,
     "organization_url": "https://www.bb-shop.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "web@bbcollection.ro",
     "securitytxt_url": "https://www.bb-shop.ro/.well-known/security.txt",
@@ -251,7 +245,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for BB Shop via security.txt; no testing authorization stated."
   },
   {
@@ -260,9 +253,9 @@
     "country_code": "RO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.brasovcity.ro/",
-    "policy_url": null,
     "organization_url": "https://www.brasovcity.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "dtise@brasovcity.ro",
     "securitytxt_url": "https://www.brasovcity.ro/.well-known/security.txt",
@@ -288,7 +281,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": ""
   },
   {
@@ -297,9 +289,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.certsign.ro/",
-    "policy_url": null,
     "organization_url": "https://www.certsign.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@certsign.ro",
     "securitytxt_url": "https://www.certsign.ro/security.txt",
@@ -325,7 +317,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "CSIRT reporting contact via security.txt (file expired 2024-06-03); no testing authorization is stated."
   },
   {
@@ -334,9 +325,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://citatepedia.ro/",
-    "policy_url": null,
     "organization_url": "https://citatepedia.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "lucian.velea@lexica.ro",
     "securitytxt_url": "https://citatepedia.ro/security.txt",
@@ -361,7 +352,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact via security.txt only; no testing authorization is stated."
   },
   {
@@ -370,9 +360,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.clausweb.ro/",
-    "policy_url": null,
     "organization_url": "https://www.clausweb.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@clausweb.ro",
     "securitytxt_url": "https://www.clausweb.ro/.well-known/security.txt",
@@ -399,7 +389,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact via security.txt only; no testing authorization is stated."
   },
   {
@@ -408,9 +397,9 @@
     "country_code": "RO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cnas.ro/",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "suport.site@cnas.gov.ro",
     "securitytxt_url": "https://cnas.ro/.well-known/security.txt",
@@ -436,7 +425,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact via security.txt only; no testing authorization is stated."
   },
   {
@@ -445,9 +433,9 @@
     "country_code": "RO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.cnpp.ro/",
-    "policy_url": null,
     "organization_url": "https://www.cnpp.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@cnpp.ro",
     "securitytxt_url": "https://www.cnpp.ro/.well-known/security.txt",
@@ -473,7 +461,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact via security.txt only; no testing authorization is stated."
   },
   {
@@ -482,9 +469,9 @@
     "country_code": "RO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://comunadezna.ro/",
-    "policy_url": null,
     "organization_url": "https://www.comunadezna.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "stefan.milea@faxmedia.ro",
     "securitytxt_url": "https://www.comunadezna.ro/.well-known/security.txt",
@@ -510,7 +497,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for Comuna Dezna via security.txt; no testing authorization stated."
   },
   {
@@ -519,9 +505,9 @@
     "country_code": "RO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://comunadumesti.ro/",
-    "policy_url": null,
     "organization_url": "https://comunadumesti.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@comunadumesti.ro",
     "securitytxt_url": "https://comunadumesti.ro/.well-known/security.txt",
@@ -547,7 +533,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for Comuna Dumesti via security.txt; no testing authorization stated."
   },
   {
@@ -556,9 +541,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.dictie.ro/",
-    "policy_url": null,
     "organization_url": "https://www.dictie.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@dictie.ro",
     "securitytxt_url": "https://www.dictie.ro/.well-known/security.txt",
@@ -584,7 +569,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact via security.txt only; no testing authorization is stated."
   },
   {
@@ -593,9 +577,9 @@
     "country_code": "RO",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://pnrisc.dnsc.ro",
-    "policy_url": null,
     "organization_url": "https://pnrisc.dnsc.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -619,7 +603,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National Directorate for Cyber Security contact; vulnerability coordination channel; operational reporting mechanism."
   },
   {
@@ -628,9 +611,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://doctorulzilei.ro/",
-    "policy_url": null,
     "organization_url": "https://www.doctorulzilei.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@doctorulzilei.ro",
     "securitytxt_url": "https://doctorulzilei.ro/.well-known/security.txt",
@@ -656,7 +639,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for Doctorul Zilei via security.txt; the linked policy page returned 404 and no testing authorization is stated."
   },
   {
@@ -665,9 +647,9 @@
     "country_code": "RO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://app.dspbihor.gov.ro",
-    "policy_url": null,
     "organization_url": "https://www.gov.ro/",
+    "policy_url": "https://app.dspbihor.gov.ro",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@citymanager.online",
     "securitytxt_url": null,
@@ -692,7 +674,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "unknown; county public-health directorate security.txt pointing to a vendor contact (admin@citymanager.online); verify it is an official channel before sending details; passive-findings channel"
   },
   {
@@ -701,9 +682,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ediconnect.ro/",
-    "policy_url": null,
     "organization_url": "https://www.ediconnect.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.ediconnect.ro/contact",
     "contact_email": "security@ediconnect.ro",
     "securitytxt_url": "https://www.ediconnect.ro/.well-known/security.txt",
@@ -729,7 +710,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security reporting contact via security.txt; the linked contact page is a general contact and demo form, and no testing authorization is stated."
   },
   {
@@ -738,9 +718,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://ejobs.ro/",
-    "policy_url": null,
     "organization_url": "https://www.ejobs.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ejobsgroup.ro",
     "securitytxt_url": "https://ejobs.ro/.well-known/security.txt",
@@ -765,7 +745,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for eJobs via security.txt; no testing authorization stated."
   },
   {
@@ -774,9 +753,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://galantom.ro/",
-    "policy_url": null,
     "organization_url": "https://galantom.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@galantom.ro",
     "securitytxt_url": "https://galantom.ro/.well-known/security.txt",
@@ -802,7 +781,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Galantom publishes a security.txt reporting contact. No testing authorization is stated, so this is a reporting channel only."
   },
   {
@@ -811,9 +789,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://gorgova.ro/",
-    "policy_url": null,
     "organization_url": "https://gorgova.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@gorgova.ro",
     "securitytxt_url": "https://gorgova.ro/.well-known/security.txt",
@@ -838,7 +816,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Gorgova publishes a security.txt reporting contact. No testing authorization is stated, so this is a reporting channel only."
   },
   {
@@ -847,9 +824,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://growee.ai/trust",
-    "policy_url": null,
     "organization_url": "https://growee.ai/",
+    "policy_url": "https://growee.ai/trust",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -873,7 +850,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "discovery credit on request; cross-tenant/RBAC targets; very low competition"
   },
   {
@@ -882,9 +858,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://imobiliare.ro/",
-    "policy_url": null,
     "organization_url": "https://www.imobiliare.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@imobiliare.ro",
     "securitytxt_url": "https://www.imobiliare.ro/.well-known/security.txt",
@@ -910,7 +886,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for Imobiliare.ro via security.txt; no testing authorization stated."
   },
   {
@@ -919,9 +894,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://infomusic.ro/",
-    "policy_url": null,
     "organization_url": "https://www.infomusic.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@infomusic.ro",
     "securitytxt_url": "https://www.infomusic.ro/security.txt",
@@ -946,7 +921,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for InfoMusic.ro via security.txt; no testing authorization stated."
   },
   {
@@ -955,9 +929,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://listafirme.ro/",
-    "policy_url": null,
     "organization_url": "https://listafirme.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "office@listafirme.ro",
     "securitytxt_url": "https://listafirme.ro/.well-known/security.txt",
@@ -986,7 +960,6 @@
       "description": "Written authorization must be requested before performing active security testing."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "ListaFirme.ro security.txt welcomes vulnerability reports, states there is no bug bounty or monetary reward, and does not authorize security testing without written authorization."
   },
   {
@@ -995,9 +968,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.mariuspavel.ro/",
-    "policy_url": null,
     "organization_url": "https://www.mariuspavel.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@mariuspavel.ro",
     "securitytxt_url": "https://mariuspavel.ro/.well-known/security.txt",
@@ -1023,7 +996,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Wedding photographer in Brasov. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test."
   },
   {
@@ -1032,9 +1004,9 @@
     "country_code": "RO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://sibiu.ro/",
-    "policy_url": null,
     "organization_url": "https://sibiu.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "dnsadmin@sibiu.ro",
     "securitytxt_url": "https://sibiu.ro/.well-known/security.txt",
@@ -1060,7 +1032,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists two contacts (dnsadmin@sibiu.ro and cic@sibiu.ro); its Policy line points to a data-protection page, not a VDP."
   },
   {
@@ -1069,9 +1040,9 @@
     "country_code": "RO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://antipa.ro/",
-    "policy_url": null,
     "organization_url": "https://antipa.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "forexreview@antipa.ro",
     "securitytxt_url": "https://antipa.ro/.well-known/security.txt",
@@ -1096,7 +1067,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for Muzeul Național de Istorie Naturală Grigore Antipa via security.txt; no testing authorization stated."
   },
   {
@@ -1105,9 +1075,9 @@
     "country_code": "RO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://peles.ro/ro/",
-    "policy_url": null,
     "organization_url": "https://peles.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tibi.leurzeanu@gmail.com",
     "securitytxt_url": "https://peles.ro/.well-known/security.txt",
@@ -1132,7 +1102,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National museum; security.txt lists a personal Gmail contact. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test."
   },
   {
@@ -1141,9 +1110,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.observatorulph.ro/",
-    "policy_url": null,
     "organization_url": "https://www.observatorulph.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "redactie@observatorulph.ro",
     "securitytxt_url": "https://observatorulph.ro/.well-known/security.txt",
@@ -1168,7 +1137,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Prahova local news outlet; security.txt contact is the editorial address. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test."
   },
   {
@@ -1177,9 +1145,9 @@
     "country_code": "RO",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://upit.ro/",
-    "policy_url": null,
     "organization_url": "https://upit.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@upit.ro",
     "securitytxt_url": "https://upit.ro/.well-known/security.txt",
@@ -1204,7 +1172,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Pitești university centre of POLITEHNICA București in Romania. Its security.txt lists a reporting contact and a PGP key. No testing authorization is stated."
   },
   {
@@ -1213,9 +1180,9 @@
     "country_code": "RO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.politiadefrontiera.ro/",
-    "policy_url": null,
     "organization_url": "https://www.politiadefrontiera.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@igpf.ro",
     "securitytxt_url": "https://www.politiadefrontiera.ro/.well-known/security.txt",
@@ -1241,7 +1208,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Romanian Border Police cybersecurity contact. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test."
   },
   {
@@ -1250,9 +1216,9 @@
     "country_code": "RO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://posturi.gov.ro/",
-    "policy_url": null,
     "organization_url": "https://posturi.gov.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "posturi@gov.ro",
     "securitytxt_url": "https://posturi.gov.ro/.well-known/security.txt",
@@ -1278,7 +1244,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Romanian government jobs portal contact. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test."
   },
   {
@@ -1287,9 +1252,9 @@
     "country_code": "RO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://primariatm.ro/",
-    "policy_url": null,
     "organization_url": "https://www.primariatm.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@primariatm.ro",
     "securitytxt_url": "https://www.primariatm.ro/.well-known/security.txt",
@@ -1315,7 +1280,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for Primaria Timisoara via security.txt; no testing authorization stated."
   },
   {
@@ -1324,9 +1288,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://rompetrol.ro/",
-    "policy_url": null,
     "organization_url": "https://www.rompetrol.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ops@cybertech.ro",
     "securitytxt_url": "https://www.rompetrol.ro/security.txt",
@@ -1352,7 +1316,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for Rompetrol via security.txt; no testing authorization stated."
   },
   {
@@ -1361,9 +1324,9 @@
     "country_code": "RO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.senat.ro/",
-    "policy_url": null,
     "organization_url": "https://www.senat.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "servere@senat.ro",
     "securitytxt_url": "https://senat.ro/.well-known/security.txt",
@@ -1389,7 +1352,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Senate of Romania; security.txt Policy and Acknowledgments lines point to the juridic page, which showed no testing invitation. Passive reporting contact published in security.txt only. No testing authorization, scope, or safe harbor is stated; do not test."
   },
   {
@@ -1398,9 +1360,9 @@
     "country_code": "RO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://tncms.ro/",
-    "policy_url": null,
     "organization_url": "https://tncms.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "adminwp@tncms.ro",
     "securitytxt_url": "https://tncms.ro/.well-known/security.txt",
@@ -1426,7 +1388,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Romanian public cultural institution in Craiova. Its security.txt lists a reporting contact; the linked policy page is a privacy policy, not a vulnerability disclosure policy. No testing authorization is stated."
   },
   {
@@ -1435,9 +1396,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://tonica.ro/",
-    "policy_url": null,
     "organization_url": "https://www.tonica.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://tonicagroup.ro/contact",
     "contact_email": "security@tonicagroup.ro",
     "securitytxt_url": "https://tonica.ro/.well-known/security.txt",
@@ -1464,7 +1425,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel for Tonica Group via security.txt; no testing authorization stated."
   },
   {
@@ -1473,9 +1433,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://tradeville.ro/",
-    "policy_url": null,
     "organization_url": "https://tradeville.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@tradeville.ro",
     "securitytxt_url": "https://tradeville.ro/.well-known/security.txt",
@@ -1500,7 +1460,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Romanian investment broker. Its security.txt lists a security reporting contact only. No testing authorization is stated."
   },
   {
@@ -1509,9 +1468,9 @@
     "country_code": "RO",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://unitbv.ro/",
-    "policy_url": null,
     "organization_url": "https://unitbv.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it@unitbv.ro",
     "securitytxt_url": "https://unitbv.ro/.well-known/security.txt",
@@ -1537,7 +1496,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": ""
   },
   {
@@ -1546,9 +1504,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.versuri.ro/",
-    "policy_url": null,
     "organization_url": "https://www.versuri.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "versurimania@gmail.com",
     "securitytxt_url": "https://www.versuri.ro/.well-known/security.txt",
@@ -1574,7 +1532,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Romanian lyrics website. Its security.txt lists a reporting contact only. No testing authorization is stated."
   },
   {
@@ -1583,9 +1540,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.vexio.ro/",
-    "policy_url": null,
     "organization_url": "https://www.vexio.ro/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "noc@while1.ro",
     "securitytxt_url": "https://www.vexio.ro/security.txt",
@@ -1610,7 +1567,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Romanian company website. Its security.txt lists noc@while1.ro as the reporting contact. No testing authorization is stated."
   },
   {
@@ -1619,9 +1575,9 @@
     "country_code": "RO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.vitalmm.ro/ro/informatii-publice/divulgare-vulnerabilitati",
-    "policy_url": null,
     "organization_url": "https://www.vitalmm.ro/",
+    "policy_url": "https://www.vitalmm.ro/ro/informatii-publice/divulgare-vulnerabilitati",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -1646,7 +1602,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Water and sewerage utility, Baia Mare. Acknowledgment within 7 calendar days, updates every 30 days, 90-day disclosure. Reports may also go to DNSC (anonymity on request). Do NOT test water/SCADA installations or offices. No participant limit."
   }
 ]

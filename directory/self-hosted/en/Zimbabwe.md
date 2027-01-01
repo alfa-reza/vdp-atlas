@@ -17,8 +17,8 @@
 
 ## Companies & platforms (3)
 
-- [Cliff Security Responsible Disclosure](https://www.cliffsecurity.net/)
-- [Erudyt Responsible Disclosure](https://www.erudyt.co.zw/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [Cliff Security Responsible Disclosure](https://www.cliffsecurity.net/legal/vulnerability-disclosure)
+- [Erudyt Responsible Disclosure](https://security.erudyt.co.zw/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 ### Passive reporting channels (1)
 
 > [!WARNING]

@@ -5,9 +5,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.21analytics.co/",
-    "policy_url": null,
     "organization_url": "https://www.21analytics.co/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@21analytics.ch",
     "securitytxt_url": "https://www.21analytics.co/.well-known/security.txt",
@@ -34,7 +34,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -43,9 +42,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.asmobil.ch/de/",
-    "policy_url": null,
     "organization_url": "https://www.asmobil.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it-sec@asmobil.ch",
     "securitytxt_url": "https://www.asmobil.ch/security.txt",
@@ -71,7 +70,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -80,9 +78,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.aargauverkehr.ch/vdp",
-    "policy_url": null,
     "organization_url": "https://www.aargauverkehr.ch/",
+    "policy_url": "https://www.aargauverkehr.ch/vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -107,7 +105,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Regional rail/bus operator (AVA) and subsidiaries, Aargau. Swiss FADP data rules; no phishing, spam, brute force or DoS. Water/operational assets not mentioned. No participant limit stated."
   },
   {
@@ -116,9 +113,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.abraxas.ch/de/vdp",
-    "policy_url": null,
     "organization_url": "https://www.abraxas.ch/",
+    "policy_url": "https://www.abraxas.ch/de/vdp",
+    "program_url": null,
     "contact_url": "https://www.abraxas.ch/vdp/",
     "contact_email": "servicedesk@abraxas.ch",
     "securitytxt_url": "https://abraxas.ch/.well-known/security.txt",
@@ -145,7 +142,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "VDP for public-facing Abraxas systems with a hall of fame; check the official policy for scope and rules."
   },
   {
@@ -154,9 +150,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://abuse.ch/",
-    "policy_url": null,
     "organization_url": "https://abuse.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@abuse.ch",
     "securitytxt_url": "https://abuse.ch/.well-known/security.txt",
@@ -182,7 +178,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -191,9 +186,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.adfinis.com/",
-    "policy_url": null,
     "organization_url": "https://www.adfinis.com/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@adfinis.com",
     "securitytxt_url": "https://www.adfinis.com/.well-known/security.txt",
@@ -219,7 +214,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -228,9 +222,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.alpiq.com/",
-    "policy_url": null,
     "organization_url": "https://www.alpiq.com/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerabilities@alpiq.com",
     "securitytxt_url": "https://www.alpiq.com/.well-known/security.txt",
@@ -256,7 +250,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -265,9 +258,9 @@
     "country_code": "CH",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.antiphishing.ch/",
-    "policy_url": null,
     "organization_url": "https://www.antiphishing.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incidents@govcert.ch",
     "securitytxt_url": "https://www.antiphishing.ch//.well-known/security.txt",
@@ -296,7 +289,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -305,9 +297,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.apfelkiste.ch/",
-    "policy_url": null,
     "organization_url": "https://www.apfelkiste.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@apfelkiste.ch",
     "securitytxt_url": "https://www.apfelkiste.ch/security.txt",
@@ -332,7 +324,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -341,9 +332,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://asa.ch/",
-    "policy_url": null,
     "organization_url": "https://asa.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@asa.ch",
     "securitytxt_url": "https://asa.ch/.well-known/security.txt",
@@ -372,7 +363,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -381,9 +371,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.atzmaennig.ch/",
-    "policy_url": null,
     "organization_url": "https://www.atzmaennig.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "digital@stuiq.ch",
     "securitytxt_url": "https://www.atzmaennig.ch/.well-known/security.txt",
@@ -409,7 +399,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -418,9 +407,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://authress.io/app/#/disclosure",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": "https://authress.io/app/#/disclosure",
+    "program_url": null,
     "contact_url": "https://authress.io/app/#/disclosure",
     "contact_email": null,
     "securitytxt_url": "https://authress.io/.well-known/security.txt",
@@ -445,7 +434,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Swiss authorization SaaS headquartered in Winterthur with a disclosure page and security.txt. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -454,9 +442,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.axa.ch/",
-    "policy_url": null,
     "organization_url": "https://www.axa.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://cert.axa/",
     "contact_email": null,
     "securitytxt_url": "https://www.axa.ch/.well-known/security.txt",
@@ -481,7 +469,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -490,9 +477,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.baerkarrer.ch/",
-    "policy_url": null,
     "organization_url": "https://www.baerkarrer.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@baerkarrer.ch",
     "securitytxt_url": "https://baerkarrer.ch/.well-known/security.txt",
@@ -519,7 +506,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -528,9 +514,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bauhaus.ch/",
-    "policy_url": null,
     "organization_url": "https://www.bauhaus.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security.txt@bahag.com",
     "securitytxt_url": "https://www.bauhaus.ch/.well-known/security.txt",
@@ -558,7 +544,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -567,9 +552,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bdo.ch/",
-    "policy_url": null,
     "organization_url": "https://www.bdo.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@bdo.ch",
     "securitytxt_url": "https://www.bdo.ch/getmedia/5ec4829b-79c2-4afd-90a1-8fb401659a34/security.txt",
@@ -596,45 +581,43 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
+    "id": "ch-berner-fachhochschule",
+    "name": "Berner Fachhochschule (BFH)",
+    "country_code": "CH",
     "category": "university",
+    "program_type": "active",
+    "organization_url": "https://www.bfh.ch/",
+    "policy_url": "https://www.bfh.ch/de/rechtliches/rechtliche-hinweise/vulnerability-disclosure-management/",
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "vulnerability.disclosure@bfh.ch",
+    "securitytxt_url": "https://www.bfh.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bfh.ch"
+    ],
     "channels": [
       "email",
       "security_txt"
     ],
-    "contact_email": "vulnerability.disclosure@bfh.ch",
-    "contact_url": null,
-    "country_code": "CH",
-    "domains": [
-      "bfh.ch"
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Wenn eine Schwachstelle in Bezug auf die Systeme der BFH innerhalb der obgenannten Regeln und in gutem Glauben ohne betrügerische oder schädigende Absicht gemeldet wird, wird die BFH keine zivil- oder strafrechtlichen Schritte gegen Sie einleiten.",
+    "recognition": [
+      "none"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "ch-berner-fachhochschule",
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "DE",
       "EN"
     ],
-    "name": "Berner Fachhochschule (BFH)",
-    "notes": "Coordinated vulnerability disclosure programme run by BFH; the policy promises no civil or criminal action for good-faith reports and states the programme currently offers no compensation.",
-    "official_url": "https://www.bfh.ch/",
-    "pgp_key_url": null,
-    "policy_url": "https://www.bfh.ch/de/rechtliches/rechtliche-hinweise/vulnerability-disclosure-management/",
-    "organization_url": "https://www.bfh.ch/",
-    "program_type": "active",
-    "recognition": [
-      "none"
-    ],
     "restriction": null,
-    "reward": "none",
-    "reward_details": null,
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Wenn eine Schwachstelle in Bezug auf die Systeme der BFH innerhalb der obgenannten Regeln und in gutem Glauben ohne betrügerische oder schädigende Absicht gemeldet wird, wird die BFH keine zivil- oder strafrechtlichen Schritte gegen Sie einleiten.",
-    "securitytxt_url": "https://www.bfh.ch/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "source": "vdp-atlas",
+    "notes": "Coordinated vulnerability disclosure programme run by BFH; the policy promises no civil or criminal action for good-faith reports and states the programme currently offers no compensation."
   },
   {
     "id": "ch-berner-kantonalbank",
@@ -642,9 +625,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bekb.ch/",
-    "policy_url": null,
     "organization_url": "https://www.bekb.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info-sicherheit@bekb.ch",
     "securitytxt_url": "https://www.bekb.ch/.well-known/security.txt",
@@ -670,7 +653,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -679,9 +661,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bernmobil.ch/de/headerfooterquicklinks/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.bernmobil.ch/",
+    "policy_url": "https://www.bernmobil.ch/de/headerfooterquicklinks/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it-support@bernmobil.ch",
     "securitytxt_url": "https://www.bernmobil.ch/security.txt",
@@ -707,7 +689,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Disclosure policy is linked from the security.txt, but its text was not in the local evidence; treated as a reporting contact with no testing authorization stated."
   },
   {
@@ -716,9 +697,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bithawk.ch/",
-    "policy_url": null,
     "organization_url": "https://www.bithawk.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability@bithawk.ch",
     "securitytxt_url": "https://www.bithawk.ch/assets/Security.txt",
@@ -744,7 +725,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -753,9 +733,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.blkb.ch/",
-    "policy_url": null,
     "organization_url": "https://www.blkb.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability@blkb.ch",
     "securitytxt_url": "https://www.blkb.ch/.well-known/security.txt",
@@ -781,7 +761,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -790,9 +769,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.blt.ch/",
-    "policy_url": null,
     "organization_url": "https://www.blt.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@blt.ch",
     "securitytxt_url": "https://www.blt.ch/.well-known/security.txt",
@@ -818,7 +797,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -827,9 +805,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://alltron.ch/",
-    "policy_url": null,
     "organization_url": "https://alltron.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://brackalltron.ch/kontakt",
     "contact_email": "it-security@brackalltron.ch",
     "securitytxt_url": "https://alltron.ch/.well-known/security.txt",
@@ -856,7 +834,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Group security.txt encourages reporting technical vulnerabilities to Brack.Alltron IT security; reporting only, no testing permission stated."
   },
   {
@@ -865,9 +842,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.ag.ch/en/vdp",
-    "policy_url": null,
     "organization_url": "https://www.ag.ch/",
+    "policy_url": "https://www.ag.ch/en/vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -891,7 +868,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Canton-level VDP welcoming international researchers."
   },
   {
@@ -900,9 +876,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.kaio.fin.be.ch/de/start/dienstleistungen/sicherheit/melden-einer-schwachstelle--cvd-.html",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": "https://www.kaio.fin.be.ch/de/start/dienstleistungen/sicherheit/melden-einer-schwachstelle--cvd-.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -926,7 +902,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. official KAIO CVD page with reporting form; rules page (…/rahmenbedingungen-und-regeln--cvd-.html): explicit safe harbor (no civil/criminal steps when the rules are followed), no compensation, anonymous allowed; fastest DACH SLA (ack ≤3 workdays, triage ≤5 workdays, solution coordination ≤60 days); no HoF"
   },
   {
@@ -935,9 +910,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.ge.ch/en/report-online-security-breach/how-report-vulnerability",
-    "policy_url": null,
     "organization_url": "https://www.ge.ch/",
+    "policy_url": "https://www.ge.ch/en/report-online-security-breach/how-report-vulnerability",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -962,7 +937,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "official disclosure policy (FR: https://www.ge.ch/signaler-faille-securite/comment-signaler-vulnerabilite): allow a reasonable time to fix before disclosure, do not disclose to third parties before the fix; scope = Geneva cantonal administration services; aimed at cybersecurity specialists and vigilant citizens; acknowledgement with estimated processing time ≤3 workdays; no safe-harbor promise"
   },
   {
@@ -971,9 +945,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.jura.ch/scripts/index.aspx?idn=12853",
-    "policy_url": null,
     "organization_url": "https://www.jura.ch/",
+    "policy_url": "https://www.jura.ch/scripts/index.aspx?idn=12853",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -999,7 +973,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": true,
     "notes": "Open to international researchers. name credit with consent + CVE coordination; formal bilingual CVD: ack ≤5 workdays, triage ≤10, remediation coordination ≤60 days; anonymous allowed; small French-speaking canton, very low competition; possible reward eligibility via Bug Bounty Switzerland (see PAID)"
   },
   {
@@ -1008,9 +981,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://vs.ch/vdp",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": "https://vs.ch/vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security-incidents@vs.ch",
     "securitytxt_url": null,
@@ -1034,7 +1007,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. no credit promised; ask explicitly; official VDP for all cantonal digital assets, 90-day publication embargo; security-incidents@vs.ch; test very conservatively, no non-prosecution clause"
   },
   {
@@ -1043,9 +1015,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.ti.ch/",
-    "policy_url": null,
     "organization_url": "https://www.ti.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ti.ch",
     "securitytxt_url": "https://www.ti.ch/.well-known/security.txt",
@@ -1073,7 +1045,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -1082,9 +1053,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://caravan24.ch/",
-    "policy_url": null,
     "organization_url": "https://www.caravan24.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ayon.ch",
     "securitytxt_url": "https://caravan24.ch/security.txt",
@@ -1110,7 +1081,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt states no bounty programme and gives an email for vulnerability reports; no testing permission stated."
   },
   {
@@ -1119,9 +1089,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.centrepatronal.ch/",
-    "policy_url": null,
     "organization_url": "https://www.centrepatronal.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it@centrepatronal.ch",
     "securitytxt_url": "https://www.centrepatronal.ch/.well-known/security.txt",
@@ -1147,7 +1117,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1156,9 +1125,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://security.web.cern.ch/home/en/cvd.shtml",
-    "policy_url": null,
     "organization_url": "https://cern.ch/",
+    "policy_url": "https://security.web.cern.ch/home/en/cvd.shtml",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "Computer.Security@cern.ch",
     "securitytxt_url": null,
@@ -1183,7 +1152,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Check the official policy for current scope and rules."
   },
   {
@@ -1192,9 +1160,9 @@
     "country_code": "CH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://junginstitut.ch/",
-    "policy_url": null,
     "organization_url": "https://junginstitut.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@tocco.ch",
     "securitytxt_url": "https://junginstitut.ch/.well-known/security.txt",
@@ -1219,7 +1187,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -1228,9 +1195,9 @@
     "country_code": "CH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.chuv.ch/fr/",
-    "policy_url": null,
     "organization_url": "https://www.chuv.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@chuv.ch",
     "securitytxt_url": "https://chuv.ch/.well-known/security.txt",
@@ -1256,7 +1223,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1265,9 +1231,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.ville-geneve.ch/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "rssi.dsic@geneve.ch",
     "securitytxt_url": "https://www.ville-geneve.ch/.well-known/security.txt",
@@ -1294,7 +1260,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt published by the city with the contact of its information security officer."
   },
   {
@@ -1303,9 +1268,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.lausanne.ch/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "securite.informatique@lausanne.ch",
     "securitytxt_url": "https://www.lausanne.ch/.well-known/security.txt",
@@ -1331,7 +1296,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt encourages reporting of technical vulnerabilities to the city IT security unit."
   },
   {
@@ -1340,9 +1304,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.stadt-zuerich.ch/de/service/vulnerability-disclosure-program.html",
-    "policy_url": null,
     "organization_url": "https://www.stadt-zuerich.ch/",
+    "policy_url": "https://www.stadt-zuerich.ch/de/service/vulnerability-disclosure-program.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -1366,7 +1330,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Municipal VDP with explicit safe harbor stated in policy."
   },
   {
@@ -1375,9 +1338,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://ckw.ch/",
-    "policy_url": null,
     "organization_url": "https://www.ckw.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "itsecurity@ckw.ch",
     "securitytxt_url": "https://ckw.ch/.well-known/security.txt",
@@ -1403,7 +1366,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1412,9 +1374,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.cloudscale.ch/en",
-    "policy_url": null,
     "organization_url": "https://www.cloudscale.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@cloudscale.ch",
     "securitytxt_url": "https://www.cloudscale.ch/.well-known/security.txt",
@@ -1440,7 +1402,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1449,9 +1410,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.concordia.ch/de.html",
-    "policy_url": null,
     "organization_url": "https://www.concordia.ch/",
+    "policy_url": null,
+    "program_url": "https://www.concordia.ch/de.html",
     "contact_url": null,
     "contact_email": "csirt@concordia.ch",
     "securitytxt_url": "https://www.concordia.ch/.well-known/security.txt",
@@ -1479,7 +1440,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; the security.txt states there is no bug bounty programme or rewards, and no testing authorization is stated."
   },
   {
@@ -1488,9 +1448,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.interdiscount.ch/",
-    "policy_url": null,
     "organization_url": "https://www.interdiscount.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@coop.ch",
     "securitytxt_url": "https://www.interdiscount.ch/.well-known/security.txt",
@@ -1518,7 +1478,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Group security.txt gives a Coop reporting contact and routes reports via a platform; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -1527,9 +1486,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.crans-montana.ch/securitypolicy",
-    "policy_url": null,
     "organization_url": "https://www.crans-montana.ch/",
+    "policy_url": "https://www.crans-montana.ch/securitypolicy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "openbugbounty@crans-montana.ch",
     "securitytxt_url": "https://www.crans-montana.ch/security.txt",
@@ -1555,7 +1514,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security policy welcomes good faith vulnerability reporting under stated rules; check the official policy for scope and limits."
   },
   {
@@ -1564,9 +1522,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.css.ch/de/privatkunden.html",
-    "policy_url": null,
     "organization_url": "https://www.css.ch/",
+    "policy_url": null,
+    "program_url": "https://www.css.ch/de/privatkunden.html",
     "contact_url": null,
     "contact_email": "security@css.ch",
     "securitytxt_url": "https://www.css.ch/.well-known/security.txt",
@@ -1592,7 +1550,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; the security.txt states there is no bug bounty programme or rewards, and no testing authorization is stated."
   },
   {
@@ -1601,9 +1558,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.cyon.ch/",
-    "policy_url": null,
     "organization_url": "https://www.cyon.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@cyon.ch",
     "securitytxt_url": "https://cyon.ch/.well-known/security.txt",
@@ -1629,7 +1586,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1638,9 +1594,9 @@
     "country_code": "CH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://idsia.usi-supsi.ch/",
-    "policy_url": null,
     "organization_url": "https://idsia.usi-supsi.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sicurezza@supsi.ch",
     "securitytxt_url": "https://idsia.ch/.well-known/security.txt",
@@ -1666,7 +1622,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -1675,9 +1630,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.datenschutzpartner.ch/",
-    "policy_url": null,
     "organization_url": "https://www.datenschutzpartner.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@datenschutzpartner.ch",
     "securitytxt_url": "https://www.datenschutzpartner.ch/.well-known/security.txt",
@@ -1703,7 +1658,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1712,9 +1666,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://digicomp.ch/",
-    "policy_url": null,
     "organization_url": "https://digicomp.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@digicomp.ch",
     "securitytxt_url": "https://digicomp.ch/.well-known/security.txt",
@@ -1741,7 +1695,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1750,9 +1703,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.digitale-gesellschaft.ch/",
-    "policy_url": null,
     "organization_url": "https://www.digitale-gesellschaft.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "office@digitale-gesellschaft.ch",
     "securitytxt_url": "https://digitale-gesellschaft.ch/.well-known/security.txt",
@@ -1779,7 +1732,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1788,9 +1740,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.digitec.ch/security",
-    "policy_url": null,
     "organization_url": "https://www.digitec.ch/",
+    "policy_url": "https://www.digitec.ch/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability@digitecgalaxus.ch",
     "securitytxt_url": "https://www.digitec.ch/.well-known/security.txt",
@@ -1816,7 +1768,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "VDP inviting external researchers to test in-scope systems under the policy rules; no paid bug bounty, non-monetary recognition may be given."
   },
   {
@@ -1825,9 +1776,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://dnip.ch/",
-    "policy_url": null,
     "organization_url": "https://dnip.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "redaktion@dnip.ch",
     "securitytxt_url": "https://dnip.ch/.well-known/security.txt",
@@ -1853,7 +1804,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1862,9 +1812,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.dq-solutions.ch/de/dq-selection-rubriken",
-    "policy_url": null,
     "organization_url": "https://www.dq-solutions.ch/",
+    "policy_url": null,
+    "program_url": "https://www.dq-solutions.ch/de/dq-selection-rubriken",
     "contact_url": null,
     "contact_email": "security@dq-solutions.ch",
     "securitytxt_url": "https://dq-solutions.ch/.well-known/security.txt",
@@ -1890,7 +1840,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1899,9 +1848,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://ea-foundation.org/security-policy/",
-    "policy_url": null,
     "organization_url": "https://ea-foundation.org/",
+    "policy_url": "https://ea-foundation.org/security-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ea-foundation.org",
     "securitytxt_url": null,
@@ -1925,7 +1874,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "The Effective Altruism Foundation is a nonprofit headquartered in Basel, Switzerland. Listed in diodb as full safe harbor (unverified)."
   },
   {
@@ -1934,9 +1882,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ebas.ch/",
-    "policy_url": null,
     "organization_url": "https://www.ebas.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.ebas.ch/contact",
     "contact_email": null,
     "securitytxt_url": "https://ebas.ch/.well-known/security.txt",
@@ -1964,7 +1912,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1973,9 +1920,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ebl.ch/de/",
-    "policy_url": null,
     "organization_url": "https://www.ebl.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ebl.ch",
     "securitytxt_url": "https://www.ebl.ch/.well-known/security.txt",
@@ -2001,7 +1948,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Own CSIRT reporting contact only in this entry; no testing authorization is stated in the security.txt evidence."
   },
   {
@@ -2010,9 +1956,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.educa.ch/de",
-    "policy_url": null,
     "organization_url": "https://www.educa.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@educa.ch",
     "securitytxt_url": "https://www.educa.ch/.well-known/security.txt",
@@ -2039,7 +1985,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2048,9 +1993,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.egk.ch/de",
-    "policy_url": null,
     "organization_url": "https://www.egk.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://egk.atlassian.net/servicedesk/customer/portal",
     "contact_email": "helpdesk@egk.ch",
     "securitytxt_url": "https://www.egk.ch/.well-known/security.txt",
@@ -2077,7 +2022,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2086,9 +2030,9 @@
     "country_code": "CH",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.finma.ch/",
-    "policy_url": null,
     "organization_url": "https://www.finma.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@finma.ch",
     "securitytxt_url": "https://www.finma.ch/.well-known/security.txt",
@@ -2116,7 +2060,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2125,9 +2068,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.elca.ch/",
-    "policy_url": null,
     "organization_url": "https://www.elca.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.elca.ch/en/contact",
     "contact_email": "security@elca.ch",
     "securitytxt_url": "https://www.elca.ch/.well-known/security.txt",
@@ -2155,7 +2098,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt states there is no formal bug bounty program yet and reports are assessed case by case. No testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2164,9 +2106,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.ewz.ch/de/private.html",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": "https://www.ewz.ch/de/private.html",
     "contact_url": null,
     "contact_email": "security@zuerich.ch",
     "securitytxt_url": "https://ewz.ch/.well-known/security.txt",
@@ -2192,7 +2134,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2201,9 +2142,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ekz.ch/de/angebote.html",
-    "policy_url": null,
     "organization_url": "https://www.ekz.ch/",
+    "policy_url": null,
+    "program_url": "https://www.ekz.ch/de/angebote.html",
     "contact_url": null,
     "contact_email": "ir@ekz.ch",
     "securitytxt_url": "https://www.ekz.ch/.well-known/security.txt",
@@ -2228,7 +2169,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2237,9 +2177,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.energie360.ch/de/",
-    "policy_url": null,
     "organization_url": "https://www.energie360.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "informationsecurity@energie360.ch",
     "securitytxt_url": "https://www.energie360.ch/.well-known/security.txt",
@@ -2265,7 +2205,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2274,9 +2213,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://enjoymedia.ch/",
-    "policy_url": null,
     "organization_url": "https://enjoymedia.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@enjoymedia.ch",
     "securitytxt_url": "https://enjoymedia.ch/.well-known/security.txt",
@@ -2304,45 +2243,43 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt asks for responsible vulnerability reports to its own contact; no testing invitation stated."
   },
   {
+    "id": "ch-epfl",
+    "name": "EPFL (École polytechnique fédérale de Lausanne)",
+    "country_code": "CH",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://www.epfl.ch/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.epfl.ch/campus/services/en/it-services/security-it/",
+    "contact_email": "security@epfl.ch",
+    "securitytxt_url": "https://www.epfl.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "epfl.ch"
+    ],
     "channels": [
       "email",
       "security_txt"
     ],
-    "contact_email": "security@epfl.ch",
-    "contact_url": "https://www.epfl.ch/campus/services/en/it-services/security-it/",
-    "country_code": "CH",
-    "domains": [
-      "epfl.ch"
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "ch-epfl",
+    "reward": "unknown",
+    "reward_details": null,
     "languages": [
       "EN",
       "FR"
     ],
-    "name": "EPFL (École polytechnique fédérale de Lausanne)",
-    "notes": "The IT security page is marked 'For community members only' and the EPFL security.txt publishes security@epfl.ch (Expires 2026-01-02). A 2016 EPFL news item mentioned a possible discretionary reward for first reports by EPFL students. No safe harbor statement found.",
-    "official_url": "https://www.epfl.ch/campus/services/en/it-services/security-it/",
-    "pgp_key_url": null,
-    "policy_url": null,
-    "organization_url": "https://www.epfl.ch/",
-    "program_type": "passive",
-    "recognition": [
-      "none"
-    ],
     "restriction": null,
-    "reward": "unknown",
-    "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": "https://www.epfl.ch/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "source": "vdp-atlas",
+    "notes": "The IT security page is marked 'For community members only' and the EPFL security.txt publishes security@epfl.ch (Expires 2026-01-02). A 2016 EPFL news item mentioned a possible discretionary reward for first reports by EPFL students. No safe harbor statement found."
   },
   {
     "id": "ch-ephj",
@@ -2350,9 +2287,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ephj.ch/",
-    "policy_url": null,
     "organization_url": "https://www.ephj.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@easyfairs.com",
     "securitytxt_url": "https://www.ephj.ch/.well-known/security.txt",
@@ -2377,7 +2314,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2386,9 +2322,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ergon.ch/",
-    "policy_url": null,
     "organization_url": "https://www.ergon.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ergon.ch",
     "securitytxt_url": "https://www.ergon.ch/.well-known/security.txt",
@@ -2413,7 +2349,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2422,9 +2357,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.eta.ch/en/",
-    "policy_url": null,
     "organization_url": "https://www.eta.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.eta.ch/vdp",
     "contact_email": null,
     "securitytxt_url": "https://www.eta.ch/.well-known/security.txt",
@@ -2449,7 +2384,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2458,9 +2392,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.etavis.ch/",
-    "policy_url": null,
     "organization_url": "https://www.etavis.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@vinci-energies.com",
     "securitytxt_url": "https://www.etavis.ch/.well-known/security.txt",
@@ -2486,7 +2420,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2495,9 +2428,9 @@
     "country_code": "CH",
     "category": "university",
     "program_type": "active",
-    "official_url": "https://www.ethz.ch/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.ethz.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ethz.ch",
     "securitytxt_url": "https://www.ethz.ch/.well-known/security.txt",
@@ -2523,7 +2456,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "reclassified from passive: the official security.txt (expires 2028-01-31) invites reports (\"we encourage you to report it to us\") under a Vulnerability Disclosure Policy (https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf) run by the CISEC unit; explicitly no bug bounties and no accreditation offered. Confirm the policy's safe-harbor wording live before active testing"
   },
   {
@@ -2532,9 +2464,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.etools.ch/",
-    "policy_url": null,
     "organization_url": "https://www.etools.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sschmid@comcepta.com",
     "securitytxt_url": "https://www.etools.ch/security.txt",
@@ -2560,7 +2492,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2569,9 +2500,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.eve-rave.ch/",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "siteadmin@eve-rave.ch",
     "securitytxt_url": "https://eve-rave.ch/.well-known/security.txt",
@@ -2596,7 +2527,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2605,9 +2535,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ewl-luzern.ch/",
-    "policy_url": null,
     "organization_url": "https://www.ewl-luzern.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "rfc9116@ewl-luzern.ch",
     "securitytxt_url": "https://www.ewl-luzern.ch/.well-known/security.txt",
@@ -2633,7 +2563,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2642,9 +2571,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.exoscale.com/security/",
-    "policy_url": null,
     "organization_url": "https://www.exoscale.com/",
+    "policy_url": "https://www.exoscale.com/security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@exoscale.com",
     "securitytxt_url": null,
@@ -2668,7 +2597,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Swiss cloud provider Exoscale maintains a security page for vulnerability reporting."
   },
   {
@@ -2677,9 +2605,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.expertsuisse.ch/",
-    "policy_url": null,
     "organization_url": "https://expertsuisse.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@instride.ch",
     "securitytxt_url": "https://expertsuisse.ch/.well-known/security.txt",
@@ -2705,45 +2633,43 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
+    "id": "ch-ffhs-fernfachhochschule",
+    "name": "Fernfachhochschule Schweiz (FFHS)",
+    "country_code": "CH",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": null,
+    "policy_url": "https://www.ffhs.ch/.well-known/vdp.txt",
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "security@ffhs.ch",
+    "securitytxt_url": "https://www.ffhs.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ffhs.ch"
+    ],
     "channels": [
       "email",
       "security_txt"
     ],
-    "contact_email": "security@ffhs.ch",
-    "contact_url": null,
-    "country_code": "CH",
-    "domains": [
-      "ffhs.ch"
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "ch-ffhs-fernfachhochschule",
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "DE",
       "EN"
     ],
-    "name": "Fernfachhochschule Schweiz (FFHS)",
-    "notes": "Signed security.txt from the Swiss Distance University of Applied Sciences pointing to its own CVD policy. The policy says it does not grant permission to conduct security testing against FFHS systems and that FFHS has no bug bounty and pays no financial reward.",
-    "official_url": "https://www.ffhs.ch/",
-    "pgp_key_url": null,
-    "policy_url": "https://www.ffhs.ch/.well-known/vdp.txt",
-    "organization_url": null,
-    "program_type": "passive",
-    "recognition": [
-      "none"
-    ],
     "restriction": null,
-    "reward": "none",
-    "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": "https://www.ffhs.ch/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "source": "vdp-atlas",
+    "notes": "Signed security.txt from the Swiss Distance University of Applied Sciences pointing to its own CVD policy. The policy says it does not grant permission to conduct security testing against FFHS systems and that FFHS has no bug bounty and pays no financial reward."
   },
   {
     "id": "ch-financescout24",
@@ -2751,9 +2677,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.financescout24.ch/",
-    "policy_url": null,
     "organization_url": "https://www.financescout24.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@financescout24.ch",
     "securitytxt_url": "https://www.financescout24.ch/security.txt",
@@ -2778,7 +2704,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2787,9 +2712,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.flumroc.ch/de/",
-    "policy_url": null,
     "organization_url": "https://www.flumroc.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@opten.ch",
     "securitytxt_url": "https://flumroc.ch/.well-known/security.txt",
@@ -2815,7 +2740,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2824,9 +2748,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.fondation-barry.ch/fr/",
-    "policy_url": null,
     "organization_url": "https://www.fondation-barry.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@fondation-barry.ch",
     "securitytxt_url": "https://fondation-barry.ch/.well-known/security.txt",
@@ -2854,7 +2778,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2863,9 +2786,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.fondationbeyeler.ch/en",
-    "policy_url": null,
     "organization_url": "https://www.fondationbeyeler.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "dev@henne-ordnung.de",
     "securitytxt_url": "https://www.fondationbeyeler.ch/.well-known/security.txt",
@@ -2891,7 +2814,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2900,9 +2822,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.fundraiso.ch/de",
-    "policy_url": null,
     "organization_url": "https://www.fundraiso.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.fundraiso.com/en/contact",
     "contact_email": "security@fundraiso.com",
     "securitytxt_url": "https://www.fundraiso.ch/.well-known/security.txt",
@@ -2929,7 +2851,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2938,9 +2859,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.galaxus.ch/security",
-    "policy_url": null,
     "organization_url": "https://www.galaxus.ch/",
+    "policy_url": "https://www.galaxus.ch/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability@galaxus.ch",
     "securitytxt_url": null,
@@ -2966,7 +2887,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Coordinated vulnerability disclosure policy inviting good-faith research and reports under stated conditions."
   },
   {
@@ -2975,9 +2895,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.galaxyweb.ch/",
-    "policy_url": null,
     "organization_url": "https://www.galaxyweb.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@galaxyweb.ch",
     "securitytxt_url": "https://www.galaxyweb.ch/.well-known/security.txt",
@@ -3003,7 +2923,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3012,9 +2931,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ghisler.com/",
-    "policy_url": null,
     "organization_url": "https://www.ghisler.com/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@ghisler.com",
     "securitytxt_url": "https://ghisler.ch/security.txt",
@@ -3040,7 +2959,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt gives an own support email and acknowledgements page; reporting only, no testing permission stated."
   },
   {
@@ -3049,9 +2967,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.glueckskette.ch/",
-    "policy_url": null,
     "organization_url": "https://www.glueckskette.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ideative.ch",
     "securitytxt_url": "https://glueckskette.ch/.well-known/security.txt",
@@ -3077,7 +2995,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3086,9 +3003,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://glamos.ch/",
-    "policy_url": null,
     "organization_url": "https://glamos.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@meteotest.ch",
     "securitytxt_url": "https://glamos.ch/.well-known/security.txt",
@@ -3114,7 +3031,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3123,9 +3039,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://gruene.ch/",
-    "policy_url": null,
     "organization_url": "https://gruene.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@gruene.ch",
     "securitytxt_url": "https://gruene.ch/.well-known/security.txt",
@@ -3152,7 +3068,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3161,9 +3076,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.grandcasinobaden.ch/",
-    "policy_url": null,
     "organization_url": "https://www.grandcasinobaden.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "Security@scbgroup.com",
     "securitytxt_url": "https://www.grandcasinobaden.ch/.well-known/security.txt",
@@ -3189,7 +3104,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3198,9 +3112,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.grande-dixence.ch/fr/",
-    "policy_url": null,
     "organization_url": "https://www.grande-dixence.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@grande-dixence.ch",
     "securitytxt_url": "https://grande-dixence.ch/.well-known/security.txt",
@@ -3228,7 +3142,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3237,9 +3150,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.green.ch/fileadmin/user_upload/Rechtliches/security/18_2024-10_Policy_External_Penetration_Testing-PUBLIC.pdf",
-    "policy_url": null,
     "organization_url": "https://www.green.ch/",
+    "policy_url": "https://www.green.ch/fileadmin/user_upload/Rechtliches/security/18_2024-10_Policy_External_Penetration_Testing-PUBLIC.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@green.ch",
     "securitytxt_url": "https://www.green.ch/.well-known/security.txt",
@@ -3268,7 +3181,6 @@
       "description": "Penetration test scope and limitations must be defined in advance with Green; the policy welcomes customers to test parts of its infrastructure under those rules."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "External penetration testing policy welcomes customers to conduct security tests on parts of Green infrastructure, with scope defined in advance; check the official policy before any testing."
   },
   {
@@ -3277,9 +3189,9 @@
     "country_code": "CH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.hepvs.ch/fr/",
-    "policy_url": null,
     "organization_url": "https://www.hepvs.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "st-maurice@hepvs.ch",
     "securitytxt_url": "https://hepvs.ch/.well-known/security.txt",
@@ -3305,7 +3217,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3314,9 +3225,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.hin.ch/de/index.cfm",
-    "policy_url": null,
     "organization_url": "https://www.hin.ch/",
+    "policy_url": null,
+    "program_url": "https://www.hin.ch/de/index.cfm",
     "contact_url": null,
     "contact_email": "security@hin.ch",
     "securitytxt_url": "https://www.hin.ch/.well-known/security.txt",
@@ -3344,7 +3255,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3353,9 +3263,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.helsana.ch/de/private.html",
-    "policy_url": null,
     "organization_url": "https://www.helsana.ch/",
+    "policy_url": null,
+    "program_url": "https://www.helsana.ch/de/private.html",
     "contact_url": null,
     "contact_email": "vulnerabilities@helsana.ch",
     "securitytxt_url": "https://www.helsana.ch/.well-known/security.txt",
@@ -3381,7 +3291,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt states there is no bug bounty program and no bounty can be paid. No testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3390,9 +3299,9 @@
     "country_code": "CH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://sinfo.hefr.ch/fr/annonce-dune-faille-ou-divulgation-coordonnee-dune-vulnerabilite-cvd/",
-    "policy_url": null,
     "organization_url": "https://hefr.ch/",
+    "policy_url": "https://sinfo.hefr.ch/fr/annonce-dune-faille-ou-divulgation-coordonnee-dune-vulnerabilite-cvd/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersec-incident@hefr.ch",
     "securitytxt_url": "https://hefr.ch/.well-known/security.txt",
@@ -3421,7 +3330,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "CVD policy covers reporting and thanks reporters, states no financial reward, and prohibits unauthorised penetration testing. No testing is authorised."
   },
   {
@@ -3430,9 +3338,9 @@
     "country_code": "CH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.hslu.ch/de-ch/",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": "https://www.hslu.ch/de-ch/",
     "contact_url": null,
     "contact_email": "security_issue@hslu.ch",
     "securitytxt_url": "https://www.hslu.ch/.well-known/security.txt/",
@@ -3457,7 +3365,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3466,9 +3373,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.hostpoint.ch/bugbounty/",
-    "policy_url": null,
     "organization_url": "https://www.hostpoint.ch/",
+    "policy_url": "https://www.hostpoint.ch/bugbounty/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "rd@hostpoint.ch",
     "securitytxt_url": "https://www.hostpoint.ch/.well-known/security.txt",
@@ -3494,7 +3401,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official bug bounty page invites reports, promises no legal consequences for responsible reporting, and may pay a financial reward case by case."
   },
   {
@@ -3503,9 +3409,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.hotelleriesuisse.ch/de/",
-    "policy_url": null,
     "organization_url": "https://www.hotelleriesuisse.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@rtp.ch",
     "securitytxt_url": "https://www.hotelleriesuisse.ch/.well-known/security.txt",
@@ -3531,7 +3437,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3540,9 +3445,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.hotelplan.ch/",
-    "policy_url": null,
     "organization_url": "https://www.hotelplan.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@dertour.ch",
     "securitytxt_url": "https://www.hotelplan.ch/.well-known/security.txt",
@@ -3568,7 +3473,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3577,9 +3481,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.hbl.ch/de/private/",
-    "policy_url": null,
     "organization_url": "https://www.hbl.ch/",
+    "policy_url": null,
+    "program_url": "https://www.hbl.ch/de/private/",
     "contact_url": null,
     "contact_email": "security@hbl.ch",
     "securitytxt_url": "https://www.hbl.ch/.well-known/security.txt",
@@ -3605,7 +3509,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3614,9 +3517,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.immerda.ch/",
-    "policy_url": null,
     "organization_url": "https://www.immerda.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@immerda.ch",
     "securitytxt_url": "https://www.immerda.ch/.well-known/security.txt",
@@ -3641,7 +3544,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3650,9 +3552,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.infoguard.ch/de/",
-    "policy_url": null,
     "organization_url": "https://www.infoguard.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "investigations@infoguard.ch",
     "securitytxt_url": "https://www.infoguard.ch/.well-known/security.txt",
@@ -3678,7 +3580,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3687,9 +3588,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://inselgruppe.ch/de/",
-    "policy_url": null,
     "organization_url": "https://inselgruppe.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@insel.ch",
     "securitytxt_url": "https://inselgruppe.ch/.well-known/security.txt",
@@ -3716,7 +3617,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3725,9 +3625,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://ipng.ch/",
-    "policy_url": null,
     "organization_url": "https://ipng.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://ipng.ch/s/contact/",
     "contact_email": "info@ipng.ch",
     "securitytxt_url": "https://ipng.ch/.well-known/security.txt",
@@ -3755,7 +3655,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3764,9 +3663,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.isolutions.ch/",
-    "policy_url": null,
     "organization_url": "https://www.isolutions.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ciso@isolutions.ch",
     "securitytxt_url": "https://www.isolutions.ch/security.txt",
@@ -3792,7 +3691,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -3801,9 +3699,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://iudexnc.ai/security/vulnerability-disclosure",
-    "policy_url": null,
     "organization_url": "https://iudexnc.ai/",
+    "policy_url": "https://iudexnc.ai/security/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security-notifications@iudexnc.ai",
     "securitytxt_url": "https://iudexnc.ai/.well-known/security.txt",
@@ -3832,7 +3730,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Decision-support software for legal-protection insurers; policy references Swiss law. Explicit safe harbour, 90-day coordinated disclosure window, no bounty, public credit on request. Test only own accounts and data; no test accounts provided."
   },
   {
@@ -3841,9 +3738,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.iway.ch/",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@iway.ch",
     "securitytxt_url": "https://iway.ch/.well-known/security.txt",
@@ -3869,7 +3766,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official security.txt welcomes responsible security research under its reporting guidelines; no bug bounty or monetary reward is offered."
   },
   {
@@ -3878,9 +3774,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.iwb.ch/",
-    "policy_url": null,
     "organization_url": "https://www.iwb.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "iwb@soc.khost.ch",
     "securitytxt_url": "https://www.iwb.ch/.well-known/security.txt",
@@ -3906,7 +3802,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2026-01-01; confirm the contact is still monitored."
   },
   {
@@ -3915,9 +3810,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.jobcloud.ch/",
-    "policy_url": null,
     "organization_url": "https://www.jobcloud.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@jobcloud.ch",
     "securitytxt_url": "https://www.jobcloud.ch/.well-known/security.txt",
@@ -3944,7 +3839,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -3953,9 +3847,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.bs.ch/",
-    "policy_url": null,
     "organization_url": "https://www.bs.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "internet.it@bs.ch",
     "securitytxt_url": "https://www.bs.ch/.well-known/security.txt",
@@ -3981,7 +3875,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt expired at the end of 2025; reporting contact only, no testing authorization is stated."
   },
   {
@@ -3990,9 +3883,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.fr.ch/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.fr.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.fr.ch/dfin/sitel/contact",
     "contact_email": "security@fr.ch",
     "securitytxt_url": "https://www.fr.ch/.well-known/security.txt",
@@ -4019,7 +3912,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt published by the canton with a security contact and a contact page."
   },
   {
@@ -4028,9 +3920,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.gr.ch/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.gr.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@gr.ch",
     "securitytxt_url": "https://www.gr.ch/.well-known/security.txt",
@@ -4056,7 +3948,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt published by the canton with its own security contact address."
   },
   {
@@ -4065,9 +3956,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://informatik.lu.ch/vdp",
-    "policy_url": null,
     "organization_url": "https://informatik.lu.ch/",
+    "policy_url": "https://informatik.lu.ch/vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "itsecurity@lu.ch",
     "securitytxt_url": "https://www.lu.ch/.well-known/security.txt",
@@ -4095,7 +3986,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Scope covers publicly reachable systems under *.lu.ch, *.edulu.ch and *.sluz.ch. DoS, social engineering, brute force, data modification and bulk data extraction are prohibited."
   },
   {
@@ -4104,9 +3994,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.ne.ch/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sien.securite@ne.ch",
     "securitytxt_url": "https://www.ne.ch/.well-known/security.txt",
@@ -4131,7 +4021,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt points to a public PGP key and a hall of fame."
   },
   {
@@ -4140,9 +4029,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.sz.ch/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.sz.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incidents.afi@sz.ch",
     "securitytxt_url": "https://www.sz.ch/.well-known/security.txt",
@@ -4168,7 +4057,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. no recognition promised; official cantonal security.txt (incidents.afi@sz.ch), expires 2026-12-31; re-check before use; passive-findings channel"
   },
   {
@@ -4177,9 +4065,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.sg.ch/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.sg.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cms.sk@sg.ch",
     "securitytxt_url": "https://www.sg.ch/.well-known/security.txt",
@@ -4206,7 +4094,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. Appreciation only, explicitly no monetary compensation; official cantonal security.txt (cms.sk@sg.ch), valid to 2027-11-01; passive-findings channel; this security.txt route grants no testing permission and no safe harbor. Separately, the canton runs paid bug-bounty programs for critical applications (e.g. E-Login, VOTING suite via Abraxas) with safe harbor terms: https://www.sg.ch/wirtschaft-arbeit/informatik/bugbounty.html"
   },
   {
@@ -4215,9 +4102,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.vd.ch/.well-known/security.txt",
-    "policy_url": "https://vd.ch/vdp",
     "organization_url": "https://www.vd.ch/",
+    "policy_url": "https://vd.ch/vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "securite.ssi@vd.ch",
     "securitytxt_url": "https://www.vd.ch/.well-known/security.txt",
@@ -4243,7 +4130,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt points to a VDP at vd.ch/vdp and to securite.ssi@vd.ch; the policy page could not be read by the crawler."
   },
   {
@@ -4252,9 +4138,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.zg.ch/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://zg.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://zg.ch/de/finanzdirektion/amt-fuer-informatik-und-organisation/it-sicherheit#CISO",
     "contact_email": "it.security@zg.ch",
     "securitytxt_url": "https://www.zg.ch/.well-known/security.txt",
@@ -4280,7 +4166,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt asks researchers to report technical vulnerabilities to the cantonal IT security organisation."
   },
   {
@@ -4289,9 +4174,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.ksa.ch/",
-    "policy_url": null,
     "organization_url": "https://www.ksa.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ksa@soc.khost.ch",
     "securitytxt_url": "https://www.ksa.ch/.well-known/security.txt",
@@ -4317,7 +4202,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -4326,9 +4210,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.ksbl.ch/",
-    "policy_url": null,
     "organization_url": "https://www.ksbl.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ksbl.it-security@ksbl.ch",
     "securitytxt_url": "https://www.ksbl.ch/.well-known/security.txt",
@@ -4354,7 +4238,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -4363,9 +4246,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.ksgr.ch/",
-    "policy_url": null,
     "organization_url": "https://www.ksgr.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ksgr@soc.khost.ch",
     "securitytxt_url": "https://ksgr.ch/.well-known/security.txt",
@@ -4391,7 +4274,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -4400,9 +4282,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.ksw.ch/",
-    "policy_url": null,
     "organization_url": "https://www.ksw.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability@ksw.ch",
     "securitytxt_url": "https://www.ksw.ch/.well-known/security.txt",
@@ -4428,7 +4310,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -4437,9 +4318,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://kibag.ch/",
-    "policy_url": null,
     "organization_url": "https://kibag.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it@kibag.ch",
     "securitytxt_url": "https://kibag.ch/.well-known/security.txt",
@@ -4465,7 +4346,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -4474,9 +4354,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.klett.ch/",
-    "policy_url": null,
     "organization_url": "https://www.klett.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@h2g.ch",
     "securitytxt_url": "https://www.klett.ch/security.txt",
@@ -4501,7 +4381,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -4510,9 +4389,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.konsumentenschutz.ch/",
-    "policy_url": null,
     "organization_url": "https://www.konsumentenschutz.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "l.jucker@konsumentenschutz.ch",
     "securitytxt_url": "https://www.konsumentenschutz.ch/.well-known/security.txt",
@@ -4539,7 +4418,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -4548,9 +4426,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.grimselstrom.ch/",
-    "policy_url": null,
     "organization_url": "https://www.grimselstrom.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "found_incident@kwo.ch",
     "securitytxt_url": "https://www.grimselstrom.ch/.well-known/security.txt",
@@ -4577,7 +4455,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -4586,9 +4463,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.kuoni.ch/",
-    "policy_url": null,
     "organization_url": "https://www.kuoni.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@dertour.ch",
     "securitytxt_url": "https://www.kuoni.ch/.well-known/security.txt",
@@ -4615,7 +4492,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -4624,9 +4500,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.holz-bois-legno.ch/de",
-    "policy_url": null,
     "organization_url": "https://www.holz-bois-legno.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://dachcom.atlassian.net/servicedesk/customer/portals",
     "contact_email": "support@dachcom.ch",
     "securitytxt_url": "https://www.holz-bois-legno.ch/.well-known/security.txt",
@@ -4653,7 +4529,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -4662,9 +4537,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.liarumantscha.ch/",
-    "policy_url": null,
     "organization_url": "https://www.liarumantscha.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@soul.media",
     "securitytxt_url": "https://www.liarumantscha.ch/.well-known/security.txt",
@@ -4690,7 +4565,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -4699,9 +4573,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.liip.ch/en/security-bug-bounty",
-    "policy_url": null,
     "organization_url": "https://www.liip.ch/",
+    "policy_url": "https://www.liip.ch/en/security-bug-bounty",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@liip.ch",
     "securitytxt_url": "https://www.liip.ch/.well-known/security.txt",
@@ -4732,7 +4606,6 @@
       "description": "Register by email and wait for written confirmation before any active testing; automated tools and AI agents need explicit approval."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Bug bounty for registered and confirmed testing only; check the official policy for scope, rate limits and rules."
   },
   {
@@ -4741,9 +4614,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.lindenhofgruppe.ch/",
-    "policy_url": null,
     "organization_url": "https://www.lindenhofgruppe.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@lindenhofgruppe.ch",
     "securitytxt_url": "https://lindenhofgruppe.ch/.well-known/security.txt",
@@ -4769,7 +4642,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting policy in security.txt with responsible-testing limits; it expressly grants no authorization or immunity from legal action, so no testing permission is stated."
   },
   {
@@ -4778,9 +4650,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.locarnofestival.ch/",
-    "policy_url": null,
     "organization_url": "https://www.locarnofestival.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@locarnofestival.ch",
     "securitytxt_url": "https://www.locarnofestival.ch/.well-known/security.txt",
@@ -4806,7 +4678,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -4815,9 +4686,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.luks.ch/",
-    "policy_url": null,
     "organization_url": "https://www.luks.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cms@luks.ch",
     "securitytxt_url": "https://www.luks.ch/.well-known/security.txt",
@@ -4843,7 +4714,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -4852,9 +4722,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.lups.ch/",
-    "policy_url": null,
     "organization_url": "https://www.lups.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incidents@lups.ch",
     "securitytxt_url": "https://lups.ch/.well-known/security.txt",
@@ -4882,7 +4752,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2025-12-31; confirm the contact is still monitored."
   },
   {
@@ -4891,9 +4760,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.medespoir.ch/",
-    "policy_url": null,
     "organization_url": "https://www.medespoir.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@medespoir.ch",
     "securitytxt_url": "https://www.medespoir.ch/.well-known/security.txt",
@@ -4920,7 +4789,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -4929,9 +4797,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://meteotest.ch/",
-    "policy_url": null,
     "organization_url": "https://meteotest.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@meteotest.ch",
     "securitytxt_url": "https://meteotest.ch/.well-known/security.txt",
@@ -4957,7 +4825,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -4966,9 +4833,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.migros.ch/",
-    "policy_url": null,
     "organization_url": "https://www.migros.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://privacy.migros.ch/en/it-security.html",
     "contact_email": null,
     "securitytxt_url": "https://migros.ch/.well-known/security.txt",
@@ -5009,7 +4876,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Migros group IT security contact page listed in security.txt across group domains; no testing permission is stated in the evidence."
   },
   {
@@ -5018,9 +4884,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.migrosbank.ch/",
-    "policy_url": null,
     "organization_url": "https://www.migrosbank.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "securityresearch@migrosbank.ch",
     "securitytxt_url": "https://www.migrosbank.ch/dam/downloads/de/rechtliches/security.txt",
@@ -5045,7 +4911,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2025-12-31; confirm the contact is still monitored."
   },
   {
@@ -5054,9 +4919,9 @@
     "country_code": "CH",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.mobilesport.ch/",
-    "policy_url": null,
     "organization_url": "https://www.mobilesport.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it@comotive.ch",
     "securitytxt_url": "https://www.mobilesport.ch/.well-known/security.txt",
@@ -5082,7 +4947,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -5091,9 +4955,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://moltrust.ch/",
-    "policy_url": null,
     "organization_url": "https://moltrust.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "hello@moltrust.ch",
     "securitytxt_url": "https://moltrust.ch/.well-known/security.txt",
@@ -5119,7 +4983,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -5128,9 +4991,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.mots-croises.ch/",
-    "policy_url": null,
     "organization_url": "https://www.mots-croises.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@archisoft.ch",
     "securitytxt_url": "https://www.mots-croises.ch/.well-known/security.txt",
@@ -5156,7 +5019,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -5165,9 +5027,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.nagra.ch/richtlinie-zur-offenlegung-von-schwachstellen-vulnerability-disclosure-policy-vdp",
-    "policy_url": null,
     "organization_url": "https://www.nagra.ch/",
+    "policy_url": "https://www.nagra.ch/richtlinie-zur-offenlegung-von-schwachstellen-vulnerability-disclosure-policy-vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incidents@nagra.ch",
     "securitytxt_url": "https://nagra.ch/.well-known/security.txt",
@@ -5193,7 +5055,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt encourages reporting discovered vulnerabilities and links a VDP policy; policy text was not fetched, so no testing permission is claimed."
   },
   {
@@ -5202,9 +5063,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.nexplore.ch/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.nexplore.ch/",
+    "policy_url": "https://www.nexplore.ch/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@nexplore.ch",
     "securitytxt_url": "https://www.nexplore.ch/.well-known/security.txt",
@@ -5230,7 +5091,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official disclosure policy invites vulnerability reports, states no compensation, and gives no safe harbor; no testing permission is stated. Security.txt expired 2025-12-01."
   },
   {
@@ -5239,9 +5099,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://nine.ch/",
-    "policy_url": null,
     "organization_url": "https://nine.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@nine.ch",
     "securitytxt_url": "https://nine.ch/.well-known/security.txt",
@@ -5267,7 +5127,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -5276,9 +5135,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.oneplus.ch/",
-    "policy_url": null,
     "organization_url": "https://www.oneplus.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "infosec@chmedia.ch",
     "securitytxt_url": "https://www.oneplus.ch/security.txt",
@@ -5303,7 +5162,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists the CH Media CSIRT email for security incidents; no testing permission is stated in the evidence."
   },
   {
@@ -5312,9 +5170,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://outnow.ch/",
-    "policy_url": null,
     "organization_url": "https://outnow.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@outnow.ch",
     "securitytxt_url": "https://outnow.ch/.well-known/security.txt",
@@ -5340,7 +5198,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2024-07-07; confirm the contact is still monitored."
   },
   {
@@ -5349,9 +5206,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ovomaltine.ch/",
-    "policy_url": null,
     "organization_url": "https://www.ovomaltine.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@wander.ch",
     "securitytxt_url": "https://www.ovomaltine.ch/.well-known/security.txt",
@@ -5378,7 +5235,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2026-03-31; confirm the contact is still monitored."
   },
   {
@@ -5387,9 +5243,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.pax.ch/de",
-    "policy_url": null,
     "organization_url": "https://www.pax.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it-security@pax.ch",
     "securitytxt_url": "https://www.pax.ch/security.txt",
@@ -5415,7 +5271,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -5424,9 +5279,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.pdgr.ch/",
-    "policy_url": null,
     "organization_url": "https://www.pdgr.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it-sec@pdgr.ch",
     "securitytxt_url": "https://pdgr.ch/.well-known/security.txt",
@@ -5452,7 +5307,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -5461,9 +5315,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://perfactive.ch/",
-    "policy_url": null,
     "organization_url": "https://perfactive.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://perfactive.ch/contact",
     "contact_email": null,
     "securitytxt_url": "https://perfactive.ch/.well-known/security.txt",
@@ -5488,7 +5342,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -5497,9 +5350,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.piratenpartei.ch/",
-    "policy_url": null,
     "organization_url": "https://www.piratenpartei.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@piratenpartei.ch",
     "securitytxt_url": "https://www.piratenpartei.ch/.well-known/security.txt",
@@ -5526,7 +5379,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -5535,9 +5387,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://plan-les-ouates.ch/",
-    "policy_url": null,
     "organization_url": "https://plan-les-ouates.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "informatique@plan-les-ouates.ch",
     "securitytxt_url": "https://plan-les-ouates.ch/.well-known/security.txt",
@@ -5563,7 +5415,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -5572,9 +5423,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.pmodwrc.ch/",
-    "policy_url": null,
     "organization_url": "https://www.pmodwrc.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it-alerts@pmodwrc.ch",
     "securitytxt_url": "https://www.pmodwrc.ch/.well-known/security.txt",
@@ -5600,7 +5451,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt expired in 2024 but lists an own reporting contact; no testing permission is stated."
   },
   {
@@ -5609,9 +5459,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.pocketpc.ch/magazin/security-policy/",
-    "policy_url": null,
     "organization_url": "https://www.pocketpc.ch/",
+    "policy_url": "https://www.pocketpc.ch/magazin/security-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "impressum@pocketpc.ch",
     "securitytxt_url": "https://www.pocketpc.ch/.well-known/security.txt",
@@ -5638,7 +5488,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security policy welcomes vulnerability reports by email, states there is no bug bounty, and forbids harmful testing; no testing invitation."
   },
   {
@@ -5647,9 +5496,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://pomona.ch/",
-    "policy_url": null,
     "organization_url": "https://pomona.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@pomino.ch",
     "securitytxt_url": "https://pomona.ch/.well-known/security.txt",
@@ -5675,7 +5524,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Operator security.txt for pomona.ch and rro.ch lists an own reporting contact; no testing permission is stated."
   },
   {
@@ -5684,9 +5532,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://vdp.post.ch/p/Information-Security",
-    "policy_url": null,
     "organization_url": "https://www.post.ch/",
+    "policy_url": "https://vdp.post.ch/p/Information-Security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@post.ch",
     "securitytxt_url": "https://www.post.ch/.well-known/security.txt",
@@ -5718,7 +5566,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "VDP inviting reports on Swiss Post products and public-facing services under the policy rules, with explicit safe harbor for compliant activities."
   },
   {
@@ -5727,9 +5574,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.postfinance.ch/de/privat.html",
-    "policy_url": null,
     "organization_url": "https://www.postfinance.ch/",
+    "policy_url": null,
+    "program_url": "https://www.postfinance.ch/de/privat.html",
     "contact_url": null,
     "contact_email": "security@postfinance.ch",
     "securitytxt_url": "https://www.postfinance.ch/.well-known/security.txt",
@@ -5755,7 +5602,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -5764,9 +5610,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://riverty.com/security-policy/",
-    "policy_url": null,
     "organization_url": "https://powerpay.ch/",
+    "policy_url": "https://riverty.com/security-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vuln-disclosure@riverty.com",
     "securitytxt_url": "https://powerpay.ch/.well-known/security.txt",
@@ -5791,7 +5637,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Riverty security policy encourages responsible vulnerability reports by email and forbids exploitation; reporting only, no testing invitation stated."
   },
   {
@@ -5800,9 +5645,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://trust.prem.io/resources?s=2zwuwfh6h7lpg8blrbbi4&name=vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://prem.io/",
+    "policy_url": "https://trust.prem.io/resources?s=2zwuwfh6h7lpg8blrbbi4&name=vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@premai.io",
     "securitytxt_url": "https://www.premai.io/.well-known/security.txt",
@@ -5827,7 +5672,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Prem AI builds sovereign AI products; its security.txt lists a security contact and trust center policy. Reporting channel only; no permission to test is stated."
   },
   {
@@ -5836,9 +5680,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.primeo-energie.ch/",
-    "policy_url": null,
     "organization_url": "https://www.primeo-energie.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "servicedesk@primeo-energie.ch",
     "securitytxt_url": "https://www.primeo-energie.ch/.well-known/security.txt",
@@ -5864,7 +5708,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -5873,9 +5716,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.qoqa.ch/fr",
-    "policy_url": null,
     "organization_url": "https://www.qoqa.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@qoqa.ch",
     "securitytxt_url": "https://www.qoqa.ch/.well-known/security.txt",
@@ -5901,7 +5744,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -5910,9 +5752,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.radio24.ch/",
-    "policy_url": null,
     "organization_url": "https://www.radio24.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "infosec@chmedia.ch",
     "securitytxt_url": "https://www.radio24.ch/.well-known/security.txt",
@@ -5941,7 +5783,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "CH Media radio domains share a CSIRT email for security incidents; vulnerability reports are directed to a managed platform programme that is not catalogued here; no testing permission is stated."
   },
   {
@@ -5950,9 +5791,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.rbs.ch/",
-    "policy_url": null,
     "organization_url": "https://www.rbs.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sicherheit.ict@rbs.ch",
     "securitytxt_url": "https://www.rbs.ch/.well-known/security.txt",
@@ -5978,7 +5819,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -5987,9 +5827,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.redguard.ch/",
-    "policy_url": null,
     "organization_url": "https://www.redguard.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@redguard.ch",
     "securitytxt_url": "https://www.redguard.ch/.well-known/security.txt",
@@ -6015,7 +5855,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -6024,9 +5863,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.regiondentsdumidi.ch/",
-    "policy_url": null,
     "organization_url": "https://www.regiondentsdumidi.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@rddm.ch",
     "securitytxt_url": "https://regiondentsdumidi.ch/.well-known/security.txt",
@@ -6053,7 +5892,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -6062,9 +5900,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://reka.ch/de",
-    "policy_url": null,
     "organization_url": "https://reka.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "servicedesk@reka.ch",
     "securitytxt_url": "https://reka.ch/.well-known/security.txt",
@@ -6090,7 +5928,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -6099,9 +5936,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.republik.ch/",
-    "policy_url": null,
     "organization_url": "https://www.republik.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.republik.ch/security",
     "contact_email": "security@republik.ch",
     "securitytxt_url": "https://republik.ch/.well-known/security.txt",
@@ -6126,7 +5963,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt expired in 2023 but lists own reporting contacts; no testing permission is stated."
   },
   {
@@ -6135,9 +5971,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.retraitespopulaires.ch/",
-    "policy_url": null,
     "organization_url": "https://www.retraitespopulaires.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "inf-equipe-client@retraitespopulaires.ch",
     "securitytxt_url": "https://www.retraitespopulaires.ch/.well-known/security.txt",
@@ -6163,7 +5999,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -6172,9 +6007,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.rhb.ch/de/",
-    "policy_url": null,
     "organization_url": "https://www.rhb.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it-support@rhb.ch",
     "securitytxt_url": "https://www.rhb.ch/.well-known/security.txt",
@@ -6200,7 +6035,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -6209,9 +6043,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.rts.ch/",
-    "policy_url": null,
     "organization_url": "https://www.rts.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "websecurity@rts.ch",
     "securitytxt_url": "https://www.rts.ch/.well-known/security.txt",
@@ -6237,7 +6071,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt expired at the end of 2025 but lists an own reporting contact; no testing permission is stated."
   },
   {
@@ -6246,9 +6079,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ruag.ch/",
-    "policy_url": null,
     "organization_url": "https://www.ruag.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sec-ops@ruag.ch",
     "securitytxt_url": "https://www.ruag.ch/.well-known/security.txt",
@@ -6274,7 +6107,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt encourages reporting technical vulnerabilities to RUAG security operations; reporting only, no testing permission stated."
   },
   {
@@ -6283,9 +6115,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.saint-bernard.ch/",
-    "policy_url": null,
     "organization_url": "https://www.saint-bernard.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@saint-bernard.ch",
     "securitytxt_url": "https://www.saint-bernard.ch/.well-known/security.txt",
@@ -6313,7 +6145,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -6322,9 +6153,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://sanitastroesch.ch/",
-    "policy_url": null,
     "organization_url": "https://www.sanitastroesch.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@saint-gobain.com",
     "securitytxt_url": "https://www.sanitastroesch.ch/.well-known/security.txt",
@@ -6350,7 +6181,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists the Saint-Gobain group CSIRT as reporting contact; no testing permission is stated."
   },
   {
@@ -6359,9 +6189,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.lakelucerne.ch/",
-    "policy_url": null,
     "organization_url": "https://www.lakelucerne.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "marketing@lakelucerne.ch",
     "securitytxt_url": "https://www.lakelucerne.ch/.well-known/security.txt",
@@ -6388,7 +6218,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -6397,9 +6226,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.swissbanking.ch/de",
-    "policy_url": null,
     "organization_url": "https://www.swissbanking.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "informatik@sba.ch",
     "securitytxt_url": "https://www.swissbanking.ch/.well-known/security.txt",
@@ -6424,7 +6253,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Schweizerische Bankiervereinigung (Swiss Banking); no invitation or permission for security testing is stated."
   },
   {
@@ -6433,9 +6261,9 @@
     "country_code": "CH",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.nationalmuseum.ch/",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://dachcom.atlassian.net/servicedesk/customer/portals",
     "contact_email": "support@dachcom.ch",
     "securitytxt_url": "https://www.nationalmuseum.ch/.well-known/security.txt",
@@ -6463,7 +6291,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -6472,9 +6299,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://myscience.ch/",
-    "policy_url": null,
     "organization_url": "https://www.myscience.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.scimetrica.com/contact",
     "contact_email": null,
     "securitytxt_url": "https://myscience.ch/.well-known/security.txt",
@@ -6502,7 +6329,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Operator-wide security.txt for Scimetrica websites gives a central contact page; reporting only, no testing permission stated."
   },
   {
@@ -6511,9 +6337,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.scip.ch/?bugbounty",
-    "policy_url": null,
     "organization_url": "https://www.scip.ch/",
+    "policy_url": "https://www.scip.ch/?bugbounty",
+    "program_url": null,
     "contact_url": "https://www.scip.ch/?contact",
     "contact_email": "info@scip.ch",
     "securitytxt_url": "https://scip.ch/.well-known/security.txt",
@@ -6539,7 +6365,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official bug bounty page invites vulnerability reports in scip services with discretionary rewards; no safe harbor promise was found in the readable policy text."
   },
   {
@@ -6548,9 +6373,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://scnat.ch/",
-    "policy_url": null,
     "organization_url": "https://scnat.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@scnat.ch",
     "securitytxt_url": "https://scnat.ch/.well-known/security.txt",
@@ -6579,7 +6404,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "SCNAT security.txt lists a reporting contact also used by the Swiss Physical Society member site; no testing permission is stated."
   },
   {
@@ -6588,9 +6412,9 @@
     "country_code": "CH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.supsi.ch/",
-    "policy_url": null,
     "organization_url": "https://www.supsi.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sicurezza@supsi.ch",
     "securitytxt_url": "https://supsi.ch/.well-known/security.txt",
@@ -6616,7 +6440,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Scuola universitaria professionale della Svizzera italiana (SUPSI); no invitation or permission for security testing is stated."
   },
   {
@@ -6625,9 +6448,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.seantis.ch/security",
-    "policy_url": null,
     "organization_url": "https://www.seantis.ch/",
+    "policy_url": "https://www.seantis.ch/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@seantis.ch",
     "securitytxt_url": "https://swissvotes.ch/.well-known/security.txt",
@@ -6653,7 +6476,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Seantis AG VDP referenced from swissvotes.ch security.txt, covering digital assets Seantis owns, operates or maintains, with explicit safe harbor and public acknowledgements; no reward stated."
   },
   {
@@ -6662,9 +6484,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.sgkb.ch/de",
-    "policy_url": null,
     "organization_url": "https://www.sgkb.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bugs@sgkb.ch",
     "securitytxt_url": "https://www.sgkb.ch/.well-known/security.txt",
@@ -6690,7 +6512,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -6699,9 +6520,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.sib.swiss/",
-    "policy_url": null,
     "organization_url": "https://www.sib.swiss/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sibsecurity@sib.swiss",
     "securitytxt_url": "https://www.sib.swiss/.well-known/security.txt",
@@ -6729,7 +6550,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated. Security.txt expired 2025-11-20; confirm the contact is still monitored."
   },
   {
@@ -6738,9 +6558,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://ww2.sig-ge.ch/",
-    "policy_url": null,
     "organization_url": "https://sig-ge.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incidents@sig-ge.ch",
     "securitytxt_url": "https://sig-ge.ch/.well-known/security.txt",
@@ -6766,7 +6586,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt expired in 2024 but names SIG and lists an own incident contact; no testing permission is stated."
   },
   {
@@ -6775,9 +6594,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.siwf.ch/",
-    "policy_url": null,
     "organization_url": "https://www.siwf.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@fmh.ch",
     "securitytxt_url": "https://siwf.ch/.well-known/security.txt",
@@ -6803,7 +6622,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists the FMH security contact for SIWF; no testing permission is stated."
   },
   {
@@ -6812,9 +6630,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.skribble.com/security/disclosure",
-    "policy_url": null,
     "organization_url": "https://www.skribble.com/",
+    "policy_url": "https://www.skribble.com/security/disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@skribble.com",
     "securitytxt_url": null,
@@ -6843,7 +6661,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Check the official policy for current scope and rules."
   },
   {
@@ -6852,9 +6669,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.smood.ch/",
-    "policy_url": null,
     "organization_url": "https://www.smood.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "team.tech-site-reliability@lists.smood.ch",
     "securitytxt_url": "https://www.smood.ch/.well-known/security.txt",
@@ -6880,7 +6697,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -6889,9 +6705,9 @@
     "country_code": "CH",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.snb.ch/en/particular/vdp",
-    "policy_url": null,
     "organization_url": "https://www.snb.ch/",
+    "policy_url": "https://www.snb.ch/en/particular/vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability-disclosure@snb.ch",
     "securitytxt_url": "https://www.snb.ch/.well-known/security.txt",
@@ -6916,7 +6732,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official disclosure policy asks researchers who find a vulnerability to report it by encrypted email; it states no rewards are paid and gives a conditional no-legal-action promise, without inviting testing."
   },
   {
@@ -6925,9 +6740,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.snf.ch/de",
-    "policy_url": null,
     "organization_url": "https://www.snf.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@snf.ch",
     "securitytxt_url": "https://www.snf.ch/.well-known/security.txt",
@@ -6952,7 +6767,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -6961,9 +6775,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://solnet.ch/",
-    "policy_url": null,
     "organization_url": "https://solnet.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@solnet.ch",
     "securitytxt_url": "https://solnet.ch/.well-known/security.txt",
@@ -6989,7 +6803,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt welcomes responsible reports, states no bug bounty or compensation, and explicitly says it does not authorise security testing."
   },
   {
@@ -6998,9 +6811,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.solothurnerspitaeler.ch/",
-    "policy_url": null,
     "organization_url": "https://www.solothurnerspitaeler.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sec-so-12@spital.so.ch",
     "securitytxt_url": "https://www.solothurnerspitaeler.ch/.well-known/security.txt",
@@ -7028,7 +6841,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -7037,9 +6849,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.sportintegrity.ch/",
-    "policy_url": null,
     "organization_url": "https://www.sportintegrity.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@sportintegrity.ch",
     "securitytxt_url": "https://www.sportintegrity.ch/.well-known/security.txt",
@@ -7067,7 +6879,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -7076,9 +6887,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.srf.ch/",
-    "policy_url": null,
     "organization_url": "https://www.srf.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it-security@srf.ch",
     "securitytxt_url": "https://www.srf.ch/.well-known/security.txt",
@@ -7106,80 +6917,77 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt expired in November 2026; reporting contact only, no testing authorization is stated."
   },
   {
-    "category": "subnational_government",
-    "channels": [
-      "form"
-    ],
-    "contact_email": null,
-    "contact_url": "https://www.stadtluzern.ch/impressum",
+    "id": "ch-stadt-luzern",
+    "name": "Stadt Luzern",
     "country_code": "CH",
+    "category": "subnational_government",
+    "program_type": "passive",
+    "organization_url": "https://www.stadtluzern.ch/",
+    "policy_url": "https://www.stadtluzern.ch/impressum",
+    "program_url": null,
+    "contact_url": "https://www.stadtluzern.ch/impressum",
+    "contact_email": null,
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
     "domains": [
       "stadtluzern.ch"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "ch-stadt-luzern",
-    "languages": [
-      "DE",
-      "EN"
+    "channels": [
+      "form"
     ],
-    "name": "Stadt Luzern",
-    "notes": "Official imprint page read directly; anyone who finds a vulnerability in a city IT system is asked to report it via the contact form to the Fachstelle Digitale Sicherheit und Privatsphäre; reporting channel only, no testing invitation, scope or safe harbor promise; city entry, distinct from the catalogued Canton of Lucerne program",
-    "official_url": "https://www.stadtluzern.ch",
-    "pgp_key_url": null,
-    "policy_url": "https://www.stadtluzern.ch/impressum",
-    "organization_url": "https://www.stadtluzern.ch/",
-    "program_type": "passive",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
     "reward": "none",
     "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": null,
-    "source": "vdp-atlas"
-  },
-  {
-    "category": "subnational_government",
-    "channels": [
-      "email"
-    ],
-    "contact_email": "it-security@thun.ch",
-    "contact_url": null,
-    "country_code": "CH",
-    "domains": [
-      "thun.ch"
-    ],
-    "featured_beginner": false,
-    "hall_of_fame_url": "https://www.thun.ch/index.php/_rtr/thema2_84964",
-    "id": "ch-stadt-thun",
     "languages": [
       "DE",
       "EN"
     ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "Official imprint page read directly; anyone who finds a vulnerability in a city IT system is asked to report it via the contact form to the Fachstelle Digitale Sicherheit und Privatsphäre; reporting channel only, no testing invitation, scope or safe harbor promise; city entry, distinct from the catalogued Canton of Lucerne program"
+  },
+  {
+    "id": "ch-stadt-thun",
     "name": "Stadt Thun",
-    "notes": "Official VDP page read directly; explicit legal safe harbor for guideline-compliant research; scope covers city systems under thun.ch, findings on www.thun.ch also to csirt@i-web.ch; first response within a week; public Hall of Fame on the policy page with entries from November 2024 and July 2025; no monetary reward stated",
-    "official_url": "https://www.thun.ch",
-    "pgp_key_url": null,
-    "policy_url": "https://www.thun.ch/index.php/_rtr/thema2_84964",
-    "organization_url": "https://www.thun.ch/",
+    "country_code": "CH",
+    "category": "subnational_government",
     "program_type": "active",
+    "organization_url": "https://www.thun.ch/",
+    "policy_url": "https://www.thun.ch/index.php/_rtr/thema2_84964",
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "it-security@thun.ch",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.thun.ch/index.php/_rtr/thema2_84964",
+    "domains": [
+      "thun.ch"
+    ],
+    "channels": [
+      "email"
+    ],
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Actions that comply with the guidelines in this document will be interpreted as authorised access and we will not take legal actions against you.",
     "recognition": [
       "hall_of_fame"
     ],
-    "restriction": null,
     "reward": "none",
     "reward_details": null,
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Actions that comply with the guidelines in this document will be interpreted as authorised access and we will not take legal actions against you.",
-    "securitytxt_url": null,
-    "source": "vdp-atlas"
+    "languages": [
+      "DE",
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "Official VDP page read directly; explicit legal safe harbor for guideline-compliant research; scope covers city systems under thun.ch, findings on www.thun.ch also to csirt@i-web.ch; first response within a week; public Hall of Fame on the policy page with entries from November 2024 and July 2025; no monetary reward stated"
   },
   {
     "id": "ch-stadt-zofingen",
@@ -7187,9 +6995,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.zofingen.ch/",
-    "policy_url": null,
     "organization_url": "https://www.zofingen.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@backslash.ch",
     "securitytxt_url": "https://www.zofingen.ch/.well-known/security.txt",
@@ -7215,7 +7023,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Stadt Zofingen; no invitation or permission for security testing is stated."
   },
   {
@@ -7224,9 +7031,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.casinolocarno.ch/",
-    "policy_url": null,
     "organization_url": "https://www.casinolocarno.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@scbgroup.com",
     "securitytxt_url": "https://www.casinolocarno.ch/.well-known/security.txt",
@@ -7255,7 +7062,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -7264,9 +7070,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://steigerlegal.ch/",
-    "policy_url": null,
     "organization_url": "https://steigerlegal.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "administrator@steigerlegal.ch",
     "securitytxt_url": "https://steigerlegal.ch/.well-known/security.txt",
@@ -7292,7 +7098,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -7301,9 +7106,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://aeis.ch/",
-    "policy_url": null,
     "organization_url": "https://aeis.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "disclosure@aeis.ch",
     "securitytxt_url": "https://aeis.ch/.well-known/security.txt",
@@ -7333,7 +7138,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -7342,9 +7146,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.strom.ch/de",
-    "policy_url": null,
     "organization_url": "https://www.strom.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@strom.ch",
     "securitytxt_url": "https://www.strom.ch/security.txt",
@@ -7369,7 +7173,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -7378,9 +7181,9 @@
     "country_code": "CH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://sumas.ch/",
-    "policy_url": null,
     "organization_url": "https://sumas.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@sumas.ch",
     "securitytxt_url": "https://sumas.ch/.well-known/security.txt",
@@ -7406,7 +7209,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a reporting contact only; no testing permission is stated."
   },
   {
@@ -7415,9 +7217,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.sunrise.ch/de/home",
-    "policy_url": null,
     "organization_url": "https://www.sunrise.ch/",
+    "policy_url": null,
+    "program_url": "https://www.sunrise.ch/de/home",
     "contact_url": null,
     "contact_email": "securityalert@sunrise.net",
     "securitytxt_url": "https://www.sunrise.ch/.well-known/security.txt",
@@ -7443,7 +7245,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Sunrise; no invitation or permission for security testing is stated."
   },
   {
@@ -7452,9 +7253,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.suva.ch/",
-    "policy_url": null,
     "organization_url": "https://www.suva.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.suva.ch/allgemein/security",
     "contact_email": null,
     "securitytxt_url": "https://www.suva.ch/.well-known/security.txt",
@@ -7482,7 +7283,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Suva; no invitation or permission for security testing is stated."
   },
   {
@@ -7491,9 +7291,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.swica.ch/en/about-swica/portrait/overview/data-privacy/vdp",
-    "policy_url": null,
     "organization_url": "https://www.swica.ch/",
+    "policy_url": "https://www.swica.ch/en/about-swica/portrait/overview/data-privacy/vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security-vdp@swica.ch",
     "securitytxt_url": "https://www.swica.ch/.well-known/security.txt",
@@ -7519,7 +7319,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "SWICA VDP for good-faith vulnerability research on swica.ch and sante24.ch, with explicit safe harbor; no reward or recognition stated in the policy evidence."
   },
   {
@@ -7528,9 +7327,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://swissmarketplace.group/vulnerability-disclosure-program/",
-    "policy_url": null,
     "organization_url": "https://swissmarketplace.group/",
+    "policy_url": "https://swissmarketplace.group/vulnerability-disclosure-program/",
+    "program_url": null,
     "contact_url": "https://swissmarketplace.group/vulnerability-disclosure-program/",
     "contact_email": null,
     "securitytxt_url": "https://www.autoscout24.ch/.well-known/security.txt",
@@ -7562,7 +7361,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Group vulnerability disclosure programme page is linked from the security.txt, but its text was not in the local evidence; treated as a reporting channel with no testing authorization stated."
   },
   {
@@ -7571,9 +7369,9 @@
     "country_code": "CH",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.bacs.admin.ch/en/reporting-a-vulnerability",
-    "policy_url": null,
     "organization_url": "https://www.bacs.admin.ch/",
+    "policy_url": "https://www.bacs.admin.ch/en/reporting-a-vulnerability",
+    "program_url": null,
     "contact_url": "https://www.ncsc.admin.ch/ncsc/en/home/infos-fuer/infos-it-spezialisten/themen/schwachstelle-melden.html",
     "contact_email": "vulnerability@ncsc.ch",
     "securitytxt_url": null,
@@ -7598,7 +7396,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Swiss federal cyber security center with an official vulnerability reporting page for IT specialists."
   },
   {
@@ -7607,9 +7404,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.swiss-securitas.com/",
-    "policy_url": null,
     "organization_url": "https://www.swiss-securitas.com/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@securitas.ch",
     "securitytxt_url": "https://www.securiton.ch/.well-known/security.txt",
@@ -7636,7 +7433,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Group security.txt lists CSIRT, PSIRT, abuse and cybersecurity contacts for securitas.ch and securiton.ch; reporting only, no testing permission stated. Distinct from the Swedish Securitas programme."
   },
   {
@@ -7645,9 +7441,9 @@
     "country_code": "CH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.swisstph.ch/",
-    "policy_url": null,
     "organization_url": "https://www.swisstph.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@swisstph.ch",
     "securitytxt_url": "https://www.swisstph.ch/.well-known/security.txt",
@@ -7674,7 +7470,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Swiss Tropical and Public Health Institute (Swiss TPH); no invitation or permission for security testing is stated."
   },
   {
@@ -7683,9 +7478,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://swisstxt.ch/",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt.security@swisstxt.ch",
     "securitytxt_url": "https://swisstxt.ch/.well-known/security.txt",
@@ -7711,7 +7506,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to SWISS TXT; no invitation or permission for security testing is stated."
   },
   {
@@ -7720,9 +7514,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.swisscard.ch/en",
-    "policy_url": null,
     "organization_url": "https://www.swisscard.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@swisscard.ch",
     "securitytxt_url": "https://www.swisscard.ch/.well-known/security.txt",
@@ -7749,7 +7543,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Swisscard AECS; no invitation or permission for security testing is stated."
   },
   {
@@ -7758,9 +7551,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.swisscom.ch/en/about/company/portrait/network/security/bug-bounty.html",
-    "policy_url": null,
     "organization_url": "https://www.swisscom.ch/",
+    "policy_url": "https://www.swisscom.ch/en/about/company/portrait/network/security/bug-bounty.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bug.bounty@swisscom.com",
     "securitytxt_url": null,
@@ -7784,7 +7577,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Swiss telecom operator with a dedicated bug bounty page."
   },
   {
@@ -7793,9 +7585,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://portal.switch.ch/export/sites/default/pub/Switch-CERT/rfc2350_SWITCH.txt",
-    "policy_url": null,
     "organization_url": "https://www.switch.ch/",
+    "policy_url": "https://portal.switch.ch/export/sites/default/pub/Switch-CERT/rfc2350_SWITCH.txt",
+    "program_url": null,
     "contact_url": "https://www.switch.ch/security/contact/",
     "contact_email": null,
     "securitytxt_url": null,
@@ -7819,7 +7611,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Swiss academic network foundation SWITCH and its SWITCH-CERT security contact."
   },
   {
@@ -7828,9 +7619,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.sympany.ch/en.html",
-    "policy_url": null,
     "organization_url": "https://www.sympany.ch/",
+    "policy_url": null,
+    "program_url": "https://www.sympany.ch/en.html",
     "contact_url": null,
     "contact_email": "cybersecurity@sympany.ch",
     "securitytxt_url": "https://www.sympany.ch/.well-known/security.txt",
@@ -7856,7 +7647,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Sympany; no invitation or permission for security testing is stated."
   },
   {
@@ -7865,9 +7655,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://verbier4vallees.ch/en",
-    "policy_url": null,
     "organization_url": "https://verbier4vallees.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tvcsc@televerbier.ch",
     "securitytxt_url": "https://verbier4vallees.ch/.well-known/security.txt",
@@ -7892,7 +7682,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Téléverbier SA; no invitation or permission for security testing is stated."
   },
   {
@@ -7901,9 +7690,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.thurbo.ch/",
-    "policy_url": null,
     "organization_url": "https://www.thurbo.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "hallo@thurbo.ch",
     "securitytxt_url": "https://www.thurbo.ch/.well-known/security.txt",
@@ -7929,7 +7718,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Thurbo AG; no invitation or permission for security testing is stated."
   },
   {
@@ -7938,9 +7726,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ticketcorner.ch/",
-    "policy_url": null,
     "organization_url": "https://www.ticketcorner.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "itsecurity@eventim.de",
     "securitytxt_url": "https://ticketcorner.ch/.well-known/security.txt",
@@ -7966,7 +7754,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ticketcorner security.txt lists the parent CTS Eventim IT security contact; reporting channel only, no permission for security testing is stated."
   },
   {
@@ -7975,9 +7762,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.tissotwatches.com/vdp",
-    "policy_url": null,
     "organization_url": "https://www.tissotwatches.com/",
+    "policy_url": "https://www.tissotwatches.com/vdp",
+    "program_url": null,
     "contact_url": "https://www.tissotwatches.com/vdp",
     "contact_email": null,
     "securitytxt_url": "https://www.tissotwatches.com/on/demandware.static/Sites-NonTransactional-Site/-/-/VulnerabilityDisclosurePolicy/security.txt",
@@ -8003,7 +7790,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt points to the Tissot vulnerability disclosure programme page for security issue reports; programme text was not in evidence, so no testing invitation is claimed."
   },
   {
@@ -8012,9 +7798,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.tcs.ch/",
-    "policy_url": null,
     "organization_url": "https://www.tcs.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.tcs.ch/en/security-form.php",
     "contact_email": null,
     "securitytxt_url": "https://www.tcs.ch/.well-known/security.txt",
@@ -8039,7 +7825,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Touring Club Schweiz (TCS); no invitation or permission for security testing is stated."
   },
   {
@@ -8048,9 +7833,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://tpc.ch/",
-    "policy_url": null,
     "organization_url": "https://tpc.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybsec@tpc.ch",
     "securitytxt_url": "https://tpc.ch/.well-known/security.txt",
@@ -8076,7 +7861,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Transports Publics du Chablais (TPC); no invitation or permission for security testing is stated."
   },
   {
@@ -8085,9 +7869,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://ubique.ch/",
-    "policy_url": null,
     "organization_url": "https://ubique.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ubique.ch",
     "securitytxt_url": "https://ubique.ch/.well-known/security.txt",
@@ -8113,7 +7897,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Ubique; no invitation or permission for security testing is stated."
   },
   {
@@ -8122,9 +7905,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.umb.ch/",
-    "policy_url": null,
     "organization_url": "https://www.umb.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@umb.ch",
     "securitytxt_url": "https://www.umb.ch/.well-known/security.txt",
@@ -8150,7 +7933,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to UMB AG; no invitation or permission for security testing is stated."
   },
   {
@@ -8159,9 +7941,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.unicef.ch/de",
-    "policy_url": null,
     "organization_url": "https://www.unicef.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@unicef.ch",
     "securitytxt_url": "https://www.unicef.ch/.well-known/security.txt",
@@ -8187,7 +7969,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to UNICEF Schweiz; no invitation or permission for security testing is stated."
   },
   {
@@ -8196,9 +7977,9 @@
     "country_code": "CH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.unisante.ch/fr",
-    "policy_url": null,
     "organization_url": "https://www.unisante.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "securite@unisante.ch",
     "securitytxt_url": "https://www.unisante.ch/.well-known/security.txt",
@@ -8224,7 +8005,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Unisanté; no invitation or permission for security testing is stated."
   },
   {
@@ -8233,9 +8013,9 @@
     "country_code": "CH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.usi.ch/",
-    "policy_url": null,
     "organization_url": "https://www.usi.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://secureshare.usi.ch/filedrop/it-security",
     "contact_email": "security@usi.ch",
     "securitytxt_url": "https://www.usi.ch/.well-known/security.txt",
@@ -8262,7 +8042,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "USI security contact and incident reporting form for staff, students and visitors; reporting channel only, no permission for security testing is stated."
   },
   {
@@ -8271,9 +8050,9 @@
     "country_code": "CH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.unisg.ch/en/",
-    "policy_url": null,
     "organization_url": "https://www.unisg.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@unisg.ch",
     "securitytxt_url": "https://www.unisg.ch/.well-known/security.txt",
@@ -8299,7 +8078,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Universität St.Gallen; no invitation or permission for security testing is stated."
   },
   {
@@ -8308,9 +8086,9 @@
     "country_code": "CH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.unil.ch/unil/fr/home.html",
-    "policy_url": null,
     "organization_url": "https://www.unil.ch/",
+    "policy_url": null,
+    "program_url": "https://www.unil.ch/unil/fr/home.html",
     "contact_url": null,
     "contact_email": "security@unil.ch",
     "securitytxt_url": "https://www.unil.ch/.well-known/security.txt",
@@ -8337,45 +8115,43 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Université de Lausanne; no invitation or permission for security testing is stated."
   },
   {
+    "id": "ch-university-of-bern",
+    "name": "Universität Bern",
+    "country_code": "CH",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://www.unibe.ch/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.unibesecure.unibe.ch/vorfaelle_melden/index_ger.html",
+    "contact_email": "responsible-disclosure@unibe.ch",
+    "securitytxt_url": "https://www.unibe.ch/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unibe.ch"
+    ],
     "channels": [
       "email",
       "security_txt"
     ],
-    "contact_email": "responsible-disclosure@unibe.ch",
-    "contact_url": "https://www.unibesecure.unibe.ch/vorfaelle_melden/index_ger.html",
-    "country_code": "CH",
-    "domains": [
-      "unibe.ch"
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "ch-university-of-bern",
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "DE",
       "EN"
     ],
-    "name": "Universität Bern",
-    "notes": "Institutional security.txt from the University of Bern; the linked incident page asks for responsible disclosure by email and has no safe-harbor or reward statement.",
-    "official_url": "https://www.unibe.ch/",
-    "pgp_key_url": null,
-    "policy_url": null,
-    "organization_url": "https://www.unibe.ch/",
-    "program_type": "passive",
-    "recognition": [
-      "none"
-    ],
     "restriction": null,
-    "reward": "none",
-    "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": "https://www.unibe.ch/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "source": "vdp-atlas",
+    "notes": "Institutional security.txt from the University of Bern; the linked incident page asks for responsible disclosure by email and has no safe-harbor or reward statement."
   },
   {
     "id": "ch-valiant-bank-ag",
@@ -8383,9 +8159,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.valiant.ch/en/vdp",
-    "policy_url": null,
     "organization_url": "https://www.valiant.ch/",
+    "policy_url": "https://www.valiant.ch/en/vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@valiant.ch",
     "securitytxt_url": "https://www.valiant.ch/.well-known/security.txt",
@@ -8412,7 +8188,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Valiant Bank VDP welcoming good-faith reporting on its products and services, with a legal safe harbor promise and recognition for first unique reports; no reward stated in the policy evidence."
   },
   {
@@ -8421,9 +8196,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://varun.ch/",
-    "policy_url": null,
     "organization_url": "https://varun.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://varun.ch/contact",
     "contact_email": null,
     "securitytxt_url": "https://varun.ch/.well-known/security.txt",
@@ -8448,7 +8223,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Varun Biniwale; no invitation or permission for security testing is stated."
   },
   {
@@ -8457,9 +8231,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.vaud.ch/",
-    "policy_url": null,
     "organization_url": "https://www.vaud.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "digital@vaud-promotion.ch",
     "securitytxt_url": "https://www.vaud.ch/.well-known/security.txt",
@@ -8486,7 +8260,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing permission is stated."
   },
   {
@@ -8495,9 +8268,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.vellaci.ch/security/disclosure",
-    "policy_url": null,
     "organization_url": "https://www.vellaci.ch/",
+    "policy_url": "https://www.vellaci.ch/security/disclosure",
+    "program_url": null,
     "contact_url": "https://www.vellaci.ch/security/disclosure",
     "contact_email": "security@vellaci.ch",
     "securitytxt_url": "https://www.vellaci.ch/.well-known/security.txt",
@@ -8525,7 +8298,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Vellaci responsible disclosure policy for its web application, API, CLI and infrastructure, with credit in acknowledgements and no paid bug bounty."
   },
   {
@@ -8534,9 +8306,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.stadt-zuerich.ch/vbz",
-    "policy_url": null,
     "organization_url": "https://www.stadt-zuerich.ch/",
+    "policy_url": null,
+    "program_url": "https://www.stadt-zuerich.ch/vbz",
     "contact_url": null,
     "contact_email": "security@zuerich.ch",
     "securitytxt_url": "https://www.stadt-zuerich.ch/.well-known/security.txt",
@@ -8562,7 +8334,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "VBZ domain publishes the Stadt Zürich security contact in security.txt; reporting channel only, no permission for security testing is stated."
   },
   {
@@ -8571,9 +8342,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.victorinox.com/en/",
-    "policy_url": null,
     "organization_url": "https://www.victorinox.com/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security.it.hq@victorinox.com",
     "securitytxt_url": "https://www.victorinox.com/.well-known/security.txt",
@@ -8599,7 +8370,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Victorinox; no invitation or permission for security testing is stated."
   },
   {
@@ -8608,9 +8378,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.orbe.ch/",
-    "policy_url": null,
     "organization_url": "https://www.orbe.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "informatique@orbe.ch",
     "securitytxt_url": "https://www.orbe.ch/security.txt",
@@ -8635,7 +8405,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -8644,9 +8413,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.carouge.ch/",
-    "policy_url": null,
     "organization_url": "https://www.carouge.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@carouge.ch",
     "securitytxt_url": "https://carouge.ch/.well-known/security.txt",
@@ -8672,7 +8441,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -8681,9 +8449,9 @@
     "country_code": "CH",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.meyrin.ch/",
-    "policy_url": null,
     "organization_url": "https://www.meyrin.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@meyrin.ch",
     "securitytxt_url": "https://www.meyrin.ch/.well-known/security.txt",
@@ -8709,7 +8477,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "City security.txt encourages reporting technical vulnerabilities to its own contact; reporting only, no testing permission stated."
   },
   {
@@ -8718,9 +8485,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.visana.ch/en/individuals",
-    "policy_url": null,
     "organization_url": "https://www.visana.ch/",
+    "policy_url": null,
+    "program_url": "https://www.visana.ch/en/individuals",
     "contact_url": null,
     "contact_email": "security@visana.ch",
     "securitytxt_url": "https://www.visana.ch/.well-known/security.txt",
@@ -8745,7 +8512,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Visana; no invitation or permission for security testing is stated."
   },
   {
@@ -8754,9 +8520,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://viseca-payment.ch/en/vulnerability-disclosure/",
-    "policy_url": null,
     "organization_url": "https://viseca-payment.ch/",
+    "policy_url": "https://viseca-payment.ch/en/vulnerability-disclosure/",
+    "program_url": null,
     "contact_url": "https://viseca-payment.ch/en/vulnerability-disclosure/",
     "contact_email": "security-reporting@viseca.ch",
     "securitytxt_url": "https://www.viseca.ch/.well-known/security.txt",
@@ -8784,7 +8550,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Viseca CVD program with reporting form and email; good-faith reporters are credited by name with consent and the program offers no recompense."
   },
   {
@@ -8793,9 +8558,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.vshn.ch/",
-    "policy_url": null,
     "organization_url": "https://www.vshn.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://kb.vshn.ch/kb/security_vulnerability_process.html#_contact_vshn_regarding_security",
     "contact_email": null,
     "securitytxt_url": "https://vshn.ch/.well-known/security.txt",
@@ -8821,7 +8586,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to VSHN AG; no invitation or permission for security testing is stated."
   },
   {
@@ -8830,9 +8594,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.vermoegenszentrum.ch/",
-    "policy_url": null,
     "organization_url": "https://www.vermoegenszentrum.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "e-security@vzch.com",
     "securitytxt_url": "https://www.vermoegenszentrum.ch/security.txt",
@@ -8857,7 +8621,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to VZ VermögensZentrum; no invitation or permission for security testing is stated."
   },
   {
@@ -8866,9 +8629,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.weekend4two.ch/",
-    "policy_url": null,
     "organization_url": "https://www.weekend4two.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tech@weekend4two.com",
     "securitytxt_url": "https://weekend4two.ch/.well-known/security.txt",
@@ -8894,7 +8657,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to weekend4two; no invitation or permission for security testing is stated."
   },
   {
@@ -8903,9 +8665,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.wie-gehts-dir.ch/",
-    "policy_url": null,
     "organization_url": "https://www.wie-gehts-dir.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "fabio.iaderosa@zeix.com",
     "securitytxt_url": "https://www.wie-gehts-dir.ch/index.php?p=.well-known/security.txt",
@@ -8930,7 +8692,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Campaign security.txt references a security policy and hall of fame, but the policy page returned 404 in evidence and the contact is an agency address; reporting channel only, no permission for security testing is stated in current evidence."
   },
   {
@@ -8939,9 +8700,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.woz.ch/",
-    "policy_url": null,
     "organization_url": "https://www.woz.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "hinweis@infoleak.ch",
     "securitytxt_url": "https://www.woz.ch/.well-known/security.txt",
@@ -8966,7 +8727,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "WOZ security.txt points to the infoleak.ch tip channel with a PGP key; reporting channel only, no permission for security testing is stated."
   },
   {
@@ -8975,9 +8735,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://github.com/wwz-ag/security-policy",
-    "policy_url": null,
     "organization_url": "https://www.wwz.ch/",
+    "policy_url": "https://github.com/wwz-ag/security-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@wwz.ch",
     "securitytxt_url": "https://www.wwz.ch/.well-known/security.txt",
@@ -9003,7 +8763,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "WWZ responsible disclosure policy authorising good-faith research on WWZ systems with explicit safe harbor; no public bug bounty, valid reports may be acknowledged at WWZ discretion."
   },
   {
@@ -9012,9 +8771,9 @@
     "country_code": "CH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.zhbluzern.ch/theke/sempacherstrasse",
-    "policy_url": null,
     "organization_url": "https://www.zhbluzern.ch/",
+    "policy_url": null,
+    "program_url": "https://www.zhbluzern.ch/theke/sempacherstrasse",
     "contact_url": null,
     "contact_email": "webmaster@zhbluzern.ch",
     "securitytxt_url": "https://www.zhbluzern.ch/.well-known/security.txt",
@@ -9040,7 +8799,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Zentral- und Hochschulbibliothek Luzern; no invitation or permission for security testing is stated."
   },
   {
@@ -9049,9 +8807,9 @@
     "country_code": "CH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.zhaw.ch/de/hochschule",
-    "policy_url": null,
     "organization_url": "https://www.zhaw.ch/",
+    "policy_url": null,
+    "program_url": "https://www.zhaw.ch/de/hochschule",
     "contact_url": null,
     "contact_email": "ictsecurity@zhaw.ch",
     "securitytxt_url": "https://zhaw.ch/.well-known/security.txt",
@@ -9077,7 +8835,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to ZHAW Zürcher Hochschule für Angewandte Wissenschaften; no invitation or permission for security testing is stated."
   },
   {
@@ -9086,9 +8843,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://zitadel.com/vulnerability",
-    "policy_url": null,
     "organization_url": "https://zitadel.com/",
+    "policy_url": "https://zitadel.com/vulnerability",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@zitadel.com",
     "securitytxt_url": null,
@@ -9113,7 +8870,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Check the official policy for current scope and rules."
   },
   {
@@ -9122,9 +8878,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.zugerkb.ch/",
-    "policy_url": null,
     "organization_url": "https://www.zugerkb.ch/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incidents@zugerkb.ch",
     "securitytxt_url": "https://www.zugerkb.ch/.well-known/security.txt?_xCCNotify=1",
@@ -9150,7 +8906,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Zuger Kantonalbank; no invitation or permission for security testing is stated."
   },
   {
@@ -9159,9 +8914,9 @@
     "country_code": "CH",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.zkb.ch/reporting-security-vulnerabilities",
-    "policy_url": null,
     "organization_url": "https://www.zkb.ch/",
+    "policy_url": "https://www.zkb.ch/reporting-security-vulnerabilities",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -9192,7 +8947,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Published payouts up to CHF 2,000. Acknowledgement target 5 days. Check the official policy for current scope and rules."
   }
 ]

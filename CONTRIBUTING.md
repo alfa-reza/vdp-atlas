@@ -64,9 +64,9 @@ python3 scripts/build.py .
   "country_code": "NL",
   "category": "subnational_government",
   "program_type": "active",
-  "official_url": "https://example.nl/security",
-  "policy_url": null,
   "organization_url": "https://example.nl/",
+  "policy_url": "https://example.nl/security/policy",
+  "program_url": null,
   "channels": ["email", "security_txt"],
   "safe_harbor": "explicit",
   "safe_harbor_evidence": "We will not pursue legal action against researchers who follow this policy.",
@@ -83,15 +83,15 @@ python3 scripts/build.py .
 <details>
 <summary><strong>Optional fields explained</strong></summary>
 
-- URL fields you may add when they exist: `policy_url`, `organization_url`, `contact_url`, `contact_email`, `securitytxt_url`, `pgp_key_url`, `hall_of_fame_url`. Use `null` for ones you don't have.
-- `official_url` is the official program or reporting-channel page: the direct link to the self-hosted program, disclosure policy, or reporting channel. It is not necessarily the organization homepage, and it stays the headline program link.
-- `policy_url` is a distinct policy document or policy page, only when its URL differs from `official_url` (for example `official_url: "https://example.nl/security"` with `policy_url: "https://example.nl/security/policy.pdf"`). When the program page itself is the policy location, or no separate policy URL is recorded, use `policy_url: null`. A null value does not by itself prove that a policy exists or that `official_url` is a policy page. The validator rejects a `policy_url` that duplicates `official_url`, including scheme, `www.`, host-case, and trailing-slash variants.
-- `organization_url` is the verified homepage of the organization named by the entry, for example `https://example.nl/` beside `official_url: "https://example.nl/security"`. It is optional and nullable. Never derive it by stripping a subdomain or path without checking that the result resolves and belongs to that organization: a CSIRT, faculty, subsidiary, or shared-hosting tenant may have its homepage on the subdomain itself, while a `security.` or `vdp.` host usually belongs to the parent organization. Leave it `null` when the homepage has not been verified. A homepage is not an authorized testing target; scope still comes only from the official policy.
-- `contact_url` keeps its existing purpose: a distinct contact or reporting-form page.
+- URL fields you may add when they exist: `organization_url`, `policy_url`, `program_url`, `contact_url`, `contact_email`, `securitytxt_url`, `pgp_key_url`, `hall_of_fame_url`. Use `null` for ones you don't have. There is no `official_url` field: record each link under the role it actually serves.
+- `organization_url` is the verified homepage of the organization named by the entry, for example `https://example.nl/`. It is optional and nullable. Never derive it by stripping a subdomain or path without checking that the result resolves and belongs to that organization: a CSIRT, faculty, subsidiary, or shared-hosting tenant may have its homepage on the subdomain itself, while a `security.` or `vdp.` host usually belongs to the parent organization. Leave it `null` when the homepage has not been verified. A homepage is not an authorized testing target; scope still comes only from the live policy.
+- `policy_url` is a direct link to a known disclosure policy or policy document. `null` means no policy URL is recorded, not that it is stored in another field. A security.txt file, homepage, or contact page is not a policy URL merely because it is the only link available.
+- `program_url` is an optional program landing page, only when a separate landing page is useful beside the policy or reporting page. Do not repeat the policy page here when the policy page itself is the program page.
+- `contact_url` is the actual reporting or contact page. It may match `policy_url` only when the same page genuinely serves as both the policy and the reporting page.
+- VDP Atlas is a discovery directory. Listed metadata and links do not replace the live program rules and do not grant permission to test; researchers must read the current policy themselves.
 - `domains`: the organisation's own domains only, never a platform or shared-SaaS host. Leave empty rather than guess.
 - `reward_details`: short English string explaining bounty/token details, or `null` when omitted.
 - `restriction`: `{"type": "<enum>", "description": "<English explanation>"}` when participation is restricted, or `null` otherwise.
-- `featured_beginner`: leave `false` unless the entry is active with explicit safe harbor.
 - `safe_harbor_evidence`: the verbatim quote behind `explicit`/`partial`. Include it even though the validator doesn't check this field, but reviewers require it.
 
 </details>
@@ -117,12 +117,11 @@ Authoritative list: [`schema/self-hosted.schema.json`](schema/self-hosted.schema
 
 The failures reviewers see most often:
 
-- `id` must match `^[a-z0-9-]+$` and be unique everywhere; `official_url` duplicates are detected after lower-casing and stripping `www.`/trailing `/`.
+- `id` must match `^[a-z0-9-]+$` and be unique everywhere. Duplicate detection uses the full link set; a shared organization homepage, policy, or reporting portal alone is not a unique program identifier.
 - Uppercase `country_code` must match the lowercase file name (`nl.json` → `"NL"`) and exist in [`data/countries.json`](data/countries.json).
 - Platform hosts (authoritative list: [`scripts/platforms.py`](scripts/platforms.py)) are rejected in **every** URL field, in `domains[]`, and as the contact-email domain. The `portal` channel does not exempt any of these checks.
-- `official_url` can be `null` only when `contact_email` is present; a present value must be a valid `https?://` URL. `policy_url` must not duplicate `official_url`; `organization_url` may equal `official_url` only when that URL really is both the program page and the verified organization homepage.
+- Every entry needs at least one direct link: `policy_url`, `program_url`, `contact_url`, `securitytxt_url`, `contact_email`, or `organization_url`. Present URL values must be valid `https?://` URLs. `program_url` must not duplicate `policy_url`, `organization_url`, `contact_url`, or `securitytxt_url`; keep only the more specific field.
 - `recognition` needs at least one value; `languages` items match `^([A-Z]{2,3}|unknown)$`; `source` ∈ `vdp-atlas`, `diodb`, `public-bugbounty-programs`, `lissy93-bug-bounties`, `merged`.
-- `featured_beginner: true` only for `active` entries with `explicit` safe harbor.
 - `restriction.description` and do-not-test `summary` must be non-empty English strings; `notes` must be a string (may be empty `""`). Throughout `data/` JSON, use plain hyphens, never Unicode em-dashes.
 
 </details>

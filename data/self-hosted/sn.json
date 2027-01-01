@@ -5,9 +5,9 @@
     "country_code": "SN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://221.orvlabs.com/en/securite",
-    "policy_url": null,
     "organization_url": "https://221.orvlabs.com/",
+    "policy_url": "https://221.orvlabs.com/en/securite",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "credit in release notes on request; payment gateway; researcher test mode required (sk_221_pay_test_); start passive/test-mode only"
   },
   {
@@ -39,9 +38,10 @@
     "name": "COGES Group",
     "country_code": "SN",
     "category": "company",
-    "official_url": "https://coges.group/",
-    "policy_url": "https://coges.group/fr/legal-notices/notification-de-vulnerabilite-de-securite/",
+    "program_type": "passive",
     "organization_url": "https://coges.group/",
+    "policy_url": "https://coges.group/fr/legal-notices/notification-de-vulnerabilite-de-securite/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@coges.group",
     "securitytxt_url": null,
@@ -66,9 +66,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Conglomerate headquartered in Dakar, Senegal (with offices in Morocco and Tanzania). Its official security vulnerability notification page asks reporters to email cert@coges.group with the affected entity and asset details. No safe harbor statement, reward or recognition is published.",
-    "program_type": "passive"
+    "notes": "Conglomerate headquartered in Dakar, Senegal (with offices in Morocco and Tanzania). Its official security vulnerability notification page asks reporters to email cert@coges.group with the affected entity and asset details. No safe harbor statement, reward or recognition is published."
   },
   {
     "id": "sn-csirt-universitaire-du-s-n-gal",
@@ -76,9 +74,9 @@
     "country_code": "SN",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://csirt-universitaire.sn/",
-    "policy_url": null,
     "organization_url": "https://csirt-universitaire.sn/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -102,7 +100,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; sector CSIRT for 8 public universities; passive-findings channel for .sn academic systems"
   },
   {
@@ -111,9 +108,9 @@
     "country_code": "SN",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://cybersen.net/sn/en/legal-notice/",
-    "policy_url": null,
     "organization_url": "https://cybersen.net/",
+    "policy_url": "https://cybersen.net/sn/en/legal-notice/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -137,7 +134,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "reporters kept informed; security.txt + fast ack; passive-findings channel"
   },
   {
@@ -146,9 +142,9 @@
     "country_code": "SN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.digiropay.com/securite",
-    "policy_url": null,
     "organization_url": "https://www.digiropay.com/",
+    "policy_url": "https://www.digiropay.com/securite",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -172,7 +168,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; creator-payments platform; good-faith reports not pursued; very low competition"
   },
   {
@@ -181,9 +176,9 @@
     "country_code": "SN",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://douanes.sn/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://douanes.sn/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://douanes.sn/.well-known/security.txt",
@@ -208,7 +203,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official customs administration domain (Douanes Sénégalaises). security.txt only; no policy, scope, SLA or recognition page. Passive reporting channel. No participant limit."
   },
   {
@@ -217,9 +211,9 @@
     "country_code": "SN",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://stcc-ssi.sn/sncert/",
-    "policy_url": null,
     "organization_url": "https://stcc-ssi.sn/",
+    "policy_url": "https://stcc-ssi.sn/sncert/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -243,7 +237,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; national CSIRT (DCSSI); contact email not listed on page; official page requires direct browser verification; passive-findings channel"
   }
 ]

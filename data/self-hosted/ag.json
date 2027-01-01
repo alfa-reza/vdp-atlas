@@ -5,9 +5,9 @@
     "country_code": "AG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://abgovcirt.gov.ag/",
-    "policy_url": null,
     "organization_url": "https://abgovcirt.gov.ag/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; launched 28 Aug 2026, official contact not yet published"
   }
 ]

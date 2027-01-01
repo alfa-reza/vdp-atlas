@@ -5,9 +5,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://akademika.no/",
-    "policy_url": null,
     "organization_url": "https://www.akademika.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "devops@forlagshuset.no",
     "securitytxt_url": "https://akademika.no/.well-known/security.txt",
@@ -32,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
@@ -41,9 +40,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://afk.no/",
-    "policy_url": null,
     "organization_url": "https://afk.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@frid-iks.no",
     "securitytxt_url": "https://afk.no/.well-known/security.txt",
@@ -69,7 +68,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "County council reporting contact operated via FRID IKS. No testing permission or safe harbor is published."
   },
   {
@@ -78,9 +76,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ahus.no/",
-    "policy_url": null,
     "organization_url": "https://www.ahus.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@sykehuspartner.no",
     "securitytxt_url": "https://www.ahus.no/.well-known/security.txt",
@@ -107,7 +105,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists separate contacts for privacy, web vulnerabilities and other vulnerabilities via Sykehuspartner CERT. The linked responsible disclosure policy returned 404. No testing permission is published."
   },
   {
@@ -116,9 +113,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://andoyaspace.no/responsible-disclosure-policy.txt",
-    "policy_url": null,
     "organization_url": "https://andoyaspace.no/",
+    "policy_url": "https://andoyaspace.no/responsible-disclosure-policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "responsible-disclosure@andoyaspace.no",
     "securitytxt_url": "https://andoyaspace.no/.well-known/security.txt",
@@ -143,7 +140,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Scope is services on subdomains of andoyaspace.no, excluding third party hosted services. Check the official policy for out of scope issues and ground rules."
   },
   {
@@ -152,9 +148,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://policies.appfarm.io/security/responsible-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.appfarm.io/",
+    "policy_url": "https://policies.appfarm.io/security/responsible-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@appfarm.io",
     "securitytxt_url": null,
@@ -182,7 +178,6 @@
       "description": "Test appfarm.io and own sandbox environment only; customer solutions on appfarm.app are out of scope"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reward mentioned without amounts; AI tools allowed if findings are demonstrated with own accounts."
   },
   {
@@ -191,9 +186,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.arbeidstilsynet.no/",
-    "policy_url": null,
     "organization_url": "https://www.arbeidstilsynet.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "secops@arbeidstilsynet.no",
     "securitytxt_url": "https://www.arbeidstilsynet.no/.well-known/security.txt",
@@ -219,7 +214,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
@@ -228,9 +222,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://askoy.kommune.no/",
-    "policy_url": null,
     "organization_url": "https://www.askoy.kommune.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://askoy.kommune.no/kontakt-oss",
     "contact_email": "postmottak@askoy.kommune.no",
     "securitytxt_url": "https://askoy.kommune.no/.well-known/security.txt",
@@ -255,7 +249,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": ""
   },
   {
@@ -264,9 +257,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://om.avinor.no/en/about-us/Avinor-IT-security/",
-    "policy_url": null,
     "organization_url": "https://www.avinor.no/",
+    "policy_url": "https://om.avinor.no/en/about-us/Avinor-IT-security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@avinor.no",
     "securitytxt_url": "https://www.avinor.no/.well-known/security.txt",
@@ -293,7 +286,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Information security page invites reports of breaches to the Avinor CSIRT. No testing permission or safe harbor is published."
   },
   {
@@ -302,9 +294,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.baerum.kommune.no/",
-    "policy_url": null,
     "organization_url": "https://www.baerum.kommune.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.baerum.kommune.no/kontakt-oss/",
     "contact_email": "it-brukerstotte@baerum.kommune.no",
     "securitytxt_url": "https://baerum.kommune.no/.well-known/security.txt",
@@ -330,7 +322,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The security.txt welcomes friendly bug reports and asks researchers to make contact in advance before using methods that can trigger warnings or denial of service. No safe-harbor statement is published."
   },
   {
@@ -339,9 +330,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://bankid.no/",
-    "policy_url": null,
     "organization_url": "https://bankid.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "responsible-disclosure@stoe.no",
     "securitytxt_url": "https://bankid.no/.well-known/security.txt",
@@ -367,7 +358,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Signed security.txt with a responsible disclosure contact, PGP key and Hall of Fame. No testing permission or safe harbor is published."
   },
   {
@@ -376,9 +366,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://barebitcoin.no/security",
-    "policy_url": null,
     "organization_url": "https://barebitcoin.no/",
+    "policy_url": "https://barebitcoin.no/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@bb.no",
     "securitytxt_url": "https://barebitcoin.no/.well-known/security.txt",
@@ -405,7 +395,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Policy covers domains under barebitcoin.no and bb.no, excluding third party hosted services. Social engineering is prohibited."
   },
   {
@@ -414,9 +403,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.barentswatch.no/",
-    "policy_url": null,
     "organization_url": "https://www.barentswatch.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "post@barentswatch.no",
     "securitytxt_url": "https://www.barentswatch.no/.well-known/security.txt",
@@ -441,7 +430,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
@@ -450,9 +438,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.berg-hansen.no/",
-    "policy_url": null,
     "organization_url": "https://www.berg-hansen.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.berg-hansen.no/informasjonssikkerhet/",
     "contact_email": "security@berg-hansen.no",
     "securitytxt_url": "https://berg-hansen.no/.well-known/security.txt",
@@ -478,7 +466,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
@@ -487,9 +474,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.bergen.kommune.no/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.bergen.kommune.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "itsikkerhet@bergen.kommune.no",
     "securitytxt_url": "https://www.bergen.kommune.no/.well-known/security.txt",
@@ -515,7 +502,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. The official security.txt welcomes \"friendly bug reports\" (contact first for alarm-triggering methods/DoS) and promises public acknowledgment for high-severity reports, but the file expired 2024-10-24; ask permission/confirmation before any testing; check whether the file has been renewed"
   },
   {
@@ -524,9 +510,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bos.no/",
-    "policy_url": null,
     "organization_url": "https://www.bos.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@bos.no",
     "securitytxt_url": "https://www.bos.no/.well-known/security.txt",
@@ -552,7 +538,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
@@ -561,9 +546,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://bitfocus.io/",
-    "policy_url": null,
     "organization_url": "https://bitfocus.io/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@bitfocus.io",
     "securitytxt_url": "https://bitfocus.io/.well-known/security.txt",
@@ -588,7 +573,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Support inbox listed in security.txt. Reporting contact only; no testing permission is stated."
   },
   {
@@ -597,9 +581,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bnbank.no/",
-    "policy_url": null,
     "organization_url": "https://www.bnbank.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@bnbank.no",
     "securitytxt_url": "https://www.bnbank.no/.well-known/security.txt",
@@ -624,7 +608,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
@@ -633,9 +616,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bouvet.no/",
-    "policy_url": null,
     "organization_url": "https://www.bouvet.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ciso@bouvet.no",
     "securitytxt_url": "https://www.bouvet.no/.well-known/security.txt",
@@ -660,7 +643,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
@@ -669,9 +651,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.brreg.no/",
-    "policy_url": null,
     "organization_url": "https://www.brreg.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersikkerhet@brreg.no",
     "securitytxt_url": "https://www.brreg.no/.well-known/security.txt",
@@ -699,7 +681,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
@@ -708,9 +689,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://bfk.no/",
-    "policy_url": null,
     "organization_url": "https://bfk.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@frid-iks.no",
     "securitytxt_url": "https://bfk.no/.well-known/security.txt",
@@ -736,7 +717,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "County council reporting contact operated via FRID IKS. No testing permission or safe harbor is published."
   },
   {
@@ -745,9 +725,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.buypass.no/",
-    "policy_url": null,
     "organization_url": "https://www.buypass.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it-security@buypass.no",
     "securitytxt_url": "https://www.buypass.no/security.txt",
@@ -773,7 +753,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
@@ -782,9 +761,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.coop.no/",
-    "policy_url": null,
     "organization_url": "https://www.coop.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sikkerhet@coop.no",
     "securitytxt_url": "https://www.coop.no/.well-known/security.txt",
@@ -810,7 +789,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
@@ -819,9 +797,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.datatilsynet.no/",
-    "policy_url": null,
     "organization_url": "https://www.datatilsynet.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "nettsider@datatilsynet.no",
     "securitytxt_url": "https://www.datatilsynet.no/.well-known/security.txt",
@@ -846,7 +824,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
@@ -855,9 +832,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://deichman.no/",
-    "policy_url": null,
     "organization_url": "https://deichman.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ikt@deichman.no",
     "securitytxt_url": "https://deichman.no/.well-known/security.txt",
@@ -883,7 +860,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
@@ -892,9 +868,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.detnorsketeatret.no/",
-    "policy_url": null,
     "organization_url": "https://www.detnorsketeatret.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "hostmaster@apt.no",
     "securitytxt_url": "https://www.detnorsketeatret.no/.well-known/security.txt",
@@ -919,7 +895,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt links a Hall of Fame and PGP key. The linked security policy returned 404. No testing permission is published."
   },
   {
@@ -928,9 +903,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.diakonhjemmetsykehus.no/",
-    "policy_url": null,
     "organization_url": "https://www.diakonhjemmetsykehus.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@nhn.no",
     "securitytxt_url": "https://www.diakonhjemmetsykehus.no/.well-known/security.txt",
@@ -956,7 +931,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt contact via Norsk helsenett for the shared specialist health service web solution. No testing permission or safe harbor is published."
   },
   {
@@ -965,9 +939,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.digdir.no/digdir/responsible-disclosure-policy/6386",
-    "policy_url": null,
     "organization_url": "https://www.digdir.no/",
+    "policy_url": "https://www.digdir.no/digdir/responsible-disclosure-policy/6386",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@digdir.no",
     "securitytxt_url": "https://digdir.no/.well-known/security.txt",
@@ -996,7 +970,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Responsible Disclosure Policy with acknowledgments for reporters. Public discussion requires explicit permission after a fix."
   },
   {
@@ -1005,9 +978,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.dmp.no/",
-    "policy_url": null,
     "organization_url": "https://www.dmp.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "informasjonssikkerhet@dmp.no",
     "securitytxt_url": "https://www.dmp.no/.well-known/security.txt",
@@ -1033,7 +1006,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
@@ -1042,9 +1014,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.dnb.se/",
-    "policy_url": null,
     "organization_url": "https://www.dnb.se/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "irt@dnb.no",
     "securitytxt_url": "https://dnb.se/.well-known/security.txt",
@@ -1070,7 +1042,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -1079,9 +1050,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://domene.shop/",
-    "policy_url": null,
     "organization_url": "https://domene.shop/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@domeneshop.no",
     "securitytxt_url": "https://domeneshop.no/.well-known/security.txt",
@@ -1108,7 +1079,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt Expires date is 2024-12-31, so the file is stale. No testing permission or safe harbor is published."
   },
   {
@@ -1117,9 +1087,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.drdropin.no/",
-    "policy_url": null,
     "organization_url": "https://www.drdropin.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@drdropin.com",
     "securitytxt_url": "https://www.drdropin.no/.well-known/security.txt",
@@ -1146,7 +1116,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
@@ -1155,9 +1124,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.dsb.no/",
-    "policy_url": null,
     "organization_url": "https://www.dsb.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@dsb.no",
     "securitytxt_url": "https://www.dsb.no/security.txt",
@@ -1183,7 +1152,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing permission or safe harbor is published."
   },
   {
@@ -1192,9 +1160,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.eidsiva.no/",
-    "policy_url": null,
     "organization_url": "https://www.eidsiva.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@eidsiva.net",
     "securitytxt_url": "https://www.eidsiva.no/.well-known/security.txt",
@@ -1221,7 +1189,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Shared abuse contact for Eidsiva and Elvia. The security.txt Expires date is 2026-01-19, so the file is stale. No testing permission or safe harbor is published."
   },
   {
@@ -1230,9 +1197,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.eiendomsmegler1.no/",
-    "policy_url": null,
     "organization_url": "https://www.eiendomsmegler1.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@sparebank1.no",
     "securitytxt_url": "https://www.eiendomsmegler1.no/.well-known/security.txt",
@@ -1257,7 +1224,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt contact via SpareBank 1 group security. No testing permission or safe harbor is published."
   },
   {
@@ -1266,9 +1232,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.elektroimportoren.no/",
-    "policy_url": null,
     "organization_url": "https://www.elektroimportoren.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@elektroimportoren.no",
     "securitytxt_url": "https://www.elektroimportoren.no/.well-known/security.txt",
@@ -1293,7 +1259,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt asks for security incidents to be reported to the security officer by email or phone; no testing authorization is stated."
   },
   {
@@ -1302,9 +1267,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.eliteserien.no/",
-    "policy_url": null,
     "organization_url": "https://www.eliteserien.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@eliteserien.no",
     "securitytxt_url": "https://www.eliteserien.no/.well-known/security.txt",
@@ -1330,7 +1295,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt with a Hall of Fame acknowledgments page. No testing permission or safe harbor is published."
   },
   {
@@ -1339,9 +1303,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://enova.no/",
-    "policy_url": null,
     "organization_url": "https://enova.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cirt@enova.no",
     "securitytxt_url": "https://enova.no/.well-known/security.txt",
@@ -1367,7 +1331,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact via security.txt (expired 2025-11-02); public acknowledgment is offered for higher severity reports. No testing authorization is stated."
   },
   {
@@ -1376,9 +1339,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://entur.no/",
-    "policy_url": null,
     "organization_url": "https://entur.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@entur.org",
     "securitytxt_url": "https://entur.no/.well-known/security.txt",
@@ -1405,7 +1368,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1414,9 +1376,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://fagforbundet.no/",
-    "policy_url": null,
     "organization_url": "https://www.fagforbundet.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sikkerhet@fagforbundet.no",
     "securitytxt_url": "https://www.fagforbundet.no/.well-known/security.txt",
@@ -1442,7 +1404,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1451,9 +1412,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://fargerike.no/",
-    "policy_url": null,
     "organization_url": "https://www.fargerike.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "kundeservice@fargerike-norge.no",
     "securitytxt_url": "https://www.fargerike.no/.well-known/security.txt",
@@ -1478,7 +1439,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1487,9 +1447,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://fiken.no/",
-    "policy_url": null,
     "organization_url": "https://fiken.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@fiken.no",
     "securitytxt_url": "https://fiken.no/.well-known/security.txt",
@@ -1515,7 +1475,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1524,9 +1483,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://fineart.no/",
-    "policy_url": null,
     "organization_url": "https://www.fineart.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@vendo.no",
     "securitytxt_url": "https://fineart.no/.well-known/security.txt",
@@ -1551,7 +1510,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1560,9 +1518,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://finnmarkssykehuset.no/",
-    "policy_url": null,
     "organization_url": "https://www.finnmarkssykehuset.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@nhn.no",
     "securitytxt_url": "https://www.finnmarkssykehuset.no/.well-known/security.txt",
@@ -1600,7 +1558,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Shared security.txt reporting contact (security@nhn.no) for the specialist health service web platform across the listed health trust domains; no testing authorization is stated."
   },
   {
@@ -1609,9 +1566,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://forsvaret.no/",
-    "policy_url": null,
     "organization_url": "https://www.forsvaret.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@mil.no",
     "securitytxt_url": "https://www.forsvaret.no/.well-known/security.txt",
@@ -1637,7 +1594,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1646,9 +1602,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://forsvarshistoriskmuseum.no/",
-    "policy_url": null,
     "organization_url": "https://www.forsvarshistoriskmuseum.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "post@fhm.no",
     "securitytxt_url": "https://www.forsvarshistoriskmuseum.no/.well-known/security.txt",
@@ -1673,7 +1629,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1682,9 +1637,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://fremtind.no/",
-    "policy_url": null,
     "organization_url": "https://www.fremtind.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@fremtind.no",
     "securitytxt_url": "https://www.fremtind.no/.well-known/security.txt",
@@ -1710,7 +1665,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1719,9 +1673,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://frende.no/",
-    "policy_url": null,
     "organization_url": "https://www.frende.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sikkerhet@frende.no",
     "securitytxt_url": "https://www.frende.no/.well-known/security.txt",
@@ -1747,7 +1701,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1756,9 +1709,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://fretex.no/",
-    "policy_url": null,
     "organization_url": "https://www.fretex.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "hei@fretex.no",
     "securitytxt_url": "https://www.fretex.no/.well-known/security.txt",
@@ -1784,7 +1737,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1793,9 +1745,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.gjensidige.se/",
-    "policy_url": null,
     "organization_url": "https://www.gjensidige.se/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sikkerhet@gjensidige.no",
     "securitytxt_url": "https://www.gjensidige.se/.well-known/security.txt",
@@ -1824,7 +1776,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -1833,9 +1784,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://hi.no/",
-    "policy_url": null,
     "organization_url": "https://www.hi.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "itvakt@hi.no",
     "securitytxt_url": "https://www.hi.no/.well-known/security.txt",
@@ -1862,7 +1813,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1871,9 +1821,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://help.no/",
-    "policy_url": null,
     "organization_url": "https://help.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sikkerhet@help.no",
     "securitytxt_url": "https://help.no/.well-known/security.txt",
@@ -1899,7 +1849,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1908,9 +1857,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://helse-sorost.no/",
-    "policy_url": null,
     "organization_url": "https://www.helse-sorost.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@sykehuspartner.no",
     "securitytxt_url": "https://www.helse-sorost.no/.well-known/security.txt",
@@ -1936,7 +1885,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contacts for web page and other vulnerabilities; the linked responsible disclosure policy PDF returned 404 in the evidence. No testing authorization is stated."
   },
   {
@@ -1945,9 +1893,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ibexa.co/software-information/security",
-    "policy_url": null,
     "organization_url": "https://www.ibexa.co/",
+    "policy_url": null,
+    "program_url": "https://www.ibexa.co/software-information/security",
     "contact_url": "https://doc.ibexa.co/en/latest/guide/reporting_issues/",
     "contact_email": "security@ibexa.co",
     "securitytxt_url": "https://ez.no/.well-known/security.txt",
@@ -1975,7 +1923,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Product security page and reporting contact only; no testing authorization is stated."
   },
   {
@@ -1984,9 +1931,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://ice.no/",
-    "policy_url": null,
     "organization_url": "https://www.ice.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cdc@lyse.no",
     "securitytxt_url": "https://www.ice.no/.well-known/security.txt",
@@ -2012,7 +1959,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -2021,9 +1967,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.innlandetfylke.no/",
-    "policy_url": null,
     "organization_url": "https://innlandetfylke.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sikkerhet@innlandetfylke.no",
     "securitytxt_url": "https://innlandetfylke.no/.well-known/security.txt",
@@ -2049,7 +1995,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The security.txt is past its Expires date (2025-01-06). It welcomes friendly bug reports and asks for advance contact before methods that can trigger warnings or denial of service."
   },
   {
@@ -2058,9 +2003,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://itslearning.com/privacy-commitment/responsible-disclosure",
-    "policy_url": null,
     "organization_url": "https://itslearning.com/",
+    "policy_url": "https://itslearning.com/privacy-commitment/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -2084,7 +2029,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "LMS web and mobile apps in scope; DoS, spam/social engineering and raw scanner reports excluded. Hall of Fame requires a new, exploitable, clearly explained first report. No participant limit."
   },
   {
@@ -2093,9 +2037,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.justervesenet.no/",
-    "policy_url": null,
     "organization_url": "https://www.justervesenet.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "itdrift@justervesenet.no",
     "securitytxt_url": "https://www.justervesenet.no/security.txt",
@@ -2120,7 +2064,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -2129,9 +2072,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://kahoot.com/disclosure-policy.txt",
-    "policy_url": null,
     "organization_url": "https://kahoot.com/",
+    "policy_url": "https://kahoot.com/disclosure-policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -2155,7 +2098,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Global learning platform. Only Kahoot-managed configurations are in scope; cloud-provider infrastructure excluded. PGP key published (security_public_key.txt). No participant limit."
   },
   {
@@ -2164,9 +2106,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://vdp.kartverket.no/responsible-disclosure-policy.txt",
-    "policy_url": null,
     "organization_url": "https://kartverket.no/",
+    "policy_url": "https://vdp.kartverket.no/responsible-disclosure-policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersikkerhet@kartverket.no",
     "securitytxt_url": "https://kartverket.no/.well-known/security.txt",
@@ -2193,7 +2135,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Responsible disclosure policy encouraging good-faith vulnerability research on *.kartverket.no and *.geonorge.no, excluding third-party hosted services. No money or swag; Security Hall of Fame recognition."
   },
   {
@@ -2202,9 +2143,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.hemtex.se/",
-    "policy_url": null,
     "organization_url": "https://www.hemtex.se/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@kid.no",
     "securitytxt_url": "https://www.hemtex.se/.well-known/security.txt",
@@ -2231,7 +2172,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -2240,9 +2180,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.klp.no/",
-    "policy_url": null,
     "organization_url": "https://www.klp.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sikkerhet@klp.no",
     "securitytxt_url": "https://www.klp.no/.well-known/security.txt",
@@ -2268,7 +2208,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -2277,9 +2216,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.kode24.no/",
-    "policy_url": null,
     "organization_url": "https://www.kode24.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "jorgen.jacobsen@kode24.no",
     "securitytxt_url": "https://www.kode24.no/.well-known/security.txt",
@@ -2304,7 +2243,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated. The security.txt expiry date has passed while the site remains live."
   },
   {
@@ -2313,9 +2251,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.komplett.se/",
-    "policy_url": null,
     "organization_url": "https://www.komplett.se/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "secreport@komplett.com",
     "securitytxt_url": "https://www.komplett.se/.well-known/security.txt",
@@ -2345,7 +2283,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt for Komplett; no testing authorization stated."
   },
   {
@@ -2354,9 +2291,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.kondomeriet.no/",
-    "policy_url": null,
     "organization_url": "https://www.kondomeriet.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "jeroen@kondomeriet.no",
     "securitytxt_url": "https://www.kondomeriet.no/.well-known/security.txt",
@@ -2383,7 +2320,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -2392,9 +2328,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://kreftforeningen.no/",
-    "policy_url": null,
     "organization_url": "https://kreftforeningen.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "post@kreftforeningen.no",
     "securitytxt_url": "https://kreftforeningen.no/.well-known/security.txt",
@@ -2420,45 +2356,43 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists post@kreftforeningen.no as the contact; no testing authorization is stated."
   },
   {
+    "id": "no-kristiania-university-college",
+    "name": "Kristiania University College",
+    "country_code": "NO",
     "category": "university",
+    "program_type": "active",
+    "organization_url": "https://www.kristiania.no/",
+    "policy_url": "https://www.kristiania.no/responsible-disclosure-policy/",
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "cyber@kristiania.no",
+    "securitytxt_url": "https://www.kristiania.no/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": "https://www.kristiania.no/responsible-disclosure-policy/",
+    "domains": [
+      "kristiania.no"
+    ],
     "channels": [
       "email",
       "security_txt"
     ],
-    "contact_email": "cyber@kristiania.no",
-    "contact_url": null,
-    "country_code": "NO",
-    "domains": [
-      "kristiania.no"
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Authorized in view of any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good-faith violations of this policy.",
+    "recognition": [
+      "hall_of_fame"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": "https://www.kristiania.no/responsible-disclosure-policy/",
-    "id": "no-kristiania-university-college",
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "NO",
       "EN"
     ],
-    "name": "Kristiania University College",
-    "notes": "Kristiania runs its own Responsible Disclosure Policy with a Security Hall of Fame; the policy says no money or swag is offered. It covers any service on kristiania.no except third-party hosted services. The published security.txt has an Expires date of 2024-08-31, so it is stale even though the policy page is live.",
-    "official_url": "https://www.kristiania.no/",
-    "pgp_key_url": null,
-    "policy_url": "https://www.kristiania.no/responsible-disclosure-policy/",
-    "organization_url": "https://www.kristiania.no/",
-    "program_type": "active",
-    "recognition": [
-      "hall_of_fame"
-    ],
     "restriction": null,
-    "reward": "none",
-    "reward_details": null,
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Authorized in view of any applicable anti-hacking laws, and we will not initiate or support legal action against you for accidental, good-faith violations of this policy.",
-    "securitytxt_url": "https://www.kristiania.no/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "source": "vdp-atlas",
+    "notes": "Kristiania runs its own Responsible Disclosure Policy with a Security Hall of Fame; the policy says no money or swag is offered. It covers any service on kristiania.no except third-party hosted services. The published security.txt has an Expires date of 2024-08-31, so it is stale even though the policy page is live."
   },
   {
     "id": "no-kulturminnesok",
@@ -2466,9 +2400,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.kulturminnesok.no/",
-    "policy_url": null,
     "organization_url": "https://www.kulturminnesok.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@miljodir.no",
     "securitytxt_url": "https://kulturminnesok.no/.well-known/security.txt",
@@ -2494,7 +2428,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated. The service is operated by Riksantikvaren; the security.txt contact is the Miljødirektoratet CERT address and its expiry date has passed."
   },
   {
@@ -2503,9 +2436,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.landbruksdirektoratet.no/nb",
-    "policy_url": null,
     "organization_url": "https://www.landbruksdirektoratet.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sikkerhet@landbruksdirektoratet.no",
     "securitytxt_url": "https://www.landbruksdirektoratet.no/.well-known/security.txt",
@@ -2530,7 +2463,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -2539,9 +2471,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.lhl.no/",
-    "policy_url": null,
     "organization_url": "https://www.lhl.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@lhl.no",
     "securitytxt_url": "https://www.lhl.no/.well-known/security.txt",
@@ -2566,7 +2498,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -2575,9 +2506,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://bgnett.no/",
-    "policy_url": null,
     "organization_url": "https://bgnett.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "post@corp.inbox.com",
     "securitytxt_url": "https://bgnett.no/.well-known/security.txt",
@@ -2611,7 +2542,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt on the Mailia domain lists post@corp.inbox.com for security contact; no testing authorization is stated."
   },
   {
@@ -2620,9 +2550,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://mattilsynet.no/",
-    "policy_url": null,
     "organization_url": "https://mattilsynet.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "24.7@mattilsynet.no",
     "securitytxt_url": "https://mattilsynet.no/.well-known/security.txt",
@@ -2647,7 +2577,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated. The security.txt expiry date has passed while the site remains live."
   },
   {
@@ -2656,9 +2585,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.met.no/",
-    "policy_url": null,
     "organization_url": "https://www.met.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerabilities@met.no",
     "securitytxt_url": "https://www.met.no/.well-known/security.txt",
@@ -2684,7 +2613,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -2693,9 +2621,9 @@
     "country_code": "NO",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://mf.no/",
-    "policy_url": null,
     "organization_url": "https://mf.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@mf.no",
     "securitytxt_url": "https://mf.no/.well-known/security.txt",
@@ -2721,7 +2649,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -2730,9 +2657,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.mnemonic.io/",
-    "policy_url": null,
     "organization_url": "https://www.mnemonic.io/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "mirt@mnemonic.no",
     "securitytxt_url": "https://www.mnemonic.io/.well-known/security.txt",
@@ -2759,7 +2686,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -2768,9 +2694,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://moller.no/",
-    "policy_url": null,
     "organization_url": "https://moller.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "itsecurity@moller.no",
     "securitytxt_url": "https://moller.no/.well-known/security.txt",
@@ -2797,7 +2723,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated. The same security.txt is published on mollerbil.no; its Policy and Acknowledgments fields point back to the security.txt itself."
   },
   {
@@ -2806,9 +2731,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://morrowbank.no/",
-    "policy_url": null,
     "organization_url": "https://morrowbank.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@morrowbank.com",
     "securitytxt_url": "https://morrowbank.no/.well-known/security.txt",
@@ -2836,7 +2761,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -2845,9 +2769,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.nav.no/",
-    "policy_url": null,
     "organization_url": "https://www.nav.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@nav.no",
     "securitytxt_url": "https://nav.no/.well-known/security.txt",
@@ -2873,7 +2797,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -2882,9 +2805,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://ndla.no/",
-    "policy_url": null,
     "organization_url": "https://ndla.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "hjelp@ndla.no",
     "securitytxt_url": "https://ndla.no/.well-known/security.txt",
@@ -2912,7 +2835,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -2921,9 +2843,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://support.neat.no/article/security-vulnerability-reporting-policy-at-neat/",
-    "policy_url": null,
     "organization_url": "https://neat.no/",
+    "policy_url": "https://support.neat.no/article/security-vulnerability-reporting-policy-at-neat/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@neat.no",
     "securitytxt_url": null,
@@ -2947,7 +2869,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Acknowledgement target 2 days. 90-day disclosure window. Check the official policy for current scope and rules."
   },
   {
@@ -2956,9 +2877,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://nina.no/",
-    "policy_url": null,
     "organization_url": "https://nina.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "irt@nina.no",
     "securitytxt_url": "https://nina.no/.well-known/security.txt",
@@ -2984,7 +2905,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -2993,9 +2913,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://nkom.no/",
-    "policy_url": null,
     "organization_url": "https://nkom.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it-beredskap@nkom.no",
     "securitytxt_url": "https://nkom.no/.well-known/security.txt",
@@ -3021,7 +2941,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -3030,9 +2949,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.norges-bank.no/",
-    "policy_url": null,
     "organization_url": "https://www.norges-bank.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@norges-bank.no",
     "securitytxt_url": "https://www.norges-bank.no/.well-known/security.txt",
@@ -3057,7 +2976,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
@@ -3066,9 +2984,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.nbim.no/en/responsible-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://www.nbim.no/",
+    "policy_url": "https://www.nbim.no/en/responsible-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "responsibledisclosure@nbim.no",
     "securitytxt_url": "https://www.nbim.no/.well-known/security.txt",
@@ -3095,7 +3013,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Responsible disclosure policy for *.nbim.no and *.generasjonsfondet.no inviting good-faith findings by email within scope; other Norges Bank entities are out of scope. No monetary rewards; contributors are recognised in a security hall of fame. No safe harbor statement was found in the evidence."
   },
   {
@@ -3104,9 +3021,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.norid.no/no/",
-    "policy_url": null,
     "organization_url": "https://www.norid.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@norid.no",
     "securitytxt_url": "https://www.norid.no/.well-known/security.txt",
@@ -3132,7 +3049,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
@@ -3141,9 +3057,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.jordskjelv.no/",
-    "policy_url": null,
     "organization_url": "https://www.jordskjelv.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@norsar.no",
     "securitytxt_url": "https://jordskjelv.no/.well-known/security.txt",
@@ -3170,7 +3086,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated. The jordskjelv.no earthquake service is operated by NORSAR."
   },
   {
@@ -3179,9 +3094,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://folkehjelp.no/",
-    "policy_url": null,
     "organization_url": "https://folkehjelp.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bk@norse.digital",
     "securitytxt_url": "https://folkehjelp.no/.well-known/security.txt",
@@ -3206,7 +3121,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact via security.txt with a hall of fame; the linked policy page returned 404 in the evidence. No testing authorization is stated."
   },
   {
@@ -3215,9 +3129,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://nhn.no/.well-known/vulnerability-disclosure.html",
-    "policy_url": null,
     "organization_url": "https://www.nhn.no/",
+    "policy_url": "https://nhn.no/.well-known/vulnerability-disclosure.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@nhn.no",
     "securitytxt_url": "https://www.helsenorge.no/.well-known/security.txt",
@@ -3246,7 +3160,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Vulnerability disclosure policy values good-faith hackers, scopes *.helsenorge.no and *.nhn.no, and offers hall of fame recognition with no financial reward; no safe harbor statement is published."
   },
   {
@@ -3255,9 +3168,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://npe.no/",
-    "policy_url": null,
     "organization_url": "https://npe.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@nhn.no",
     "securitytxt_url": "https://npe.no/.well-known/security.txt",
@@ -3282,7 +3195,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact via Norsk Helsenett published in security.txt. No testing authorization is stated."
   },
   {
@@ -3291,9 +3203,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://info.nrk.no/hjem/responsible-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://www.nrk.no/",
+    "policy_url": "https://info.nrk.no/hjem/responsible-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "IT-Sikkerhetsgruppe@nrk.no",
     "securitytxt_url": null,
@@ -3317,7 +3229,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Norwegian public broadcaster NRK. Listed in diodb as full safe harbor (unverified)."
   },
   {
@@ -3326,9 +3237,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://nsm.no/",
-    "policy_url": null,
     "organization_url": "https://nsm.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@ncsc.no",
     "securitytxt_url": "https://nsm.no/.well-known/security.txt",
@@ -3354,7 +3265,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": ""
   },
   {
@@ -3363,9 +3273,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://nte.no/",
-    "policy_url": null,
     "organization_url": "https://nte.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "servicesenter@nte.no",
     "securitytxt_url": "https://nte.no/.well-known/security.txt",
@@ -3391,7 +3301,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt invites reports of security issues by email. No testing authorization is stated."
   },
   {
@@ -3400,9 +3309,9 @@
     "country_code": "NO",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.ntnu.no/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.ntnu.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@ntnu.no",
     "securitytxt_url": "https://www.ntnu.no/.well-known/security.txt",
@@ -3427,7 +3336,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Signed file; Contact soc@ntnu.no; expires 2026-12-31. The NTNU SOC page describes monitoring and incident response, not an external VDP. Contact channel only."
   },
   {
@@ -3436,9 +3344,9 @@
     "country_code": "NO",
     "category": "open_source",
     "program_type": "passive",
-    "official_url": "https://nuug.no/",
-    "policy_url": null,
     "organization_url": "https://nuug.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "drift@nuug.no",
     "securitytxt_url": "https://nuug.no/security.txt",
@@ -3464,7 +3372,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt, which expired on 2025-07-06. No testing authorization is stated."
   },
   {
@@ -3473,9 +3380,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.nyemetoder.no/",
-    "policy_url": null,
     "organization_url": "https://www.nyemetoder.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@nhn.no",
     "securitytxt_url": "https://www.nyemetoder.no/.well-known/security.txt",
@@ -3501,7 +3408,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact via Norsk Helsenett published in security.txt. No testing authorization is stated."
   },
   {
@@ -3510,9 +3416,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.obos.no/",
-    "policy_url": null,
     "organization_url": "https://www.obos.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@obos.no",
     "securitytxt_url": "https://www.obos.no/.well-known/security.txt",
@@ -3538,7 +3444,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
@@ -3547,9 +3452,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.oslo.kommune.no/security-policy/",
-    "policy_url": null,
     "organization_url": "https://www.oslo.kommune.no/",
+    "policy_url": "https://www.oslo.kommune.no/security-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@oslo.kommune.no",
     "securitytxt_url": null,
@@ -3575,7 +3480,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "public acknowledgment for higher severity (1 entry, Nov 2025)"
   },
   {
@@ -3584,9 +3488,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting",
-    "policy_url": null,
     "organization_url": "https://www.euronext.com/",
+    "policy_url": "https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@oslobors.no",
     "securitytxt_url": null,
@@ -3610,7 +3514,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Oslo Børs, the Norwegian stock exchange, publishes a responsible disclosure policy. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -3619,9 +3522,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.oslo-universitetssykehus.no/",
-    "policy_url": null,
     "organization_url": "https://www.oslo-universitetssykehus.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@sykehuspartner.no",
     "securitytxt_url": "https://www.oslo-universitetssykehus.no/.well-known/security.txt",
@@ -3648,7 +3551,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists Sykehuspartner CERT for vulnerabilities and Norsk Helsenett for web page vulnerabilities; the linked policy returned 404. No testing authorization is stated."
   },
   {
@@ -3657,9 +3559,9 @@
     "country_code": "NO",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.oslomet.no/",
-    "policy_url": "https://nett.oslomet.no/.well-known/rfc2350.pdf",
     "organization_url": "https://www.oslomet.no/",
+    "policy_url": "https://nett.oslomet.no/.well-known/rfc2350.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@oslomet.no",
     "securitytxt_url": "https://nett.oslomet.no/.well-known/security.txt",
@@ -3687,7 +3589,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "CSIRT contact published in security.txt with recognition for responsibly disclosed valid vulnerabilities. No testing authorization is stated."
   },
   {
@@ -3696,9 +3597,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://ofk.no/",
-    "policy_url": null,
     "organization_url": "https://ofk.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@frid-iks.no",
     "securitytxt_url": "https://ofk.no/.well-known/security.txt",
@@ -3724,7 +3625,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact via FRID IKS published in security.txt. No testing authorization is stated."
   },
   {
@@ -3733,9 +3633,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.politiet.no/",
-    "policy_url": null,
     "organization_url": "https://www.politiet.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "politiet.no@politiet.no",
     "securitytxt_url": "https://www.politiet.no/.well-known/security.txt",
@@ -3762,7 +3662,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
@@ -3771,9 +3670,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.porsgrunn.kommune.no/",
-    "policy_url": null,
     "organization_url": "https://www.porsgrunn.kommune.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it@porsgrunn.kommune.no",
     "securitytxt_url": "https://www.porsgrunn.kommune.no/.well-known/security.txt",
@@ -3799,7 +3698,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The security.txt is past its Expires date (2025-12-31). It welcomes friendly bug reports and asks for advance contact before methods that can trigger warnings or denial of service."
   },
   {
@@ -3808,9 +3706,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bring.se/",
-    "policy_url": null,
     "organization_url": "https://www.bring.se/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it.sikkerhet@posten.no",
     "securitytxt_url": "https://bring.se/.well-known/security.txt",
@@ -3837,7 +3735,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -3846,9 +3743,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.poweroffice.no/",
-    "policy_url": null,
     "organization_url": "https://www.poweroffice.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@poweroffice.no",
     "securitytxt_url": "https://www.poweroffice.no/.well-known/security.txt",
@@ -3874,7 +3771,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
@@ -3883,9 +3779,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.prisjakt.no/",
-    "policy_url": null,
     "organization_url": "https://www.prisjakt.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@prisjakt.no",
     "securitytxt_url": "https://www.prisjakt.no/.well-known/security.txt",
@@ -3910,7 +3806,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
@@ -3919,9 +3814,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://promon.io/responsible-disclosure",
-    "policy_url": null,
     "organization_url": "https://promon.io/",
+    "policy_url": "https://promon.io/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@promon.io",
     "securitytxt_url": "https://promon.io/.well-known/security.txt",
@@ -3948,7 +3843,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Promon provides runtime app protection and supports good faith security research under its disclosure policy."
   },
   {
@@ -3957,9 +3851,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://docs.qbee.io/security/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.qbee.io/",
+    "policy_url": "https://docs.qbee.io/security/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -3985,7 +3879,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Comprehensive VDP offering explicit safe harbor, advisory credits, swag, recommendation letters, and CVE IDs."
   },
   {
@@ -3994,9 +3887,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://riksantikvaren.no/",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@miljodir.no",
     "securitytxt_url": "https://riksantikvaren.no/.well-known/security.txt",
@@ -4024,7 +3917,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact via the Norwegian Environment Agency CERT published in security.txt, which expired on 2025-12-31. No testing authorization is stated."
   },
   {
@@ -4033,9 +3925,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.riksteatret.no/",
-    "policy_url": null,
     "organization_url": "https://www.riksteatret.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security+riksteatret@getadigital.com",
     "securitytxt_url": "https://riksteatret.no/.well-known/security.txt",
@@ -4060,7 +3952,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Dedicated security contact published in security.txt. No testing authorization is stated."
   },
   {
@@ -4069,9 +3960,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://ruter.no/",
-    "policy_url": null,
     "organization_url": "https://ruter.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "informasjonssikkerhet@ruter.no",
     "securitytxt_url": "https://ruter.no/.well-known/security.txt",
@@ -4098,7 +3989,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
@@ -4107,9 +3997,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.schibsted.com/about/security-in-schibsted/schibsted-security-policy/",
-    "policy_url": null,
     "organization_url": "https://schibsted.com/",
+    "policy_url": "https://www.schibsted.com/about/security-in-schibsted/schibsted-security-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "media-appsec@schibsted.com",
     "securitytxt_url": "https://www.aftenbladet.no/.well-known/security.txt",
@@ -4137,7 +4027,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Group security contact for Schibsted media brands including Stavanger Aftenblad, Aftenposten and Bergens Tidende. The linked policy is an internal security policy. No testing permission or safe harbor is published."
   },
   {
@@ -4146,9 +4035,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://securepractice.co/support",
-    "policy_url": null,
     "organization_url": "https://securepractice.co/",
+    "policy_url": "https://securepractice.co/support",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@securepractice.co",
     "securitytxt_url": null,
@@ -4172,7 +4061,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Report security issues by email."
   },
   {
@@ -4181,9 +4069,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.sikt.no/security-policy",
-    "policy_url": null,
     "organization_url": "https://www.sikt.no/",
+    "policy_url": "https://www.sikt.no/security-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "irt@sikt.no",
     "securitytxt_url": "https://www.sikt.no/.well-known/security.txt",
@@ -4212,7 +4100,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security policy welcomes responsible disclosure for systems owned or operated by Sikt, with explicit safe harbor, no financial rewards, and Hall of Fame recognition."
   },
   {
@@ -4221,9 +4108,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.sivilrett.no/",
-    "policy_url": null,
     "organization_url": "https://www.sivilrett.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@sivilrett.no",
     "securitytxt_url": "https://www.sivilrett.no/.well-known/security.txt",
@@ -4249,7 +4136,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
@@ -4258,9 +4144,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.skatteetaten.no/",
-    "policy_url": null,
     "organization_url": "https://www.skatteetaten.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@skatteetaten.no",
     "securitytxt_url": "https://www.skatteetaten.no/.well-known/security.txt",
@@ -4286,7 +4172,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
@@ -4295,9 +4180,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.sshf.no/",
-    "policy_url": null,
     "organization_url": "https://www.sshf.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@sykehuspartner.no",
     "securitytxt_url": "https://www.sshf.no/.well-known/security.txt",
@@ -4324,7 +4209,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated."
   },
   {
@@ -4333,9 +4217,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.sbm.no/",
-    "policy_url": null,
     "organization_url": "https://www.sbm.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@sbm.no",
     "securitytxt_url": "https://www.sbm.no/.well-known/security.txt",
@@ -4361,7 +4245,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
@@ -4370,9 +4253,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.sparebankennorge.no/",
-    "policy_url": null,
     "organization_url": "https://www.sparebankennorge.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "arvid.eriksen@spv.no",
     "securitytxt_url": "https://www.sparebankennorge.no/.well-known/security.txt",
@@ -4399,7 +4282,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
@@ -4408,9 +4290,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.vegvesen.no/",
-    "policy_url": null,
     "organization_url": "https://www.vegvesen.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@vegvesen.no",
     "securitytxt_url": "https://www.vegvesen.no/.well-known/security.txt",
@@ -4435,7 +4317,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -4444,9 +4325,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.ssb.no/",
-    "policy_url": null,
     "organization_url": "https://www.ssb.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sikkerhetssenter@ssb.no",
     "securitytxt_url": "https://www.ssb.no/.well-known/security.txt",
@@ -4472,7 +4353,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt. No testing authorization is stated."
   },
   {
@@ -4481,9 +4361,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.statkraft.no/",
-    "policy_url": null,
     "organization_url": "https://www.statkraft.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.statkraft.com/about-statkraft/irt",
     "contact_email": null,
     "securitytxt_url": "https://www.statkraft.no/.well-known/security.txt",
@@ -4508,7 +4388,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive incident reporting channel via security.txt pointing to the Statkraft IRT page; no testing authorization stated."
   },
   {
@@ -4517,9 +4396,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.statnett.no/",
-    "policy_url": null,
     "organization_url": "https://www.statnett.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "CSOC@statnett.no",
     "securitytxt_url": "https://www.statnett.no/.well-known/security.txt",
@@ -4545,7 +4424,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -4554,9 +4432,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.statsforvalteren.no/",
-    "policy_url": null,
     "organization_url": "https://www.statsforvalteren.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@statsforvalteren.no",
     "securitytxt_url": "https://www.statsforvalteren.no/.well-known/security.txt",
@@ -4583,7 +4461,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt welcomes friendly bug reports and asks for contact in advance before methods that can trigger warnings or denial of service; no general testing authorization is stated."
   },
   {
@@ -4592,9 +4469,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.stavanger.kommune.no/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://www.stavanger.kommune.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.stavanger.kommune.no/kontakt-oss/",
     "contact_email": null,
     "securitytxt_url": "https://www.stavanger.kommune.no/.well-known/security.txt",
@@ -4619,7 +4496,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "the security.txt contents (collected 2026-10-23) welcome \"friendly bug reports\" with public acknowledgment for high-severity findings, but the file expired 2024-01-01; ask first and check whether it has been renewed"
   },
   {
@@ -4628,9 +4504,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://snl.no/",
-    "policy_url": null,
     "organization_url": "https://snl.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://meta.snl.no/Kontakt_redaksjonen_i_Store_norske_leksikon",
     "contact_email": null,
     "securitytxt_url": "https://snl.no/.well-known/security.txt",
@@ -4655,7 +4531,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt points to the editorial contact page as the contact channel; no testing authorization is stated."
   },
   {
@@ -4664,9 +4539,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://stortinget.no/",
-    "policy_url": null,
     "organization_url": "https://stortinget.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "infosec@stortinget.no",
     "securitytxt_url": "https://stortinget.no/.well-known/security.txt",
@@ -4692,7 +4567,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -4701,9 +4575,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.strim.no/",
-    "policy_url": null,
     "organization_url": "https://www.strim.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sikkerhet@rikstv.no",
     "securitytxt_url": "https://www.strim.no/.well-known/security.txt",
@@ -4728,7 +4602,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt to the RiksTV security contact; no testing authorization stated."
   },
   {
@@ -4737,9 +4610,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.sunnaas.no/",
-    "policy_url": null,
     "organization_url": "https://www.sunnaas.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@sykehuspartner.no",
     "securitytxt_url": "https://www.sunnaas.no/.well-known/security.txt",
@@ -4766,7 +4639,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated."
   },
   {
@@ -4775,9 +4647,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.siv.no/",
-    "policy_url": null,
     "organization_url": "https://www.siv.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@sykehuspartner.no",
     "securitytxt_url": "https://www.siv.no/.well-known/security.txt",
@@ -4803,7 +4675,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists Sykehuspartner CERT for vulnerabilities and Norsk Helsenett for web page vulnerabilities; the linked policy returned 404. No testing authorization is stated."
   },
   {
@@ -4812,9 +4683,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.sykehuset-innlandet.no/",
-    "policy_url": null,
     "organization_url": "https://www.sykehuset-innlandet.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@sykehuspartner.no",
     "securitytxt_url": "https://www.sykehuset-innlandet.no/.well-known/security.txt",
@@ -4841,7 +4712,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated."
   },
   {
@@ -4850,9 +4720,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.sykehuset-ostfold.no/",
-    "policy_url": null,
     "organization_url": "https://www.sykehuset-ostfold.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@sykehuspartner.no",
     "securitytxt_url": "https://www.sykehuset-ostfold.no/.well-known/security.txt",
@@ -4879,7 +4749,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated."
   },
   {
@@ -4888,9 +4757,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.sthf.no/",
-    "policy_url": null,
     "organization_url": "https://www.sthf.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@sykehuspartner.no",
     "securitytxt_url": "https://www.sthf.no/.well-known/security.txt",
@@ -4917,7 +4786,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated."
   },
   {
@@ -4926,9 +4794,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.sysselmesteren.no/",
-    "policy_url": null,
     "organization_url": "https://www.sysselmesteren.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@statsforvalteren.no",
     "securitytxt_url": "https://www.sysselmesteren.no/.well-known/security.txt",
@@ -4958,7 +4826,6 @@
       "description": "Contact in advance before using methods that can trigger warnings or cause denial of service"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive reporting channel: friendly bug reports are welcome via security.txt, with advance contact required for methods that can trigger warnings or denial of service; no general testing authorization stated. sysselmannen.no is the former name domain for the same office."
   },
   {
@@ -4967,9 +4834,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.tekna.no/",
-    "policy_url": null,
     "organization_url": "https://www.tekna.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@tekna.no",
     "securitytxt_url": "https://tekna.no/.well-known/security.txt",
@@ -4994,7 +4861,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -5003,9 +4869,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://telemarkfylke.no/",
-    "policy_url": null,
     "organization_url": "https://telemarkfylke.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "post@telemarkfylke.no",
     "securitytxt_url": "https://telemarkfylke.no/security.txt",
@@ -5034,7 +4900,6 @@
       "description": "Contact in advance before using methods that can trigger warnings or cause denial of service."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt welcomes friendly bug reports and public acknowledgement for higher severity reports, asking reporters to contact in advance before methods that can trigger warnings or denial of service."
   },
   {
@@ -5043,9 +4908,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.telenor.no/",
-    "policy_url": null,
     "organization_url": "https://www.telenor.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@cert.telenor.net",
     "securitytxt_url": "https://www.telenor.no/.well-known/security.txt",
@@ -5072,7 +4937,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -5081,9 +4945,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://thon.no/",
-    "policy_url": null,
     "organization_url": "https://thon.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability@olavthon.no",
     "securitytxt_url": "https://thon.no/.well-known/security.txt",
@@ -5108,7 +4972,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -5117,9 +4980,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.thonhotels.no/",
-    "policy_url": null,
     "organization_url": "https://www.thonhotels.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability@thon.no",
     "securitytxt_url": "https://www.thonhotels.no/.well-known/security.txt",
@@ -5148,7 +5011,6 @@
       "description": "Contact in advance before using methods that can trigger warnings or cause denial of service"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive reporting channel: friendly bug reports are welcome via security.txt, with advance contact required for methods that can trigger warnings or denial of service; no general testing authorization stated."
   },
   {
@@ -5157,9 +5019,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.toll.no/",
-    "policy_url": null,
     "organization_url": "https://www.toll.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@toll.no",
     "securitytxt_url": "https://www.toll.no/.well-known/security.txt",
@@ -5184,7 +5046,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -5193,9 +5054,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://info.tv2.no/info/artikkel/responsible-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.tv2.no/",
+    "policy_url": "https://info.tv2.no/info/artikkel/responsible-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sikkerhet@tv2.no",
     "securitytxt_url": null,
@@ -5220,7 +5081,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Check the official policy for current scope and rules."
   },
   {
@@ -5229,9 +5089,9 @@
     "country_code": "NO",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://inn.no/",
-    "policy_url": null,
     "organization_url": "https://www.inn.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "irt@inn.no",
     "securitytxt_url": "https://www.inn.no/.well-known/security.txt",
@@ -5257,7 +5117,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -5266,9 +5125,9 @@
     "country_code": "NO",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.uib.no/en/about-uib/organization/it-division",
-    "policy_url": null,
     "organization_url": "https://www.uib.no/",
+    "policy_url": "https://www.uib.no/en/about-uib/organization/it-division",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it@uib.no",
     "securitytxt_url": null,
@@ -5293,7 +5152,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "permission first"
   },
   {
@@ -5302,9 +5160,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html",
-    "policy_url": null,
     "organization_url": "https://www.uio.no/",
+    "policy_url": "https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@uio.no",
     "securitytxt_url": null,
@@ -5330,7 +5188,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "appreciation letter and/or HoF; PoC required"
   },
   {
@@ -5339,9 +5196,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.udi.no/",
-    "policy_url": null,
     "organization_url": "https://www.udi.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "informasjonssikkerhet@udi.no",
     "securitytxt_url": "https://www.udi.no/.well-known/security.txt",
@@ -5367,7 +5224,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -5376,9 +5232,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.valg.no/",
-    "policy_url": null,
     "organization_url": "https://www.valg.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sikkerhet@valg.no",
     "securitytxt_url": "https://www.valg.no/.well-known/security.txt",
@@ -5404,7 +5260,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -5413,9 +5268,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://vestfoldfylke.no/",
-    "policy_url": null,
     "organization_url": "https://vestfoldfylke.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "post@vestfoldfylke.no",
     "securitytxt_url": "https://vestfoldfylke.no/security.txt",
@@ -5444,7 +5299,6 @@
       "description": "Contact in advance before using methods that can trigger warnings or cause denial of service."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt welcomes friendly bug reports and public acknowledgement for higher severity reports, asking reporters to contact in advance before methods that can trigger warnings or denial of service."
   },
   {
@@ -5453,9 +5307,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.vestlandfylke.no/",
-    "policy_url": "https://www.vestlandfylke.no/security-policy",
     "organization_url": "https://www.vestlandfylke.no/",
+    "policy_url": "https://www.vestlandfylke.no/security-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "hjelp@vlfk.no",
     "securitytxt_url": "https://www.vestlandfylke.no/.well-known/security.txt",
@@ -5481,7 +5335,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The security.txt is past its Expires date (2025-12-13). The linked policy page is a contact channel only and asks for advance contact before methods that can cause denial of service; no safe-harbor statement is published."
   },
   {
@@ -5490,9 +5343,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.vestreviken.no/",
-    "policy_url": null,
     "organization_url": "https://www.vestreviken.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@sykehuspartner.no",
     "securitytxt_url": "https://www.vestreviken.no/.well-known/security.txt",
@@ -5519,7 +5372,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt with a shared health-sector CERT contact; the linked regional policy PDF returned 404 in the evidence and no testing authorization is stated."
   },
   {
@@ -5528,9 +5380,9 @@
     "country_code": "NO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.vetinst.no/",
-    "policy_url": null,
     "organization_url": "https://www.vetinst.no/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "postmottak@vetinst.no",
     "securitytxt_url": "https://www.vetinst.no/.well-known/security.txt",
@@ -5556,7 +5408,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -5565,9 +5416,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.vipps.no/sikkerhet/responsible-disclosure-policy/",
-    "policy_url": null,
     "organization_url": "https://vipps.no/",
+    "policy_url": "https://www.vipps.no/sikkerhet/responsible-disclosure-policy/",
+    "program_url": null,
     "contact_url": "https://www.vipps.no/sikkerhet/responsible-disclosure-policy/",
     "contact_email": "responsible-disclosure@vipps.no",
     "securitytxt_url": "https://vipps.no/.well-known/security.txt",
@@ -5594,7 +5445,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Vipps AS is a Norwegian payment app company with a responsible disclosure policy, hall of fame and PGP key. Listed in diodb as full safe harbor (unverified)."
   },
   {
@@ -5603,9 +5453,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://mobilepay.dk/",
-    "policy_url": null,
     "organization_url": "https://mobilepay.dk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "responsible-disclosure@vippsmobilepay.com",
     "securitytxt_url": "https://mobilepay.dk/.well-known/security.txt",
@@ -5632,7 +5482,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The Danish MobilePay domain publishes a security.txt listing responsible-disclosure@vippsmobilepay.com as the security contact for Vipps MobilePay. It does not state permission to test."
   },
   {
@@ -5641,9 +5490,9 @@
     "country_code": "NO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://voss.herad.no/",
-    "policy_url": "https://voss.herad.no/security/policy",
     "organization_url": "https://voss.herad.no/",
+    "policy_url": "https://voss.herad.no/security/policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@voss.herad.no",
     "securitytxt_url": "https://voss.herad.no/.well-known/security.txt",
@@ -5668,7 +5517,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The linked policy page is a short contact policy that welcomes bug reports and asks for advance contact before methods that can trigger warnings or denial of service. No testing scope or safe-harbor statement is published."
   },
   {
@@ -5677,9 +5525,9 @@
     "country_code": "NO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy",
-    "policy_url": null,
     "organization_url": "https://www.vy.no/",
+    "policy_url": "https://www.vy.no/vilkar-og-personvern/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "digitalekanaler-plattform@vy.no",
     "securitytxt_url": "https://www.vy.no/.well-known/security.txt",
@@ -5708,7 +5556,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "In scope: vy.no, vy.se, vylabs.io, digitalekanaler.vydev.io and the Vy app. The policy asks for at least 120 days before public disclosure."
   }
 ]

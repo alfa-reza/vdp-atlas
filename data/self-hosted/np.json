@@ -5,9 +5,9 @@
     "country_code": "NP",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://gurkha.sdoc.online/security/hall-of-fame",
-    "policy_url": null,
     "organization_url": "https://gurkha.sdoc.online/",
+    "policy_url": "https://gurkha.sdoc.online/security/hall-of-fame",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -33,7 +33,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. government-backed (OPMCM) VDP welcoming good-faith research from anyone, with explicit safe harbor (\"we will not initiate or recommend any legal action\" for policy-compliant efforts); public Hall of Fame + points leaderboard; scope limited to the pmdevcore.gov.np platform (+ API/agent/Gitea); ack ≤3 workdays, triage ≤7; verify anonymous reporting path live (policy allows anonymous, /report mentions sign-in)"
   },
   {
@@ -42,9 +41,9 @@
     "country_code": "NP",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.gangaoffensiveops.com.np/",
-    "policy_url": "https://www.gangaoffensiveops.com.np/bug-report/",
     "organization_url": "https://www.gangaoffensiveops.com.np/",
+    "policy_url": "https://www.gangaoffensiveops.com.np/bug-report/",
+    "program_url": null,
     "contact_url": "https://www.gangaoffensiveops.com.np/bug-report/",
     "contact_email": null,
     "securitytxt_url": null,
@@ -68,7 +67,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "22 in-scope assets; anonymous public intake without authentication; ISO/IEC 29147 aligned."
   },
   {
@@ -77,9 +75,9 @@
     "country_code": "NP",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://ipsewa.com/security",
-    "policy_url": null,
     "organization_url": "https://ipsewa.com/",
+    "policy_url": "https://ipsewa.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@ipsewa.com",
     "securitytxt_url": null,
@@ -103,7 +101,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "recognition unconfirmed; legal-tech platform, policy reviewed 20 Nov 2026; read the full page for safe harbor/recognition before active testing; client portal own-account only, payment gateways out of scope; info@ipsewa.com"
   },
   {
@@ -111,9 +108,10 @@
     "name": "Khepee",
     "country_code": "NP",
     "category": "company",
-    "official_url": "https://khepee.com",
-    "policy_url": "https://khepee.com/legal/vulnerability-disclosure",
+    "program_type": "active",
     "organization_url": "https://khepee.com/",
+    "policy_url": "https://khepee.com/legal/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@khepee.com",
     "securitytxt_url": null,
@@ -137,9 +135,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": true,
-    "notes": "Lending-infrastructure platform operated by Lacspace Corporation in Kathmandu, Nepal. Report to security@khepee.com; the policy states an explicit safe harbour, asks testers to use a test environment rather than production data, and says there is no paid bounty at present.",
-    "program_type": "active"
+    "notes": "Lending-infrastructure platform operated by Lacspace Corporation in Kathmandu, Nepal. Report to security@khepee.com; the policy states an explicit safe harbour, asks testers to use a test environment rather than production data, and says there is no paid bounty at present."
   },
   {
     "id": "np-madhesh-province",
@@ -147,9 +143,9 @@
     "country_code": "NP",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://p2.gov.np/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://p2.gov.np/.well-known/security.txt",
@@ -174,7 +170,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "only Nepali province with an official contact; passive findings only"
   },
   {
@@ -183,9 +178,9 @@
     "country_code": "NP",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://nagarikapp.gov.np/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://nagarikapp.gov.np/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "helpdesk@nagarikapp.gov.np",
     "securitytxt_url": "https://nagarikapp.gov.np/.well-known/security.txt",
@@ -210,7 +205,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; helpdesk@nagarikapp.gov.np via security.txt; helpdesk contact, not a VDP; passive-findings channel"
   },
   {
@@ -219,10 +213,10 @@
     "country_code": "NP",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://ncsc.gov.np/contact-us/",
-    "policy_url": null,
     "organization_url": "https://ncsc.gov.np/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://ncsc.gov.np/contact-us/",
     "contact_email": "info@ncsc.gov.np",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -246,7 +240,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Government NCSC (Singha Durbar, Kathmandu) publishes info@ncsc.gov.np and +977-01-4211130. No public VDP, safe harbor, HoF or reward were found on the site; it is a general contact channel for cyber-security matters and advisories."
   },
   {
@@ -254,9 +247,10 @@
     "name": "National Vigilance Centre (NVC) Asset Declaration Portal",
     "country_code": "NP",
     "category": "national_government",
-    "official_url": "https://bibaran.nvc.gov.np/",
-    "policy_url": "https://bibaran.nvc.gov.np/security-disclosure",
+    "program_type": "active",
     "organization_url": "https://nvc.gov.np/",
+    "policy_url": "https://bibaran.nvc.gov.np/security-disclosure",
+    "program_url": "https://bibaran.nvc.gov.np/",
     "contact_url": null,
     "contact_email": "security@nvc.gov.np",
     "securitytxt_url": "https://bibaran.nvc.gov.np/.well-known/security.txt",
@@ -283,9 +277,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Security disclosure page and report form on the Government of Nepal's asset declaration portal, with a security.txt. The Nepali policy says no legal action will be taken against good-faith research, asks not to view or alter personal data, and not to disrupt the system. Email: security@nvc.gov.np.",
-    "program_type": "active"
+    "notes": "Security disclosure page and report form on the Government of Nepal's asset declaration portal, with a security.txt. The Nepali policy says no legal action will be taken against good-faith research, asks not to view or alter personal data, and not to disrupt the system. Email: security@nvc.gov.np."
   },
   {
     "id": "np-npcert-incident-report",
@@ -293,9 +285,9 @@
     "country_code": "NP",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://npcert.org/",
-    "policy_url": null,
     "organization_url": "https://npcert.org/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://npcert.org/report",
     "contact_email": "info@npcert.org",
     "securitytxt_url": null,
@@ -320,7 +312,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Non-profit CERT-style team; incident reports are filed through an osTicket support system."
   },
   {
@@ -329,9 +320,9 @@
     "country_code": "NP",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.stockyatra.com/legal/responsible-disclosure",
-    "policy_url": null,
     "organization_url": "https://www.stockyatra.com/",
+    "policy_url": "https://www.stockyatra.com/legal/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@stockyatra.com",
     "securitytxt_url": null,
@@ -355,7 +346,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "recognition unconfirmed; policy v1.0 (Aug 2026) with a dedicated Safe Harbour chapter; paper-trading simulator; no real money at stake, safest practice target at check time; security@stockyatra.com"
   },
   {
@@ -363,9 +353,10 @@
     "name": "Tech Integrators",
     "country_code": "NP",
     "category": "company",
-    "official_url": "https://techintegrators.com.np/",
-    "policy_url": "https://techintegrators.com.np/report-a-vulnerability/",
+    "program_type": "active",
     "organization_url": "https://techintegrators.com.np/",
+    "policy_url": "https://techintegrators.com.np/report-a-vulnerability/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@tech-integrators.com",
     "securitytxt_url": null,
@@ -389,9 +380,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Vulnerability reporting page of the Kathmandu IT services company. Reports go by email to security@tech-integrators.com with the subject 'Security Vulnerability Report'; receipt is acknowledged within 48 hours. No safe harbor statement and no reward; public acknowledgement is possible.",
-    "program_type": "active"
+    "notes": "Vulnerability reporting page of the Kathmandu IT services company. Reports go by email to security@tech-integrators.com with the subject 'Security Vulnerability Report'; receipt is acknowledged within 48 hours. No safe harbor statement and no reward; public acknowledgement is possible."
   },
   {
     "id": "np-techpsc",
@@ -399,9 +388,9 @@
     "country_code": "NP",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://techpsc.com/hall-of-fame/",
-    "policy_url": null,
     "organization_url": "https://techpsc.com/",
+    "policy_url": "https://techpsc.com/hall-of-fame/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "official@techpsc.com",
     "securitytxt_url": null,
@@ -425,7 +414,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Hall of Fame with only 3 names (2026); \"recognition, not bounty\"; scope: Android app com.techpsc.nepal + web; get written safe-harbor confirmation before active testing; official@techpsc.com"
   },
   {
@@ -433,9 +421,10 @@
     "name": "Trinity Technology",
     "country_code": "NP",
     "category": "company",
-    "official_url": "https://trinitytech.com.np/",
-    "policy_url": "https://trinitytech.com.np/security",
+    "program_type": "active",
     "organization_url": "https://trinitytech.com.np/",
+    "policy_url": "https://trinitytech.com.np/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@trinitytech.com.np",
     "securitytxt_url": "https://trinitytech.com.np/.well-known/security.txt",
@@ -460,9 +449,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Vulnerability disclosure policy of the Kathmandu cybersecurity consultancy, with email intake and a security.txt. Good-faith research that follows the policy is treated as authorized with no legal action. No monetary bounty; researchers may be thanked by name.",
-    "program_type": "active"
+    "notes": "Vulnerability disclosure policy of the Kathmandu cybersecurity consultancy, with email intake and a security.txt. Good-faith research that follows the policy is treated as authorized with no legal action. No monetary bounty; researchers may be thanked by name."
   },
   {
     "id": "np-yatra-for-fun",
@@ -470,9 +457,9 @@
     "country_code": "NP",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://yatraforfun.com/security",
-    "policy_url": null,
     "organization_url": "https://yatraforfun.com/",
+    "policy_url": "https://yatraforfun.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@yatraforfun.com",
     "securitytxt_url": null,
@@ -496,7 +483,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "recognition unconfirmed; ask for credit when reporting; safe harbour grounded in ISO 29147/30111; ack ≤24h, 24×7 inbox; security@yatraforfun.com"
   }
 ]

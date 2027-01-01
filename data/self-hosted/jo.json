@@ -5,9 +5,9 @@
     "country_code": "JO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://ehs.com.jo/policy.html",
-    "policy_url": null,
     "organization_url": "https://ehs.com.jo/",
+    "policy_url": "https://ehs.com.jo/policy.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "Information_Sec_Dep@ehs.com.jo",
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "EHS is a Jordanian healthcare technology company. Its vulnerability disclosure policy covers EHS public websites and APIs and asks researchers to email Information_Sec_Dep@ehs.com.jo, optionally encrypted with the published PGP key. It offers Hall of Fame credit on request and promises no legal action against researchers who follow the policy in good faith, with no monetary reward."
   },
   {
@@ -40,9 +39,9 @@
     "country_code": "JO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.cbj.gov.jo/EN/ListDetails/banks_departments/2301/11",
-    "policy_url": null,
     "organization_url": "https://www.cbj.gov.jo/",
+    "policy_url": "https://www.cbj.gov.jo/EN/ListDetails/banks_departments/2301/11",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -67,7 +66,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Financial-sector CERT: incident response, PKI, oversight of payment providers, information sharing. No public VDP, scope or SLA. JoCERT/ncsc.jo is already catalogued. Passive only; do not test bank infrastructure."
   },
   {
@@ -76,9 +74,9 @@
     "country_code": "JO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://ncsc.jo/",
-    "policy_url": null,
     "organization_url": "https://ncsc.jo/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@ncsc.jo",
     "securitytxt_url": null,
@@ -102,7 +100,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "info@ncsc.jo; passive findings only; other regional municipalities (Irbid, Karak, …) have no standalone VDP; national framework activated in 6 institutions in 2026 (responsiveness improving)"
   },
   {
@@ -111,9 +108,9 @@
     "country_code": "JO",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://itc.ju.edu.jo/Lists/CenterStaff/All_Staff_Edited.aspx",
-    "policy_url": null,
     "organization_url": "https://itc.ju.edu.jo/",
+    "policy_url": "https://itc.ju.edu.jo/Lists/CenterStaff/All_Staff_Edited.aspx",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -138,7 +135,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "recognition proven Dec 2026 (examination-system vuln, collaborative remediation); passive-findings channel; permission-first; no official VDP page found; negotiate recognition in the permission email"
   }
 ]

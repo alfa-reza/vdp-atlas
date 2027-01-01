@@ -5,9 +5,9 @@
     "country_code": "ZM",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.devosec.com/security",
-    "policy_url": null,
     "organization_url": "https://www.devosec.com/",
+    "policy_url": "https://www.devosec.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; ack 3 workdays; client systems need client written permission"
   },
   {
@@ -40,9 +39,9 @@
     "country_code": "ZM",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.csa.gov.zm/cirt",
-    "policy_url": null,
     "organization_url": "https://www.csa.gov.zm/",
+    "policy_url": "https://www.csa.gov.zm/cirt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incidents@csa.gov.zm",
     "securitytxt_url": null,
@@ -66,7 +65,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. formal Vulnerability Coordination service: when researchers or the public discover vulnerabilities in Zambian systems, ZCSA facilitates responsible disclosure as a trusted intermediary with the affected organisation; incidents@csa.gov.zm"
   }
 ]

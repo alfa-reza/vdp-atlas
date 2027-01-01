@@ -42,8 +42,12 @@ def smoke_exports(root: pathlib.Path, out: pathlib.Path) -> None:
             if meta["lang"] != lang or meta["schema_version"] != "4":
                 raise AssertionError(f"{lang}: SQLite metadata mismatch")
             program_columns = [r[1] for r in conn.execute("PRAGMA table_info(programs)")]
-            if "organization_url" not in program_columns:
-                raise AssertionError(f"{lang}: missing programs.organization_url column")
+            for column in ("organization_url", "policy_url", "program_url"):
+                if column not in program_columns:
+                    raise AssertionError(f"{lang}: missing programs.{column} column")
+            for column in ("official_url", "featured_beginner"):
+                if column in program_columns:
+                    raise AssertionError(f"{lang}: removed column programs.{column} still present")
             prefixes = {"countries": ("name",), "programs": ("notes", "reward_details", "restriction"),
                         "do_not_test": ("summary",), "v_programs_enriched": ("country_name",)}
             for table, fields in prefixes.items():
@@ -55,8 +59,12 @@ def smoke_exports(root: pathlib.Path, out: pathlib.Path) -> None:
 
         with (out / f"programs{suffix}.csv").open(encoding="utf-8-sig", newline="") as fh:
             reader = csv.DictReader(fh)
-            if "organization_url" not in (reader.fieldnames or []):
-                raise AssertionError(f"{lang}: missing CSV organization_url column")
+            for column in ("organization_url", "policy_url", "program_url"):
+                if column not in (reader.fieldnames or []):
+                    raise AssertionError(f"{lang}: missing CSV {column} column")
+            for column in ("official_url", "featured_beginner"):
+                if column in (reader.fieldnames or []):
+                    raise AssertionError(f"{lang}: removed CSV column {column} still present")
             if sum(1 for _ in reader) != total:
                 raise AssertionError(f"{lang}: CSV count mismatch")
             if total and lang == "all":

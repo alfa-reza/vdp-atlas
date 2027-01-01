@@ -1,40 +1,39 @@
 [
   {
+    "id": "gr-aristotle-university-thessaloniki-cert",
+    "name": "AUTH-CERT (Aristotle University of Thessaloniki)",
+    "country_code": "GR",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://it.auth.gr/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://it.auth.gr/en/service/cert-en/",
+    "contact_email": "cert@auth.gr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "auth.gr"
+    ],
     "channels": [
       "cert",
       "email"
     ],
-    "contact_email": "cert@auth.gr",
-    "contact_url": "https://it.auth.gr/en/service/cert-en/",
-    "country_code": "GR",
-    "domains": [
-      "auth.gr"
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "gr-aristotle-university-thessaloniki-cert",
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "EL",
       "EN"
     ],
-    "name": "AUTH-CERT (Aristotle University of Thessaloniki)",
-    "notes": "The page is an incident-handling service description: report security breach incidents to abuse@auth.gr, general CERT inquiries to cert@auth.gr. No testing policy or safe harbor is stated.",
-    "official_url": "https://it.auth.gr/en/service/cert-en/",
-    "pgp_key_url": null,
-    "policy_url": null,
-    "organization_url": "https://it.auth.gr/",
-    "program_type": "passive",
-    "recognition": [
-      "none"
-    ],
     "restriction": null,
-    "reward": "none",
-    "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": null,
-    "source": "vdp-atlas"
+    "source": "vdp-atlas",
+    "notes": "The page is an incident-handling service description: report security breach incidents to abuse@auth.gr, general CERT inquiries to cert@auth.gr. No testing policy or safe harbor is stated."
   },
   {
     "id": "gr-bestprice",
@@ -42,9 +41,9 @@
     "country_code": "GR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bestprice.gr/",
-    "policy_url": null,
     "organization_url": "https://www.bestprice.gr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.bestprice.gr/contact",
     "contact_email": null,
     "securitytxt_url": "https://www.bestprice.gr/.well-known/security.txt",
@@ -70,7 +69,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -79,9 +77,9 @@
     "country_code": "GR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.epikaira.gr/",
-    "policy_url": null,
     "organization_url": "https://www.epikaira.gr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://epikaira.gr",
     "contact_email": null,
     "securitytxt_url": "https://epikaira.gr/.well-known/security.txt",
@@ -106,7 +104,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt contact points to the site homepage; no testing authorization stated, reporting only."
   },
   {
@@ -115,9 +112,9 @@
     "country_code": "GR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.galinos.gr/",
-    "policy_url": null,
     "organization_url": "https://www.galinos.gr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "gnikolaidis@ergobyte.gr",
     "securitytxt_url": "https://www.galinos.gr/.well-known/security.txt",
@@ -144,7 +141,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -152,9 +148,10 @@
     "name": "GRNET CERT (CERT-GR)",
     "country_code": "GR",
     "category": "national_government",
-    "official_url": "https://cert.grnet.gr/en/report",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": "https://cert.grnet.gr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://cert.grnet.gr/en/report",
     "contact_email": "cert@grnet.gr",
     "securitytxt_url": null,
@@ -180,9 +177,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "National research and education CERT of Greece (GRNET). Public incident reporting page with email contact cert@grnet.gr and PGP key fingerprint AB282D0F01688D2938E5470AEF9BCF8F79CD0710. No safe harbor statement on the page.",
-    "program_type": "passive"
+    "notes": "National research and education CERT of Greece (GRNET). Public incident reporting page with email contact cert@grnet.gr and PGP key fingerprint AB282D0F01688D2938E5470AEF9BCF8F79CD0710. No safe harbor statement on the page."
   },
   {
     "id": "gr-masoutis",
@@ -190,9 +185,9 @@
     "country_code": "GR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://masoutis.gr/",
-    "policy_url": null,
     "organization_url": "https://www.masoutis.gr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@masoutis.gr",
     "securitytxt_url": "https://masoutis.gr/.well-known/security.txt",
@@ -218,7 +213,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a security contact email only (its expiry date has passed but the file is still served); no testing permission is stated."
   },
   {
@@ -227,9 +221,9 @@
     "country_code": "GR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://metakomiseis24.gr/",
-    "policy_url": null,
     "organization_url": "https://metakomiseis24.gr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "nikolastocila@gmail.com",
     "securitytxt_url": "https://metakomiseis24.gr/.well-known/security.txt",
@@ -255,7 +249,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a contact email only; no testing permission is stated."
   },
   {
@@ -264,9 +257,9 @@
     "country_code": "GR",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://cityofathens.gr",
-    "policy_url": null,
     "organization_url": "https://www.cityofathens.gr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "noc@noc.cityofathens.gr",
     "securitytxt_url": "https://cityofathens.gr/.well-known/security.txt",
@@ -292,7 +285,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt published by the Municipality of Athens: Contact mailto:noc@noc.cityofathens.gr, Expires 2030-01-01, Preferred-Languages en, el. It names no policy and makes no safe harbor statement."
   },
   {
@@ -301,9 +293,9 @@
     "country_code": "GR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cyber.gov.gr",
-    "policy_url": null,
     "organization_url": "https://cyber.gov.gr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@cyber.gov.gr",
     "securitytxt_url": null,
@@ -328,7 +320,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; competent security authority; municipal obligations recently extended; passive-findings channel. The csirt@cyber.gov.gr / info@cyber.gov.gr contacts come from secondary sources; confirm live on official portal before sending"
   },
   {
@@ -337,9 +328,9 @@
     "country_code": "GR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://opeka.gov.gr/",
-    "policy_url": null,
     "organization_url": "https://opeka.gov.gr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ope6753@opeka.gr",
     "securitytxt_url": "https://opeka.gr/.well-known/security.txt",
@@ -365,7 +356,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Greek national welfare benefits organization. Security contact published via security.txt only; no testing authorization is stated, report findings only."
   },
   {
@@ -374,9 +364,9 @@
     "country_code": "GR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://phantec.gr/",
-    "policy_url": null,
     "organization_url": "https://phantec.gr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "phantec@phantec.gr",
     "securitytxt_url": "https://phantec.gr/.well-known/security.txt",
@@ -401,7 +391,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "PhanTec Aircraft Solutions; site under maintenance when checked. Security contact published via security.txt only; no testing authorization is stated, report findings only."
   },
   {
@@ -410,9 +399,9 @@
     "country_code": "GR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://report.secnews.gr",
-    "policy_url": null,
     "organization_url": "https://report.secnews.gr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://report.secnews.gr",
     "contact_email": "contact@secnews.gr",
     "securitytxt_url": "https://www.secnews.gr/.well-known/security.txt",
@@ -438,7 +427,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Anonymous incident and vulnerability reporting portal; no testing authorization is stated."
   },
   {
@@ -447,9 +435,9 @@
     "country_code": "GR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://skywalker.gr/",
-    "policy_url": null,
     "organization_url": "https://www.skywalker.gr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@skywalker.gr",
     "securitytxt_url": "https://skywalker.gr/.well-known/security.txt",
@@ -475,7 +463,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published via security.txt only; no testing authorization is stated, report findings only."
   },
   {
@@ -484,9 +471,9 @@
     "country_code": "GR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ticketservices.gr/",
-    "policy_url": null,
     "organization_url": "https://www.ticketservices.gr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@ticketservices.gr",
     "securitytxt_url": "https://ticketservices.gr/.well-known/security.txt",
@@ -515,7 +502,6 @@
       "description": "Do not run any tests against the infrastructure without prior permission."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive reporting channel via security.txt; testing without prior permission is not authorized."
   },
   {
@@ -523,9 +509,10 @@
     "name": "Viva.com",
     "country_code": "GR",
     "category": "company",
-    "official_url": "https://www.viva.com/en-gr/responsible-vulnerability-disclosure",
-    "policy_url": null,
+    "program_type": "active",
     "organization_url": "https://www.viva.com/",
+    "policy_url": "https://www.viva.com/en-gr/responsible-vulnerability-disclosure",
+    "program_url": null,
     "contact_url": "https://www.viva.com/en-gr/responsible-vulnerability-disclosure",
     "contact_email": null,
     "securitytxt_url": null,
@@ -549,9 +536,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Greek payments technology company (Athens). Responsible Vulnerability Disclosure programme with a submission form on the page. The policy asks researchers to act in good faith, requests 60-90 days before public disclosure, and states that viva.com will not pursue claims in response to a report. No reward is mentioned.",
-    "program_type": "active"
+    "notes": "Greek payments technology company (Athens). Responsible Vulnerability Disclosure programme with a submission form on the page. The policy asks researchers to act in good faith, requests 60-90 days before public disclosure, and states that viva.com will not pursue claims in response to a report. No reward is mentioned."
   },
   {
     "id": "gr-xiaomi-miui",
@@ -559,9 +544,9 @@
     "country_code": "GR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://xiaomi-miui.gr/",
-    "policy_url": null,
     "organization_url": "https://xiaomi-miui.gr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@xiaomi-miui.gr",
     "securitytxt_url": "https://xiaomi-miui.gr/.well-known/security.txt",
@@ -587,7 +572,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive reporting contact via security.txt, which had expired in the evidence; no testing authorization stated."
   }
 ]

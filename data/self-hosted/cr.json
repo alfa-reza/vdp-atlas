@@ -5,10 +5,10 @@
     "country_code": "CR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.micitt.go.cr/micitt-informa/nacional",
-    "policy_url": null,
     "organization_url": "https://www.micitt.go.cr/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.micitt.go.cr/micitt-informa/nacional",
     "contact_email": "csirt@micitt.go.cr",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; csirt@micitt.go.cr, RFC 2350 constituency is public sector / strategic systems"
   },
   {
@@ -39,9 +38,10 @@
     "name": "CSIRT-ICE (Instituto Costarricense de Electricidad)",
     "country_code": "CR",
     "category": "national_government",
-    "official_url": "https://www.grupoice.com/wps/portal/ICE/Transparencia/ciberseguridad",
-    "policy_url": null,
+    "program_type": "passive",
     "organization_url": "https://www.grupoice.com/",
+    "policy_url": null,
+    "program_url": "https://www.grupoice.com/wps/portal/ICE/Transparencia/ciberseguridad",
     "contact_url": null,
     "contact_email": "csirt@ice.go.cr",
     "securitytxt_url": null,
@@ -67,9 +67,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "CSIRT of Costa Rica's state-owned electricity and telecommunications company, with a 24/7 incident contact (csirt@ice.go.cr; slico@ice.go.cr outside office hours), an inline PGP key and an RFC 2350 profile. No safe harbor or reward is stated.",
-    "program_type": "passive"
+    "notes": "CSIRT of Costa Rica's state-owned electricity and telecommunications company, with a 24/7 incident contact (csirt@ice.go.cr; slico@ice.go.cr outside office hours), an inline PGP key and an RFC 2350 profile. No safe harbor or reward is stated."
   },
   {
     "id": "cr-ucr",
@@ -77,9 +75,9 @@
     "country_code": "CR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://ci.ucr.ac.cr/comunicados-ciberseguridad",
-    "policy_url": null,
     "organization_url": "https://ci.ucr.ac.cr/",
+    "policy_url": "https://ci.ucr.ac.cr/comunicados-ciberseguridad",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -103,7 +101,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "permission first"
   }
 ]

@@ -5,9 +5,9 @@
     "country_code": "CO",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://tic.bogota.gov.co/",
-    "policy_url": null,
     "organization_url": "https://bogota.gov.co/",
+    "policy_url": "https://tic.bogota.gov.co/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "new 2026 structure; permission-first channel; passive findings only"
   },
   {
@@ -40,10 +39,10 @@
     "country_code": "CO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.colcert.gov.co/800/articles-282135_Infografia_Procedimiento_Gestion_de_Incidentes_de_Seguridad_Digital_COLCERT_V2.pdf",
-    "policy_url": null,
     "organization_url": "https://www.colcert.gov.co/",
-    "contact_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.colcert.gov.co/800/articles-282135_Infografia_Procedimiento_Gestion_de_Incidentes_de_Seguridad_Digital_COLCERT_V2.pdf",
     "contact_email": "contacto@colcert.gov.co",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -66,7 +65,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; contacto@colcert.gov.co, single national contact point"
   },
   {
@@ -74,9 +72,10 @@
     "name": "CSIRT LumaCloud (Grupo Luma)",
     "country_code": "CO",
     "category": "company",
-    "official_url": "https://lumacloud.co/csirt",
-    "policy_url": "https://lumacloud.co/csirt/rfc-2350",
+    "program_type": "passive",
     "organization_url": "https://lumacloud.co/",
+    "policy_url": "https://lumacloud.co/csirt/rfc-2350",
+    "program_url": "https://lumacloud.co/csirt",
     "contact_url": "https://forms.zohopublic.com/lumasas/form/ReportarIncidente/formperma/nc_7REjF1UvcGo_QcqOH9F7lkXiFMCh0vkoxn1BRN6k",
     "contact_email": "csirt@lumacloud.co",
     "securitytxt_url": null,
@@ -103,9 +102,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Colombian cybersecurity and cloud provider in Bogota operating a CSIRT with an RFC 2350 policy. Incidents or vulnerabilities can be reported through a public Zoho form or csirt@lumacloud.co, 24/7; the page says you do not need to be a customer when urgency warrants. No safe-harbor authorization or reward is stated.",
-    "program_type": "passive"
+    "notes": "Colombian cybersecurity and cloud provider in Bogota operating a CSIRT with an RFC 2350 policy. Incidents or vulnerabilities can be reported through a public Zoho form or csirt@lumacloud.co, 24/7; the page says you do not need to be a customer when urgency warrants. No safe-harbor authorization or reward is stated."
   },
   {
     "id": "co-skyfall-it-security",
@@ -113,9 +110,9 @@
     "country_code": "CO",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.skyfallitsecurity.com.co/reporte-vulnerabilidades",
-    "policy_url": null,
     "organization_url": "https://www.skyfallitsecurity.com.co/",
+    "policy_url": "https://www.skyfallitsecurity.com.co/reporte-vulnerabilidades",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -139,7 +136,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "⚠️ No testing authorization; written permission first / channel not yet active. recognition only if agreed beforehand; permission-first pure: policy explicitly states it is NOT a testing authorization; ack target ≤5 workdays"
   },
   {
@@ -147,9 +143,10 @@
     "name": "Starkapital",
     "country_code": "CO",
     "category": "company",
-    "official_url": "https://starkapital.com",
-    "policy_url": "https://starkapital.com/legal/divulgacion-de-vulnerabilidades/",
+    "program_type": "active",
     "organization_url": "https://starkapital.com/",
+    "policy_url": "https://starkapital.com/legal/divulgacion-de-vulnerabilidades/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@starkapital.com",
     "securitytxt_url": "https://starkapital.com/.well-known/security.txt",
@@ -175,9 +172,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Colombian fintech (vehicle credit) in Bogota. Publishes a vulnerability disclosure policy and an RFC 9116 security.txt pointing to security@starkapital.com. The policy page is labeled a structured draft pending legal review, but it is live and states that good-faith research within its rules is authorized and will not be treated as abusive access. No monetary rewards; public thanks offered after the fix. The policy page currently labels itself a structured draft pending legal validation, so the no-legal-action commitment is recorded as partial.",
-    "program_type": "active"
+    "notes": "Colombian fintech (vehicle credit) in Bogota. Publishes a vulnerability disclosure policy and an RFC 9116 security.txt pointing to security@starkapital.com. The policy page is labeled a structured draft pending legal review, but it is live and states that good-faith research within its rules is authorized and will not be treated as abusive access. No monetary rewards; public thanks offered after the fix. The policy page currently labels itself a structured draft pending legal validation, so the no-legal-action commitment is recorded as partial."
   },
   {
     "id": "co-unad-csirt-acad-mico-universidad-nacional-abierta-y-a-distancia",
@@ -185,9 +180,9 @@
     "country_code": "CO",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://selloeditorial.unad.edu.co/images/Documentos/ciberseguridad/Vulnerabilidades-Ciberseguridad.pdf",
-    "policy_url": null,
     "organization_url": "https://selloeditorial.unad.edu.co/",
+    "policy_url": "https://selloeditorial.unad.edu.co/images/Documentos/ciberseguridad/Vulnerabilidades-Ciberseguridad.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -211,44 +206,42 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Guide \"Gestión de Vulnerabilidades de Ciberseguridad\" v1.0 (17/06/2024). It describes user detection/reporting, ticket creation, communication to the asset owner and validation of the fix. Web: https://csirt.unad.edu.co. No public safe harbor, reward or recognition."
   },
   {
+    "id": "co-universidad-mariana",
+    "name": "Universidad Mariana",
+    "country_code": "CO",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://www.umariana.edu.co/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "seguridad@umariana.edu.co",
+    "securitytxt_url": "https://www.umariana.edu.co/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "umariana.edu.co"
+    ],
     "channels": [
       "email",
       "security_txt"
     ],
-    "contact_email": "seguridad@umariana.edu.co",
-    "contact_url": null,
-    "country_code": "CO",
-    "domains": [
-      "umariana.edu.co"
-    ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "co-universidad-mariana",
-    "languages": [
-      "ES"
-    ],
-    "name": "Universidad Mariana",
-    "notes": "Institutional security.txt from Universidad Mariana in Popayán (Colombia) with a dedicated security mailbox and a 2027 expiry. The file links no policy, so no safe-harbor or reward terms are published.",
-    "official_url": "https://www.umariana.edu.co/",
-    "pgp_key_url": null,
-    "policy_url": null,
-    "organization_url": "https://www.umariana.edu.co/",
-    "program_type": "passive",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "unknown"
     ],
-    "restriction": null,
     "reward": "unknown",
     "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": "https://www.umariana.edu.co/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "languages": [
+      "ES"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "Institutional security.txt from Universidad Mariana in Popayán (Colombia) with a dedicated security mailbox and a 2027 expiry. The file links no policy, so no safe-harbor or reward terms are published."
   },
   {
     "id": "co-zato-i-a-sas",
@@ -256,9 +249,9 @@
     "country_code": "CO",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://zatoautopilotbot.com/security.html",
-    "policy_url": null,
     "organization_url": "https://zatoautopilotbot.com/",
+    "policy_url": "https://zatoautopilotbot.com/security.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -282,7 +275,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "request written credit; ack ≤2 workdays, progress updates ≤15 workdays; verify exact reporting email live"
   }
 ]

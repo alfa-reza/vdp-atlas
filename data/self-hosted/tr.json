@@ -5,9 +5,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://a101.com.tr/",
-    "policy_url": null,
     "organization_url": "https://www.a101.com.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bilgiguvenligi@a101.com.tr",
     "securitytxt_url": "https://a101.com.tr/.well-known/security.txt",
@@ -32,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted."
   },
   {
@@ -41,9 +40,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.akcansa.com.tr/security-policy/",
-    "policy_url": null,
     "organization_url": "https://www.akcansa.com.tr/",
+    "policy_url": "https://www.akcansa.com.tr/security-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -69,7 +68,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Cement producer (Heidelberg Materials / Sabancı JV). Published security.txt and PGP key. Acknowledgement 3 business days, triage 7 days, remediation 7-30 days by CVSS, 90-day embargo. No participant limit stated."
   },
   {
@@ -78,9 +76,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.akyatirim.com.tr/tr",
-    "policy_url": null,
     "organization_url": "https://www.akyatirim.com.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@akyatirim.com.tr",
     "securitytxt_url": "https://www.akyatirim.com.tr/.well-known/security.txt",
@@ -106,7 +104,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted."
   },
   {
@@ -115,9 +112,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://filmfestankara.org.tr/",
-    "policy_url": null,
     "organization_url": "https://filmfestankara.org.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ozangurbuz1@gmail.com",
     "securitytxt_url": "https://filmfestankara.org.tr/.well-known/security.txt",
@@ -142,7 +139,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt; no testing authorization stated, reporting only."
   },
   {
@@ -151,9 +147,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://appcircle.io/bug-bounty",
-    "policy_url": null,
     "organization_url": "https://appcircle.io/",
+    "policy_url": "https://appcircle.io/bug-bounty",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@appcircle.io",
     "securitytxt_url": "https://appcircle.io/.well-known/security.txt",
@@ -179,7 +175,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "No monetary or merchandise rewards; Critical findings listed in Hall of Fame."
   },
   {
@@ -188,9 +183,9 @@
     "country_code": "TR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://bau.edu.tr/",
-    "policy_url": null,
     "organization_url": "https://bau.edu.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sistemyonetimi@cc.bau.edu.tr",
     "securitytxt_url": "https://bahcesehir.edu.tr/.well-known/security.txt",
@@ -217,7 +212,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted."
   },
   {
@@ -226,9 +220,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://bildirim.io/en/guvenlik",
-    "policy_url": null,
     "organization_url": "https://bildirim.io/",
+    "policy_url": "https://bildirim.io/en/guvenlik",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -252,7 +246,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "thanks-list credit; SSRF/tenant-isolation/API-key surface"
   },
   {
@@ -261,9 +254,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.boyner.com.tr/",
-    "policy_url": null,
     "organization_url": "https://www.boyner.com.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@boyner.com.tr",
     "securitytxt_url": "https://www.boyner.com.tr/.well-known/security.txt",
@@ -288,7 +281,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted."
   },
   {
@@ -297,9 +289,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://brandefense.io/responsible-disclosure/",
-    "policy_url": null,
     "organization_url": "https://brandefense.io/",
+    "policy_url": "https://brandefense.io/responsible-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@brandefense.io",
     "securitytxt_url": "https://brandefense.io/.well-known/security.txt",
@@ -325,7 +317,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Scope is Brandefense-owned systems; test only with own accounts and stop once confirmed."
   },
   {
@@ -334,9 +325,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.btcturk.com/odul-avciligi",
-    "policy_url": null,
     "organization_url": "https://btcturk.com/",
+    "policy_url": "https://www.btcturk.com/odul-avciligi",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -362,7 +353,6 @@
     ],
     "restriction": null,
     "source": "public-bugbounty-programs",
-    "featured_beginner": false,
     "notes": "BtcTurk publishes a reward program page; reports reach security@btcturk.com via its security.txt."
   },
   {
@@ -371,9 +361,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://cagalogluhamami.com.tr/",
-    "policy_url": null,
     "organization_url": "https://cagalogluhamami.com.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@cagalogluhamami.com.tr",
     "securitytxt_url": "https://cagalogluhamami.com.tr/.well-known/security.txt",
@@ -399,7 +389,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -408,9 +397,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.denizbank.com/hakkimizda/guvenlik-bildirimi",
-    "policy_url": null,
     "organization_url": "https://www.denizbank.com/",
+    "policy_url": "https://www.denizbank.com/hakkimizda/guvenlik-bildirimi",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -435,7 +424,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Turkish bank (Emirates NBD group). Scope: web/mobile apps, APIs, Vienna and Moscow web/mobile, DenizLeasing, DenizFactoring, DenizYatirim, DenizPortfolyo, DenizBank Bahrain, Intertech. Long out-of-scope list. No SLA or reward published. No participant cap."
   },
   {
@@ -444,9 +432,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://denktas.av.tr/",
-    "policy_url": null,
     "organization_url": "https://denktas.av.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://denktas.av.tr/iletisim-formu",
     "contact_email": "info@denktas.av.tr",
     "securitytxt_url": "https://denktas.av.tr/.well-known/security.txt",
@@ -473,7 +461,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt publishes a reporting contact; no testing invitation was found in the reviewed evidence, so no testing permission is granted."
   },
   {
@@ -482,9 +469,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.dreamgames.com",
-    "policy_url": null,
     "organization_url": "https://www.dreamgames.com/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@dreamgames.com",
     "securitytxt_url": "https://www.dreamgames.com/.well-known/security.txt",
@@ -510,7 +497,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt publishes a cybersecurity contact email only; no policy, scope or safe-harbour statement is published."
   },
   {
@@ -519,9 +505,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.elle.com.tr/",
-    "policy_url": null,
     "organization_url": "https://www.elle.com.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "hostmaster@doganburda.com",
     "securitytxt_url": "https://www.elle.com.tr/.well-known/security.txt",
@@ -546,7 +532,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt; no testing authorization stated, reporting only."
   },
   {
@@ -555,9 +540,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.emkoelektronik.com.tr/kurumsal/politikalarimiz/zafiyet-bildirim-proseduru",
-    "policy_url": null,
     "organization_url": "https://www.emkoelektronik.com.tr/",
+    "policy_url": "https://www.emkoelektronik.com.tr/kurumsal/politikalarimiz/zafiyet-bildirim-proseduru",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -582,7 +567,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Industrial electronics PSIRT. Scope: supported product firmware/software, mobile apps, web portals, APIs, cloud backends, update/signing infrastructure. Acknowledgement 3 business days; risk-based triage/fix; harmonized reporting for actively exploited issues. No participant limit."
   },
   {
@@ -591,9 +575,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://erdemhastahanesi.com.tr/",
-    "policy_url": null,
     "organization_url": "https://www.erdemhastahanesi.com.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "metin.temel@erdemhastahanesi.com.tr",
     "securitytxt_url": "https://erdemhastahanesi.com.tr/.well-known/security.txt",
@@ -618,7 +602,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt; no testing authorization stated, reporting only."
   },
   {
@@ -627,9 +610,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.global.com.tr/",
-    "policy_url": null,
     "organization_url": "https://www.global.com.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://srs.s4e.io/global.com.tr/report",
     "contact_email": null,
     "securitytxt_url": "https://www.global.com.tr/security.txt",
@@ -655,7 +638,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt points to a disclosure report portal with an acknowledgments page; no testing authorization stated, reporting only."
   },
   {
@@ -664,9 +646,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://hopi.com.tr/",
-    "policy_url": null,
     "organization_url": "https://hopi.com.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@hopi.com.tr",
     "securitytxt_url": "https://hopi.com.tr/security.txt",
@@ -692,7 +674,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt invites bounty hunters to forward vulnerabilities found in Hopi systems and states reports are rewarded per its own reward policy; no safe harbor stated."
   },
   {
@@ -701,9 +682,9 @@
     "country_code": "TR",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://ibb.istanbul/tum-hizmetler/bilgi-hizmetleri/bilgi-guvenligi-politikasi/",
-    "policy_url": null,
     "organization_url": "https://ibb.istanbul/",
+    "policy_url": "https://ibb.istanbul/tum-hizmetler/bilgi-hizmetleri/bilgi-guvenligi-politikasi/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -727,7 +708,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Checked IBB and major municipalities: none publishes a VDP or security.txt, only general information-security policies. Passive reporting via USOM only; do not test."
   },
   {
@@ -736,9 +716,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://ifade.org.tr/",
-    "policy_url": null,
     "organization_url": "https://ifade.org.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "iletisim@ifade.org.tr",
     "securitytxt_url": "https://ifade.org.tr/.well-known/security.txt",
@@ -764,7 +744,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists a general contact email only; no testing permission is stated."
   },
   {
@@ -773,9 +752,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.iha.com.tr/",
-    "policy_url": null,
     "organization_url": "https://www.iha.com.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sysadminlist@iha.com.tr",
     "securitytxt_url": "https://iha.com.tr/.well-known/security.txt",
@@ -801,7 +780,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists sysadmin contacts (also serhat.umar@iha.com.tr); the linked security-policy page returned 404 and no testing permission is stated."
   },
   {
@@ -810,9 +788,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://markastudio.com.tr/tr/guvenlik/",
-    "policy_url": null,
     "organization_url": "https://markastudio.com.tr/",
+    "policy_url": "https://markastudio.com.tr/tr/guvenlik/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "marka@markastudio.com.tr",
     "securitytxt_url": "https://markastudio.com.tr/.well-known/security.txt",
@@ -838,7 +816,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Responsible disclosure policy asks reporters to email noticed vulnerabilities and states there is no paid bug bounty; no testing permission is stated."
   },
   {
@@ -847,9 +824,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.millipiyangoonline.com/guvenlik-acigi-bildirimi",
-    "policy_url": null,
     "organization_url": "https://www.millipiyangoonline.com/",
+    "policy_url": "https://www.millipiyangoonline.com/guvenlik-acigi-bildirimi",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -873,7 +850,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National lottery operator. Acknowledgement within 3 business days. No scope list, no fix SLA, no safe harbor stated. Passive reporting channel only."
   },
   {
@@ -882,9 +858,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.ongsec.com/en/security.html",
-    "policy_url": null,
     "organization_url": "https://www.ongsec.com/",
+    "policy_url": "https://www.ongsec.com/en/security.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -911,7 +887,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": true,
     "notes": "Corporate security disclosure policy offering acknowledgements and CVE credit."
   },
   {
@@ -920,9 +895,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://pistar.com.tr/gizlilik",
-    "policy_url": null,
     "organization_url": "https://pistar.com.tr/",
+    "policy_url": "https://pistar.com.tr/gizlilik",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@pistar.com.tr",
     "securitytxt_url": null,
@@ -947,7 +922,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Privacy and security policy lists info@pistar.com.tr for security notifications; no testing authorization is stated, report findings only."
   },
   {
@@ -956,9 +930,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.pona.com.tr/en/psirt/acknowledgments/",
-    "policy_url": null,
     "organization_url": "https://www.pona.com.tr/",
+    "policy_url": "https://www.pona.com.tr/en/psirt/acknowledgments/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -984,7 +958,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "acknowledgments list (2026 empty) + written letter on request; confirm scope by email first"
   },
   {
@@ -993,9 +966,9 @@
     "country_code": "TR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://rumeli.edu.tr/",
-    "policy_url": null,
     "organization_url": "https://rumeli.edu.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "mustafa.karagoz@rumeli.edu.tr",
     "securitytxt_url": "https://rumeli.edu.tr/.well-known/security.txt",
@@ -1021,7 +994,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Istanbul Rumeli University; security.txt expired 2025-12-01. Security contact published via security.txt only; no testing authorization is stated, report findings only."
   },
   {
@@ -1030,9 +1002,9 @@
     "country_code": "TR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.nku.edu.tr/",
-    "policy_url": null,
     "organization_url": "https://www.nku.edu.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bidb@nku.edu.tr",
     "securitytxt_url": "https://www.nku.edu.tr/.well-known/security.txt",
@@ -1058,7 +1030,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists the university IT department contact only; no testing permission is stated."
   },
   {
@@ -1067,9 +1038,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://legal.teknoborsa.com/legal/guvenlik-acigi-politikasi",
-    "policy_url": null,
     "organization_url": "https://teknoborsa.com/",
+    "policy_url": "https://legal.teknoborsa.com/legal/guvenlik-acigi-politikasi",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -1095,7 +1066,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "B2B electronics marketplace. Scope: teknoborsa.com and subdomains, api/app mobile web, Android/iOS com.teknoborsa.app, admin (own account only). First response 24 h, triage 7 days, remediation 7-90 days by CVSS, embargo 90+30 days. No foreign-researcher limit stated. No AI rules stated."
   },
   {
@@ -1104,9 +1074,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://togg.com.tr/",
-    "policy_url": null,
     "organization_url": "https://togg.com.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@toggcare.com.tr",
     "securitytxt_url": "https://togg.com.tr/.well-known/security.txt",
@@ -1132,7 +1102,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -1141,9 +1110,9 @@
     "country_code": "TR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.usom.gov.tr/",
-    "policy_url": null,
     "organization_url": "https://www.usom.gov.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "trcert@usom.gov.tr",
     "securitytxt_url": null,
@@ -1167,7 +1136,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "trcert@usom.gov.tr; report form https://www.usom.gov.tr/ihbar-bildir.html; USOM functions sit under Siber Guvenlik Baskanligi; passive findings only; TESKI/SASKI are vendor Nextcloud instances."
   },
   {
@@ -1176,9 +1144,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.turmob.org.tr/",
-    "policy_url": null,
     "organization_url": "https://www.turmob.org.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@turmob.org.tr",
     "securitytxt_url": "https://www.turmob.org.tr/.well-known/security.txt",
@@ -1204,7 +1172,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1213,9 +1180,9 @@
     "country_code": "TR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.ufuk.edu.tr/",
-    "policy_url": null,
     "organization_url": "https://www.ufuk.edu.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bilgiislem@ufuk.edu.tr",
     "securitytxt_url": "https://www.ufuk.edu.tr/.well-known/security.txt",
@@ -1241,7 +1208,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "University passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -1250,9 +1216,9 @@
     "country_code": "TR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://urly.tr/security",
-    "policy_url": null,
     "organization_url": "https://urly.tr/",
+    "policy_url": "https://urly.tr/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@urly.tr",
     "securitytxt_url": "https://urly.tr/.well-known/security.txt",
@@ -1278,7 +1244,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Link management platform with a disclosure policy permitting good-faith testing within limits and an explicit safe harbor."
   },
   {
@@ -1287,9 +1252,9 @@
     "country_code": "TR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://yerebatansarnici.gov.tr/.well-known/security.txt",
-    "policy_url": null,
     "organization_url": "https://yerebatansarnici.gov.tr/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://yerebatansarnici.gov.tr/.well-known/security.txt",
@@ -1314,7 +1279,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "municipal asset contact"
   }
 ]
