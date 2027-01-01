@@ -23,7 +23,7 @@ If your scripts or pipelines read raw files in `data/` directly, update your fie
 | `data/countries.json` | `name_en` / `name_id` | `name` | `string` |
 | `data/do-not-test.json` | `summary_en` / `summary_id` | `summary` | `string` |
 
-**Multilingual consumers:** Do not rely on `data/` alone for non-English text. Either combine `data/` with the sharded overlays in [`locales/<lang>/`](../locales/README.md), or run `python3 scripts/export.py --lang all` (default) to generate hydrated multilingual JSON, SQLite, CSV, and JSONL outputs (`schema_version` `"3"`).
+**Multilingual consumers:** Do not rely on `data/` alone for non-English text. Either combine `data/` with the sharded overlays in [`locales/<lang>/`](../locales/README.md), or run `python3 scripts/export.py --lang all` (default) to generate hydrated multilingual JSON, SQLite, CSV, and JSONL outputs (`schema_version` `"4"`).
 
 ## Schemas & Validation
 

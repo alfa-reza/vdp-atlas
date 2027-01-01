@@ -272,7 +272,7 @@ def export_json(
 ) -> tuple[pathlib.Path, str]:
     payload = {
         "meta": {
-            "schema_version": "3",
+            "schema_version": "4",
             "exported_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
             "lang": cfg.lang,
             "total_programs": len(programs),
@@ -342,6 +342,7 @@ def _program_flat_row(
         "program_type": p.get("program_type", ""),
         "official_url": p.get("official_url") or (None if for_sqlite else ""),
         "policy_url": p.get("policy_url") or (None if for_sqlite else ""),
+        "organization_url": p.get("organization_url") or (None if for_sqlite else ""),
         "contact_url": p.get("contact_url") or (None if for_sqlite else ""),
         "contact_email": p.get("contact_email") or (None if for_sqlite else ""),
         "securitytxt_url": p.get("securitytxt_url") or (None if for_sqlite else ""),
@@ -451,7 +452,7 @@ def export_sqlite(
         CREATE TABLE programs (
             id TEXT PRIMARY KEY, name TEXT NOT NULL,
             country_code TEXT NOT NULL REFERENCES countries(country_code),
-            category TEXT NOT NULL, program_type TEXT NOT NULL, official_url TEXT, policy_url TEXT, contact_url TEXT,
+            category TEXT NOT NULL, program_type TEXT NOT NULL, official_url TEXT, policy_url TEXT, organization_url TEXT, contact_url TEXT,
             contact_email TEXT, securitytxt_url TEXT, pgp_key_url TEXT, hall_of_fame_url TEXT,
             domains_json TEXT NOT NULL, channels_json TEXT NOT NULL, safe_harbor TEXT NOT NULL,
             safe_harbor_evidence TEXT, recognition_json TEXT NOT NULL, reward TEXT NOT NULL,
@@ -478,7 +479,7 @@ def export_sqlite(
     """)
 
     cur.executemany("INSERT INTO export_meta VALUES (?, ?)", [
-        ("schema_version", "3"),
+        ("schema_version", "4"),
         ("exported_at", dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")),
         ("lang", cfg.lang),
         ("total_programs", str(len(programs))),

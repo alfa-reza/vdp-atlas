@@ -55,21 +55,32 @@
           "string",
           "null"
         ],
-        "pattern": "^https?://"
+        "pattern": "^https?://",
+        "description": "Official program or reporting-channel page for this entry. This is the direct link to the self-hosted program, disclosure policy, or reporting channel, not necessarily the organization homepage."
       },
       "policy_url": {
         "type": [
           "string",
           "null"
         ],
-        "pattern": "^https?://"
+        "pattern": "^https?://",
+        "description": "Distinct policy document or policy page, only when it has a URL different from official_url. Null means no separate policy URL is recorded; it does not by itself prove that a policy exists or that official_url is a policy page. Must not duplicate official_url."
+      },
+      "organization_url": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^https?://",
+        "description": "Verified homepage of the organization named by this entry. Optional and nullable; leave null when no homepage has been verified. Never derive it by stripping a subdomain or path without checking that the result resolves and belongs to the organization."
       },
       "contact_url": {
         "type": [
           "string",
           "null"
         ],
-        "pattern": "^https?://"
+        "pattern": "^https?://",
+        "description": "Distinct contact or reporting-form page, when it differs from official_url and policy_url."
       },
       "contact_email": {
         "type": [

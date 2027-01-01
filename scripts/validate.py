@@ -6,6 +6,7 @@ import json
 import pathlib
 import re
 import sys
+from urllib.parse import urlparse
 from collections import Counter
 
 # The validator is normally run as `python3 scripts/validate.py`, which puts
@@ -67,6 +68,26 @@ def has_dash_abuse(obj) -> bool:
     return "—" in json.dumps(obj, ensure_ascii=False)
 
 
+def normalize_url_for_equality(url: str) -> str:
+    """Normalize a URL for duplicate-field comparison.
+
+    Scheme, a leading www., host case, default ports, and a trailing slash
+    do not make two URLs distinct policy locations. Path case is preserved
+    because URL paths can be case-sensitive.
+    """
+    parsed = urlparse(url.strip())
+    host = (parsed.hostname or "").lower()
+    if host.startswith("www."):
+        host = host[4:]
+    port = parsed.port
+    if port in (80, 443):
+        port = None
+    netloc = host + (f":{port}" if port else "")
+    path = parsed.path.rstrip("/")
+    query = f"?{parsed.query}" if parsed.query else ""
+    return f"{netloc}{path}{query}"
+
+
 def validate_all(data_dir: pathlib.Path) -> list[str]:
     data_dir = pathlib.Path(data_dir)
     errors: list[str] = []
@@ -124,7 +145,7 @@ def validate_all(data_dir: pathlib.Path) -> list[str]:
                 errors.append(f"programs[{pid}]: invalid program_type {ptype!r}")
         if ptype == "passive" and p.get("featured_beginner"):
             errors.append(f"programs[{pid}]: passive program cannot be featured_beginner")
-        for url_field in ("official_url", "policy_url", "contact_url", "securitytxt_url", "hall_of_fame_url", "pgp_key_url"):
+        for url_field in ("official_url", "policy_url", "organization_url", "contact_url", "securitytxt_url", "hall_of_fame_url", "pgp_key_url"):
             url_val = p.get(url_field)
             if not url_val:
                 continue
@@ -188,6 +209,16 @@ def validate_all(data_dir: pathlib.Path) -> list[str]:
                 errors.append(f"programs[{pid}]: invalid official_url {off_u!r}")
         elif not c_em:
             errors.append(f"programs[{pid}]: must provide either official_url or contact_email")
+        policy_u = p.get("policy_url")
+        if off_u and policy_u and normalize_url_for_equality(off_u) == normalize_url_for_equality(policy_u):
+            errors.append(
+                f"programs[{pid}]: policy_url duplicates official_url; "
+                "use null when there is no distinct policy URL"
+            )
+        for url_field in ("policy_url", "organization_url", "contact_url", "securitytxt_url", "hall_of_fame_url", "pgp_key_url"):
+            url_val = p.get(url_field)
+            if url_val is not None and (not isinstance(url_val, str) or not URL_RE.match(url_val)):
+                errors.append(f"programs[{pid}]: invalid {url_field} {url_val!r}")
         if not p.get("channels") or not set(p["channels"]).issubset(VALID_CHANNELS):
             errors.append(f"programs[{pid}]: invalid channels {p.get('channels')}")
         if p.get("safe_harbor") not in VALID_SAFE_HARBOR:
