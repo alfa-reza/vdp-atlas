@@ -7,7 +7,7 @@
     "program_type": "passive",
     "official_url": "https://www.gob.mx/gncertmx",
     "policy_url": null,
-    "organization_url": null,
+    "organization_url": "https://www.gob.mx/",
     "contact_url": null,
     "contact_email": "cert-mx@gn.gob.mx",
     "securitytxt_url": null,
@@ -274,7 +274,7 @@
     "official_url": "https://www.uv.mx/csirt/",
     "pgp_key_url": null,
     "policy_url": "https://www.uv.mx/csirt/rfc-2350/",
-    "organization_url": null,
+    "organization_url": "https://www.uv.mx/",
     "program_type": "passive",
     "recognition": [
       "none"
