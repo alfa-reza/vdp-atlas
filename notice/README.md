@@ -1,6 +1,8 @@
-# Third-Party Data Notices and Licenses
+# License Notices
 
-This repository (`vdp-atlas`) is licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)** - see [LICENSE](../LICENSE).
+Project content, including the VDP dataset and documentation, is licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. See [LICENSE](../LICENSE).
+
+Scripts in [`scripts/`](../scripts/) are licensed under the **MIT License (MIT)**. See [LICENCE_SCRIPTS](../scripts/LICENCE_SCRIPTS).
 
 The following third-party datasets have been incorporated (in whole or in filtered part) with compatible licenses:
 
