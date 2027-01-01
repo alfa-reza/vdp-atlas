@@ -6,7 +6,7 @@
     "category": "company",
     "official_url": "https://blackdogs.io/",
     "policy_url": "https://blackdogs.io/csirt/vulnerability-disclosure",
-    "organization_url": null,
+    "organization_url": "https://blackdogs.io/",
     "contact_url": "https://blackdogs.io/csirt/andorra/rfc2350",
     "contact_email": "csirt@blackdogs.io",
     "securitytxt_url": "https://blackdogs.io/.well-known/security.txt",

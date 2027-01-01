@@ -42,7 +42,7 @@
     "program_type": "passive",
     "official_url": "https://citizens.wan.gov.sl/.well-known/security.txt",
     "policy_url": null,
-    "organization_url": null,
+    "organization_url": "https://citizens.wan.gov.sl/",
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://citizens.wan.gov.sl/.well-known/security.txt",
