@@ -423,6 +423,8 @@ def build_readmes(root: pathlib.Path, programs: list, countries: list, dnt: list
             ])
 
         lines.extend([
+            copy["platform_sync_cadence"],
+            "",
             "## " + copy["resources_heading"],
             "",
             " · ".join([
