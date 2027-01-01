@@ -31,7 +31,7 @@ Counts represent records, not unique organizations or authorized testing targets
 
 [JSON data](data/) · [Schema](schema/) · [Export documentation](data/README.md)
 
-Latest platform sync: `2026-12-30` · `main` receives hosted data weekly; [daily listings](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/directory/platforms) · [daily JSON](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/data/platforms)
+Latest platform sync: `2026-12-30`
 
 ## Resources
 

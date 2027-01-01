@@ -154,3 +154,5 @@ Please don't edit `data/platforms/*.json` here. Those listings stay synced from 
 ## Automation
 
 See the [automation flow](.circleci/README.md) for the responsibilities of each CI workflow.
+
+Draft pull requests receive validation after they are marked ready for review.

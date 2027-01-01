@@ -9,7 +9,10 @@ scraper_sha=$(cat "$workspace/scraper-sha")
 scrape_date=$(cat "$workspace/scrape-date")
 [[ "$scraper_sha" =~ ^[0-9a-f]{40}$ ]]
 # Refuse replay of an old workspace. A failed scrape never reaches here.
-[[ "$scrape_date" == "$(date -u +%F)" ]] || { echo "Stale scrape workspace; run a new pipeline." >&2; exit 1; }
+today=$(date -u +%F)
+yesterday=$(date -u -d "$today - 1 day" +%F)
+[[ "$scrape_date" == "$today" || "$scrape_date" == "$yesterday" ]] || { echo "Stale scrape workspace; run a new pipeline." >&2; exit 1; }
+weekday=$(date -u -d "$scrape_date" +%u)
 
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
@@ -67,16 +70,19 @@ for attempt in 1 2 3; do
 
   # On Sunday UTC land the current validated data as one ordinary main commit.
   # Reset the automation-owned staging ref atomically with that landing.
-  if [[ "$(date -u +%u)" == 7 ]]; then
+  if [[ "$weekday" == 7 ]]; then
     if [[ "$tree" == "$(git rev-parse "$base^{tree}")" ]]; then
       published="$base"
     else
       summary=""
+      first_date="$scrape_date"
       if [[ -n "$stage" ]]; then
         summary=$(git log --reverse --format='%s%n%b' "$base..$stage")
+        first_date=$(git log --reverse --format=%s "$base..$stage" | sed -n 's/^chore(platforms): daily staging sync (\([0-9-]*\)).*/\1/p' | head -1)
+        first_date=${first_date:-$scrape_date}
       fi
       published=$(git commit-tree "$tree" -p "$base" \
-        -m "chore(platforms): weekly platform sync ($scrape_date)" \
+        -m "chore(platforms): weekly platform sync ($first_date to $scrape_date)" \
         -m "Daily staging commits:" -m "${summary:-No prior staging changes.}" \
         -m "Scraper: $scraper_sha" -m "${sync_report:-No dataset changes.}")
     fi
@@ -97,7 +103,7 @@ for attempt in 1 2 3; do
         parents+=(-p "$base")
       fi
       candidate=$(git commit-tree "$tree" "${parents[@]}" \
-        -m "chore(platforms): daily staging sync ($scrape_date)" -m "Scraper: $scraper_sha")
+        -m "chore(platforms): daily staging sync ($scrape_date)" -m "Scraper: $scraper_sha" -m "$sync_report")
     fi
     if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$base" ]]; then
       continue

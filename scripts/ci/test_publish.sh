@@ -32,18 +32,19 @@ git -C "$root/source" push -q origin main
 git -C "$root/atlas.git" symbolic-ref HEAD refs/heads/main
 mkdir -p "$root/ws/platforms" "$root/bin"
 echo 0123456789012345678901234567890123456789 > "$root/ws/scraper-sha"
-date -u +%F > "$root/ws/scrape-date"
+echo 2027-01-01 > "$root/ws/scrape-date"
 cat > "$root/ws/sync_to_atlas.py" <<'PY'
 import pathlib, sys
 p = pathlib.Path(sys.argv[2])
 (p / "data/platforms/test.json").write_text((pathlib.Path(sys.argv[1]) / "test.json").read_text())
+print("Updated: fixture: 3")
 PY
 cat > "$root/bin/date" <<'SH'
 #!/bin/bash
-if [[ "$*" == "-u +%u" ]]; then echo "$FIXTURE_WEEKDAY"; else exec /usr/bin/date "$@"; fi
+if [[ "$*" == "-u +%F" ]]; then echo "$FIXTURE_TODAY"; else exec /usr/bin/date "$@"; fi
 SH
 chmod +x "$root/bin/date"
-export PATH="$root/bin:$PATH" GITHUB_TOKEN=fixture GITLAB_TOKEN=fixture CODEBERG_TOKEN=fixture FIXTURE_WEEKDAY=5
+export PATH="$root/bin:$PATH" GITHUB_TOKEN=fixture GITLAB_TOKEN=fixture CODEBERG_TOKEN=fixture FIXTURE_TODAY=2027-01-01
 atlas="$root/atlas.git"
 ref() { git -C "$atlas" rev-parse "$1"; }
 
@@ -68,13 +69,16 @@ bash "$publish" "$root/ws"
 test "$(git -C "$atlas" show refs/heads/sync/platforms:data/human.txt)" = human
 test "$(ref refs/heads/main)" = "$base2"
 
-export FIXTURE_WEEKDAY=7
+echo 2027-01-03 > "$root/ws/scrape-date"
+export FIXTURE_TODAY=2027-01-04
 echo weekly > "$root/ws/platforms/test.json"
 bash "$publish" "$root/ws"
 published=$(ref refs/heads/main)
 test "$published" = "$(ref refs/heads/sync/platforms)"
 test "$(ref "$published^")" = "$base2"
 test "$(git -C "$atlas" show "$published:data/platforms/test.json")" = weekly
+git -C "$atlas" log -1 --format=%B "$published" | grep -q "2027-01-01 to 2027-01-03"
+git -C "$atlas" log -1 --format=%B "$published" | grep -q "Updated: fixture: 3"
 for target in gitlab codeberg; do
   test "$(git -C "$root/$target.git" rev-parse refs/heads/main^{tree})" = "$(ref refs/heads/main^{tree})"
 done
