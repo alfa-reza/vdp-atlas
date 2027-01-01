@@ -4,7 +4,7 @@
   "synced_at": "2026-12-30",
   "programs": [
     {
-      "id": "bb-airmeet",
+      "id": "bugbase-airmeet",
       "platform": "bugbase",
       "name": "Airmeet",
       "program_url": "https://bugbase.ai/programs/airmeet",
@@ -145,7 +145,7 @@
       }
     },
     {
-      "id": "bb-axionray",
+      "id": "bugbase-axionray",
       "platform": "bugbase",
       "name": "Axion Ray VDP",
       "program_url": "https://bugbase.ai/programs/axionray",
@@ -266,7 +266,7 @@
       }
     },
     {
-      "id": "bb-boat-lifestyle",
+      "id": "bugbase-boat-lifestyle",
       "platform": "bugbase",
       "name": "boAt Lifestyle",
       "program_url": "https://bugbase.ai/programs/boat-lifestyle",
@@ -373,7 +373,7 @@
       }
     },
     {
-      "id": "bb-bugbase",
+      "id": "bugbase-bugbase",
       "platform": "bugbase",
       "name": "BugBase",
       "program_url": "https://bugbase.ai/programs/bugbase",
@@ -500,7 +500,7 @@
       }
     },
     {
-      "id": "bb-cloud-software-group",
+      "id": "bugbase-cloud-software-group",
       "platform": "bugbase",
       "name": "Cloud Software Group",
       "program_url": "https://bugbase.ai/programs/cloud-software-group",
@@ -660,7 +660,7 @@
       }
     },
     {
-      "id": "bb-dekcoai",
+      "id": "bugbase-dekcoai",
       "platform": "bugbase",
       "name": "dekco.ai",
       "program_url": "https://bugbase.ai/programs/dekcoai",
@@ -777,7 +777,7 @@
       }
     },
     {
-      "id": "bb-fourcore",
+      "id": "bugbase-fourcore",
       "platform": "bugbase",
       "name": "FourCore VDP",
       "program_url": "https://bugbase.ai/programs/fourcore",
@@ -882,7 +882,7 @@
       }
     },
     {
-      "id": "bb-groww",
+      "id": "bugbase-groww",
       "platform": "bugbase",
       "name": "Groww BugBounty",
       "program_url": "https://bugbase.ai/programs/groww",
@@ -1063,7 +1063,7 @@
       }
     },
     {
-      "id": "bb-happynumbers",
+      "id": "bugbase-happynumbers",
       "platform": "bugbase",
       "name": "Happy Numbers",
       "program_url": "https://bugbase.ai/programs/happynumbers",
@@ -1174,7 +1174,7 @@
       }
     },
     {
-      "id": "bb-moreficent-bug-bounty",
+      "id": "bugbase-moreficent-bug-bounty",
       "platform": "bugbase",
       "name": "Moreficent Bug Bounty",
       "program_url": "https://bugbase.ai/programs/moreficent_bug_bounty",
@@ -1378,7 +1378,7 @@
       }
     },
     {
-      "id": "bb-needl-ai",
+      "id": "bugbase-needl-ai",
       "platform": "bugbase",
       "name": "Needl.Ai",
       "program_url": "https://bugbase.ai/programs/needl.ai",
@@ -1614,7 +1614,7 @@
       }
     },
     {
-      "id": "bb-olx",
+      "id": "bugbase-olx",
       "platform": "bugbase",
       "name": "OLX India",
       "program_url": "https://bugbase.ai/programs/olx",
@@ -1761,7 +1761,7 @@
       }
     },
     {
-      "id": "bb-razorpay-bugbounty",
+      "id": "bugbase-razorpay-bugbounty",
       "platform": "bugbase",
       "name": "Razorpay BugBounty",
       "program_url": "https://bugbase.ai/programs/razorpay-bugbounty",
@@ -1876,7 +1876,7 @@
       }
     },
     {
-      "id": "bb-shelfmerch",
+      "id": "bugbase-shelfmerch",
       "platform": "bugbase",
       "name": "Shelfmerch VDP",
       "program_url": "https://bugbase.ai/programs/shelfmerch",
@@ -1970,7 +1970,7 @@
       }
     },
     {
-      "id": "bb-silvertouch-vdp",
+      "id": "bugbase-silvertouch-vdp",
       "platform": "bugbase",
       "name": "SilverTouch-VDP",
       "program_url": "https://bugbase.ai/programs/silvertouch-vdp",
@@ -2079,7 +2079,7 @@
       }
     },
     {
-      "id": "bb-socialveins-bug-bounty",
+      "id": "bugbase-socialveins-bug-bounty",
       "platform": "bugbase",
       "name": "Socialveins Bug Bounty",
       "program_url": "https://bugbase.ai/programs/socialveins-bug-bounty",
@@ -2184,7 +2184,7 @@
       }
     },
     {
-      "id": "bb-subspace",
+      "id": "bugbase-subspace",
       "platform": "bugbase",
       "name": "Subspace Money",
       "program_url": "https://bugbase.ai/programs/subspace",
@@ -2290,7 +2290,7 @@
       }
     },
     {
-      "id": "bb-tatamotors",
+      "id": "bugbase-tatamotors",
       "platform": "bugbase",
       "name": "Tata Motors",
       "program_url": "https://bugbase.ai/programs/tatamotors",
@@ -2405,7 +2405,7 @@
       }
     },
     {
-      "id": "bb-thinkfuturetechnologies",
+      "id": "bugbase-thinkfuturetechnologies",
       "platform": "bugbase",
       "name": "Think Future Technology VDP",
       "program_url": "https://bugbase.ai/programs/thinkfuturetechnologies",
@@ -2551,7 +2551,7 @@
       }
     },
     {
-      "id": "bb-vibinex",
+      "id": "bugbase-vibinex",
       "platform": "bugbase",
       "name": "Vibinex",
       "program_url": "https://bugbase.ai/programs/vibinex",

@@ -457,6 +457,9 @@ def main() -> None:
     from build_platforms import build_platforms
     build_platforms(root)
 
+    from manifest import write_manifest
+    write_manifest(root)
+
     stats = compute_stats(programs, platform_docs, countries)
     print(f"Built {len(countries)*len(i18n.list_locales(root))} country/global listings + do-not-test tables + READMEs: "
           f"{stats['self_total']} self-hosted, {stats['hosted_total']} platform-hosted, "

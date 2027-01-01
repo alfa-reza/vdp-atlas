@@ -1,0 +1,1612 @@
+{
+  "schema_version": 1,
+  "platforms": [
+    {
+      "id": "bugbase",
+      "source_kind": "hosted",
+      "id_prefix": "bugbase-",
+      "count": 20,
+      "synced_at": "2026-12-30",
+      "path": "data/platforms/bugbase.json",
+      "scope_path": "data/platforms/scopes/bugbase.json"
+    },
+    {
+      "id": "bugbop",
+      "source_kind": "hosted",
+      "id_prefix": "bugbop-",
+      "count": 12,
+      "synced_at": "2026-12-30",
+      "path": "data/platforms/bugbop.json",
+      "scope_path": "data/platforms/scopes/bugbop.json"
+    },
+    {
+      "id": "bugbountych",
+      "source_kind": "hosted",
+      "id_prefix": "bbch-",
+      "count": 45,
+      "synced_at": "2026-12-30",
+      "path": "data/platforms/bugbountych.json",
+      "scope_path": "data/platforms/scopes/bugbountych.json"
+    },
+    {
+      "id": "bugcrowd",
+      "source_kind": "hosted",
+      "id_prefix": "bc-",
+      "count": 515,
+      "synced_at": "2026-12-30",
+      "path": "data/platforms/bugcrowd.json",
+      "scope_path": "data/platforms/scopes/bugcrowd.json"
+    },
+    {
+      "id": "gobugfree",
+      "source_kind": "hosted",
+      "id_prefix": "gbf-",
+      "count": 29,
+      "synced_at": "2026-12-30",
+      "path": "data/platforms/gobugfree.json",
+      "scope_path": "data/platforms/scopes/gobugfree.json"
+    },
+    {
+      "id": "hackenproof",
+      "source_kind": "hosted",
+      "id_prefix": "hp-",
+      "count": 192,
+      "synced_at": "2026-12-21",
+      "path": "data/platforms/hackenproof.json",
+      "scope_path": null
+    },
+    {
+      "id": "hackerone-external",
+      "source_kind": "external",
+      "id_prefix": "h1-ext-",
+      "count": 5583,
+      "synced_at": "2026-12-29",
+      "path": "data/platforms/hackerone-external.json",
+      "scope_path": null
+    },
+    {
+      "id": "hackerone-hosted",
+      "source_kind": "hosted",
+      "id_prefix": "h1-hosted-",
+      "count": 590,
+      "synced_at": "2026-12-30",
+      "path": "data/platforms/hackerone-hosted.json",
+      "scope_path": "data/platforms/scopes/hackerone-hosted.json"
+    },
+    {
+      "id": "immunefi",
+      "source_kind": "hosted",
+      "id_prefix": "immunefi-",
+      "count": 150,
+      "synced_at": "2026-12-30",
+      "path": "data/platforms/immunefi.json",
+      "scope_path": "data/platforms/scopes/immunefi.json"
+    },
+    {
+      "id": "intigriti",
+      "source_kind": "hosted",
+      "id_prefix": "ig-",
+      "count": 124,
+      "synced_at": "2026-12-30",
+      "path": "data/platforms/intigriti.json",
+      "scope_path": "data/platforms/scopes/intigriti.json"
+    },
+    {
+      "id": "issuehunt",
+      "source_kind": "hosted",
+      "id_prefix": "issuehunt-",
+      "count": 26,
+      "synced_at": "2026-12-30",
+      "path": "data/platforms/issuehunt.json",
+      "scope_path": "data/platforms/scopes/issuehunt.json"
+    },
+    {
+      "id": "redstorm",
+      "source_kind": "hosted",
+      "id_prefix": "redstorm-",
+      "count": 1,
+      "synced_at": "2026-12-30",
+      "path": "data/platforms/redstorm.json",
+      "scope_path": "data/platforms/scopes/redstorm.json"
+    },
+    {
+      "id": "secuna",
+      "source_kind": "hosted",
+      "id_prefix": "sec-",
+      "count": 4,
+      "synced_at": "2026-12-30",
+      "path": "data/platforms/secuna.json",
+      "scope_path": "data/platforms/scopes/secuna.json"
+    },
+    {
+      "id": "standoff365",
+      "source_kind": "hosted",
+      "id_prefix": "standoff365-",
+      "count": 75,
+      "synced_at": "2026-12-30",
+      "path": "data/platforms/standoff365.json",
+      "scope_path": "data/platforms/scopes/standoff365.json"
+    },
+    {
+      "id": "whitehub",
+      "source_kind": "hosted",
+      "id_prefix": "wh-",
+      "count": 10,
+      "synced_at": "2026-12-30",
+      "path": "data/platforms/whitehub.json",
+      "scope_path": "data/platforms/scopes/whitehub.json"
+    },
+    {
+      "id": "yeswehack",
+      "source_kind": "hosted",
+      "id_prefix": "ywh-",
+      "count": 47,
+      "synced_at": "2026-12-30",
+      "path": "data/platforms/yeswehack.json",
+      "scope_path": "data/platforms/scopes/yeswehack.json"
+    }
+  ],
+  "countries": [
+    {
+      "country_code": "AD",
+      "slug": "Andorra",
+      "name": "Andorra",
+      "count": 2,
+      "path": "data/self-hosted/ad.json"
+    },
+    {
+      "country_code": "AE",
+      "slug": "United-Arab-Emirates",
+      "name": "United Arab Emirates",
+      "count": 20,
+      "path": "data/self-hosted/ae.json"
+    },
+    {
+      "country_code": "AG",
+      "slug": "Antigua-and-Barbuda",
+      "name": "Antigua and Barbuda",
+      "count": 1,
+      "path": "data/self-hosted/ag.json"
+    },
+    {
+      "country_code": "AL",
+      "slug": "Albania",
+      "name": "Albania",
+      "count": 2,
+      "path": "data/self-hosted/al.json"
+    },
+    {
+      "country_code": "AM",
+      "slug": "Armenia",
+      "name": "Armenia",
+      "count": 3,
+      "path": "data/self-hosted/am.json"
+    },
+    {
+      "country_code": "AR",
+      "slug": "Argentina",
+      "name": "Argentina",
+      "count": 22,
+      "path": "data/self-hosted/ar.json"
+    },
+    {
+      "country_code": "AT",
+      "slug": "Austria",
+      "name": "Austria",
+      "count": 93,
+      "path": "data/self-hosted/at.json"
+    },
+    {
+      "country_code": "AU",
+      "slug": "Australia",
+      "name": "Australia",
+      "count": 67,
+      "path": "data/self-hosted/au.json"
+    },
+    {
+      "country_code": "AZ",
+      "slug": "Azerbaijan",
+      "name": "Azerbaijan",
+      "count": 6,
+      "path": "data/self-hosted/az.json"
+    },
+    {
+      "country_code": "BA",
+      "slug": "Bosnia-and-Herzegovina",
+      "name": "Bosnia and Herzegovina",
+      "count": 1,
+      "path": "data/self-hosted/ba.json"
+    },
+    {
+      "country_code": "BB",
+      "slug": "Barbados",
+      "name": "Barbados",
+      "count": 4,
+      "path": "data/self-hosted/bb.json"
+    },
+    {
+      "country_code": "BD",
+      "slug": "Bangladesh",
+      "name": "Bangladesh",
+      "count": 22,
+      "path": "data/self-hosted/bd.json"
+    },
+    {
+      "country_code": "BE",
+      "slug": "Belgium",
+      "name": "Belgium",
+      "count": 89,
+      "path": "data/self-hosted/be.json"
+    },
+    {
+      "country_code": "BF",
+      "slug": "Burkina-Faso",
+      "name": "Burkina Faso",
+      "count": 1,
+      "path": "data/self-hosted/bf.json"
+    },
+    {
+      "country_code": "BG",
+      "slug": "Bulgaria",
+      "name": "Bulgaria",
+      "count": 3,
+      "path": "data/self-hosted/bg.json"
+    },
+    {
+      "country_code": "BH",
+      "slug": "Bahrain",
+      "name": "Bahrain",
+      "count": 3,
+      "path": "data/self-hosted/bh.json"
+    },
+    {
+      "country_code": "BJ",
+      "slug": "Benin",
+      "name": "Benin",
+      "count": 3,
+      "path": "data/self-hosted/bj.json"
+    },
+    {
+      "country_code": "BN",
+      "slug": "Brunei",
+      "name": "Brunei",
+      "count": 2,
+      "path": "data/self-hosted/bn.json"
+    },
+    {
+      "country_code": "BO",
+      "slug": "Bolivia",
+      "name": "Bolivia",
+      "count": 3,
+      "path": "data/self-hosted/bo.json"
+    },
+    {
+      "country_code": "BR",
+      "slug": "Brazil",
+      "name": "Brazil",
+      "count": 112,
+      "path": "data/self-hosted/br.json"
+    },
+    {
+      "country_code": "BS",
+      "slug": "Bahamas",
+      "name": "Bahamas",
+      "count": 2,
+      "path": "data/self-hosted/bs.json"
+    },
+    {
+      "country_code": "BT",
+      "slug": "Bhutan",
+      "name": "Bhutan",
+      "count": 2,
+      "path": "data/self-hosted/bt.json"
+    },
+    {
+      "country_code": "BW",
+      "slug": "Botswana",
+      "name": "Botswana",
+      "count": 3,
+      "path": "data/self-hosted/bw.json"
+    },
+    {
+      "country_code": "BY",
+      "slug": "Belarus",
+      "name": "Belarus",
+      "count": 1,
+      "path": "data/self-hosted/by.json"
+    },
+    {
+      "country_code": "BZ",
+      "slug": "Belize",
+      "name": "Belize",
+      "count": 1,
+      "path": "data/self-hosted/bz.json"
+    },
+    {
+      "country_code": "CA",
+      "slug": "Canada",
+      "name": "Canada",
+      "count": 35,
+      "path": "data/self-hosted/ca.json"
+    },
+    {
+      "country_code": "CD",
+      "slug": "DR-Congo",
+      "name": "DR Congo",
+      "count": 4,
+      "path": "data/self-hosted/cd.json"
+    },
+    {
+      "country_code": "CG",
+      "slug": "Congo",
+      "name": "Republic of the Congo",
+      "count": 3,
+      "path": "data/self-hosted/cg.json"
+    },
+    {
+      "country_code": "CH",
+      "slug": "Switzerland",
+      "name": "Switzerland",
+      "count": 246,
+      "path": "data/self-hosted/ch.json"
+    },
+    {
+      "country_code": "CI",
+      "slug": "Cote-d-Ivoire",
+      "name": "Côte d'Ivoire",
+      "count": 5,
+      "path": "data/self-hosted/ci.json"
+    },
+    {
+      "country_code": "CK",
+      "slug": "Cook-Islands",
+      "name": "Cook Islands",
+      "count": 1,
+      "path": "data/self-hosted/ck.json"
+    },
+    {
+      "country_code": "CL",
+      "slug": "Chile",
+      "name": "Chile",
+      "count": 9,
+      "path": "data/self-hosted/cl.json"
+    },
+    {
+      "country_code": "CM",
+      "slug": "Cameroon",
+      "name": "Cameroon",
+      "count": 3,
+      "path": "data/self-hosted/cm.json"
+    },
+    {
+      "country_code": "CN",
+      "slug": "China",
+      "name": "China",
+      "count": 13,
+      "path": "data/self-hosted/cn.json"
+    },
+    {
+      "country_code": "CO",
+      "slug": "Colombia",
+      "name": "Colombia",
+      "count": 8,
+      "path": "data/self-hosted/co.json"
+    },
+    {
+      "country_code": "CR",
+      "slug": "Costa-Rica",
+      "name": "Costa Rica",
+      "count": 3,
+      "path": "data/self-hosted/cr.json"
+    },
+    {
+      "country_code": "CU",
+      "slug": "Cuba",
+      "name": "Cuba",
+      "count": 1,
+      "path": "data/self-hosted/cu.json"
+    },
+    {
+      "country_code": "CV",
+      "slug": "Cabo-Verde",
+      "name": "Cabo Verde",
+      "count": 2,
+      "path": "data/self-hosted/cv.json"
+    },
+    {
+      "country_code": "CW",
+      "slug": "Curacao",
+      "name": "Curaçao",
+      "count": 2,
+      "path": "data/self-hosted/cw.json"
+    },
+    {
+      "country_code": "CY",
+      "slug": "Cyprus",
+      "name": "Cyprus",
+      "count": 3,
+      "path": "data/self-hosted/cy.json"
+    },
+    {
+      "country_code": "CZ",
+      "slug": "Czech-Republic",
+      "name": "Czech Republic",
+      "count": 168,
+      "path": "data/self-hosted/cz.json"
+    },
+    {
+      "country_code": "DE",
+      "slug": "Germany",
+      "name": "Germany",
+      "count": 395,
+      "path": "data/self-hosted/de.json"
+    },
+    {
+      "country_code": "DJ",
+      "slug": "Djibouti",
+      "name": "Djibouti",
+      "count": 1,
+      "path": "data/self-hosted/dj.json"
+    },
+    {
+      "country_code": "DK",
+      "slug": "Denmark",
+      "name": "Denmark",
+      "count": 86,
+      "path": "data/self-hosted/dk.json"
+    },
+    {
+      "country_code": "DO",
+      "slug": "Dominican-Republic",
+      "name": "Dominican Republic",
+      "count": 5,
+      "path": "data/self-hosted/do.json"
+    },
+    {
+      "country_code": "DZ",
+      "slug": "Algeria",
+      "name": "Algeria",
+      "count": 6,
+      "path": "data/self-hosted/dz.json"
+    },
+    {
+      "country_code": "EC",
+      "slug": "Ecuador",
+      "name": "Ecuador",
+      "count": 7,
+      "path": "data/self-hosted/ec.json"
+    },
+    {
+      "country_code": "EE",
+      "slug": "Estonia",
+      "name": "Estonia",
+      "count": 21,
+      "path": "data/self-hosted/ee.json"
+    },
+    {
+      "country_code": "EG",
+      "slug": "Egypt",
+      "name": "Egypt",
+      "count": 12,
+      "path": "data/self-hosted/eg.json"
+    },
+    {
+      "country_code": "ES",
+      "slug": "Spain",
+      "name": "Spain",
+      "count": 47,
+      "path": "data/self-hosted/es.json"
+    },
+    {
+      "country_code": "ET",
+      "slug": "Ethiopia",
+      "name": "Ethiopia",
+      "count": 3,
+      "path": "data/self-hosted/et.json"
+    },
+    {
+      "country_code": "FI",
+      "slug": "Finland",
+      "name": "Finland",
+      "count": 66,
+      "path": "data/self-hosted/fi.json"
+    },
+    {
+      "country_code": "FJ",
+      "slug": "Fiji",
+      "name": "Fiji",
+      "count": 1,
+      "path": "data/self-hosted/fj.json"
+    },
+    {
+      "country_code": "FR",
+      "slug": "France",
+      "name": "France",
+      "count": 115,
+      "path": "data/self-hosted/fr.json"
+    },
+    {
+      "country_code": "GB",
+      "slug": "United-Kingdom",
+      "name": "United Kingdom",
+      "count": 151,
+      "path": "data/self-hosted/gb.json"
+    },
+    {
+      "country_code": "GD",
+      "slug": "Grenada",
+      "name": "Grenada",
+      "count": 1,
+      "path": "data/self-hosted/gd.json"
+    },
+    {
+      "country_code": "GE",
+      "slug": "Georgia",
+      "name": "Georgia",
+      "count": 6,
+      "path": "data/self-hosted/ge.json"
+    },
+    {
+      "country_code": "GH",
+      "slug": "Ghana",
+      "name": "Ghana",
+      "count": 5,
+      "path": "data/self-hosted/gh.json"
+    },
+    {
+      "country_code": "GLOBAL",
+      "slug": "global",
+      "name": "Global & Multi-Country Programs",
+      "count": 1048,
+      "path": "data/self-hosted/global.json"
+    },
+    {
+      "country_code": "GM",
+      "slug": "Gambia",
+      "name": "Gambia",
+      "count": 1,
+      "path": "data/self-hosted/gm.json"
+    },
+    {
+      "country_code": "GN",
+      "slug": "Guinea",
+      "name": "Guinea",
+      "count": 2,
+      "path": "data/self-hosted/gn.json"
+    },
+    {
+      "country_code": "GR",
+      "slug": "Greece",
+      "name": "Greece",
+      "count": 16,
+      "path": "data/self-hosted/gr.json"
+    },
+    {
+      "country_code": "GT",
+      "slug": "Guatemala",
+      "name": "Guatemala",
+      "count": 1,
+      "path": "data/self-hosted/gt.json"
+    },
+    {
+      "country_code": "GY",
+      "slug": "Guyana",
+      "name": "Guyana",
+      "count": 2,
+      "path": "data/self-hosted/gy.json"
+    },
+    {
+      "country_code": "HK",
+      "slug": "Hong-Kong",
+      "name": "Hong Kong",
+      "count": 7,
+      "path": "data/self-hosted/hk.json"
+    },
+    {
+      "country_code": "HN",
+      "slug": "Honduras",
+      "name": "Honduras",
+      "count": 1,
+      "path": "data/self-hosted/hn.json"
+    },
+    {
+      "country_code": "HR",
+      "slug": "Croatia",
+      "name": "Croatia",
+      "count": 5,
+      "path": "data/self-hosted/hr.json"
+    },
+    {
+      "country_code": "HU",
+      "slug": "Hungary",
+      "name": "Hungary",
+      "count": 24,
+      "path": "data/self-hosted/hu.json"
+    },
+    {
+      "country_code": "ID",
+      "slug": "Indonesia",
+      "name": "Indonesia",
+      "count": 329,
+      "path": "data/self-hosted/id.json"
+    },
+    {
+      "country_code": "IE",
+      "slug": "Ireland",
+      "name": "Ireland",
+      "count": 4,
+      "path": "data/self-hosted/ie.json"
+    },
+    {
+      "country_code": "IL",
+      "slug": "Israel",
+      "name": "Israel",
+      "count": 7,
+      "path": "data/self-hosted/il.json"
+    },
+    {
+      "country_code": "IN",
+      "slug": "India",
+      "name": "India",
+      "count": 112,
+      "path": "data/self-hosted/in.json"
+    },
+    {
+      "country_code": "IQ",
+      "slug": "Iraq",
+      "name": "Iraq",
+      "count": 7,
+      "path": "data/self-hosted/iq.json"
+    },
+    {
+      "country_code": "IR",
+      "slug": "Iran",
+      "name": "Iran",
+      "count": 2,
+      "path": "data/self-hosted/ir.json"
+    },
+    {
+      "country_code": "IS",
+      "slug": "Iceland",
+      "name": "Iceland",
+      "count": 5,
+      "path": "data/self-hosted/is.json"
+    },
+    {
+      "country_code": "IT",
+      "slug": "Italy",
+      "name": "Italy",
+      "count": 63,
+      "path": "data/self-hosted/it.json"
+    },
+    {
+      "country_code": "JM",
+      "slug": "Jamaica",
+      "name": "Jamaica",
+      "count": 5,
+      "path": "data/self-hosted/jm.json"
+    },
+    {
+      "country_code": "JO",
+      "slug": "Jordan",
+      "name": "Jordan",
+      "count": 4,
+      "path": "data/self-hosted/jo.json"
+    },
+    {
+      "country_code": "JP",
+      "slug": "Japan",
+      "name": "Japan",
+      "count": 67,
+      "path": "data/self-hosted/jp.json"
+    },
+    {
+      "country_code": "KE",
+      "slug": "Kenya",
+      "name": "Kenya",
+      "count": 14,
+      "path": "data/self-hosted/ke.json"
+    },
+    {
+      "country_code": "KG",
+      "slug": "Kyrgyzstan",
+      "name": "Kyrgyzstan",
+      "count": 1,
+      "path": "data/self-hosted/kg.json"
+    },
+    {
+      "country_code": "KH",
+      "slug": "Cambodia",
+      "name": "Cambodia",
+      "count": 2,
+      "path": "data/self-hosted/kh.json"
+    },
+    {
+      "country_code": "KM",
+      "slug": "Comoros",
+      "name": "Comoros",
+      "count": 1,
+      "path": "data/self-hosted/km.json"
+    },
+    {
+      "country_code": "KR",
+      "slug": "South-Korea",
+      "name": "South Korea",
+      "count": 12,
+      "path": "data/self-hosted/kr.json"
+    },
+    {
+      "country_code": "KW",
+      "slug": "Kuwait",
+      "name": "Kuwait",
+      "count": 4,
+      "path": "data/self-hosted/kw.json"
+    },
+    {
+      "country_code": "KZ",
+      "slug": "Kazakhstan",
+      "name": "Kazakhstan",
+      "count": 8,
+      "path": "data/self-hosted/kz.json"
+    },
+    {
+      "country_code": "LA",
+      "slug": "Laos",
+      "name": "Laos",
+      "count": 1,
+      "path": "data/self-hosted/la.json"
+    },
+    {
+      "country_code": "LB",
+      "slug": "Lebanon",
+      "name": "Lebanon",
+      "count": 3,
+      "path": "data/self-hosted/lb.json"
+    },
+    {
+      "country_code": "LI",
+      "slug": "Liechtenstein",
+      "name": "Liechtenstein",
+      "count": 1,
+      "path": "data/self-hosted/li.json"
+    },
+    {
+      "country_code": "LK",
+      "slug": "Sri-Lanka",
+      "name": "Sri Lanka",
+      "count": 19,
+      "path": "data/self-hosted/lk.json"
+    },
+    {
+      "country_code": "LR",
+      "slug": "Liberia",
+      "name": "Liberia",
+      "count": 1,
+      "path": "data/self-hosted/lr.json"
+    },
+    {
+      "country_code": "LS",
+      "slug": "Lesotho",
+      "name": "Lesotho",
+      "count": 2,
+      "path": "data/self-hosted/ls.json"
+    },
+    {
+      "country_code": "LT",
+      "slug": "Lithuania",
+      "name": "Lithuania",
+      "count": 15,
+      "path": "data/self-hosted/lt.json"
+    },
+    {
+      "country_code": "LU",
+      "slug": "Luxembourg",
+      "name": "Luxembourg",
+      "count": 4,
+      "path": "data/self-hosted/lu.json"
+    },
+    {
+      "country_code": "LV",
+      "slug": "Latvia",
+      "name": "Latvia",
+      "count": 19,
+      "path": "data/self-hosted/lv.json"
+    },
+    {
+      "country_code": "LY",
+      "slug": "Libya",
+      "name": "Libya",
+      "count": 2,
+      "path": "data/self-hosted/ly.json"
+    },
+    {
+      "country_code": "MA",
+      "slug": "Morocco",
+      "name": "Morocco",
+      "count": 21,
+      "path": "data/self-hosted/ma.json"
+    },
+    {
+      "country_code": "MC",
+      "slug": "Monaco",
+      "name": "Monaco",
+      "count": 1,
+      "path": "data/self-hosted/mc.json"
+    },
+    {
+      "country_code": "MD",
+      "slug": "Moldova",
+      "name": "Moldova",
+      "count": 3,
+      "path": "data/self-hosted/md.json"
+    },
+    {
+      "country_code": "ME",
+      "slug": "Montenegro",
+      "name": "Montenegro",
+      "count": 2,
+      "path": "data/self-hosted/me.json"
+    },
+    {
+      "country_code": "MG",
+      "slug": "Madagascar",
+      "name": "Madagascar",
+      "count": 1,
+      "path": "data/self-hosted/mg.json"
+    },
+    {
+      "country_code": "MK",
+      "slug": "North-Macedonia",
+      "name": "North Macedonia",
+      "count": 2,
+      "path": "data/self-hosted/mk.json"
+    },
+    {
+      "country_code": "ML",
+      "slug": "Mali",
+      "name": "Mali",
+      "count": 1,
+      "path": "data/self-hosted/ml.json"
+    },
+    {
+      "country_code": "MM",
+      "slug": "Myanmar",
+      "name": "Myanmar",
+      "count": 4,
+      "path": "data/self-hosted/mm.json"
+    },
+    {
+      "country_code": "MN",
+      "slug": "Mongolia",
+      "name": "Mongolia",
+      "count": 4,
+      "path": "data/self-hosted/mn.json"
+    },
+    {
+      "country_code": "MO",
+      "slug": "Macau",
+      "name": "Macau",
+      "count": 2,
+      "path": "data/self-hosted/mo.json"
+    },
+    {
+      "country_code": "MT",
+      "slug": "Malta",
+      "name": "Malta",
+      "count": 3,
+      "path": "data/self-hosted/mt.json"
+    },
+    {
+      "country_code": "MU",
+      "slug": "Mauritius",
+      "name": "Mauritius",
+      "count": 2,
+      "path": "data/self-hosted/mu.json"
+    },
+    {
+      "country_code": "MV",
+      "slug": "Maldives",
+      "name": "Maldives",
+      "count": 3,
+      "path": "data/self-hosted/mv.json"
+    },
+    {
+      "country_code": "MW",
+      "slug": "Malawi",
+      "name": "Malawi",
+      "count": 2,
+      "path": "data/self-hosted/mw.json"
+    },
+    {
+      "country_code": "MX",
+      "slug": "Mexico",
+      "name": "Mexico",
+      "count": 8,
+      "path": "data/self-hosted/mx.json"
+    },
+    {
+      "country_code": "MY",
+      "slug": "Malaysia",
+      "name": "Malaysia",
+      "count": 20,
+      "path": "data/self-hosted/my.json"
+    },
+    {
+      "country_code": "MZ",
+      "slug": "Mozambique",
+      "name": "Mozambique",
+      "count": 5,
+      "path": "data/self-hosted/mz.json"
+    },
+    {
+      "country_code": "NA",
+      "slug": "Namibia",
+      "name": "Namibia",
+      "count": 3,
+      "path": "data/self-hosted/na.json"
+    },
+    {
+      "country_code": "NG",
+      "slug": "Nigeria",
+      "name": "Nigeria",
+      "count": 13,
+      "path": "data/self-hosted/ng.json"
+    },
+    {
+      "country_code": "NI",
+      "slug": "Nicaragua",
+      "name": "Nicaragua",
+      "count": 1,
+      "path": "data/self-hosted/ni.json"
+    },
+    {
+      "country_code": "NL",
+      "slug": "Netherlands",
+      "name": "Netherlands",
+      "count": 490,
+      "path": "data/self-hosted/nl.json"
+    },
+    {
+      "country_code": "NO",
+      "slug": "Norway",
+      "name": "Norway",
+      "count": 153,
+      "path": "data/self-hosted/no.json"
+    },
+    {
+      "country_code": "NP",
+      "slug": "Nepal",
+      "name": "Nepal",
+      "count": 14,
+      "path": "data/self-hosted/np.json"
+    },
+    {
+      "country_code": "NZ",
+      "slug": "New-Zealand",
+      "name": "New Zealand",
+      "count": 27,
+      "path": "data/self-hosted/nz.json"
+    },
+    {
+      "country_code": "OM",
+      "slug": "Oman",
+      "name": "Oman",
+      "count": 6,
+      "path": "data/self-hosted/om.json"
+    },
+    {
+      "country_code": "PA",
+      "slug": "Panama",
+      "name": "Panama",
+      "count": 2,
+      "path": "data/self-hosted/pa.json"
+    },
+    {
+      "country_code": "PE",
+      "slug": "Peru",
+      "name": "Peru",
+      "count": 8,
+      "path": "data/self-hosted/pe.json"
+    },
+    {
+      "country_code": "PG",
+      "slug": "Papua-New-Guinea",
+      "name": "Papua New Guinea",
+      "count": 2,
+      "path": "data/self-hosted/pg.json"
+    },
+    {
+      "country_code": "PH",
+      "slug": "Philippines",
+      "name": "Philippines",
+      "count": 14,
+      "path": "data/self-hosted/ph.json"
+    },
+    {
+      "country_code": "PK",
+      "slug": "Pakistan",
+      "name": "Pakistan",
+      "count": 10,
+      "path": "data/self-hosted/pk.json"
+    },
+    {
+      "country_code": "PL",
+      "slug": "Poland",
+      "name": "Poland",
+      "count": 66,
+      "path": "data/self-hosted/pl.json"
+    },
+    {
+      "country_code": "PS",
+      "slug": "Palestine",
+      "name": "Palestine",
+      "count": 2,
+      "path": "data/self-hosted/ps.json"
+    },
+    {
+      "country_code": "PT",
+      "slug": "Portugal",
+      "name": "Portugal",
+      "count": 38,
+      "path": "data/self-hosted/pt.json"
+    },
+    {
+      "country_code": "PY",
+      "slug": "Paraguay",
+      "name": "Paraguay",
+      "count": 3,
+      "path": "data/self-hosted/py.json"
+    },
+    {
+      "country_code": "QA",
+      "slug": "Qatar",
+      "name": "Qatar",
+      "count": 3,
+      "path": "data/self-hosted/qa.json"
+    },
+    {
+      "country_code": "RO",
+      "slug": "Romania",
+      "name": "Romania",
+      "count": 45,
+      "path": "data/self-hosted/ro.json"
+    },
+    {
+      "country_code": "RS",
+      "slug": "Serbia",
+      "name": "Serbia",
+      "count": 3,
+      "path": "data/self-hosted/rs.json"
+    },
+    {
+      "country_code": "RU",
+      "slug": "Russia",
+      "name": "Russia",
+      "count": 32,
+      "path": "data/self-hosted/ru.json"
+    },
+    {
+      "country_code": "RW",
+      "slug": "Rwanda",
+      "name": "Rwanda",
+      "count": 3,
+      "path": "data/self-hosted/rw.json"
+    },
+    {
+      "country_code": "SA",
+      "slug": "Saudi-Arabia",
+      "name": "Saudi Arabia",
+      "count": 21,
+      "path": "data/self-hosted/sa.json"
+    },
+    {
+      "country_code": "SB",
+      "slug": "Solomon-Islands",
+      "name": "Solomon Islands",
+      "count": 1,
+      "path": "data/self-hosted/sb.json"
+    },
+    {
+      "country_code": "SC",
+      "slug": "Seychelles",
+      "name": "Seychelles",
+      "count": 1,
+      "path": "data/self-hosted/sc.json"
+    },
+    {
+      "country_code": "SD",
+      "slug": "Sudan",
+      "name": "Sudan",
+      "count": 5,
+      "path": "data/self-hosted/sd.json"
+    },
+    {
+      "country_code": "SE",
+      "slug": "Sweden",
+      "name": "Sweden",
+      "count": 213,
+      "path": "data/self-hosted/se.json"
+    },
+    {
+      "country_code": "SG",
+      "slug": "Singapore",
+      "name": "Singapore",
+      "count": 18,
+      "path": "data/self-hosted/sg.json"
+    },
+    {
+      "country_code": "SI",
+      "slug": "Slovenia",
+      "name": "Slovenia",
+      "count": 13,
+      "path": "data/self-hosted/si.json"
+    },
+    {
+      "country_code": "SK",
+      "slug": "Slovakia",
+      "name": "Slovakia",
+      "count": 20,
+      "path": "data/self-hosted/sk.json"
+    },
+    {
+      "country_code": "SL",
+      "slug": "Sierra-Leone",
+      "name": "Sierra Leone",
+      "count": 2,
+      "path": "data/self-hosted/sl.json"
+    },
+    {
+      "country_code": "SN",
+      "slug": "Senegal",
+      "name": "Senegal",
+      "count": 7,
+      "path": "data/self-hosted/sn.json"
+    },
+    {
+      "country_code": "SO",
+      "slug": "Somalia",
+      "name": "Somalia",
+      "count": 1,
+      "path": "data/self-hosted/so.json"
+    },
+    {
+      "country_code": "SR",
+      "slug": "Suriname",
+      "name": "Suriname",
+      "count": 1,
+      "path": "data/self-hosted/sr.json"
+    },
+    {
+      "country_code": "SS",
+      "slug": "South-Sudan",
+      "name": "South Sudan",
+      "count": 2,
+      "path": "data/self-hosted/ss.json"
+    },
+    {
+      "country_code": "SV",
+      "slug": "El-Salvador",
+      "name": "El Salvador",
+      "count": 1,
+      "path": "data/self-hosted/sv.json"
+    },
+    {
+      "country_code": "SY",
+      "slug": "Syria",
+      "name": "Syria",
+      "count": 2,
+      "path": "data/self-hosted/sy.json"
+    },
+    {
+      "country_code": "SZ",
+      "slug": "Eswatini",
+      "name": "Eswatini",
+      "count": 1,
+      "path": "data/self-hosted/sz.json"
+    },
+    {
+      "country_code": "TD",
+      "slug": "Chad",
+      "name": "Chad",
+      "count": 1,
+      "path": "data/self-hosted/td.json"
+    },
+    {
+      "country_code": "TG",
+      "slug": "Togo",
+      "name": "Togo",
+      "count": 2,
+      "path": "data/self-hosted/tg.json"
+    },
+    {
+      "country_code": "TH",
+      "slug": "Thailand",
+      "name": "Thailand",
+      "count": 21,
+      "path": "data/self-hosted/th.json"
+    },
+    {
+      "country_code": "TJ",
+      "slug": "Tajikistan",
+      "name": "Tajikistan",
+      "count": 1,
+      "path": "data/self-hosted/tj.json"
+    },
+    {
+      "country_code": "TL",
+      "slug": "Timor-Leste",
+      "name": "Timor-Leste",
+      "count": 1,
+      "path": "data/self-hosted/tl.json"
+    },
+    {
+      "country_code": "TN",
+      "slug": "Tunisia",
+      "name": "Tunisia",
+      "count": 14,
+      "path": "data/self-hosted/tn.json"
+    },
+    {
+      "country_code": "TO",
+      "slug": "Tonga",
+      "name": "Tonga",
+      "count": 1,
+      "path": "data/self-hosted/to.json"
+    },
+    {
+      "country_code": "TR",
+      "slug": "Turkey",
+      "name": "Turkey",
+      "count": 36,
+      "path": "data/self-hosted/tr.json"
+    },
+    {
+      "country_code": "TT",
+      "slug": "Trinidad-and-Tobago",
+      "name": "Trinidad and Tobago",
+      "count": 1,
+      "path": "data/self-hosted/tt.json"
+    },
+    {
+      "country_code": "TW",
+      "slug": "Taiwan",
+      "name": "Taiwan",
+      "count": 19,
+      "path": "data/self-hosted/tw.json"
+    },
+    {
+      "country_code": "TZ",
+      "slug": "Tanzania",
+      "name": "Tanzania",
+      "count": 4,
+      "path": "data/self-hosted/tz.json"
+    },
+    {
+      "country_code": "UA",
+      "slug": "Ukraine",
+      "name": "Ukraine",
+      "count": 55,
+      "path": "data/self-hosted/ua.json"
+    },
+    {
+      "country_code": "UG",
+      "slug": "Uganda",
+      "name": "Uganda",
+      "count": 6,
+      "path": "data/self-hosted/ug.json"
+    },
+    {
+      "country_code": "US",
+      "slug": "United-States",
+      "name": "United States",
+      "count": 446,
+      "path": "data/self-hosted/us.json"
+    },
+    {
+      "country_code": "UY",
+      "slug": "Uruguay",
+      "name": "Uruguay",
+      "count": 7,
+      "path": "data/self-hosted/uy.json"
+    },
+    {
+      "country_code": "UZ",
+      "slug": "Uzbekistan",
+      "name": "Uzbekistan",
+      "count": 12,
+      "path": "data/self-hosted/uz.json"
+    },
+    {
+      "country_code": "VE",
+      "slug": "Venezuela",
+      "name": "Venezuela",
+      "count": 2,
+      "path": "data/self-hosted/ve.json"
+    },
+    {
+      "country_code": "VN",
+      "slug": "Vietnam",
+      "name": "Vietnam",
+      "count": 13,
+      "path": "data/self-hosted/vn.json"
+    },
+    {
+      "country_code": "VU",
+      "slug": "Vanuatu",
+      "name": "Vanuatu",
+      "count": 1,
+      "path": "data/self-hosted/vu.json"
+    },
+    {
+      "country_code": "WS",
+      "slug": "Samoa",
+      "name": "Samoa",
+      "count": 1,
+      "path": "data/self-hosted/ws.json"
+    },
+    {
+      "country_code": "YE",
+      "slug": "Yemen",
+      "name": "Yemen",
+      "count": 1,
+      "path": "data/self-hosted/ye.json"
+    },
+    {
+      "country_code": "ZA",
+      "slug": "South-Africa",
+      "name": "South Africa",
+      "count": 25,
+      "path": "data/self-hosted/za.json"
+    },
+    {
+      "country_code": "ZM",
+      "slug": "Zambia",
+      "name": "Zambia",
+      "count": 2,
+      "path": "data/self-hosted/zm.json"
+    },
+    {
+      "country_code": "ZW",
+      "slug": "Zimbabwe",
+      "name": "Zimbabwe",
+      "count": 3,
+      "path": "data/self-hosted/zw.json"
+    }
+  ],
+  "stats": {
+    "total_programs": 13152,
+    "do_not_test_total": 79,
+    "by_source_kind": {
+      "external": 5583,
+      "hosted": 1840,
+      "self_hosted": 5729
+    },
+    "by_platform": {
+      "bugbase": 20,
+      "bugbop": 12,
+      "bugbountych": 45,
+      "bugcrowd": 515,
+      "gobugfree": 29,
+      "hackenproof": 192,
+      "hackerone-external": 5583,
+      "hackerone-hosted": 590,
+      "immunefi": 150,
+      "intigriti": 124,
+      "issuehunt": 26,
+      "redstorm": 1,
+      "secuna": 4,
+      "standoff365": 75,
+      "whitehub": 10,
+      "yeswehack": 47
+    },
+    "by_country": {
+      "AD": 2,
+      "AE": 29,
+      "AG": 1,
+      "AL": 2,
+      "AM": 3,
+      "AR": 27,
+      "AT": 104,
+      "AU": 138,
+      "AZ": 6,
+      "BA": 1,
+      "BB": 8,
+      "BD": 29,
+      "BE": 128,
+      "BF": 1,
+      "BG": 3,
+      "BH": 3,
+      "BJ": 3,
+      "BN": 2,
+      "BO": 5,
+      "BR": 165,
+      "BS": 2,
+      "BT": 2,
+      "BW": 3,
+      "BY": 1,
+      "BZ": 1,
+      "CA": 75,
+      "CD": 4,
+      "CG": 3,
+      "CH": 341,
+      "CI": 5,
+      "CK": 1,
+      "CL": 16,
+      "CM": 3,
+      "CN": 97,
+      "CO": 8,
+      "CR": 4,
+      "CU": 1,
+      "CV": 2,
+      "CW": 2,
+      "CY": 3,
+      "CZ": 178,
+      "DE": 472,
+      "DJ": 1,
+      "DK": 94,
+      "DO": 8,
+      "DZ": 8,
+      "EC": 7,
+      "EE": 21,
+      "EG": 15,
+      "ES": 75,
+      "ET": 3,
+      "FI": 92,
+      "FJ": 1,
+      "FR": 185,
+      "GB": 220,
+      "GD": 1,
+      "GE": 8,
+      "GH": 5,
+      "GLOBAL": 6722,
+      "GM": 1,
+      "GN": 2,
+      "GR": 37,
+      "GT": 1,
+      "GY": 2,
+      "HK": 24,
+      "HN": 1,
+      "HR": 6,
+      "HU": 32,
+      "ID": 353,
+      "IE": 11,
+      "IL": 15,
+      "IN": 206,
+      "IQ": 7,
+      "IR": 3,
+      "IS": 7,
+      "IT": 118,
+      "JM": 5,
+      "JO": 6,
+      "JP": 261,
+      "KE": 15,
+      "KG": 1,
+      "KH": 2,
+      "KM": 1,
+      "KR": 36,
+      "KW": 4,
+      "KZ": 18,
+      "LA": 1,
+      "LB": 3,
+      "LI": 3,
+      "LK": 19,
+      "LR": 1,
+      "LS": 2,
+      "LT": 17,
+      "LU": 4,
+      "LV": 22,
+      "LY": 2,
+      "MA": 25,
+      "MC": 1,
+      "MD": 4,
+      "ME": 2,
+      "MG": 1,
+      "MK": 2,
+      "ML": 1,
+      "MM": 4,
+      "MN": 4,
+      "MO": 3,
+      "MT": 3,
+      "MU": 2,
+      "MV": 3,
+      "MW": 2,
+      "MX": 24,
+      "MY": 28,
+      "MZ": 5,
+      "NA": 3,
+      "NG": 17,
+      "NI": 1,
+      "NL": 588,
+      "NO": 166,
+      "NP": 16,
+      "NZ": 35,
+      "OM": 7,
+      "PA": 2,
+      "PE": 8,
+      "PG": 2,
+      "PH": 31,
+      "PK": 14,
+      "PL": 91,
+      "PS": 2,
+      "PT": 53,
+      "PY": 3,
+      "QA": 11,
+      "RO": 57,
+      "RS": 4,
+      "RU": 172,
+      "RW": 3,
+      "SA": 35,
+      "SB": 1,
+      "SC": 1,
+      "SD": 5,
+      "SE": 248,
+      "SG": 23,
+      "SI": 13,
+      "SK": 23,
+      "SL": 2,
+      "SN": 7,
+      "SO": 1,
+      "SR": 1,
+      "SS": 2,
+      "SV": 1,
+      "SY": 3,
+      "SZ": 1,
+      "TD": 1,
+      "TG": 2,
+      "TH": 32,
+      "TJ": 1,
+      "TL": 1,
+      "TN": 16,
+      "TO": 1,
+      "TR": 54,
+      "TT": 3,
+      "TW": 42,
+      "TZ": 4,
+      "UA": 59,
+      "UG": 6,
+      "US": 460,
+      "UY": 7,
+      "UZ": 12,
+      "VE": 2,
+      "VN": 35,
+      "VU": 1,
+      "WS": 1,
+      "YE": 1,
+      "ZA": 40,
+      "ZM": 2,
+      "ZW": 3
+    },
+    "by_category": {
+      "company": 3606,
+      "education": 129,
+      "government": 108,
+      "national_government": 724,
+      "open_source": 139,
+      "subnational_government": 823,
+      "university": 437,
+      "unknown": 7186
+    },
+    "by_program_type": {
+      "active": 2472,
+      "external": 5583,
+      "hosted": 1840,
+      "passive": 3257
+    },
+    "by_reward": {
+      "bounty": 1135,
+      "discretionary": 98,
+      "none": 3435,
+      "paid": 410,
+      "token": 143,
+      "unknown": 7931
+    },
+    "by_safe_harbor": {
+      "explicit": 821,
+      "none": 1788,
+      "partial": 287,
+      "stated": 486,
+      "unknown": 9770
+    }
+  },
+  "generated_at": "2027-01-01T17:32:36Z"
+}

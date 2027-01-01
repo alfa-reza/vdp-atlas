@@ -14,7 +14,7 @@ git config --global url."file://$root/gitlab.git".insteadOf https://gitlab.com/a
 git config --global url."file://$root/codeberg.git".insteadOf https://codeberg.org/alfa-reza/vdp-atlas.git
 git init -q -b main "$root/source"
 mkdir -p "$root/source/data/platforms/scopes" "$root/source/locales/id" "$root/source/directory" "$root/source/scripts/ci"
-for file in data/platforms/test.json data/platforms/scopes/test.json README.md locales/id/README.md directory/test.md; do
+for file in data/manifest.json data/platforms/test.json data/platforms/scopes/test.json README.md locales/id/README.md directory/test.md; do
   echo initial > "$root/source/$file"
 done
 echo '{"programs": ["initial"]}' > "$root/source/data/platforms/test.json"
@@ -27,6 +27,7 @@ PYVAL
 cat > "$root/source/scripts/ci/check.sh" <<'SH'
 set -e
 python3 scripts/validate_platforms.py data
+cat data/platforms/test.json > data/manifest.json
 cat data/platforms/test.json > README.md
 if [[ -f data/human.txt ]]; then cat data/human.txt >> README.md; fi
 cp README.md locales/id/README.md

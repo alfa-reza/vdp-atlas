@@ -40,7 +40,7 @@ Open the [correction form](https://github.com/alfa-reza/vdp-atlas/issues/new?tem
 ## Submit a pull request
 
 1. Fork and branch.
-2. Edit only `data/self-hosted/<country>.json` (e.g. `nl.json`, `global.json`) or `data/do-not-test.json`.
+2. Edit only `data/self-hosted/<country>.json` (e.g. `nl.json`, `global.json`) or `data/do-not-test.json`; regenerate `data/manifest.json` with the build when the data changes. For do-not-test domains, add only verified lowercase hostnames; leave unknown domains absent rather than infer them from a third-party source URL.
 3. Validate locally (below), run the builder, and commit generated pages together with the source changes before opening the PR. Rebase on current `main` and regenerate if CI reports stale output. Never edit generated output by hand.
 
 **One rule to know before you start:** the `portal` channel only *labels* the reporting route. It never makes a platform URL acceptable. If reports go through HackerOne etc. but the policy page is organisation-owned, record `portal`, yet every URL field, `domains[]`, and the contact-email domain must still be the organisation's own, never a platform host.

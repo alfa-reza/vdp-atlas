@@ -3,7 +3,7 @@
   "platform": "immunefi",
   "synced_at": "2026-12-30",
   "scopes": {
-    "im-0x": {
+    "immunefi-0x": {
       "in_scope": [
         {
           "target": "https://api.0x.org/gasless/",
@@ -62,7 +62,7 @@
       ],
       "out_of_scope": []
     },
-    "im-1inch-aqua": {
+    "immunefi-1inch-aqua": {
       "in_scope": [
         {
           "target": "https://github.com/1inch/aqua/blob/v1.0.0/src/Aqua.sol",
@@ -355,7 +355,7 @@
       ],
       "out_of_scope": []
     },
-    "im-1inch-aqua-improvement": {
+    "immunefi-1inch-aqua-improvement": {
       "in_scope": [
         {
           "target": "https://github.com/1inch/aqua/blob/v1.0.0/src/Aqua.sol",
@@ -648,7 +648,7 @@
       ],
       "out_of_scope": []
     },
-    "im-1inch-business": {
+    "immunefi-1inch-business": {
       "in_scope": [
         {
           "target": "https://api.1inch.com",
@@ -689,7 +689,7 @@
       ],
       "out_of_scope": []
     },
-    "im-1inch-infrastructure": {
+    "immunefi-1inch-infrastructure": {
       "in_scope": [
         {
           "target": "https://*.1inch.com",
@@ -802,7 +802,7 @@
       ],
       "out_of_scope": []
     },
-    "im-1inch-smartcontracts": {
+    "immunefi-1inch-smartcontracts": {
       "in_scope": [
         {
           "target": "https://github.com/1inch/cross-chain-swap/tree/1.1.0",
@@ -870,7 +870,7 @@
       ],
       "out_of_scope": []
     },
-    "im-1inch-wallet": {
+    "immunefi-1inch-wallet": {
       "in_scope": [
         {
           "target": "http://apps.apple.com/us/app/1inch-crypto-defi-wallet/id1546049391",
@@ -893,7 +893,7 @@
       ],
       "out_of_scope": []
     },
-    "im-1inch-web": {
+    "immunefi-1inch-web": {
       "in_scope": [
         {
           "target": "http://1inch.com/",
@@ -925,7 +925,7 @@
       ],
       "out_of_scope": []
     },
-    "im-aave": {
+    "immunefi-aave": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x464C71f6c2F760DdA6093dCB91C24c39e5d6e18c",
@@ -1668,7 +1668,7 @@
       ],
       "out_of_scope": []
     },
-    "im-aera": {
+    "immunefi-aera": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x000000001DC8bd45d7E7829fb1c969cbe4D0D1eC",
@@ -1934,7 +1934,7 @@
       ],
       "out_of_scope": []
     },
-    "im-alchemix-1": {
+    "immunefi-alchemix-1": {
       "in_scope": [
         {
           "target": "https://alchemix.fi/",
@@ -1957,7 +1957,7 @@
       ],
       "out_of_scope": []
     },
-    "im-aleo": {
+    "immunefi-aleo": {
       "in_scope": [
         {
           "target": "https://github.com/aleo-labs-protocol/snarkOS",
@@ -1980,7 +1980,7 @@
       ],
       "out_of_scope": []
     },
-    "im-ankr": {
+    "immunefi-ankr": {
       "in_scope": [
         {
           "target": "https://bscscan.com/address/0x52F24a5e03aee338Da5fd9Df68D2b6FAe1178827",
@@ -2048,7 +2048,7 @@
       ],
       "out_of_scope": []
     },
-    "im-antefinance": {
+    "immunefi-antefinance": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x22075f4cD76299822Eb8D1546f5DcF775c90AA87",
@@ -2116,7 +2116,7 @@
       ],
       "out_of_scope": []
     },
-    "im-arbitrum": {
+    "immunefi-arbitrum": {
       "in_scope": [
         {
           "target": "https://github.com/ArbitrumFoundation/governance/blob/main/src/ArbitrumDAOConstitution.sol",
@@ -3750,7 +3750,7 @@
       ],
       "out_of_scope": []
     },
-    "im-arkadiko": {
+    "immunefi-arkadiko": {
       "in_scope": [
         {
           "target": "https://app.arkadiko.finance",
@@ -3872,7 +3872,7 @@
       ],
       "out_of_scope": []
     },
-    "im-aster": {
+    "immunefi-aster": {
       "in_scope": [
         {
           "target": "https://bscscan.com/address/0x184b72289c0992BDf96751354680985a7C4825d6",
@@ -3985,7 +3985,7 @@
       ],
       "out_of_scope": []
     },
-    "im-autonolas": {
+    "immunefi-autonolas": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x820ca542d5876FDEf240584F6f3924852D527FED#code",
@@ -4674,7 +4674,7 @@
       ],
       "out_of_scope": []
     },
-    "im-avail": {
+    "immunefi-avail": {
       "in_scope": [
         {
           "target": "https://bridge.availproject.org",
@@ -4697,7 +4697,7 @@
       ],
       "out_of_scope": []
     },
-    "im-avalabs": {
+    "immunefi-avalabs": {
       "in_scope": [
         {
           "target": "https://api.avax-test.network/",
@@ -4864,7 +4864,7 @@
       ],
       "out_of_scope": []
     },
-    "im-avalanche": {
+    "immunefi-avalanche": {
       "in_scope": [
         {
           "target": "https://github.com/ava-labs/avalanchego/tree/v1.15.4",
@@ -5121,7 +5121,7 @@
       ],
       "out_of_scope": []
     },
-    "im-axelarnetwork": {
+    "immunefi-axelarnetwork": {
       "in_scope": [
         {
           "target": "https://aurorascan.dev/address/0x304acf330bbE08d1e512eefaa92F6a57871fD895#code",
@@ -5324,7 +5324,7 @@
       ],
       "out_of_scope": []
     },
-    "im-balancer": {
+    "immunefi-balancer": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x04d584195a96DFfc7F8B695aA3C9D3c1606b69d1#code",
@@ -5545,7 +5545,7 @@
       ],
       "out_of_scope": []
     },
-    "im-beefyfinance": {
+    "immunefi-beefyfinance": {
       "in_scope": [
         {
           "target": "https://app.beefy.finance/",
@@ -7746,7 +7746,7 @@
       ],
       "out_of_scope": []
     },
-    "im-beets": {
+    "immunefi-beets": {
       "in_scope": [
         {
           "target": "https://sonicscan.org/address/0x2d0e0814e62d80056181f5cd932274405966e4f0#code",
@@ -7778,7 +7778,7 @@
       ],
       "out_of_scope": []
     },
-    "im-benqi": {
+    "immunefi-benqi": {
       "in_scope": [
         {
           "target": "https://app.benqi.fi",
@@ -8125,7 +8125,7 @@
       ],
       "out_of_scope": []
     },
-    "im-berachain": {
+    "immunefi-berachain": {
       "in_scope": [
         {
           "target": "https://github.com/berachain/airdrop-contracts",
@@ -8166,7 +8166,7 @@
       ],
       "out_of_scope": []
     },
-    "im-berachain-webapps": {
+    "immunefi-berachain-webapps": {
       "in_scope": [
         {
           "target": "https://api.berachain.com/",
@@ -8270,7 +8270,7 @@
       ],
       "out_of_scope": []
     },
-    "im-blockpinetwork": {
+    "immunefi-blockpinetwork": {
       "in_scope": [
         {
           "target": "https://blockpi.io/",
@@ -8293,7 +8293,7 @@
       ],
       "out_of_scope": []
     },
-    "im-capyfi": {
+    "immunefi-capyfi": {
       "in_scope": [
         {
           "target": "https://app.capyfi.com",
@@ -8406,7 +8406,7 @@
       ],
       "out_of_scope": []
     },
-    "im-celer": {
+    "immunefi-celer": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x1619DE6B6B20eD217a58d00f37B9d47C7663feca",
@@ -8555,7 +8555,7 @@
       ],
       "out_of_scope": []
     },
-    "im-chainlink": {
+    "immunefi-chainlink": {
       "in_scope": [
         {
           "target": "https://chain.link/",
@@ -8794,7 +8794,7 @@
       ],
       "out_of_scope": []
     },
-    "im-charm": {
+    "immunefi-charm": {
       "in_scope": [
         {
           "target": "https://github.com/charmfinance/alpha-vaults-v2-contracts/blob/main/contracts/AlphaProVault.sol",
@@ -8826,7 +8826,7 @@
       ],
       "out_of_scope": []
     },
-    "im-compoundfinance": {
+    "immunefi-compoundfinance": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x1B2E88cC7365d90e7E81392432482925BD8437E9",
@@ -11126,7 +11126,7 @@
       ],
       "out_of_scope": []
     },
-    "im-cosmos": {
+    "immunefi-cosmos": {
       "in_scope": [
         {
           "target": "https://crates.io/crates/ibc-chain-registry",
@@ -11347,7 +11347,7 @@
       ],
       "out_of_scope": []
     },
-    "im-cowprotocol": {
+    "immunefi-cowprotocol": {
       "in_scope": [
         {
           "target": "https://cow.fi",
@@ -11595,7 +11595,7 @@
       ],
       "out_of_scope": []
     },
-    "im-dawn": {
+    "immunefi-dawn": {
       "in_scope": [
         {
           "target": "https://api.infrastructure.finance",
@@ -11663,7 +11663,7 @@
       ],
       "out_of_scope": []
     },
-    "im-debridge": {
+    "immunefi-debridge": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x24455aa55ded7728783c9474be8ea2f5c935f8eb",
@@ -12478,7 +12478,7 @@
       ],
       "out_of_scope": []
     },
-    "im-defisaver": {
+    "immunefi-defisaver": {
       "in_scope": [
         {
           "target": "https://github.com/defisaver/defisaver-v3-contracts/tree/main/contracts",
@@ -12492,7 +12492,7 @@
       ],
       "out_of_scope": []
     },
-    "im-derive-v3": {
+    "immunefi-derive-v3": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x77b7787a09818502305C95d68A2571F090abb135",
@@ -12767,7 +12767,7 @@
       ],
       "out_of_scope": []
     },
-    "im-dexeprotocol": {
+    "immunefi-dexeprotocol": {
       "in_scope": [
         {
           "target": "https://bscscan.com/address/0x41260f637a993ce714Ece1ee9875F489e483e9b3",
@@ -12871,7 +12871,7 @@
       ],
       "out_of_scope": []
     },
-    "im-dhedge": {
+    "immunefi-dhedge": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0xffFb5fB14606EB3a548C113026355020dDF27535",
@@ -12939,7 +12939,7 @@
       ],
       "out_of_scope": []
     },
-    "im-edgex": {
+    "immunefi-edgex": {
       "in_scope": [
         {
           "target": "https://pro.edgex.exchange/",
@@ -12980,7 +12980,7 @@
       ],
       "out_of_scope": []
     },
-    "im-ens": {
+    "immunefi-ens": {
       "in_scope": [
         {
           "target": "https://app.ens.domains/",
@@ -13120,7 +13120,7 @@
       ],
       "out_of_scope": []
     },
-    "im-enzyme-onyx": {
+    "immunefi-enzyme-onyx": {
       "in_scope": [
         {
           "target": "https://github.com/enzymefinance/protocol-onyx-dev/blob/d8a522d6ca58af9dbb831dad2b8045a88952e468/src/components/issuance/redeem-handlers/SyncRedeemHandler.sol",
@@ -13575,7 +13575,7 @@
       ],
       "out_of_scope": []
     },
-    "im-enzymefinance": {
+    "immunefi-enzymefinance": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x137ac14e27de154e6a0a260570259f8cef436ba4",
@@ -16316,7 +16316,7 @@
       ],
       "out_of_scope": []
     },
-    "im-ethena": {
+    "immunefi-ethena": {
       "in_scope": [
         {
           "target": "https://app.ethena.fi",
@@ -16573,7 +16573,7 @@
       ],
       "out_of_scope": []
     },
-    "im-etherfi": {
+    "immunefi-etherfi": {
       "in_scope": [
         {
           "target": "https://app.ether.fi",
@@ -17136,7 +17136,7 @@
       ],
       "out_of_scope": []
     },
-    "im-extrafinance": {
+    "immunefi-extrafinance": {
       "in_scope": [
         {
           "target": "https://immunefi.com",
@@ -17222,7 +17222,7 @@
       ],
       "out_of_scope": []
     },
-    "im-fbtc": {
+    "immunefi-fbtc": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x0Ed3bb37CD17d17bD18dB0D36558D57520D76292#code",
@@ -17551,7 +17551,7 @@
       ],
       "out_of_scope": []
     },
-    "im-filecoin": {
+    "immunefi-filecoin": {
       "in_scope": [
         {
           "target": "https://filecoin.io",
@@ -17826,7 +17826,7 @@
       ],
       "out_of_scope": []
     },
-    "im-fluxfinance": {
+    "immunefi-fluxfinance": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x1C9A2d6b33B4826757273D47ebEe0e2DddcD978B",
@@ -17912,7 +17912,7 @@
       ],
       "out_of_scope": []
     },
-    "im-folksfinance": {
+    "immunefi-folksfinance": {
       "in_scope": [
         {
           "target": "https://lora.algokit.io/mainnet/application/1040271396",
@@ -18106,7 +18106,7 @@
       ],
       "out_of_scope": []
     },
-    "im-gamma": {
+    "immunefi-gamma": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x26805021988F1a45dC708B5FB75Fc75F21747D8c",
@@ -18138,7 +18138,7 @@
       ],
       "out_of_scope": []
     },
-    "im-gearbox": {
+    "immunefi-gearbox": {
       "in_scope": [
         {
           "target": "https://github.com/Gearbox-protocol/security/blob/main/bug-bounty/v3_1-scope.md",
@@ -18161,7 +18161,7 @@
       ],
       "out_of_scope": []
     },
-    "im-gmtrade": {
+    "immunefi-gmtrade": {
       "in_scope": [
         {
           "target": "https://explorer.solana.com/address/GTuvYD5SxkTq4FLG6JV1FQ5dkczr1AfgDcBHaFsBdtBg/verified-build",
@@ -18220,7 +18220,7 @@
       ],
       "out_of_scope": []
     },
-    "im-gmx": {
+    "immunefi-gmx": {
       "in_scope": [
         {
           "target": "https://app.gmx.io",
@@ -20475,7 +20475,7 @@
       ],
       "out_of_scope": []
     },
-    "im-gnosischain": {
+    "immunefi-gnosischain": {
       "in_scope": [
         {
           "target": "https://blockscout.com/xdai/mainnet/address/0x7301CFA0e1756B71869E93d4e4Dca5c7d0eb0AA6",
@@ -20516,7 +20516,7 @@
       ],
       "out_of_scope": []
     },
-    "im-granite-protocol": {
+    "immunefi-granite-protocol": {
       "in_scope": [
         {
           "target": "https://app.granite.world/",
@@ -20845,7 +20845,7 @@
       ],
       "out_of_scope": []
     },
-    "im-harvest": {
+    "immunefi-harvest": {
       "in_scope": [
         {
           "target": "https://github.com/harvestfi/harvest-strategy",
@@ -20895,7 +20895,7 @@
       ],
       "out_of_scope": []
     },
-    "im-hashflow": {
+    "immunefi-hashflow": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x0a09B370950f69ADC4c2FbF8677C7b0047599c9F",
@@ -20936,7 +20936,7 @@
       ],
       "out_of_scope": []
     },
-    "im-hedera": {
+    "immunefi-hedera": {
       "in_scope": [
         {
           "target": "https://github.com/hashgraph/hedera-transaction-tool",
@@ -21022,7 +21022,7 @@
       ],
       "out_of_scope": []
     },
-    "im-hermetica": {
+    "immunefi-hermetica": {
       "in_scope": [
         {
           "target": "https://explorer.hiro.so/txid/0x0f1ad52bafc2099b9b75ecff15933546dc09a4c60ed93f902998c7eb570563e9?chain=mainnet",
@@ -21153,7 +21153,7 @@
       ],
       "out_of_scope": []
     },
-    "im-hibachi": {
+    "immunefi-hibachi": {
       "in_scope": [
         {
           "target": "https://api.hibachi.xyz",
@@ -21176,7 +21176,7 @@
       ],
       "out_of_scope": []
     },
-    "im-horizen": {
+    "immunefi-horizen": {
       "in_scope": [
         {
           "target": "https://github.com/HorizenOfficial/staker-services",
@@ -21262,7 +21262,7 @@
       ],
       "out_of_scope": []
     },
-    "im-hydration": {
+    "immunefi-hydration": {
       "in_scope": [
         {
           "target": "https://github.com/galacticcouncil/HydraDX-node/blob/master/math/src/dynamic_fees/math.rs",
@@ -21924,7 +21924,7 @@
       ],
       "out_of_scope": []
     },
-    "im-hyperlane": {
+    "immunefi-hyperlane": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x12Df53079d399a47e9E730df095b712B0FDFA791",
@@ -23927,7 +23927,7 @@
       ],
       "out_of_scope": []
     },
-    "im-ichi": {
+    "immunefi-ichi": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x14356bf935d6a62f3b87ab89f729217599bc108d",
@@ -23977,7 +23977,7 @@
       ],
       "out_of_scope": []
     },
-    "im-immunefi": {
+    "immunefi-immunefi": {
       "in_scope": [
         {
           "target": "https://bugs.immunefi.com",
@@ -24045,7 +24045,7 @@
       ],
       "out_of_scope": []
     },
-    "im-immutable": {
+    "immunefi-immutable": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x177EaFe0f1F3359375B1728dae0530a75C83E154",
@@ -24140,7 +24140,7 @@
       ],
       "out_of_scope": []
     },
-    "im-instadapp": {
+    "immunefi-instadapp": {
       "in_scope": [
         {
           "target": "https://avocado.instadapp.io",
@@ -24280,7 +24280,7 @@
       ],
       "out_of_scope": []
     },
-    "im-intuition": {
+    "immunefi-intuition": {
       "in_scope": [
         {
           "target": "https://basescan.org/address/0x6cd905dF2Ed214b22e0d48FF17CD4200C1C6d8A3",
@@ -24447,7 +24447,7 @@
       ],
       "out_of_scope": []
     },
-    "im-ipor": {
+    "immunefi-ipor": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x137000352B4ed784e8fa8815d225c713AB2e7Dc9",
@@ -24569,7 +24569,7 @@
       ],
       "out_of_scope": []
     },
-    "im-justlenddao": {
+    "immunefi-justlenddao": {
       "in_scope": [
         {
           "target": "https://tronscan.org/#/contract/TBE9tkWYdZPEHLNeKC6Xn44YFLpieiM3xq/code",
@@ -25069,7 +25069,7 @@
       ],
       "out_of_scope": []
     },
-    "im-katana": {
+    "immunefi-katana": {
       "in_scope": [
         {
           "target": "https://basescan.org/address/0xD5390300c5DB71F80d46f0fA9983Fc72D4d1e3da",
@@ -25398,7 +25398,7 @@
       ],
       "out_of_scope": []
     },
-    "im-kelp-dao": {
+    "immunefi-kelp-dao": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x036676389e48133B63a802f8635AD39E752D375D",
@@ -25511,7 +25511,7 @@
       ],
       "out_of_scope": []
     },
-    "im-layerzero": {
+    "immunefi-layerzero": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x1a44076050125825900e736c501f859c50fe728c#code",
@@ -25615,7 +25615,7 @@
       ],
       "out_of_scope": []
     },
-    "im-leather": {
+    "immunefi-leather": {
       "in_scope": [
         {
           "target": "http://api.leather.io",
@@ -25683,7 +25683,7 @@
       ],
       "out_of_scope": []
     },
-    "im-lido": {
+    "immunefi-lido": {
       "in_scope": [
         {
           "target": "http://dao.lido.fi/",
@@ -25967,7 +25967,7 @@
       ],
       "out_of_scope": []
     },
-    "im-lido-lend": {
+    "immunefi-lido-lend": {
       "in_scope": [
         {
           "target": "https://docs.lido.fi/lend/deployed-contracts/",
@@ -26026,7 +26026,7 @@
       ],
       "out_of_scope": []
     },
-    "im-listadao": {
+    "immunefi-listadao": {
       "in_scope": [
         {
           "target": "https://bscscan.com/address/0x031a6F543449D5FBf9C3e77F907043f7BE7c1461",
@@ -26436,7 +26436,7 @@
       ],
       "out_of_scope": []
     },
-    "im-livepeer": {
+    "immunefi-livepeer": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x0B9C254837E72Ebe9Fe04960C43B69782E68169A",
@@ -26648,7 +26648,7 @@
       ],
       "out_of_scope": []
     },
-    "im-lombard-finance": {
+    "immunefi-lombard-finance": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x055E84e7FE8955E2781010B866f10Ef6E1E77e59",
@@ -27130,7 +27130,7 @@
       ],
       "out_of_scope": []
     },
-    "im-magpiexyz": {
+    "immunefi-magpiexyz": {
       "in_scope": [
         {
           "target": "https://bscscan.com/address/0xb68F5247f31fe28FDe0b0F7543F635a4d6EDbD7F",
@@ -27153,7 +27153,7 @@
       ],
       "out_of_scope": []
     },
-    "im-maple": {
+    "immunefi-maple": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x010fcE31660Aac02930FfB11aF3A51af0De0e2f8",
@@ -27518,7 +27518,7 @@
       ],
       "out_of_scope": []
     },
-    "im-marinade": {
+    "immunefi-marinade": {
       "in_scope": [
         {
           "target": "https://github.com/marinade-finance/liquid-staking-program",
@@ -27532,7 +27532,7 @@
       ],
       "out_of_scope": []
     },
-    "im-meth": {
+    "immunefi-meth": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x1766be66fBb0a1883d41B4cfB0a533c5249D3b82",
@@ -27627,7 +27627,7 @@
       ],
       "out_of_scope": []
     },
-    "im-metric": {
+    "immunefi-metric": {
       "in_scope": [
         {
           "target": "https://github.com/Metricxyz/authority-contracts",
@@ -27677,7 +27677,7 @@
       ],
       "out_of_scope": []
     },
-    "im-moneyonchain": {
+    "immunefi-moneyonchain": {
       "in_scope": [
         {
           "target": "https://github.com/money-on-chain/stable-protocol-core-v2",
@@ -28186,7 +28186,7 @@
       ],
       "out_of_scope": []
     },
-    "im-mtpelerin": {
+    "immunefi-mtpelerin": {
       "in_scope": [
         {
           "target": "https://app.mtpelerin.com",
@@ -28488,7 +28488,7 @@
       ],
       "out_of_scope": []
     },
-    "im-nexusmutual": {
+    "immunefi-nexusmutual": {
       "in_scope": [
         {
           "target": "https://github.com/NexusMutual/smart-contracts/tree/master",
@@ -28520,7 +28520,7 @@
       ],
       "out_of_scope": []
     },
-    "im-nuva": {
+    "immunefi-nuva": {
       "in_scope": [
         {
           "target": "http://app.nuva.finance",
@@ -28624,7 +28624,7 @@
       ],
       "out_of_scope": []
     },
-    "im-obyte": {
+    "immunefi-obyte": {
       "in_scope": [
         {
           "target": "https://github.com/byteball/city-aa",
@@ -28728,7 +28728,7 @@
       ],
       "out_of_scope": []
     },
-    "im-olympus": {
+    "immunefi-olympus": {
       "in_scope": [
         {
           "target": "https://app.olympusdao.finance/?utm_source=immunefi#/dashboard",
@@ -29381,7 +29381,7 @@
       ],
       "out_of_scope": []
     },
-    "im-ondofinance": {
+    "immunefi-ondofinance": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x0bE393DC46248E4285dc5CAcA3084bc7e9bfbB41#code",
@@ -30493,7 +30493,7 @@
       ],
       "out_of_scope": []
     },
-    "im-onre": {
+    "immunefi-onre": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x05E6C6810003fe14231AcabFa6eD8Cb266171CEe",
@@ -30651,7 +30651,7 @@
       ],
       "out_of_scope": []
     },
-    "im-openzeppelin": {
+    "immunefi-openzeppelin": {
       "in_scope": [
         {
           "target": "https://github.com/OpenZeppelin/openzeppelin-community-contracts/blob/master/contracts/crosschain/ERC7786OpenBridge.sol",
@@ -30710,7 +30710,7 @@
       ],
       "out_of_scope": []
     },
-    "im-openzeppelin-stellar": {
+    "immunefi-openzeppelin-stellar": {
       "in_scope": [
         {
           "target": "https://github.com/OpenZeppelin/stellar-contracts/releases",
@@ -30724,7 +30724,7 @@
       ],
       "out_of_scope": []
     },
-    "im-optimism": {
+    "immunefi-optimism": {
       "in_scope": [
         {
           "target": "http://gateway.optimism.io/",
@@ -31134,7 +31134,7 @@
       ],
       "out_of_scope": []
     },
-    "im-orca": {
+    "immunefi-orca": {
       "in_scope": [
         {
           "target": "https://solscan.io/account/StaKE6XNKVVhG8Qu9hDJBqCW3eRe7MDGLz17nJZetLT",
@@ -31157,7 +31157,7 @@
       ],
       "out_of_scope": []
     },
-    "im-originprotocol": {
+    "immunefi-originprotocol": {
       "in_scope": [
         {
           "target": "https://app.originprotocol.com/",
@@ -31738,7 +31738,7 @@
       ],
       "out_of_scope": []
     },
-    "im-ostium": {
+    "immunefi-ostium": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x083F97BabF33D4abC03151B5DEc98170761f4025",
@@ -31914,7 +31914,7 @@
       ],
       "out_of_scope": []
     },
-    "im-pancakeswap": {
+    "immunefi-pancakeswap": {
       "in_scope": [
         {
           "target": "https://github.com/pancakeswap/infinity-core",
@@ -31973,7 +31973,7 @@
       ],
       "out_of_scope": []
     },
-    "im-parallel": {
+    "immunefi-parallel": {
       "in_scope": [
         {
           "target": "https://app.parallel.best/",
@@ -33931,7 +33931,7 @@
       ],
       "out_of_scope": []
     },
-    "im-pareto": {
+    "immunefi-pareto": {
       "in_scope": [
         {
           "target": "https://docs.pareto.credit/developers/addresses/product/credit-vaults/",
@@ -34152,7 +34152,7 @@
       ],
       "out_of_scope": []
     },
-    "im-paxos-labs": {
+    "immunefi-paxos-labs": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x353741aBa79974a90F88594f6CBd1a9c54651015#code",
@@ -34292,7 +34292,7 @@
       ],
       "out_of_scope": []
     },
-    "im-plyra": {
+    "immunefi-plyra": {
       "in_scope": [
         {
           "target": "https://github.com/PlyraCode/plyra-protocol/blob/40d69402835026df50ef90aa95c92cd2aed10d41/src/forge/ForgeFactoryV2.sol",
@@ -34351,7 +34351,7 @@
       ],
       "out_of_scope": []
     },
-    "im-polygon": {
+    "immunefi-polygon": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x046Bb8bb98Db4ceCbB2929542686B74b516274b3",
@@ -34473,7 +34473,7 @@
       ],
       "out_of_scope": []
     },
-    "im-pythnetwork": {
+    "immunefi-pythnetwork": {
       "in_scope": [
         {
           "target": "https://github.com/pyth-network/governance/tree/main/staking/programs/staking",
@@ -34559,7 +34559,7 @@
       ],
       "out_of_scope": []
     },
-    "im-raydium": {
+    "immunefi-raydium": {
       "in_scope": [
         {
           "target": "https://github.com/raydium-io/raydium-amm-v3/blob/master/programs/amm/src/error.rs",
@@ -35230,7 +35230,7 @@
       ],
       "out_of_scope": []
     },
-    "im-rhinofi": {
+    "immunefi-rhinofi": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x10417734001162ea139e8b044dfe28dbb8b28ad0#code",
@@ -35316,7 +35316,7 @@
       ],
       "out_of_scope": []
     },
-    "im-rocketpool": {
+    "immunefi-rocketpool": {
       "in_scope": [
         {
           "target": "https://github.com/rocket-pool/rocketpool/blob/v1.4.1/contracts/contract/RocketBase.sol",
@@ -36005,7 +36005,7 @@
       ],
       "out_of_scope": []
     },
-    "im-rootstocklabs": {
+    "immunefi-rootstocklabs": {
       "in_scope": [
         {
           "target": "https://github.com/rsksmart/bridges-core-sdk",
@@ -36172,7 +36172,7 @@
       ],
       "out_of_scope": []
     },
-    "im-royco": {
+    "immunefi-royco": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x7cC6fB28eC7b5e7afC3cB3986141797ffc27253C",
@@ -36267,7 +36267,7 @@
       ],
       "out_of_scope": []
     },
-    "im-rysk-finance": {
+    "immunefi-rysk-finance": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x0fc2c168eb667d8a3a79d8d93fa104b35b0ab17c#code",
@@ -36515,7 +36515,7 @@
       ],
       "out_of_scope": []
     },
-    "im-sbtc": {
+    "immunefi-sbtc": {
       "in_scope": [
         {
           "target": "https://github.com/stacks-sbtc/sbtc/tree/main/contracts/contracts",
@@ -36565,7 +36565,7 @@
       ],
       "out_of_scope": []
     },
-    "im-sei": {
+    "immunefi-sei": {
       "in_scope": [
         {
           "target": "https://github.com/sei-protocol/go-ethereum",
@@ -36606,7 +36606,7 @@
       ],
       "out_of_scope": []
     },
-    "im-serai": {
+    "immunefi-serai": {
       "in_scope": [
         {
           "target": "https://github.com/serai-dex/serai/tree/develop/crypto/ciphersuite",
@@ -36710,7 +36710,7 @@
       ],
       "out_of_scope": []
     },
-    "im-silofinance-v2": {
+    "immunefi-silofinance-v2": {
       "in_scope": [
         {
           "target": "https://github.com/silo-finance/silo-contracts-v3/blob/master/silo-core/contracts/Silo.sol",
@@ -36976,7 +36976,7 @@
       ],
       "out_of_scope": []
     },
-    "im-sky": {
+    "immunefi-sky": {
       "in_scope": [
         {
           "target": "https://app.sky.money",
@@ -39348,7 +39348,7 @@
       ],
       "out_of_scope": []
     },
-    "im-sp1": {
+    "immunefi-sp1": {
       "in_scope": [
         {
           "target": "https://docs.succinct.xyz/docs/sp1/introduction",
@@ -39434,7 +39434,7 @@
       ],
       "out_of_scope": []
     },
-    "im-spark-lightspark": {
+    "immunefi-spark-lightspark": {
       "in_scope": [
         {
           "target": "https://github.com/buildonspark/spark",
@@ -39457,7 +39457,7 @@
       ],
       "out_of_scope": []
     },
-    "im-sparklend": {
+    "immunefi-sparklend": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x01F45C14E8A56560b84a8CcB422ca75379224951#code",
@@ -42657,7 +42657,7 @@
       ],
       "out_of_scope": []
     },
-    "im-ssvnetwork": {
+    "immunefi-ssvnetwork": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0xDD9BC35aE942eF0cFa76930954a156B3fF30a4E1",
@@ -42689,7 +42689,7 @@
       ],
       "out_of_scope": []
     },
-    "im-stackingdao": {
+    "immunefi-stackingdao": {
       "in_scope": [
         {
           "target": "https://explorer.hiro.so/txid/0xe8fb4c8035f241f9679bef10214fb45cf4eb4ff6e82ad54b9355ae49829882e9?chain=mainnet",
@@ -43027,7 +43027,7 @@
       ],
       "out_of_scope": []
     },
-    "im-stacks": {
+    "immunefi-stacks": {
       "in_scope": [
         {
           "target": "https://github.com/stacks-network/stacks-core/blob/main/stackslib/src/chainstate/stacks/boot/costs.clar",
@@ -43104,7 +43104,7 @@
       ],
       "out_of_scope": []
     },
-    "im-staderforeth": {
+    "immunefi-staderforeth": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x03ABEEC03BF39ac5A5C8886cF3496326d8164E1E",
@@ -43307,7 +43307,7 @@
       ],
       "out_of_scope": []
     },
-    "im-stargate": {
+    "immunefi-stargate": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x72fAEbF58A62e33C044c37D8D973a961633ea294#code",
@@ -43357,7 +43357,7 @@
       ],
       "out_of_scope": []
     },
-    "im-strata": {
+    "immunefi-strata": {
       "in_scope": [
         {
           "target": "https://github.com/Strata-Markets/contracts/blob/tranches/contracts/governance/",
@@ -43461,7 +43461,7 @@
       ],
       "out_of_scope": []
     },
-    "im-sushiswap": {
+    "immunefi-sushiswap": {
       "in_scope": [
         {
           "target": "https://docs.sushi.com/contracts/clamm#deployments",
@@ -43493,7 +43493,7 @@
       ],
       "out_of_scope": []
     },
-    "im-symbiosis": {
+    "immunefi-symbiosis": {
       "in_scope": [
         {
           "target": "https://bscscan.com/address/0x5c97D726bf5130AE15408cE32bc764e458320D2f#code",
@@ -43534,7 +43534,7 @@
       ],
       "out_of_scope": []
     },
-    "im-synthetix": {
+    "immunefi-synthetix": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x45F91031b33Da2585932c8f1cdFF0faa6cD329ae#code",
@@ -43593,7 +43593,7 @@
       ],
       "out_of_scope": []
     },
-    "im-tenet": {
+    "immunefi-tenet": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x14E4A1B13bf7F943c8ff7C51fb60FA964A298D92",
@@ -44021,7 +44021,7 @@
       ],
       "out_of_scope": []
     },
-    "im-thegraph": {
+    "immunefi-thegraph": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x00669A4CF01450B64E8A2A20E9b1FCB71E61eF03",
@@ -44350,7 +44350,7 @@
       ],
       "out_of_scope": []
     },
-    "im-thresholdnetwork": {
+    "immunefi-thresholdnetwork": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x1293a54e160D1cd7075487898d65266081A15458",
@@ -44643,7 +44643,7 @@
       ],
       "out_of_scope": []
     },
-    "im-trufin": {
+    "immunefi-trufin": {
       "in_scope": [
         {
           "target": "https://explorer.solana.com/address/6EZAJVrNQdnBJU6ULxXSDaEoK6fN7C3iXTCkZKRWDdGM?cluster=devnet",
@@ -44666,7 +44666,7 @@
       ],
       "out_of_scope": []
     },
-    "im-twyne": {
+    "immunefi-twyne": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x0acd3A3c8Ab6a5F7b5A594C88DFa28999dA858aC",
@@ -44761,7 +44761,7 @@
       ],
       "out_of_scope": []
     },
-    "im-unstoppablewallet": {
+    "immunefi-unstoppablewallet": {
       "in_scope": [
         {
           "target": "https://itunes.apple.com/app/bank-bitcoin-wallet/id1447619907?ls=1&mt=8",
@@ -44784,7 +44784,7 @@
       ],
       "out_of_scope": []
     },
-    "im-utix": {
+    "immunefi-utix": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0xc9d7bd1Fad7D5621DdA20335818E9575Ae07Ea03",
@@ -44798,7 +44798,7 @@
       ],
       "out_of_scope": []
     },
-    "im-variational": {
+    "immunefi-variational": {
       "in_scope": [
         {
           "target": "https://arbiscan.io/address/0x0F820B9afC270d658a9fD7D16B1Bdc45b70f074C",
@@ -44857,7 +44857,7 @@
       ],
       "out_of_scope": []
     },
-    "im-velvet-capital-v2": {
+    "immunefi-velvet-capital-v2": {
       "in_scope": [
         {
           "target": "https://basescan.org/address/0x0490A477e4fc96392bDf1e2846E3230A1263a5D2",
@@ -44988,7 +44988,7 @@
       ],
       "out_of_scope": []
     },
-    "im-velvetcapital": {
+    "immunefi-velvetcapital": {
       "in_scope": [
         {
           "target": "https://bscscan.com/address/0x0Fb11066768e7775e1b9dAC3C6022F17D893853f",
@@ -45272,7 +45272,7 @@
       ],
       "out_of_scope": []
     },
-    "im-yearnfinance": {
+    "immunefi-yearnfinance": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x0000000C90799449af8eE0B240Da639144a36C6A",
@@ -45727,7 +45727,7 @@
       ],
       "out_of_scope": []
     },
-    "im-yo-protocol": {
+    "immunefi-yo-protocol": {
       "in_scope": [
         {
           "target": "https://app.yo.xyz",
@@ -45831,7 +45831,7 @@
       ],
       "out_of_scope": []
     },
-    "im-zama": {
+    "immunefi-zama": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x3b4da65e45Fda2CAa0285A735ab4361a44F171E2",
@@ -45917,7 +45917,7 @@
       ],
       "out_of_scope": []
     },
-    "im-zerion": {
+    "immunefi-zerion": {
       "in_scope": [
         {
           "target": "https://app.zerion.io/",
@@ -46102,7 +46102,7 @@
       ],
       "out_of_scope": []
     },
-    "im-zest-protocol-v2": {
+    "immunefi-zest-protocol-v2": {
       "in_scope": [
         {
           "target": "https://explorer.hiro.so/txid/0x110c04dab690e12be239ebd41df6b8a4e71a55782c2c592cbb3350c31e1bdb19?chain=mainnet",
@@ -46395,7 +46395,7 @@
       ],
       "out_of_scope": []
     },
-    "im-zksync-os": {
+    "immunefi-zksync-os": {
       "in_scope": [
         {
           "target": "https://github.com/matter-labs/airbender-platform/tree/b6ce3dd1252bfbda8e42b77fdd868e81c54b7bdc/crates/airbender-crypto",
@@ -48515,7 +48515,7 @@
       ],
       "out_of_scope": []
     },
-    "im-zksyncera": {
+    "immunefi-zksyncera": {
       "in_scope": [
         {
           "target": "https://etherscan.io/address/0x0a67f0fd2f7523057039f14969fe23a5f620f19a#code",
