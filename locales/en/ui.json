@@ -116,7 +116,7 @@
       "link_json_data": "JSON data",
       "link_schema": "Schema",
       "link_export_docs": "Export documentation",
-      "latest_platform_sync": "Latest platform sync: `{date}`",
+      "latest_platform_sync": "Latest platform sync: `{date}` · `main` receives hosted data weekly; [daily listings](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/directory/platforms) · [daily JSON](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/data/platforms)",
       "resources_heading": "Resources",
       "link_contributing": "Contributing",
       "caution_body": "Being listed here does not grant permission to test. Always read the live official policy, stay within scope, and stop if in doubt.",

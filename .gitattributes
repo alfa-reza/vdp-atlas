@@ -6,8 +6,8 @@
 *.json text eol=lf linguist-detectable
 locales/**/*.json text eol=lf linguist-detectable
 
-# Auto-generated from JSON by scripts/build.py (CI rebuilds and
-# auto-commits these on push to main; see .github/workflows/validate.yml).
+# Auto-generated from JSON by scripts/build.py (included in the source PR
+# or the scheduled CircleCI sync; see .circleci/README.md).
 # Marking them linguist-generated collapses their diffs and excludes
 # them from language stats. Manual markdown (GUIDE, CONTRIBUTING,
 # data/README.md, locales/README.md, ...) is intentionally not matched.
