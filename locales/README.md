@@ -107,7 +107,7 @@ For every translated field, `_hashes` stores an 8-character SHA-256 prefix (`sha
    ```
 
 > [!NOTE]
-> Never commit hand-edited `README.md`, `locales/id/README.md`, or `directory/` files in a PR — CI rebuilds and auto-commits generated Markdown outputs on merge to `main`.
+> Never commit hand-edited `README.md`, `locales/<lang>/README.md`, or `directory/` files in a PR — CI rebuilds and auto-commits generated Markdown outputs on merge to `main`.
 
 ### Adding a New Locale
 
@@ -117,9 +117,18 @@ Bootstrap the directory layout and starter files for a new language code (for ex
 python3 scripts/i18n_sync.py --init-locale <lang>
 ```
 
-Then translate `locales/<lang>/ui.json`, `countries.json`, `do-not-test.json`, and `self-hosted/*.json`, update hashes, and open a PR.
+Set `_meta.native_name` and `_meta.english_name` in `ui.json` (used for language navigation and the export wizard). Keep all English UI keys, including template placeholders, and translate the values; untranslated strings may remain English. Translate any available entries in `countries.json`, `do-not-test.json`, and `self-hosted/*.json`, update hashes, and open a PR. No Python or CI changes are needed.
 
-Note: a new locale automatically joins CI auditing (`--lang all`) and the `--lang all` CSV/SQLite/JSON exports. The generated static Markdown pages are still rendered in English and Indonesian only (`scripts/build.py`); a new locale gets no static pages until the builder is extended.
+A new locale automatically joins CI auditing, the export wizard, all multilingual exports, and generated Markdown:
+
+- `locales/<lang>/README.md` and `directory/self-hosted/<lang>/` (index and country pages).
+- `directory/do-not-test-<lang>.md` (English retains `directory/do-not-test.md`).
+- Language navigation uses the discovered locales in canonical order: English, Indonesian, then other codes alphabetically. Untranslated entries fall back to English.
+- A hand-edited `locales/<lang>/GUIDE.md` is optional. Links fall back to the English guide until one exists.
+- Hosted platform and external reference pages under `directory/platforms/` intentionally remain English-only; raw platform data is not translated.
+- When retiring a locale, remove its locale directory and generated directory pages. The builder reports stale locale pages rather than deleting them automatically.
+
+Use the exact locale code in `--lang`, including subtags (e.g. `pt-BR`). In SQLite, quote hyphenated column identifiers, e.g. `SELECT "notes_pt-BR" FROM programs;`. CSV and JSON preserve the code verbatim.
 
 ### CI Behavior
 

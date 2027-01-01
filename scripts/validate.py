@@ -359,13 +359,14 @@ def validate_locales(root: pathlib.Path, warnings: list[str] | None = None) -> l
             errors.append(f"locales/{i18n.BASE_LANG}/ui.json: invalid JSON ({exc})")
 
     for child in sorted(locales_dir.iterdir()):
-        if not child.is_dir():
-            continue
-        lang = child.name
-        if not i18n.LANG_RE.match(lang):
-            errors.append(f"locales/{lang}: invalid locale directory name")
-            continue
+        if child.is_dir() and (child.name == "all" or not i18n.LANG_RE.fullmatch(child.name)):
+            errors.append(f"locales/{child.name}: invalid locale directory name")
+    langs = i18n.list_locales(root)
+    if len({lang.lower() for lang in langs}) != len(langs):
+        errors.append("Locale codes must be distinct ignoring case (SQLite identifiers are case-insensitive)")
 
+    for lang in langs:
+        child = locales_dir / lang
         allowed_children = (
             {"ui.json"}
             if lang == i18n.BASE_LANG

@@ -920,7 +920,7 @@ def reconcile_moves(root: pathlib.Path, lang: str, canon: CanonicalData) -> int:
 
 
 def init_locale(root: pathlib.Path, lang: str) -> list[str]:
-    if not LANG_RE.match(lang):
+    if lang == "all" or not LANG_RE.fullmatch(lang):
         raise ValueError(f"Invalid locale code {lang!r} (expected BCP-47 like 'fr', 'ja', 'pt-BR')")
     if lang == BASE_LANG:
         raise ValueError("Cannot initialize 'en' overlay: English is canonical in data/")
