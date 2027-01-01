@@ -153,4 +153,4 @@ Please don't edit `data/platforms/*.json` here. Those listings stay synced from 
 
 ## Automation
 
-[Production CI and maintenance runbook](.circleci/README.md). CircleCI handles scheduled scraping, validation, weekly landing and mirroring. GitHub Actions validates contributor PRs without write access because GitHub App pipelines cannot build fork PRs. No post-merge rebuild commit is created.
+See the [automation flow](.circleci/README.md) for the responsibilities of each CI workflow.
