@@ -39,6 +39,11 @@
     "explicit": "Explicit",
     "partial": "Partial"
   },
+  "submission_state": {
+    "paused": "paused",
+    "closed": "closed",
+    "invite_only": "invite-only"
+  },
   "categories": {
     "national_government": "National government",
     "subnational_government": "Subnational governments",
@@ -61,7 +66,6 @@
     "back_to_home_lang": "Back to Home (EN)",
     "guide": "Guide",
     "researcher_guide": "Researcher Guide",
-    "other_language": "Bahasa Indonesia",
     "active": "active",
     "passive": "passive",
     "active_col": "Active",

@@ -29,20 +29,6 @@ _UI_CACHE: dict[tuple[str, str, float, float], dict[str, Any]] = {}
 # (screen readers and hover), and important state is always repeated as
 # text next to the icon, never carried by the icon alone. Icon colors are
 # mid-tone fills chosen to stay legible on GitHub's light and dark themes.
-ICON_LABEL = {
-    "coins": ("Monetary bounty", "Bounty berbayar"),
-    "shield": ("Safe harbor: stated/partial (as stated, not verified)", "Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)"),
-    "shield-check": ("Safe harbor: explicit (verified)", "Safe harbor: eksplisit (terverifikasi)"),
-    "trophy": ("Hall of Fame", "Hall of Fame"),
-    "certificate": ("Certificate", "Sertifikat"),
-    "award": ("Public credit", "Kredit publik"),
-    "mail": ("Appreciation letter", "Surat apresiasi"),
-    "gift": ("Swag / token reward", "Suvenir / imbalan token"),
-    "lock": ("Restricted or invite-only (see text)", "Terbatas atau khusus undangan (lihat teks)"),
-    "inbox": ("Passive reporting only, no testing authorization", "Pelaporan pasif saja, tanpa izin pengujian"),
-    "badge-check": ("CVE credit", "Kredit CVE"),
-    "chart-column": ("Leaderboard", "Papan peringkat"),
-}
 # Canonical legend order; a page legend only lists icons it actually uses.
 LEGEND_ORDER = [
     "coins", "shield", "shield-check", "trophy", "certificate", "award",
@@ -58,23 +44,6 @@ RECOGNITION_ICONS = {
     "cve": "badge-check",
     "leaderboard": "chart-column",
 }
-RECOGNITION_LABEL = {
-    "en": {"hall_of_fame": "Hall of Fame", "thanks": "Thank-you credit", "letter": "Appreciation letter",
-           "certificate": "Certificate", "cve": "CVE credit", "leaderboard": "Leaderboard",
-           "swag": "Swag", "discretionary": "Discretionary recognition"},
-    "id": {"hall_of_fame": "Hall of Fame", "thanks": "Ucapan terima kasih", "letter": "Surat apresiasi",
-           "certificate": "Sertifikat", "cve": "Kredit CVE", "leaderboard": "Papan peringkat",
-           "swag": "Suvenir", "discretionary": "Pengakuan opsional"},
-}
-REWARD_LABEL = {
-    "en": {"paid": "Paid bounty", "token": "Swag / points", "discretionary": "Discretionary reward"},
-    "id": {"paid": "Bounty berbayar", "token": "Suvenir / poin", "discretionary": "Imbalan opsional"},
-}
-SAFE_HARBOR_LABEL = {
-    "en": {"explicit": "Explicit", "partial": "Partial"},
-    "id": {"explicit": "Eksplisit", "partial": "Parsial"},
-}
-STATE_LABEL_EN = {"paused": "paused", "closed": "closed", "invite_only": "invite-only"}
 
 
 def _get_ui(lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> dict[str, Any]:
@@ -88,10 +57,7 @@ def _get_ui(lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, An
     key = (str(base), lang, en_mtime, lang_mtime)
     if key in _UI_CACHE:
         return _UI_CACHE[key]
-    try:
-        loaded = i18n.load_ui(base, lang) if (en_mtime >= 0 or lang_mtime >= 0) else {}
-    except Exception:
-        loaded = {}
+    loaded = i18n.load_ui(base, lang)
     _UI_CACHE[key] = loaded
     return loaded
 
@@ -106,23 +72,19 @@ def _ui_str(ui: dict[str, Any], section: str, key: str, default: str) -> str:
 
 
 def icon_label(name: str, lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> str:
-    fallback = ICON_LABEL.get(name, ("", ""))[1 if lang == "id" else 0]
-    return _ui_str(_get_ui(lang, root, ui), "icons", name, fallback)
+    return _ui_str(_get_ui(lang, root, ui), "icons", name, "")
 
 
 def recognition_label(key: str, lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> str:
-    fallback = RECOGNITION_LABEL.get(lang, RECOGNITION_LABEL["en"]).get(key, "")
-    return _ui_str(_get_ui(lang, root, ui), "recognition", key, fallback)
+    return _ui_str(_get_ui(lang, root, ui), "recognition", key, "")
 
 
 def reward_label(key: str, lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> str:
-    fallback = REWARD_LABEL.get(lang, REWARD_LABEL["en"]).get(key, "")
-    return _ui_str(_get_ui(lang, root, ui), "reward", key, fallback)
+    return _ui_str(_get_ui(lang, root, ui), "reward", key, "")
 
 
 def safe_harbor_label(key: str, lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> str:
-    fallback = SAFE_HARBOR_LABEL.get(lang, SAFE_HARBOR_LABEL["en"]).get(key, "")
-    return _ui_str(_get_ui(lang, root, ui), "safe_harbor", key, fallback)
+    return _ui_str(_get_ui(lang, root, ui), "safe_harbor", key, "")
 
 
 def icon(
@@ -199,15 +161,10 @@ def legend(
         ui_doc,
         "labels",
         "icon_legend_title",
-        "Legenda ikon" if lang == "id" else "Icon legend",
+        "",
     )
     rows = [f"- {icon(name, lang, icon_base, ui=ui_doc)} {icon_label(name, lang, ui=ui_doc)}" for name in wanted]
-    default_note = (
-        "*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*"
-        if lang == "id"
-        else "*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*"
-    )
-    note = _ui_str(ui_doc, "labels", "icon_legend_note", default_note)
+    note = _ui_str(ui_doc, "labels", "icon_legend_note", "")
     return "\n".join([
         "<details>",
         f"<summary><strong>{title}</strong></summary>",
@@ -303,7 +260,6 @@ def render_self_entry(
     JSON datasets; this list only needs to be scannable. The one piece of
     text that always stays visible is an eligibility restriction.
     """
-    is_id = lang == "id"
     ui_doc = _get_ui(lang, root, ui)
     dname = clean_display_name(p["name"], country_en, is_global)
     headline = link(dname, present_str(p.get("official_url")))
@@ -313,9 +269,9 @@ def render_self_entry(
         parts.append(" ".join(icon(name, lang, icon_base, ui=ui_doc) for name in icons))
     sh = present_str(p.get("safe_harbor"))
     if sh == "partial":
-        parts.append(_ui_str(ui_doc, "labels", "partial_tag", "(parsial)" if is_id else "(partial)"))
+        parts.append(_ui_str(ui_doc, "labels", "partial_tag", ""))
     if p.get("program_type") == "passive":
-        parts.append(_ui_str(ui_doc, "labels", "passive_tag", "(pasif)" if is_id else "(passive)"))
+        parts.append(_ui_str(ui_doc, "labels", "passive_tag", ""))
     lines = ["- " + " ".join(parts)]
     restr_text = _restriction_text(p, lang)
     if restr_text:
@@ -357,7 +313,7 @@ def render_hosted_entry(
         parts.append(" ".join(icon(name, "en", icon_base, ui=ui_doc) for name in icons))
     if present_str(e.get("safe_harbor")) == "partial":
         parts.append(_ui_str(ui_doc, "labels", "partial_tag", "(partial)"))
-    state_text = STATE_LABEL_EN.get(present_str(e.get("submission_state")), "")
+    state_text = _ui_str(ui_doc, "submission_state", present_str(e.get("submission_state")), "")
     if state_text:
         parts.append(f"({state_text})")
     return "- " + " ".join(parts)

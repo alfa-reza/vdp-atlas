@@ -1,6 +1,6 @@
 # VDP Atlas Dataset & Export Documentation
 
-Structured JSON files in `data/` are the canonical English single source of truth for VDP Atlas. Translations live separately in [`locales/`](../locales/), and all Markdown pages in [`directory/`](../directory/), `README.md`, and `locales/id/README.md` are generated deterministically from `data/` and `locales/`.
+Structured JSON files in `data/` are the canonical English single source of truth for VDP Atlas. Translations live separately in [`locales/`](../locales/), and all Markdown pages in [`directory/`](../directory/), `README.md`, and `locales/<lang>/README.md` are generated deterministically from `data/` and `locales/`.
 
 ## Structure
 
@@ -23,7 +23,7 @@ If your scripts or pipelines read raw files in `data/` directly, update your fie
 | `data/countries.json` | `name_en` / `name_id` | `name` | `string` |
 | `data/do-not-test.json` | `summary_en` / `summary_id` | `summary` | `string` |
 
-**Multilingual consumers:** Do not rely on `data/` alone for non-English text. Either combine `data/` with the sharded overlays in [`locales/<lang>/`](../locales/README.md), or run `python3 scripts/export.py --lang all` (default) to generate hydrated bilingual JSON, SQLite, CSV, and JSONL outputs (`schema_version` `"3"`).
+**Multilingual consumers:** Do not rely on `data/` alone for non-English text. Either combine `data/` with the sharded overlays in [`locales/<lang>/`](../locales/README.md), or run `python3 scripts/export.py --lang all` (default) to generate hydrated multilingual JSON, SQLite, CSV, and JSONL outputs (`schema_version` `"3"`).
 
 ## Schemas & Validation
 
@@ -45,7 +45,7 @@ python3 scripts/validate_platforms.py data
 
 ## Build Markdown Pages
 
-Regenerate `README.md`, `locales/id/README.md`, and all `directory/` pages:
+Regenerate `README.md`, `locales/<lang>/README.md`, and all `directory/` pages:
 
 ```bash
 python3 scripts/build.py .

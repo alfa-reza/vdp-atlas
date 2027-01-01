@@ -66,20 +66,11 @@ class Config:
 
 
 def load_dataset(root: pathlib.Path) -> tuple[list[dict], list[dict], list[dict]]:
-    """Load canonical data/ hydrated with locales/ in multilingual ('all') shape.
-
-    Always includes 'id' alongside discovered non-base locales so schema v3
-    exports and SQLite NOT NULL columns remain 100% backward-compatible with
-    English fallback even when a translation is absent.
-    """
-    root = pathlib.Path(root)
-    langs = i18n.list_locales(root, include_base=False)
-    if "id" not in langs:
-        langs = ["id", *langs]
-    return load_hydrated_dataset(root, langs=langs, lang="all")
+    """Load canonical data hydrated with the discovered locales."""
+    return load_hydrated_dataset(root, lang="all")
 
 
-def normalize_platform_entry(e: dict, kind: str) -> dict:
+def normalize_platform_entry(e: dict, kind: str, langs: list[str]) -> dict:
     """Map a scraper listing onto the exporter's flat program shape.
 
     Hosted/external listings are deliberately NOT program_type=active:
@@ -115,12 +106,12 @@ def normalize_platform_entry(e: dict, kind: str) -> dict:
         "safe_harbor_evidence": "",
         "recognition": [],
         "reward": reward,
-        "reward_details": {"en": "", "id": ""},
+        "reward_details": {code: "" for code in langs},
         "languages": ["unknown"],
         "restriction": None,
         "source": "platform_scraper",
         "featured_beginner": False,
-        "notes": {"en": "", "id": ""},
+        "notes": {code: "" for code in langs},
         "platform_listing": dict(e),
     }
 
@@ -132,7 +123,8 @@ def load_source_dataset(root: pathlib.Path, source: str) -> tuple[list[dict], li
         return programs, countries, dnt
     docs = load_platform_docs(root)
     kinds = {"hosted": {"hosted"}, "external": {"external"}, "all": {"hosted", "external"}}[source]
-    extra = [normalize_platform_entry(e, d["kind"]) for d in docs if d["kind"] in kinds for e in d["entries"]]
+    langs = i18n.list_locales(root)
+    extra = [normalize_platform_entry(e, d["kind"], langs) for d in docs if d["kind"] in kinds for e in d["entries"]]
     return (programs + extra) if source == "all" else extra, countries, dnt
 
 
@@ -207,28 +199,6 @@ def _pick(obj: dict | str | None, lang: str) -> str | None:
     return val if isinstance(val, str) else None
 
 
-def _export_langs(programs: list[dict], countries: list[dict], dnt: list[dict]) -> list[str]:
-    """Locales present in hydrated data, en first, then id, then the rest sorted.
-
-    Keeps the historical en/id column order while letting future locales
-    (fr, ja, ...) appear in CSV/SQLite --lang all output instead of being
-    silently dropped.
-    """
-    found: set[str] = {"en"}
-    for c in countries:
-        found.update(k[5:] for k in c if k.startswith("name_") and len(k) > 5)
-    for d in dnt:
-        found.update(k[8:] for k in d if k.startswith("summary_") and len(k) > 8)
-    for p in programs:
-        for field_name in ("notes", "reward_details", "restriction"):
-            val = p.get(field_name)
-            if isinstance(val, dict):
-                found.update(k for k in val if k != "type")
-    ordered = [code for code in ("en", "id") if code in found]
-    ordered.extend(sorted(found - set(ordered)))
-    return ordered
-
-
 def localize_country(
     c: dict, lang: str, *, for_sqlite: bool = False, langs: list[str] | None = None
 ) -> dict:
@@ -236,7 +206,7 @@ def localize_country(
     if lang == "all":
         if for_sqlite:
             row = {"country_code": c["country_code"], "slug": c["slug"]}
-            for code in langs or ["en", "id"]:
+            for code in langs or [i18n.BASE_LANG]:
                 row[f"name_{code}"] = en_name if code == "en" else (c.get(f"name_{code}") or en_name)
             return row
         return dict(c)
@@ -259,7 +229,7 @@ def localize_dnt(
                 "country_code": d["country_code"],
                 "category": d["category"],
             }
-            for code in langs or ["en", "id"]:
+            for code in langs or [i18n.BASE_LANG]:
                 row[f"summary_{code}"] = (
                     en_summary if code == "en" else (d.get(f"summary_{code}") or en_summary)
                 )
@@ -342,7 +312,7 @@ def _program_flat_row(
     for_sqlite: bool = False,
     langs: list[str] | None = None,
 ) -> dict[str, Any]:
-    all_langs = langs or ["en", "id"]
+    all_langs = langs or [i18n.BASE_LANG]
     c = cmap.get(p["country_code"], {})
     rdet = p.get("reward_details") or {}
     restr = p.get("restriction") or {}
@@ -421,7 +391,7 @@ def export_csv(
     out_dir: pathlib.Path, programs: list[dict], cmap: dict[str, dict], cfg: Config
 ) -> tuple[pathlib.Path, str]:
     out_path = out_dir / f"programs{_suffix(cfg.lang)}{_source_tag(cfg)}.csv"
-    langs = _export_langs(programs, list(cmap.values()), [])
+    langs = i18n.list_locales(cfg.root)
     rows = [_program_flat_row(p, cmap, cfg.lang, for_sqlite=False, langs=langs) for p in programs]
     with out_path.open("w", encoding="utf-8-sig", newline="") as fh:
         if rows:
@@ -431,12 +401,16 @@ def export_csv(
     return out_path, f"{len(rows)} rows (Excel UTF-8 CSV, lang={cfg.lang})"
 
 
+def _quote_identifier(name: str) -> str:
+    return '"' + name.replace('"', '""') + '"'
+
+
 def _insert_dicts(cur: sqlite3.Cursor, table: str, rows: list[dict[str, Any]]) -> None:
     if not rows:
         return
     cols = list(rows[0].keys())
     placeholders = ", ".join("?" for _ in cols)
-    sql = f"INSERT INTO {table} ({', '.join(cols)}) VALUES ({placeholders})"
+    sql = f"INSERT INTO {_quote_identifier(table)} ({', '.join(map(_quote_identifier, cols))}) VALUES ({placeholders})"
     cur.executemany(sql, [[r[c] for c in cols] for r in rows])
 
 
@@ -448,7 +422,7 @@ def export_sqlite(
         out_path.unlink()
 
     single = cfg.lang != "all"
-    langs = _export_langs(programs, countries, dnt)
+    langs = i18n.list_locales(cfg.root)
     if single:
         c_cols = "name TEXT NOT NULL"
         p_loc_cols = (
@@ -458,16 +432,16 @@ def export_sqlite(
         d_cols = "summary TEXT NOT NULL"
         v_country = "c.name AS country_name"
     else:
-        c_cols = ", ".join(f"name_{code} TEXT NOT NULL" for code in langs)
+        c_cols = ", ".join(f"{_quote_identifier(f'name_{code}')} TEXT NOT NULL" for code in langs)
         p_loc_cols = (
-            ", ".join(f"reward_details_{code} TEXT" for code in langs)
+            ", ".join(f"{_quote_identifier(f'reward_details_{code}')} TEXT" for code in langs)
             + ", languages_json TEXT NOT NULL, restriction_type TEXT, "
-            + ", ".join(f"restriction_{code} TEXT" for code in langs)
+            + ", ".join(f"{_quote_identifier(f'restriction_{code}')} TEXT" for code in langs)
             + ", source TEXT NOT NULL, featured_beginner INTEGER NOT NULL, "
-            + ", ".join(f"notes_{code} TEXT NOT NULL" for code in langs)
+            + ", ".join(f"{_quote_identifier(f'notes_{code}')} TEXT NOT NULL" for code in langs)
         )
-        d_cols = ", ".join(f"summary_{code} TEXT NOT NULL" for code in langs)
-        v_country = ", ".join(f"c.name_{code} AS country_name_{code}" for code in langs)
+        d_cols = ", ".join(f"{_quote_identifier(f'summary_{code}')} TEXT NOT NULL" for code in langs)
+        v_country = ", ".join(f"c.{_quote_identifier(f'name_{code}')} AS {_quote_identifier(f'country_name_{code}')}" for code in langs)
 
     conn = sqlite3.connect(str(out_path))
     cur = conn.cursor()
@@ -575,14 +549,20 @@ def run_wizard(programs: list[dict], countries: list[dict], cfg: Config) -> Conf
         print("  Invalid choice. Use 1-5, format names, or 'all'.")
 
     print("\n2/3 Language (notes, rewards, restrictions, countries, do-not-test):")
-    print("  1) all (EN + ID)   2) en (English)   3) id (Indonesian)")
-    lmap = {"1": "all", "2": "en", "3": "id", "all": "all", "en": "en", "id": "id"}
+    langs = i18n.list_locales(cfg.root)
+    print("  1) all (all available locales)")
+    lmap = {"1": "all", "all": "all"}
+    for idx, code in enumerate(langs, start=2):
+        label = i18n.locale_name(cfg.root, code, native=False)
+        print(f"  {idx}) {code} ({label})")
+        lmap[str(idx)] = code
+        lmap[code.lower()] = code
     while True:
         ans = _ask("Language", "1").lower()
         if ans in lmap:
             cfg.lang = lmap[ans]
             break
-        print("  Enter 1, 2, or 3.")
+        print("  Choose a listed number or locale code.")
 
     print("\n3/3 Filter:")
     print(f"  1) Active programs only ({active_cnt:,} VDPs & bounties)")
@@ -613,7 +593,7 @@ def run_wizard(programs: list[dict], countries: list[dict], cfg: Config) -> Conf
 
 def parse_args(argv: list[str]) -> tuple[argparse.Namespace, bool]:
     repo_root = pathlib.Path(__file__).resolve().parent.parent
-    lang_choices = tuple(dict.fromkeys(["all", "en", "id", *i18n.list_locales(repo_root)]))
+    lang_choices = ("all", *i18n.list_locales(repo_root))
     p = argparse.ArgumentParser(description="Export VDP Atlas dataset locally into dist/.")
     p.add_argument("--format", dest="formats", default="json,sqlite", help="Comma-separated: json,sqlite,csv,jsonl,domains, or 'all'")
     p.add_argument("--lang", choices=lang_choices, default="all", help="Output language (default: all)")

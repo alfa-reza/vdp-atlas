@@ -45,89 +45,14 @@ jobs:
           python3 scripts/validate.py data
           python3 scripts/i18n_sync.py --lang all --check --github-summary
           python3 scripts/validate_platforms.py data
-          python3 -m unittest scripts/test_validate_platforms.py -v
+          python3 -m unittest scripts/test_validate_platforms.py scripts/test_i18n.py -v
 
       - name: Build directory listings & READMEs (dry-run on PRs)
         run: python3 scripts/build.py .
 
       - name: Smoke-test exports (counts, views, schema version, locales, domains)
         run: |
-          python3 scripts/export.py --format all --out ${{ runner.temp }}/dist
-          python3 scripts/export.py --format all --lang en --out ${{ runner.temp }}/dist-en
-          python3 scripts/export.py --format all --lang id --out ${{ runner.temp }}/dist-id
-          python3 - "${{ runner.temp }}/dist" "${{ runner.temp }}/dist-en" "${{ runner.temp }}/dist-id" <<'PY'
-          import json, pathlib, sqlite3, sys
-
-          root = pathlib.Path(".")
-          out_all = pathlib.Path(sys.argv[1])
-          out_en = pathlib.Path(sys.argv[2])
-          out_id = pathlib.Path(sys.argv[3])
-
-          programs = []
-          for pfile in sorted((root / "data" / "self-hosted").glob("*.json")):
-              programs.extend(json.loads(pfile.read_text(encoding="utf-8")))
-          total = len(programs)
-          n_active = sum(1 for p in programs if p["program_type"] == "active")
-          n_passive = sum(1 for p in programs if p["program_type"] == "passive")
-
-          sys.path.insert(0, str(root / "scripts"))
-          from platforms import is_platform_host
-
-          failures = []
-
-          def check_export(label, out_dir, suffix, expected_lang):
-              db = out_dir / f"vdp-atlas{suffix}.sqlite"
-              conn = sqlite3.connect(db)
-              cur = conn.cursor()
-              db_total = cur.execute("SELECT COUNT(*) FROM programs").fetchone()[0]
-              db_active = cur.execute("SELECT COUNT(*) FROM v_active_programs").fetchone()[0]
-              db_passive = cur.execute("SELECT COUNT(*) FROM v_passive_programs").fetchone()[0]
-              schema_version = cur.execute("SELECT value FROM export_meta WHERE key='schema_version'").fetchone()[0]
-              meta_lang = cur.execute("SELECT value FROM export_meta WHERE key='lang'").fetchone()[0]
-              conn.close()
-
-              payload = json.loads((out_dir / f"vdp-atlas{suffix}.json").read_text(encoding="utf-8"))
-              json_total = len(payload["programs"])
-              json_sv = payload["meta"]["schema_version"]
-              json_lang = payload["meta"]["lang"]
-
-              if db_total != total:
-                  failures.append(f"[{label}] SQLite programs {db_total} != JSON total {total}")
-              if json_total != total:
-                  failures.append(f"[{label}] Export JSON programs {json_total} != source total {total}")
-              if db_active != n_active:
-                  failures.append(f"[{label}] v_active_programs {db_active} != JSON active {n_active}")
-              if db_passive != n_passive:
-                  failures.append(f"[{label}] v_passive_programs {db_passive} != JSON passive {n_passive}")
-              if schema_version != "3":
-                  failures.append(f"[{label}] SQLite schema_version {schema_version} != 3")
-              if json_sv != "3":
-                  failures.append(f"[{label}] JSON schema_version {json_sv} != 3")
-              if meta_lang != expected_lang or json_lang != expected_lang:
-                  failures.append(f"[{label}] lang mismatch sqlite={meta_lang} json={json_lang} expected={expected_lang}")
-
-              print(
-                  f"[{label}] SQLite total={db_total} v_active={db_active} v_passive={db_passive} "
-                  f"schema_version={schema_version} lang={meta_lang}"
-              )
-
-          print(f"JSON total={total} active={n_active} passive={n_passive}")
-          check_export("lang=all", out_all, "", "all")
-          check_export("lang=en", out_en, ".en", "en")
-          check_export("lang=id", out_id, ".id", "id")
-
-          domain_hits = [d for d in (out_all / "domains.txt").read_text(encoding="utf-8").split() if is_platform_host(d)]
-          if domain_hits:
-              failures.append(f"domains.txt contains platform hosts: {domain_hits}")
-          print(f"domains.txt platform hosts: {domain_hits or 'none'}")
-
-          if failures:
-              print("SMOKE TEST FAILED:")
-              for f in failures:
-                  print(" -", f)
-              sys.exit(1)
-          print("Smoke test OK.")
-          PY
+          python3 scripts/smoke_exports.py "${{ runner.temp }}/dist"
 
       - name: Smoke-test platform-hosted export does not leak into active targets
         run: |
@@ -160,10 +85,10 @@ jobs:
       - name: Auto-commit generated outputs on push to main
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |
-          if [ -n "$(git status --porcelain README.md locales/id/README.md directory/)" ]; then
+          if [ -n "$(git status --porcelain README.md ':(glob)locales/*/README.md' directory/)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add README.md locales/id/README.md directory/
+            git add README.md ':(glob)locales/*/README.md' directory/
             TRIGGER_SHA=$(git rev-parse --short HEAD)
             git commit -m "chore(sync): rebuild directory & READMEs after ${TRIGGER_SHA} [skip ci]"
             git push

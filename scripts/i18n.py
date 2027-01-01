@@ -47,6 +47,11 @@ def _read_json(path: pathlib.Path) -> Any:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def ordered_locales(codes) -> list[str]:
+    """One stable order for rendering, hydration, validation and exports."""
+    return sorted(set(codes), key=lambda code: ({"en": 0, "id": 1}.get(code, 2), code))
+
+
 def list_locales(root: pathlib.Path, *, include_base: bool = True) -> list[str]:
     """List available locale codes under ``<root>/locales/``."""
     locales_dir = pathlib.Path(root) / "locales"
@@ -57,13 +62,12 @@ def list_locales(root: pathlib.Path, *, include_base: bool = True) -> list[str]:
         if not child.is_dir():
             continue
         code = child.name
-        if not LANG_RE.match(code):
+        if code == "all" or not LANG_RE.fullmatch(code):
             continue
         if not include_base and code == BASE_LANG:
             continue
         found.append(code)
-    found.sort(key=lambda code: (0 if code == BASE_LANG else 1, code))
-    return found
+    return ordered_locales(found)
 
 
 def load_locale(root: pathlib.Path, lang: str) -> dict[str, Any]:
@@ -185,6 +189,19 @@ def load_ui(root: pathlib.Path, lang: str = BASE_LANG) -> dict[str, Any]:
     return out
 
 
+def locale_name(root: pathlib.Path, lang: str, *, native: bool = True, ui=None) -> str:
+    """Read a locale's own display name, never inherited English metadata."""
+    meta = (load_ui(root, lang) if ui is None else ui).get("_meta", {})
+    if meta.get("lang") != lang:
+        return lang
+    keys = ("native_name", "english_name") if native else ("english_name", "native_name")
+    for key in keys:
+        value = meta.get(key)
+        if isinstance(value, str) and value.strip():
+            return value
+    return lang
+
+
 def _normalize_bundles(bundles: dict[str, Any] | None) -> dict[str, dict[str, Any]]:
     """Accept either ``{lang: bundle}`` or a single bundle dict from ``load_locale``."""
     if not bundles:
@@ -204,8 +221,7 @@ def _normalize_bundles(bundles: dict[str, Any] | None) -> dict[str, dict[str, An
 
 
 def _target_langs(bundle_map: dict[str, dict[str, Any]]) -> list[str]:
-    extras = sorted(code for code in bundle_map if code != BASE_LANG)
-    return [BASE_LANG, *extras]
+    return ordered_locales([BASE_LANG, *bundle_map])
 
 
 def _pick_translation(translated: Any, fallback: str) -> str:

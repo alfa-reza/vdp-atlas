@@ -5,7 +5,7 @@ Thanks for helping keep this directory accurate. Contributions go through [GitHu
 **[Report a new program](https://github.com/alfa-reza/vdp-atlas/issues/new?template=new-vdp.md)** · **[Correct an entry](https://github.com/alfa-reza/vdp-atlas/issues/new?template=correction.md)** · [Submit a pull request](#submit-a-pull-request) · [Translate VDP Atlas](#translate-vdp-atlas) · [Fix a platform listing](#fix-a-platform-listing)
 
 > [!WARNING]
-> **Never hand-edit** `README.md`, `locales/id/README.md`, `directory/`, or `data/platforms/*.json`: they are generated or synced automatically.
+> **Never hand-edit** `README.md`, `locales/<lang>/README.md`, `directory/`, or `data/platforms/*.json`: they are generated or synced automatically.
 
 ## Report a new program
 
@@ -124,7 +124,7 @@ The failures reviewers see most often:
 <details>
 <summary><strong>Dataset export (optional)</strong></summary>
 
-`python3 scripts/export.py` writes JSON/SQLite/CSV/JSONL/`domains.txt` to `dist/` (gitignored). `--lang all|en|id` selects bilingual (default, hydrated from `locales/`) or single-language output; `--source hosted|external|all` selects platform-hosted listings or external references; the default `self-hosted` output is unchanged, and platform/external records are never exported as active targets.
+`python3 scripts/export.py` writes JSON/SQLite/CSV/JSONL/`domains.txt` to `dist/` (gitignored). `--lang all|<locale>` selects multilingual (default, hydrated from `locales/`) or single-language output; `--source hosted|external|all` selects platform-hosted listings or external references; the default `self-hosted` output is unchanged, and platform/external records are never exported as active targets.
 
 </details>
 
@@ -133,11 +133,11 @@ The failures reviewers see most often:
 Translations live in sharded JSON overlays under `locales/<lang>/` (for example, `locales/id/`). To add or update translations:
 
 1. Run `python3 scripts/i18n_sync.py --lang id --check` to list missing or stale entries (or `--extract worklist.json` to export them).
-2. Edit only the relevant files under `locales/<lang>/` (never hand-edit `locales/id/README.md` or `directory/`).
+2. Edit only the relevant files under `locales/<lang>/` (never hand-edit `locales/<lang>/README.md` or `directory/`).
 3. Run `python3 scripts/i18n_sync.py --lang id --update-hashes` so source hashes match the current English text.
 4. Validate with `python3 scripts/validate.py data` and `python3 scripts/i18n_sync.py --lang id --check`, then open a PR.
 
-See [`locales/README.md`](locales/README.md) for the full overlay format, hash tracking rules, and instructions for starting a new locale.
+See [`locales/README.md`](locales/README.md) for the full overlay format, hash tracking rules, and instructions for starting a new locale. Adding locale files alone enables generated self-hosted pages and exports; hosted platform and external reference Markdown stays English-only.
 
 ## Fix a platform listing
 

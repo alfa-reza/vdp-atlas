@@ -39,6 +39,11 @@
     "explicit": "Eksplisit",
     "partial": "Parsial"
   },
+  "submission_state": {
+    "paused": "dijeda",
+    "closed": "ditutup",
+    "invite_only": "khusus undangan"
+  },
   "categories": {
     "national_government": "Pemerintah pusat",
     "subnational_government": "Pemerintah daerah",
@@ -61,7 +66,6 @@
     "back_to_home_lang": "Kembali ke Beranda (ID)",
     "guide": "Panduan",
     "researcher_guide": "Panduan Peneliti",
-    "other_language": "English",
     "active": "aktif",
     "passive": "pasif",
     "active_col": "Aktif",

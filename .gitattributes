@@ -13,6 +13,7 @@ locales/**/*.json text eol=lf linguist-detectable
 # data/README.md, locales/README.md, ...) is intentionally not matched.
 /README.md linguist-generated=true
 /README-*.md linguist-generated=true
+/locales/*/README.md linguist-generated=true
 directory/*.md linguist-generated=true
 directory/self-hosted/*/*.md linguist-generated=true
 directory/platforms/*.md linguist-generated=true
