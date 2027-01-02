@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **455 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **455 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>C &amp;L Companies</strong> · unverified external ref</summary>
@@ -13,6 +13,7 @@
 - Country: GLOBAL (domain)
 - External program handle: c_l_companies
 - External program ID: 6943
+- Offers rewards: no
 - Team ID: 12416
 
 </details>
@@ -26,6 +27,7 @@
 - Org type: education
 - External program handle: c_u_kashmir
 - External program ID: 4598
+- Offers rewards: no
 - Team ID: 8605
 
 </details>
@@ -40,6 +42,7 @@
 - Country: SE (domain)
 - External program handle: c-ares
 - External program ID: 7878
+- Offers rewards: no
 - Team ID: 24259
 
 </details>
@@ -51,6 +54,7 @@
 - Country: GLOBAL (domain)
 - External program handle: c_ghisler
 - External program ID: 7986
+- Offers rewards: no
 - Team ID: 42122
 
 </details>
@@ -63,6 +67,7 @@
 - Country: GLOBAL (domain)
 - External program handle: 603845059646778
 - External program ID: 2442
+- Offers rewards: no
 - Team ID: 5344
 
 </details>
@@ -75,6 +80,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chrobinsoninc
 - External program ID: 2443
+- Offers rewards: no
 - Team ID: 5345
 
 </details>
@@ -88,6 +94,7 @@
 - Org type: government
 - External program handle: ca_dmv
 - External program ID: 6061
+- Offers rewards: no
 - Team ID: 11225
 
 </details>
@@ -102,6 +109,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cainc
 - External program ID: 2444
+- Offers rewards: no
 - Team ID: 5346
 
 </details>
@@ -115,6 +123,7 @@
 - Org type: government
 - External program handle: ca_gov
 - External program ID: 7716
+- Offers rewards: no
 - Team ID: 13729
 
 </details>
@@ -127,6 +136,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cabelas
 - External program ID: 4494
+- Offers rewards: no
 - Team ID: 8450
 
 </details>
@@ -139,6 +149,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cablevisionsystems
 - External program ID: 2175
+- Offers rewards: no
 - Team ID: 5039
 
 </details>
@@ -151,6 +162,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cabotog
 - External program ID: 2445
+- Offers rewards: no
 - Team ID: 5347
 
 </details>
@@ -163,6 +175,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cacert
 - External program ID: 4664
+- Offers rewards: no
 - Team ID: 8705
 
 </details>
@@ -175,6 +188,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cad_digital-tutors
 - External program ID: 5368
+- Offers rewards: no
 - Team ID: 9901
 
 </details>
@@ -187,6 +201,7 @@
 - Country: GLOBAL (domain)
 - External program handle: caesars
 - External program ID: 3847
+- Offers rewards: no
 - Team ID: 7274
 
 </details>
@@ -199,6 +214,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cafeguff_com
 - External program ID: 7530
+- Offers rewards: no
 - Team ID: 13317
 
 </details>
@@ -211,6 +227,7 @@
 - Country: PT (domain)
 - External program handle: caixa_geral_de_depositos
 - External program ID: 6502
+- Offers rewards: no
 - Team ID: 11676
 
 </details>
@@ -223,6 +240,7 @@
 - Country: GLOBAL (domain)
 - External program handle: accionistascabk
 - External program ID: 2446
+- Offers rewards: no
 - Team ID: 5348
 
 </details>
@@ -235,6 +253,7 @@
 - Country: GLOBAL (domain)
 - External program handle: caixin_media
 - External program ID: 6141
+- Offers rewards: no
 - Team ID: 11305
 
 </details>
@@ -248,6 +267,7 @@
 - Org type: education
 - External program handle: cal_poly
 - External program ID: 5991
+- Offers rewards: no
 - Team ID: 11128
 
 </details>
@@ -260,6 +280,7 @@
 - Country: RO (domain)
 - External program handle: calidus
 - External program ID: 6630
+- Offers rewards: no
 - Team ID: 11843
 
 </details>
@@ -273,6 +294,7 @@
 - Org type: education
 - External program handle: caltech
 - External program ID: 4085
+- Offers rewards: no
 - Team ID: 7762
 
 </details>
@@ -285,6 +307,7 @@
 - Country: GLOBAL (domain)
 - External program handle: calpine
 - External program ID: 2447
+- Offers rewards: no
 - Team ID: 5349
 
 </details>
@@ -297,6 +320,7 @@
 - Country: AU (domain)
 - External program handle: caltexaustralia
 - External program ID: 2448
+- Offers rewards: no
 - Team ID: 5350
 
 </details>
@@ -309,6 +333,7 @@
 - Country: GLOBAL (domain)
 - External program handle: calvin_klein
 - External program ID: 6718
+- Offers rewards: no
 - Team ID: 12024
 
 </details>
@@ -321,6 +346,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cam4
 - External program ID: 7340
+- Offers rewards: no
 - Team ID: 13012
 
 </details>
@@ -333,6 +359,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cambium_networks_discl
 - External program ID: 4919
+- Offers rewards: no
 - Team ID: 9123
 
 </details>
@@ -345,6 +372,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cambly-old
 - External program ID: 7527
+- Offers rewards: no
 - Team ID: 13314
 
 </details>
@@ -357,6 +385,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cameconews
 - External program ID: 2449
+- Offers rewards: no
 - Team ID: 5351
 
 </details>
@@ -369,6 +398,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cameronintl
 - External program ID: 2450
+- Offers rewards: no
 - Team ID: 5352
 
 </details>
@@ -381,6 +411,7 @@
 - Country: GLOBAL (domain)
 - External program handle: campaign-monitor
 - External program ID: 5177
+- Offers rewards: no
 - Team ID: 9568
 
 </details>
@@ -393,6 +424,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cambellsoup
 - External program ID: 2451
+- Offers rewards: no
 - Team ID: 5353
 
 </details>
@@ -405,6 +437,7 @@
 - Country: GLOBAL (domain)
 - External program handle: campus_medicine
 - External program ID: 5403
+- Offers rewards: no
 - Team ID: 9962
 
 </details>
@@ -417,6 +450,7 @@
 - Country: CA (domain)
 - External program handle: canadian_blood_services
 - External program ID: 6865
+- Offers rewards: no
 - Team ID: 12258
 
 </details>
@@ -429,6 +463,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cnrlcareers
 - External program ID: 2452
+- Offers rewards: no
 - Team ID: 5354
 
 </details>
@@ -441,6 +476,7 @@
 - Country: CA (domain)
 - External program handle: canadianpacific
 - External program ID: 2453
+- Offers rewards: no
 - Team ID: 5355
 
 </details>
@@ -453,6 +489,7 @@
 - Country: CA (domain)
 - External program handle: canadiantire
 - External program ID: 2454
+- Offers rewards: no
 - Team ID: 5356
 
 </details>
@@ -465,6 +502,7 @@
 - Country: FR (domain)
 - External program handle: canal
 - External program ID: 6330
+- Offers rewards: no
 - Team ID: 11504
 
 </details>
@@ -477,6 +515,7 @@
 - Country: GLOBAL (domain)
 - External program handle: canalblog
 - External program ID: 6206
+- Offers rewards: no
 - Team ID: 11370
 
 </details>
@@ -489,6 +528,7 @@
 - Country: GLOBAL (domain)
 - External program handle: canarabanktweet
 - External program ID: 2455
+- Offers rewards: no
 - Team ID: 5357
 
 </details>
@@ -501,6 +541,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cannabis_com
 - External program ID: 7264
+- Offers rewards: no
 - Team ID: 12887
 
 </details>
@@ -515,6 +556,7 @@
 - Country: GB (domain)
 - External program handle: canon
 - External program ID: 4577
+- Offers rewards: no
 - Team ID: 8576
 
 </details>
@@ -527,6 +569,7 @@
 - Country: JP (domain)
 - External program handle: canon_plaza_s
 - External program ID: 6292
+- Offers rewards: no
 - Team ID: 11457
 
 </details>
@@ -539,6 +582,7 @@
 - Country: GLOBAL (domain)
 - External program handle: capgemini
 - External program ID: 2456
+- Offers rewards: no
 - Team ID: 5358
 
 </details>
@@ -550,6 +594,7 @@
 - Country: GLOBAL (domain)
 - External program handle: capgemini_da
 - External program ID: 8135
+- Offers rewards: no
 - Team ID: 50658
 
 </details>
@@ -562,6 +607,7 @@
 - Country: GB (domain)
 - External program handle: capitacareers
 - External program ID: 2457
+- Offers rewards: no
 - Team ID: 5359
 
 </details>
@@ -574,6 +620,7 @@
 - Country: GLOBAL (domain)
 - External program handle: capitalandhopefoundation
 - External program ID: 2458
+- Offers rewards: no
 - Team ID: 5360
 
 </details>
@@ -586,6 +633,7 @@
 - Country: GLOBAL (domain)
 - External program handle: capitol_federal
 - External program ID: 5247
+- Offers rewards: no
 - Team ID: 9706
 
 </details>
@@ -598,6 +646,7 @@
 - Country: GLOBAL (domain)
 - External program handle: caplinked
 - External program ID: 6308
+- Offers rewards: no
 - Team ID: 11477
 
 </details>
@@ -610,6 +659,7 @@
 - Country: GLOBAL (domain)
 - External program handle: captricity
 - External program ID: 7289
+- Offers rewards: no
 - Team ID: 12931
 
 </details>
@@ -622,6 +672,7 @@
 - Country: GR (domain)
 - External program handle: car_gr
 - External program ID: 7482
+- Offers rewards: no
 - Team ID: 13228
 
 </details>
@@ -634,6 +685,7 @@
 - Country: GLOBAL (domain)
 - External program handle: car2go
 - External program ID: 7661
+- Offers rewards: no
 - Team ID: 13638
 
 </details>
@@ -648,6 +700,7 @@
 - Country: GLOBAL (domain)
 - External program handle: carbon-black
 - External program ID: 5814
+- Offers rewards: no
 - Team ID: 10789
 
 </details>
@@ -662,7 +715,9 @@
 - Country: GLOBAL (domain)
 - External program handle: card
 - External program ID: 88
+- Offers rewards: yes
 - Team ID: 1902
+- Thanks URL: https://bugcrowd.com/card/hall-of-fame
 
 </details>
 
@@ -674,6 +729,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cardinal_health
 - External program ID: 5267
+- Offers rewards: no
 - Team ID: 9726
 
 </details>
@@ -686,6 +742,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cardinal_solutions
 - External program ID: 7639
+- Offers rewards: no
 - Team ID: 13603
 
 </details>
@@ -697,6 +754,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cardsmobile
 - External program ID: 8022
+- Offers rewards: no
 - Team ID: 42557
 
 </details>
@@ -710,6 +768,7 @@
 - Country: GLOBAL (domain)
 - External program handle: careerzooms
 - External program ID: 8246
+- Offers rewards: yes
 - Team ID: 86004
 
 </details>
@@ -722,6 +781,7 @@
 - Country: GLOBAL (domain)
 - External program handle: carefusion
 - External program ID: 2460
+- Offers rewards: no
 - Team ID: 5362
 
 </details>
@@ -736,7 +796,9 @@
 - Country: GLOBAL (domain)
 - External program handle: carezone
 - External program ID: 4042
+- Offers rewards: no
 - Team ID: 7491
+- Thanks URL: https://carezone.com/security-response
 
 </details>
 
@@ -748,6 +810,7 @@
 - Country: GLOBAL (domain)
 - External program handle: carigold_com
 - External program ID: 5657
+- Offers rewards: no
 - Team ID: 10409
 
 </details>
@@ -760,6 +823,7 @@
 - Country: GLOBAL (domain)
 - External program handle: carlsberg
 - External program ID: 2461
+- Offers rewards: no
 - Team ID: 5363
 
 </details>
@@ -772,6 +836,7 @@
 - Country: GLOBAL (domain)
 - External program handle: carmax
 - External program ID: 2462
+- Offers rewards: no
 - Team ID: 5364
 
 </details>
@@ -785,6 +850,7 @@
 - Org type: education
 - External program handle: carnegie-mellon-universit
 - External program ID: 5069
+- Offers rewards: no
 - Team ID: 9392
 
 </details>
@@ -797,6 +863,7 @@
 - Country: GLOBAL (domain)
 - External program handle: carnivalcorporation
 - External program ID: 2463
+- Offers rewards: no
 - Team ID: 5365
 
 </details>
@@ -809,6 +876,7 @@
 - Country: GLOBAL (domain)
 - External program handle: carrefourfrance
 - External program ID: 2464
+- Offers rewards: no
 - Team ID: 5366
 
 </details>
@@ -821,6 +889,7 @@
 - Country: GLOBAL (domain)
 - External program handle: carrerzooms
 - External program ID: 8245
+- Offers rewards: yes
 - Team ID: 86003
 
 </details>
@@ -833,6 +902,7 @@
 - Country: GLOBAL (domain)
 - External program handle: carrols_restaurant_group
 - External program ID: 4319
+- Offers rewards: no
 - Team ID: 8202
 
 </details>
@@ -845,6 +915,7 @@
 - Country: AU (domain)
 - External program handle: carsales
 - External program ID: 5847
+- Offers rewards: no
 - Team ID: 10858
 
 </details>
@@ -857,6 +928,7 @@
 - Country: MX (domain)
 - External program handle: carsoperforaci25c325b3
 - External program ID: 2465
+- Offers rewards: no
 - Team ID: 5367
 
 </details>
@@ -869,6 +941,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cartodb-1
 - External program ID: 6686
+- Offers rewards: no
 - Team ID: 11964
 
 </details>
@@ -881,6 +954,7 @@
 - Country: GLOBAL (domain)
 - External program handle: caspio
 - External program ID: 4878
+- Offers rewards: no
 - Team ID: 9044
 
 </details>
@@ -893,6 +967,7 @@
 - Country: GLOBAL (domain)
 - External program handle: castlight-health
 - External program ID: 5887
+- Offers rewards: no
 - Team ID: 10940
 
 </details>
@@ -905,6 +980,7 @@
 - Country: FR (domain)
 - External program handle: castorama
 - External program ID: 6392
+- Offers rewards: no
 - Team ID: 11566
 
 </details>
@@ -917,6 +993,7 @@
 - Country: GLOBAL (domain)
 - External program handle: catamarancorp
 - External program ID: 2466
+- Offers rewards: no
 - Team ID: 5368
 
 </details>
@@ -929,6 +1006,7 @@
 - Country: GB (domain)
 - External program handle: catering_leisure_supplies
 - External program ID: 5311
+- Offers rewards: no
 - Team ID: 9816
 
 </details>
@@ -941,6 +1019,7 @@
 - Country: TW (domain)
 - External program handle: cathayholdings
 - External program ID: 3848
+- Offers rewards: no
 - Team ID: 7275
 
 </details>
@@ -953,6 +1032,7 @@
 - Country: BR (domain)
 - External program handle: catho
 - External program ID: 6510
+- Offers rewards: no
 - Team ID: 11684
 
 </details>
@@ -965,6 +1045,7 @@
 - Country: CL (domain)
 - External program handle: catholic_university_of_th
 - External program ID: 7644
+- Offers rewards: no
 - Team ID: 13608
 
 </details>
@@ -977,6 +1058,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xlcatlin
 - External program ID: 2468
+- Offers rewards: no
 - Team ID: 5370
 
 </details>
@@ -989,6 +1071,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cbiworld
 - External program ID: 2469
+- Offers rewards: no
 - Team ID: 5371
 
 </details>
@@ -1001,6 +1084,7 @@
 - Country: CA (domain)
 - External program handle: cbc
 - External program ID: 5072
+- Offers rewards: no
 - Team ID: 9396
 
 </details>
@@ -1013,6 +1097,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cbs
 - External program ID: 6905
+- Offers rewards: no
 - Team ID: 12367
 
 </details>
@@ -1025,6 +1110,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cbscorporation
 - External program ID: 2471
+- Offers rewards: no
 - Team ID: 5373
 
 </details>
@@ -1037,6 +1123,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cbs_local
 - External program ID: 6079
+- Offers rewards: no
 - Team ID: 11243
 
 </details>
@@ -1049,6 +1136,7 @@
 - Country: GLOBAL (domain)
 - External program handle: sportsline
 - External program ID: 5662
+- Offers rewards: no
 - Team ID: 10420
 
 </details>
@@ -1063,6 +1151,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ccp
 - External program ID: 7751
+- Offers rewards: no
 - Team ID: 14346
 
 </details>
@@ -1075,6 +1164,7 @@
 - Country: BR (domain)
 - External program handle: grupoccrcompanhiade
 - External program ID: 2472
+- Offers rewards: no
 - Team ID: 5374
 
 </details>
@@ -1087,6 +1177,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ccs_medical
 - External program ID: 6973
+- Offers rewards: no
 - Team ID: 12446
 
 </details>
@@ -1099,6 +1190,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cdg
 - External program ID: 7224
+- Offers rewards: no
 - Team ID: 12824
 
 </details>
@@ -1111,6 +1203,7 @@
 - Country: GLOBAL (domain)
 - External program handle: celanese
 - External program ID: 2473
+- Offers rewards: no
 - Team ID: 5375
 
 </details>
@@ -1123,6 +1216,7 @@
 - Country: GLOBAL (domain)
 - External program handle: celebuzz
 - External program ID: 6329
+- Offers rewards: no
 - Team ID: 11503
 
 </details>
@@ -1135,6 +1229,7 @@
 - Country: GLOBAL (domain)
 - External program handle: celgene
 - External program ID: 2474
+- Offers rewards: no
 - Team ID: 5376
 
 </details>
@@ -1147,6 +1242,7 @@
 - Country: GLOBAL (domain)
 - External program handle: celine_dion
 - External program ID: 5642
+- Offers rewards: no
 - Team ID: 10385
 
 </details>
@@ -1159,6 +1255,7 @@
 - Country: GLOBAL (domain)
 - External program handle: argos
 - External program ID: 3849
+- Offers rewards: no
 - Team ID: 7276
 
 </details>
@@ -1171,6 +1268,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cemex
 - External program ID: 2475
+- Offers rewards: no
 - Team ID: 5377
 
 </details>
@@ -1183,6 +1281,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cenovus
 - External program ID: 2476
+- Offers rewards: no
 - Team ID: 5378
 
 </details>
@@ -1195,6 +1294,7 @@
 - Country: GLOBAL (domain)
 - External program handle: censys
 - External program ID: 6590
+- Offers rewards: no
 - Team ID: 11764
 
 </details>
@@ -1207,6 +1307,7 @@
 - Country: GLOBAL (domain)
 - External program handle: centennial_bank
 - External program ID: 5097
+- Offers rewards: no
 - Team ID: 9443
 
 </details>
@@ -1219,6 +1320,7 @@
 - Country: GLOBAL (domain)
 - External program handle: centerpointenergy
 - External program ID: 2477
+- Offers rewards: no
 - Team ID: 5379
 
 </details>
@@ -1231,6 +1333,7 @@
 - Country: IN (domain)
 - External program handle: centralbankin
 - External program ID: 2478
+- Offers rewards: no
 - Team ID: 5380
 
 </details>
@@ -1244,6 +1347,7 @@
 - Org type: education
 - External program handle: central_european_universi
 - External program ID: 4542
+- Offers rewards: no
 - Team ID: 8523
 
 </details>
@@ -1256,6 +1360,7 @@
 - Country: JP (domain)
 - External program handle: jrcentral
 - External program ID: 3850
+- Offers rewards: no
 - Team ID: 7277
 
 </details>
@@ -1268,6 +1373,7 @@
 - Country: TH (domain)
 - External program handle: central_shop
 - External program ID: 6891
+- Offers rewards: no
 - Team ID: 12324
 
 </details>
@@ -1280,6 +1386,7 @@
 - Country: GLOBAL (domain)
 - External program handle: centralnic_plc
 - External program ID: 5085
+- Offers rewards: no
 - Team ID: 9417
 
 </details>
@@ -1292,6 +1399,7 @@
 - Country: GLOBAL (domain)
 - External program handle: centricaplc
 - External program ID: 2479
+- Offers rewards: no
 - Team ID: 5381
 
 </details>
@@ -1304,6 +1412,7 @@
 - Country: GLOBAL (domain)
 - External program handle: centricity-gsn
 - External program ID: 5738
+- Offers rewards: no
 - Team ID: 10584
 
 </details>
@@ -1316,6 +1425,7 @@
 - Country: GLOBAL (domain)
 - External program handle: centrify
 - External program ID: 7732
+- Offers rewards: no
 - Team ID: 13756
 
 </details>
@@ -1328,6 +1438,7 @@
 - Country: MX (domain)
 - External program handle: centro_de_ensenanza
 - External program ID: 5650
+- Offers rewards: no
 - Team ID: 10394
 
 </details>
@@ -1340,6 +1451,7 @@
 - Country: CZ (domain)
 - External program handle: centrum_mail
 - External program ID: 6189
+- Offers rewards: no
 - Team ID: 11353
 
 </details>
@@ -1353,6 +1465,7 @@
 - Org type: education
 - External program handle: centurion_university_of_t
 - External program ID: 5413
+- Offers rewards: no
 - Team ID: 9991
 
 </details>
@@ -1365,6 +1478,7 @@
 - Country: JP (domain)
 - External program handle: ctlco
 - External program ID: 3851
+- Offers rewards: no
 - Team ID: 7278
 
 </details>
@@ -1377,6 +1491,7 @@
 - Country: GLOBAL (domain)
 - External program handle: centurylink_ext
 - External program ID: 2480
+- Offers rewards: no
 - Team ID: 5382
 
 </details>
@@ -1389,6 +1504,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cert_coordination_center
 - External program ID: 7616
+- Offers rewards: no
 - Team ID: 13562
 
 </details>
@@ -1401,6 +1517,7 @@
 - Country: GLOBAL (domain)
 - External program handle: certain
 - External program ID: 5008
+- Offers rewards: no
 - Team ID: 9253
 
 </details>
@@ -1413,6 +1530,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cex_io
 - External program ID: 6685
+- Offers rewards: no
 - Team ID: 11962
 
 </details>
@@ -1425,6 +1543,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cfindustries
 - External program ID: 2482
+- Offers rewards: no
 - Team ID: 5384
 
 </details>
@@ -1437,6 +1556,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cgiir
 - External program ID: 2483
+- Offers rewards: no
 - Team ID: 5385
 
 </details>
@@ -1449,6 +1569,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cgny_india
 - External program ID: 4653
+- Offers rewards: no
 - Team ID: 8692
 
 </details>
@@ -1461,6 +1582,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chacha
 - External program ID: 7098
+- Offers rewards: no
 - Team ID: 12622
 
 </details>
@@ -1473,6 +1595,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chain-com
 - External program ID: 7069
+- Offers rewards: no
 - Team ID: 12571
 
 </details>
@@ -1485,6 +1608,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chambersburg_police_dept
 - External program ID: 7119
+- Offers rewards: no
 - Team ID: 12656
 
 </details>
@@ -1497,6 +1621,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chamoliuk_classified
 - External program ID: 4894
+- Offers rewards: no
 - Team ID: 9079
 
 </details>
@@ -1509,6 +1634,7 @@
 - Country: TW (domain)
 - External program handle: changhwa
 - External program ID: 3852
+- Offers rewards: no
 - Team ID: 7279
 
 </details>
@@ -1521,6 +1647,7 @@
 - Country: CN (domain)
 - External program handle: changanautomobilecolt
 - External program ID: 2484
+- Offers rewards: no
 - Team ID: 5386
 
 </details>
@@ -1533,6 +1660,7 @@
 - Country: GLOBAL (domain)
 - External program handle: change
 - External program ID: 4409
+- Offers rewards: no
 - Team ID: 1765
 
 </details>
@@ -1545,6 +1673,7 @@
 - Country: GLOBAL (domain)
 - External program handle: channel_4
 - External program ID: 6250
+- Offers rewards: no
 - Team ID: 11415
 
 </details>
@@ -1559,7 +1688,9 @@
 - Country: GLOBAL (domain)
 - External program handle: chargify
 - External program ID: 176
+- Offers rewards: no
 - Team ID: 1983
+- Thanks URL: https://bugcrowd.com/chargify/hall-of-fame
 
 </details>
 
@@ -1571,6 +1702,7 @@
 - Country: GB (domain)
 - External program handle: charityfinancegroup
 - External program ID: 7166
+- Offers rewards: no
 - Team ID: 12745
 
 </details>
@@ -1585,6 +1717,7 @@
 - Country: GLOBAL (domain)
 - External program handle: charlesschwab
 - External program ID: 2485
+- Offers rewards: no
 - Team ID: 5387
 
 </details>
@@ -1597,6 +1730,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cpgroup
 - External program ID: 2486
+- Offers rewards: no
 - Team ID: 5388
 
 </details>
@@ -1609,6 +1743,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chartercom
 - External program ID: 2487
+- Offers rewards: no
 - Team ID: 5389
 
 </details>
@@ -1621,6 +1756,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chat-center
 - External program ID: 7191
+- Offers rewards: no
 - Team ID: 12776
 
 </details>
@@ -1633,6 +1769,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chattingcat
 - External program ID: 6825
+- Offers rewards: no
 - Team ID: 12198
 
 </details>
@@ -1645,6 +1782,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chaturbate_
 - External program ID: 7339
+- Offers rewards: no
 - Team ID: 13011
 
 </details>
@@ -1657,6 +1795,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chauvet
 - External program ID: 4668
+- Offers rewards: no
 - Team ID: 8709
 
 </details>
@@ -1669,6 +1808,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cheatnhack
 - External program ID: 6739
+- Offers rewards: no
 - Team ID: 12058
 
 </details>
@@ -1683,6 +1823,7 @@
 - Country: GLOBAL (domain)
 - External program handle: checkpointsw
 - External program ID: 2488
+- Offers rewards: yes
 - Team ID: 5390
 
 </details>
@@ -1695,6 +1836,7 @@
 - Country: GLOBAL (domain)
 - External program handle: checkpeople
 - External program ID: 4886
+- Offers rewards: no
 - Team ID: 9065
 
 </details>
@@ -1706,6 +1848,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cheetah_keyboard
 - External program ID: 8058
+- Offers rewards: no
 - Team ID: 43573
 
 </details>
@@ -1717,6 +1860,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cheetahmobile
 - External program ID: 8018
+- Offers rewards: no
 - Team ID: 42529
 
 </details>
@@ -1730,6 +1874,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chegg
 - External program ID: 6814
+- Offers rewards: no
 - Team ID: 12168
 
 </details>
@@ -1742,6 +1887,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chelsea_fc
 - External program ID: 6522
+- Offers rewards: no
 - Team ID: 11696
 
 </details>
@@ -1754,6 +1900,7 @@
 - Country: TW (domain)
 - External program handle: chengshinrubberindustr
 - External program ID: 2489
+- Offers rewards: no
 - Team ID: 5391
 
 </details>
@@ -1766,6 +1913,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cheniereenergyinc
 - External program ID: 2490
+- Offers rewards: no
 - Team ID: 5392
 
 </details>
@@ -1778,6 +1926,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cherry_credits
 - External program ID: 7743
+- Offers rewards: no
 - Team ID: 13769
 
 </details>
@@ -1791,6 +1940,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cherwell
 - External program ID: 8178
+- Offers rewards: yes
 - Team ID: 54145
 
 </details>
@@ -1803,6 +1953,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chesapeake
 - External program ID: 2491
+- Offers rewards: no
 - Team ID: 5393
 
 </details>
@@ -1817,6 +1968,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chess_com
 - External program ID: 7554
+- Offers rewards: yes
 - Team ID: 13362
 
 </details>
@@ -1829,6 +1981,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chess24_com
 - External program ID: 7600
+- Offers rewards: no
 - Team ID: 13452
 
 </details>
@@ -1841,6 +1994,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chessdom
 - External program ID: 7601
+- Offers rewards: no
 - Team ID: 13453
 
 </details>
@@ -1853,6 +2007,7 @@
 - Country: HK (domain)
 - External program handle: ckhlimited
 - External program ID: 2492
+- Offers rewards: no
 - Team ID: 5394
 
 </details>
@@ -1865,6 +2020,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chevron
 - External program ID: 2493
+- Offers rewards: no
 - Team ID: 5395
 
 </details>
@@ -1877,6 +2033,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chi-huo
 - External program ID: 7345
+- Offers rewards: no
 - Team ID: 13017
 
 </details>
@@ -1889,6 +2046,7 @@
 - Country: IT (domain)
 - External program handle: chiantibanca
 - External program ID: 7589
+- Offers rewards: no
 - Team ID: 13432
 
 </details>
@@ -1901,6 +2059,7 @@
 - Country: JP (domain)
 - External program handle: chibabank
 - External program ID: 3853
+- Offers rewards: no
 - Team ID: 7280
 
 </details>
@@ -1913,6 +2072,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chicago_tribune
 - External program ID: 4605
+- Offers rewards: no
 - Team ID: 8615
 
 </details>
@@ -1926,6 +2086,7 @@
 - Org type: government
 - External program handle: chileatiende_oficial
 - External program ID: 5546
+- Offers rewards: no
 - Team ID: 10235
 
 </details>
@@ -1938,6 +2099,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinaagri
 - External program ID: 3854
+- Offers rewards: no
 - Team ID: 7281
 
 </details>
@@ -1950,6 +2112,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinaaviationoilsingap
 - External program ID: 2494
+- Offers rewards: no
 - Team ID: 5396
 
 </details>
@@ -1962,6 +2125,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bankofcommunicationsli
 - External program ID: 2495
+- Offers rewards: no
 - Team ID: 5397
 
 </details>
@@ -1974,6 +2138,7 @@
 - Country: CN (domain)
 - External program handle: china_central_television
 - External program ID: 6022
+- Offers rewards: no
 - Team ID: 11186
 
 </details>
@@ -1986,6 +2151,7 @@
 - Country: CN (domain)
 - External program handle: cinda
 - External program ID: 3855
+- Offers rewards: no
 - Team ID: 7282
 
 </details>
@@ -1998,6 +2164,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinaciticbank
 - External program ID: 2496
+- Offers rewards: no
 - Team ID: 5398
 
 </details>
@@ -2010,6 +2177,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinacnrcoltd
 - External program ID: 2497
+- Offers rewards: no
 - Team ID: 5399
 
 </details>
@@ -2022,6 +2190,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinacoalenergycoltd
 - External program ID: 2498
+- Offers rewards: no
 - Team ID: 5400
 
 </details>
@@ -2034,6 +2203,7 @@
 - Country: CN (domain)
 - External program handle: ccccltd
 - External program ID: 3856
+- Offers rewards: no
 - Team ID: 7283
 
 </details>
@@ -2046,6 +2216,7 @@
 - Country: HK (domain)
 - External program handle: chinacommunicationsserv
 - External program ID: 2499
+- Offers rewards: no
 - Team ID: 5401
 
 </details>
@@ -2058,6 +2229,7 @@
 - Country: GLOBAL (domain)
 - External program handle: 137878342950487
 - External program ID: 2500
+- Offers rewards: no
 - Team ID: 5402
 
 </details>
@@ -2070,6 +2242,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinacoscoholdingscol
 - External program ID: 2501
+- Offers rewards: no
 - Team ID: 5403
 
 </details>
@@ -2082,6 +2255,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinaeastern
 - External program ID: 2502
+- Offers rewards: no
 - Team ID: 5404
 
 </details>
@@ -2094,6 +2268,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinaeverbrightbank
 - External program ID: 2503
+- Offers rewards: no
 - Team ID: 5405
 
 </details>
@@ -2106,6 +2281,7 @@
 - Country: GLOBAL (domain)
 - External program handle: huaxiafortunedevelopme
 - External program ID: 2504
+- Offers rewards: no
 - Team ID: 5406
 
 </details>
@@ -2118,6 +2294,7 @@
 - Country: CN (domain)
 - External program handle: chinagezhoubagroupcol
 - External program ID: 2505
+- Offers rewards: no
 - Team ID: 5407
 
 </details>
@@ -2130,6 +2307,7 @@
 - Country: GLOBAL (domain)
 - External program handle: hongqiaochina
 - External program ID: 3857
+- Offers rewards: no
 - Team ID: 7284
 
 </details>
@@ -2142,6 +2320,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinainternationalmarin
 - External program ID: 2506
+- Offers rewards: no
 - Team ID: 5408
 
 </details>
@@ -2154,6 +2333,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinajinmao
 - External program ID: 3804
+- Offers rewards: no
 - Team ID: 7092
 
 </details>
@@ -2166,6 +2346,7 @@
 - Country: TW (domain)
 - External program handle: chinalife
 - External program ID: 3858
+- Offers rewards: no
 - Team ID: 7285
 
 </details>
@@ -2178,6 +2359,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinalifeinsurancecol
 - External program ID: 2507
+- Offers rewards: no
 - Team ID: 5409
 
 </details>
@@ -2190,6 +2372,7 @@
 - Country: CN (domain)
 - External program handle: chinalongyuanpowergrou
 - External program ID: 2508
+- Offers rewards: no
 - Team ID: 5410
 
 </details>
@@ -2202,6 +2385,7 @@
 - Country: GLOBAL (domain)
 - External program handle: innermongoliamengniudi
 - External program ID: 2509
+- Offers rewards: no
 - Team ID: 5411
 
 </details>
@@ -2214,6 +2398,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinamerchantsbank
 - External program ID: 2510
+- Offers rewards: no
 - Team ID: 5412
 
 </details>
@@ -2226,6 +2411,7 @@
 - Country: HK (domain)
 - External program handle: cmhi
 - External program ID: 3859
+- Offers rewards: no
 - Team ID: 7286
 
 </details>
@@ -2238,6 +2424,7 @@
 - Country: CN (domain)
 - External program handle: chinamerchantsproperty
 - External program ID: 2511
+- Offers rewards: no
 - Team ID: 5413
 
 </details>
@@ -2250,6 +2437,7 @@
 - Country: CN (domain)
 - External program handle: chinamerchantssecuritie
 - External program ID: 2512
+- Offers rewards: no
 - Team ID: 5414
 
 </details>
@@ -2262,6 +2450,7 @@
 - Country: CN (domain)
 - External program handle: chinaminshengbankingco
 - External program ID: 2513
+- Offers rewards: no
 - Team ID: 5415
 
 </details>
@@ -2274,6 +2463,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinamobile
 - External program ID: 2514
+- Offers rewards: no
 - Team ID: 5416
 
 </details>
@@ -2286,6 +2476,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinanationalbuildingm
 - External program ID: 2515
+- Offers rewards: no
 - Team ID: 5417
 
 </details>
@@ -2298,6 +2489,7 @@
 - Country: CN (domain)
 - External program handle: chinanationalchemicale
 - External program ID: 2516
+- Offers rewards: no
 - Team ID: 5418
 
 </details>
@@ -2310,6 +2502,7 @@
 - Country: GLOBAL (domain)
 - External program handle: china_news
 - External program ID: 6316
+- Offers rewards: no
 - Team ID: 11490
 
 </details>
@@ -2322,6 +2515,7 @@
 - Country: CN (domain)
 - External program handle: coslchinaoilfieldser
 - External program ID: 2517
+- Offers rewards: no
 - Team ID: 5419
 
 </details>
@@ -2334,6 +2528,7 @@
 - Country: CN (domain)
 - External program handle: chinapacificinsurancec
 - External program ID: 2518
+- Offers rewards: no
 - Team ID: 5420
 
 </details>
@@ -2346,6 +2541,7 @@
 - Country: CN (domain)
 - External program handle: chinarailwaygrouplimit
 - External program ID: 2519
+- Offers rewards: no
 - Team ID: 5421
 
 </details>
@@ -2358,6 +2554,7 @@
 - Country: HK (domain)
 - External program handle: crland
 - External program ID: 3860
+- Offers rewards: no
 - Team ID: 7287
 
 </details>
@@ -2370,6 +2567,7 @@
 - Country: GLOBAL (domain)
 - External program handle: crpower
 - External program ID: 3861
+- Offers rewards: no
 - Team ID: 7288
 
 </details>
@@ -2382,6 +2580,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinashenhuaenergycol
 - External program ID: 2520
+- Offers rewards: no
 - Team ID: 5422
 
 </details>
@@ -2394,6 +2593,7 @@
 - Country: CN (domain)
 - External program handle: chinashipbuildingindust
 - External program ID: 2521
+- Offers rewards: no
 - Team ID: 5423
 
 </details>
@@ -2406,6 +2606,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinasouthernairlines
 - External program ID: 2522
+- Offers rewards: no
 - Team ID: 5424
 
 </details>
@@ -2418,6 +2619,7 @@
 - Country: TW (domain)
 - External program handle: chinasteel
 - External program ID: 3862
+- Offers rewards: no
 - Team ID: 7289
 
 </details>
@@ -2430,6 +2632,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinataipinginsurance
 - External program ID: 2523
+- Offers rewards: no
 - Team ID: 5425
 
 </details>
@@ -2442,6 +2645,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinatelecomcorporation
 - External program ID: 2524
+- Offers rewards: no
 - Team ID: 5426
 
 </details>
@@ -2454,6 +2658,7 @@
 - Country: HK (domain)
 - External program handle: chinaunicom
 - External program ID: 3863
+- Offers rewards: no
 - Team ID: 7290
 
 </details>
@@ -2466,6 +2671,7 @@
 - Country: CN (domain)
 - External program handle: chinayangtzepowercolt
 - External program ID: 2525
+- Offers rewards: no
 - Team ID: 5427
 
 </details>
@@ -2478,6 +2684,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinacache
 - External program ID: 4992
+- Offers rewards: no
 - Team ID: 9230
 
 </details>
@@ -2491,6 +2698,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinanetcloud
 - External program ID: 4991
+- Offers rewards: yes
 - Team ID: 9229
 
 </details>
@@ -2503,6 +2711,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chineseestatesholdings
 - External program ID: 2526
+- Offers rewards: no
 - Team ID: 5428
 
 </details>
@@ -2515,6 +2724,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chinesepod
 - External program ID: 7258
+- Offers rewards: no
 - Team ID: 12877
 
 </details>
@@ -2527,6 +2737,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chipotletweets
 - External program ID: 2527
+- Offers rewards: no
 - Team ID: 5429
 
 </details>
@@ -2539,6 +2750,7 @@
 - Country: IN (domain)
 - External program handle: chipsystems_in
 - External program ID: 5722
+- Offers rewards: no
 - Team ID: 10552
 
 </details>
@@ -2551,6 +2763,7 @@
 - Country: CH (domain)
 - External program handle: lindt
 - External program ID: 3864
+- Offers rewards: no
 - Team ID: 7291
 
 </details>
@@ -2563,6 +2776,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cqrcb
 - External program ID: 3865
+- Offers rewards: no
 - Team ID: 7292
 
 </details>
@@ -2575,6 +2789,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chowtaifook
 - External program ID: 2528
+- Offers rewards: no
 - Team ID: 5430
 
 </details>
@@ -2587,6 +2802,7 @@
 - Country: GLOBAL (domain)
 - External program handle: diorfinance
 - External program ID: 3866
+- Offers rewards: no
 - Team ID: 7293
 
 </details>
@@ -2599,6 +2815,7 @@
 - Country: GLOBAL (domain)
 - External program handle: christiancinema
 - External program ID: 4215
+- Offers rewards: no
 - Team ID: 8029
 
 </details>
@@ -2613,7 +2830,9 @@
 - Country: GLOBAL (domain)
 - External program handle: chromium
 - External program ID: 6
+- Offers rewards: yes
 - Team ID: 1826
+- Thanks URL: https://www.chromium.org/Home/chromium-security/hall-of-fame
 
 </details>
 
@@ -2625,6 +2844,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chrysler
 - External program ID: 4755
+- Offers rewards: no
 - Team ID: 8847
 
 </details>
@@ -2637,6 +2857,7 @@
 - Country: GLOBAL (domain)
 - External program handle: communityhealthsystems
 - External program ID: 2529
+- Offers rewards: no
 - Team ID: 5431
 
 </details>
@@ -2649,6 +2870,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chubbinsurance
 - External program ID: 2530
+- Offers rewards: no
 - Team ID: 5432
 
 </details>
@@ -2661,6 +2883,7 @@
 - Country: JP (domain)
 - External program handle: chuden
 - External program ID: 3867
+- Offers rewards: no
 - Team ID: 7294
 
 </details>
@@ -2673,6 +2896,7 @@
 - Country: JP (domain)
 - External program handle: chugokubankltd
 - External program ID: 2531
+- Offers rewards: no
 - Team ID: 5433
 
 </details>
@@ -2685,6 +2909,7 @@
 - Country: JP (domain)
 - External program handle: chugokuelectricpowerco
 - External program ID: 2532
+- Offers rewards: no
 - Team ID: 5434
 
 </details>
@@ -2697,6 +2922,7 @@
 - Country: TW (domain)
 - External program handle: chunghwatelecom
 - External program ID: 2533
+- Offers rewards: no
 - Team ID: 5435
 
 </details>
@@ -2710,6 +2936,7 @@
 - Org type: education
 - External program handle: chunnam_techno_university
 - External program ID: 6930
+- Offers rewards: no
 - Team ID: 12402
 
 </details>
@@ -2722,6 +2949,7 @@
 - Country: NL (domain)
 - External program handle: chupitos
 - External program ID: 4251
+- Offers rewards: no
 - Team ID: 8097
 
 </details>
@@ -2734,6 +2962,7 @@
 - Country: GLOBAL (domain)
 - External program handle: churchdwightcoinc
 - External program ID: 2534
+- Offers rewards: no
 - Team ID: 5436
 
 </details>
@@ -2746,6 +2975,7 @@
 - Country: GLOBAL (domain)
 - External program handle: church_of_england
 - External program ID: 7168
+- Offers rewards: no
 - Team ID: 12747
 
 </details>
@@ -2758,6 +2988,7 @@
 - Country: BR (domain)
 - External program handle: gpari
 - External program ID: 3868
+- Offers rewards: no
 - Team ID: 7295
 
 </details>
@@ -2770,6 +3001,7 @@
 - Country: BR (domain)
 - External program handle: sabesp
 - External program ID: 2535
+- Offers rewards: no
 - Team ID: 5437
 
 </details>
@@ -2782,6 +3014,7 @@
 - Country: BR (domain)
 - External program handle: cemig
 - External program ID: 2536
+- Offers rewards: no
 - Team ID: 5438
 
 </details>
@@ -2794,6 +3027,7 @@
 - Country: BR (domain)
 - External program handle: companhiasiderrgicanac
 - External program ID: 2537
+- Offers rewards: no
 - Team ID: 5439
 
 </details>
@@ -2806,6 +3040,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cibegypt
 - External program ID: 2538
+- Offers rewards: no
 - Team ID: 5440
 
 </details>
@@ -2818,6 +3053,7 @@
 - Country: NL (domain)
 - External program handle: cib_incasso
 - External program ID: 4312
+- Offers rewards: no
 - Team ID: 8195
 
 </details>
@@ -2831,6 +3067,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cibc
 - External program ID: 2539
+- Offers rewards: no
 - Team ID: 5441
 
 </details>
@@ -2843,6 +3080,7 @@
 - Country: GLOBAL (domain)
 - External program handle: richemont
 - External program ID: 2540
+- Offers rewards: no
 - Team ID: 5442
 
 </details>
@@ -2855,6 +3093,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cigna
 - External program ID: 2542
+- Offers rewards: no
 - Team ID: 5444
 
 </details>
@@ -2867,6 +3106,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cimarexenergy
 - External program ID: 2543
+- Offers rewards: no
 - Team ID: 5445
 
 </details>
@@ -2879,6 +3119,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cimbmalaysia
 - External program ID: 2544
+- Offers rewards: no
 - Team ID: 5446
 
 </details>
@@ -2891,6 +3132,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cincinnatiinsurance
 - External program ID: 2545
+- Offers rewards: no
 - Team ID: 5447
 
 </details>
@@ -2903,6 +3145,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cinemablend
 - External program ID: 6168
+- Offers rewards: no
 - Team ID: 11332
 
 </details>
@@ -2915,6 +3158,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cinemark_holdings
 - External program ID: 4913
+- Offers rewards: no
 - Team ID: 9114
 
 </details>
@@ -2927,6 +3171,7 @@
 - Country: BR (domain)
 - External program handle: cinepolis_brasil
 - External program ID: 5880
+- Offers rewards: no
 - Team ID: 10932
 
 </details>
@@ -2939,6 +3184,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cio
 - External program ID: 4986
+- Offers rewards: no
 - Team ID: 9224
 
 </details>
@@ -2951,6 +3197,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cipla
 - External program ID: 7425
+- Offers rewards: no
 - Team ID: 13131
 
 </details>
@@ -2963,6 +3210,7 @@
 - Country: GLOBAL (domain)
 - External program handle: circle-old
 - External program ID: 4501
+- Offers rewards: no
 - Team ID: 8458
 
 </details>
@@ -2977,7 +3225,9 @@
 - Country: GLOBAL (domain)
 - External program handle: circleci
 - External program ID: 66
+- Offers rewards: no
 - Team ID: 1882
+- Thanks URL: https://circleci.com/security/hall-of-fame
 
 </details>
 
@@ -2990,6 +3240,7 @@
 - Country: GLOBAL (domain)
 - External program handle: circleslife
 - External program ID: 8148
+- Offers rewards: no
 - Team ID: 50549
 
 </details>
@@ -3005,6 +3256,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cisco-external
 - External program ID: 36
+- Offers rewards: no
 - Team ID: 1854
 
 </details>
@@ -3017,6 +3269,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cisofy
 - External program ID: 4345
+- Offers rewards: no
 - Team ID: 8230
 
 </details>
@@ -3029,6 +3282,7 @@
 - Country: GLOBAL (domain)
 - External program handle: citgroup
 - External program ID: 2546
+- Offers rewards: no
 - Team ID: 5448
 
 </details>
@@ -3041,6 +3295,7 @@
 - Country: GB (domain)
 - External program handle: citation
 - External program ID: 6906
+- Offers rewards: no
 - Team ID: 12368
 
 </details>
@@ -3055,6 +3310,7 @@
 - Country: GLOBAL (domain)
 - External program handle: citi
 - External program ID: 2547
+- Offers rewards: no
 - Team ID: 5449
 
 </details>
@@ -3067,6 +3323,7 @@
 - Country: GLOBAL (domain)
 - External program handle: citicgroup
 - External program ID: 2548
+- Offers rewards: no
 - Team ID: 5450
 
 </details>
@@ -3079,6 +3336,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cities_in_transition
 - External program ID: 4606
+- Offers rewards: no
 - Team ID: 8616
 
 </details>
@@ -3092,6 +3350,7 @@
 - Org type: government
 - External program handle: citizenship_and_immigrati
 - External program ID: 6226
+- Offers rewards: no
 - Team ID: 11391
 
 </details>
@@ -3106,6 +3365,7 @@
 - Country: GLOBAL (domain)
 - External program handle: citrix-private
 - External program ID: 2549
+- Offers rewards: no
 - Team ID: 5451
 
 </details>
@@ -3118,6 +3378,7 @@
 - Country: GLOBAL (domain)
 - External program handle: city_cloud
 - External program ID: 4989
+- Offers rewards: no
 - Team ID: 9227
 
 </details>
@@ -3130,6 +3391,7 @@
 - Country: SG (domain)
 - External program handle: cdlproperties
 - External program ID: 2550
+- Offers rewards: no
 - Team ID: 5452
 
 </details>
@@ -3142,6 +3404,7 @@
 - Country: GLOBAL (domain)
 - External program handle: citynationalbank
 - External program ID: 2551
+- Offers rewards: no
 - Team ID: 5453
 
 </details>
@@ -3154,6 +3417,7 @@
 - Country: KR (domain)
 - External program handle: cjcheiljedang
 - External program ID: 2552
+- Offers rewards: no
 - Team ID: 5454
 
 </details>
@@ -3166,6 +3430,7 @@
 - Country: GLOBAL (domain)
 - External program handle: enjoycj
 - External program ID: 2553
+- Offers rewards: no
 - Team ID: 5455
 
 </details>
@@ -3178,6 +3443,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clariant
 - External program ID: 2554
+- Offers rewards: no
 - Team ID: 5456
 
 </details>
@@ -3190,6 +3456,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clarity_services
 - External program ID: 7692
+- Offers rewards: no
 - Team ID: 13691
 
 </details>
@@ -3202,6 +3469,7 @@
 - Country: BR (domain)
 - External program handle: claro_brasil
 - External program ID: 6501
+- Offers rewards: no
 - Team ID: 11675
 
 </details>
@@ -3214,6 +3482,7 @@
 - Country: DO (domain)
 - External program handle: claro_rd
 - External program ID: 5419
+- Offers rewards: no
 - Team ID: 10003
 
 </details>
@@ -3226,6 +3495,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clarus_designs
 - External program ID: 7118
+- Offers rewards: no
 - Team ID: 12655
 
 </details>
@@ -3238,6 +3508,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clas_ohlson
 - External program ID: 6836
+- Offers rewards: no
 - Team ID: 12213
 
 </details>
@@ -3250,6 +3521,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clash_of_clans
 - External program ID: 5855
+- Offers rewards: no
 - Team ID: 10878
 
 </details>
@@ -3262,6 +3534,7 @@
 - Country: GLOBAL (domain)
 - External program handle: classcraft
 - External program ID: 5078
+- Offers rewards: no
 - Team ID: 9402
 
 </details>
@@ -3274,6 +3547,7 @@
 - Country: GLOBAL (domain)
 - External program handle: classifiedsgiant_com
 - External program ID: 4156
+- Offers rewards: no
 - Team ID: 7922
 
 </details>
@@ -3287,6 +3561,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clearbitdotcom
 - External program ID: 7919
+- Offers rewards: no
 - Team ID: 29965
 
 </details>
@@ -3299,6 +3574,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cleartrip
 - External program ID: 5661
+- Offers rewards: no
 - Team ID: 10419
 
 </details>
@@ -3311,6 +3587,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cleverbridge
 - External program ID: 5446
+- Offers rewards: no
 - Team ID: 10043
 
 </details>
@@ -3323,6 +3600,7 @@
 - Country: GLOBAL (domain)
 - External program handle: click2map
 - External program ID: 5616
+- Offers rewards: no
 - Team ID: 10338
 
 </details>
@@ -3335,6 +3613,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clickbank
 - External program ID: 4613
+- Offers rewards: no
 - Team ID: 8630
 
 </details>
@@ -3347,6 +3626,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clickpoint
 - External program ID: 6424
+- Offers rewards: no
 - Team ID: 11598
 
 </details>
@@ -3359,6 +3639,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clickyab
 - External program ID: 6057
+- Offers rewards: no
 - Team ID: 11221
 
 </details>
@@ -3371,6 +3652,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clifton_douglas
 - External program ID: 5651
+- Offers rewards: no
 - Team ID: 10399
 
 </details>
@@ -3383,6 +3665,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cloak
 - External program ID: 4570
+- Offers rewards: no
 - Team ID: 8563
 
 </details>
@@ -3395,6 +3678,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clockwatch
 - External program ID: 5142
+- Offers rewards: no
 - Team ID: 9514
 
 </details>
@@ -3407,6 +3691,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clojars
 - External program ID: 6701
+- Offers rewards: no
 - Team ID: 11995
 
 </details>
@@ -3419,6 +3704,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clorox
 - External program ID: 4192
+- Offers rewards: no
 - Team ID: 7998
 
 </details>
@@ -3432,6 +3718,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cloud9_ide
 - External program ID: 6619
+- Offers rewards: no
 - Team ID: 11816
 
 </details>
@@ -3446,6 +3733,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cloudbees
 - External program ID: 7549
+- Offers rewards: yes
 - Team ID: 13351
 
 </details>
@@ -3458,6 +3746,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cloudboost-io
 - External program ID: 7198
+- Offers rewards: no
 - Team ID: 12788
 
 </details>
@@ -3470,6 +3759,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cloudera
 - External program ID: 4599
+- Offers rewards: no
 - Team ID: 8607
 
 </details>
@@ -3482,6 +3772,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cloudpassage
 - External program ID: 6912
+- Offers rewards: no
 - Team ID: 12384
 
 </details>
@@ -3494,6 +3785,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cloudwalkio
 - External program ID: 4689
+- Offers rewards: no
 - Team ID: 8733
 
 </details>
@@ -3506,6 +3798,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cloudwards
 - External program ID: 4973
+- Offers rewards: no
 - Team ID: 9208
 
 </details>
@@ -3518,6 +3811,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clppowerhongkongltd
 - External program ID: 2555
+- Offers rewards: no
 - Team ID: 5457
 
 </details>
@@ -3530,6 +3824,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clt
 - External program ID: 4969
+- Offers rewards: no
 - Team ID: 9204
 
 </details>
@@ -3542,6 +3837,7 @@
 - Country: GLOBAL (domain)
 - External program handle: club-penguin
 - External program ID: 5043
+- Offers rewards: no
 - Team ID: 9343
 
 </details>
@@ -3555,6 +3851,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clubhouse-old
 - External program ID: 8153
+- Offers rewards: no
 - Team ID: 52059
 
 </details>
@@ -3567,6 +3864,7 @@
 - Country: GLOBAL (domain)
 - External program handle: clvmetrics
 - External program ID: 5510
+- Offers rewards: no
 - Team ID: 10169
 
 </details>
@@ -3579,6 +3877,7 @@
 - Country: FR (domain)
 - External program handle: cic
 - External program ID: 2556
+- Offers rewards: no
 - Team ID: 5458
 
 </details>
@@ -3591,6 +3890,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cmegroup
 - External program ID: 2557
+- Offers rewards: no
 - Team ID: 5459
 
 </details>
@@ -3603,6 +3903,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cmsenergycorporation
 - External program ID: 2558
+- Offers rewards: no
 - Team ID: 5460
 
 </details>
@@ -3615,6 +3916,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cnergy
 - External program ID: 5158
+- Offers rewards: no
 - Team ID: 9539
 
 </details>
@@ -3627,6 +3929,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cnet
 - External program ID: 5813
+- Offers rewards: no
 - Team ID: 10787
 
 </details>
@@ -3639,6 +3942,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cnofinancialgroup
 - External program ID: 2559
+- Offers rewards: no
 - Team ID: 5461
 
 </details>
@@ -3651,6 +3955,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cnooclimited
 - External program ID: 2560
+- Offers rewards: no
 - Team ID: 5462
 
 </details>
@@ -3663,6 +3968,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cnyes
 - External program ID: 6200
+- Offers rewards: no
 - Team ID: 11364
 
 </details>
@@ -3675,6 +3981,7 @@
 - Country: GB (domain)
 - External program handle: cooperative-group-limited
 - External program ID: 7892
+- Offers rewards: no
 - Team ID: 26207
 
 </details>
@@ -3687,6 +3994,7 @@
 - Country: GLOBAL (domain)
 - External program handle: coach
 - External program ID: 2561
+- Offers rewards: no
 - Team ID: 5463
 
 </details>
@@ -3699,6 +4007,7 @@
 - Country: IN (domain)
 - External program handle: coalindia
 - External program ID: 3869
+- Offers rewards: no
 - Team ID: 7296
 
 </details>
@@ -3713,7 +4022,9 @@
 - Country: GLOBAL (domain)
 - External program handle: cobalt
 - External program ID: 183
+- Offers rewards: yes
 - Team ID: 1990
+- Thanks URL: https://cobalt.io/cobalt/hall-of-fame/all
 
 </details>
 
@@ -3725,6 +4036,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cokecce
 - External program ID: 2562
+- Offers rewards: no
 - Team ID: 5464
 
 </details>
@@ -3737,6 +4049,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cocacolahbc
 - External program ID: 2563
+- Offers rewards: no
 - Team ID: 5465
 
 </details>
@@ -3752,7 +4065,9 @@
 - Country: GLOBAL (domain)
 - External program handle: codeclimate
 - External program ID: 127
+- Offers rewards: no
 - Team ID: 1937
+- Thanks URL: https://codeclimate.com/security
 
 </details>
 
@@ -3764,6 +4079,7 @@
 - Country: GLOBAL (domain)
 - External program handle: code-school
 - External program ID: 4367
+- Offers rewards: no
 - Team ID: 8262
 
 </details>
@@ -3776,6 +4092,7 @@
 - Country: GLOBAL (domain)
 - External program handle: code-org
 - External program ID: 7369
+- Offers rewards: no
 - Team ID: 13054
 
 </details>
@@ -3788,6 +4105,7 @@
 - Country: GLOBAL (domain)
 - External program handle: codeanywhere
 - External program ID: 5806
+- Offers rewards: no
 - Team ID: 10773
 
 </details>
@@ -3800,6 +4118,7 @@
 - Country: GLOBAL (domain)
 - External program handle: codeclerks
 - External program ID: 7492
+- Offers rewards: no
 - Team ID: 13244
 
 </details>
@@ -3812,6 +4131,7 @@
 - Country: GLOBAL (domain)
 - External program handle: codeeval
 - External program ID: 5869
+- Offers rewards: no
 - Team ID: 10903
 
 </details>
@@ -3824,6 +4144,7 @@
 - Country: GLOBAL (domain)
 - External program handle: codefights
 - External program ID: 5077
+- Offers rewards: no
 - Team ID: 9401
 
 </details>
@@ -3836,6 +4157,7 @@
 - Country: GLOBAL (domain)
 - External program handle: codepen_io
 - External program ID: 6154
+- Offers rewards: no
 - Team ID: 11318
 
 </details>
@@ -3848,6 +4170,7 @@
 - Country: ES (domain)
 - External program handle: codere_apuestas
 - External program ID: 4615
+- Offers rewards: no
 - Team ID: 8635
 
 </details>
@@ -3860,6 +4183,7 @@
 - Country: GLOBAL (domain)
 - External program handle: codify_academy
 - External program ID: 6684
+- Offers rewards: no
 - Team ID: 11961
 
 </details>
@@ -3872,6 +4196,7 @@
 - Country: GLOBAL (domain)
 - External program handle: codingame
 - External program ID: 6831
+- Offers rewards: no
 - Team ID: 12207
 
 </details>
@@ -3884,6 +4209,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cognito_iq
 - External program ID: 4268
+- Offers rewards: no
 - Team ID: 8123
 
 </details>
@@ -3896,6 +4222,7 @@
 - Country: GLOBAL (domain)
 - External program handle: coin-co
 - External program ID: 5058
+- Offers rewards: no
 - Team ID: 9374
 
 </details>
@@ -3908,6 +4235,7 @@
 - Country: GLOBAL (domain)
 - External program handle: coininfo_com
 - External program ID: 4960
+- Offers rewards: no
 - Team ID: 9195
 
 </details>
@@ -3922,6 +4250,7 @@
 - Country: GLOBAL (domain)
 - External program handle: coinjar
 - External program ID: 7465
+- Offers rewards: yes
 - Team ID: 13193
 
 </details>
@@ -3936,6 +4265,7 @@
 - Country: GLOBAL (domain)
 - External program handle: coinpayments
 - External program ID: 8208
+- Offers rewards: yes
 - Team ID: 57312
 
 </details>
@@ -3948,6 +4278,7 @@
 - Country: PH (domain)
 - External program handle: coinsph
 - External program ID: 6700
+- Offers rewards: no
 - Team ID: 11994
 
 </details>
@@ -3960,6 +4291,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cointelegraph
 - External program ID: 4961
+- Offers rewards: no
 - Team ID: 9196
 
 </details>
@@ -3972,6 +4304,7 @@
 - Country: GLOBAL (domain)
 - External program handle: col_financial
 - External program ID: 6804
+- Offers rewards: no
 - Team ID: 12153
 
 </details>
@@ -3984,6 +4317,7 @@
 - Country: GLOBAL (domain)
 - External program handle: colgate
 - External program ID: 2565
+- Offers rewards: no
 - Team ID: 5467
 
 </details>
@@ -3996,6 +4330,7 @@
 - Country: IN (domain)
 - External program handle: collegesearch
 - External program ID: 5691
+- Offers rewards: no
 - Team ID: 10469
 
 </details>
@@ -4008,6 +4343,7 @@
 - Country: GLOBAL (domain)
 - External program handle: coloplast
 - External program ID: 2566
+- Offers rewards: no
 - Team ID: 5468
 
 </details>
@@ -4021,6 +4357,7 @@
 - Org type: education
 - External program handle: colorado_state_university
 - External program ID: 6538
+- Offers rewards: no
 - Team ID: 11712
 
 </details>
@@ -4033,6 +4370,7 @@
 - Country: GLOBAL (domain)
 - External program handle: colprosoft_s_a_s
 - External program ID: 5625
+- Offers rewards: no
 - Team ID: 10358
 
 </details>
@@ -4045,6 +4383,7 @@
 - Country: GLOBAL (domain)
 - External program handle: colruytgroup
 - External program ID: 2567
+- Offers rewards: no
 - Team ID: 5469
 
 </details>
@@ -4058,6 +4397,7 @@
 - Org type: education
 - External program handle: memory-renters
 - External program ID: 6184
+- Offers rewards: no
 - Team ID: 11348
 
 </details>
@@ -4071,6 +4411,7 @@
 - Country: GLOBAL (domain)
 - External program handle: comcast
 - External program ID: 4301
+- Offers rewards: no
 - Team ID: 8183
 
 </details>
@@ -4083,6 +4424,7 @@
 - Country: GLOBAL (domain)
 - External program handle: comedy_central
 - External program ID: 5430
+- Offers rewards: no
 - Team ID: 10018
 
 </details>
@@ -4095,6 +4437,7 @@
 - Country: GLOBAL (domain)
 - External program handle: comericacares
 - External program ID: 2568
+- Offers rewards: no
 - Team ID: 5470
 
 </details>
@@ -4107,6 +4450,7 @@
 - Country: GLOBAL (domain)
 - External program handle: comicbook_com
 - External program ID: 6271
+- Offers rewards: no
 - Team ID: 11436
 
 </details>
@@ -4119,6 +4463,7 @@
 - Country: GLOBAL (domain)
 - External program handle: commando-io
 - External program ID: 4825
+- Offers rewards: no
 - Team ID: 8942
 
 </details>
@@ -4131,6 +4476,7 @@
 - Country: QA (domain)
 - External program handle: cbqat
 - External program ID: 2174
+- Offers rewards: no
 - Team ID: 5038
 
 </details>
@@ -4143,6 +4489,7 @@
 - Country: GLOBAL (domain)
 - External program handle: commerzbankag
 - External program ID: 2569
+- Offers rewards: no
 - Team ID: 5471
 
 </details>
@@ -4155,6 +4502,7 @@
 - Country: GLOBAL (domain)
 - External program handle: common-ledger
 - External program ID: 6616
+- Offers rewards: no
 - Team ID: 11808
 
 </details>
@@ -4167,6 +4515,7 @@
 - Country: AU (domain)
 - External program handle: commonwealthbank
 - External program ID: 3808
+- Offers rewards: no
 - Team ID: 7097
 
 </details>
@@ -4179,6 +4528,7 @@
 - Country: GLOBAL (domain)
 - External program handle: chs
 - External program ID: 3803
+- Offers rewards: no
 - Team ID: 7091
 
 </details>
@@ -4191,6 +4541,7 @@
 - Country: GLOBAL (domain)
 - External program handle: comodo
 - External program ID: 4856
+- Offers rewards: no
 - Team ID: 9001
 
 </details>
@@ -4203,6 +4554,7 @@
 - Country: GLOBAL (domain)
 - External program handle: compal
 - External program ID: 2570
+- Offers rewards: no
 - Team ID: 5472
 
 </details>
@@ -4215,6 +4567,7 @@
 - Country: GLOBAL (domain)
 - External program handle: compassgroupuk
 - External program ID: 2571
+- Offers rewards: no
 - Team ID: 5473
 
 </details>
@@ -4227,6 +4580,7 @@
 - Country: GLOBAL (domain)
 - External program handle: competa_it
 - External program ID: 4684
+- Offers rewards: no
 - Team ID: 8728
 
 </details>
@@ -4242,7 +4596,9 @@
 - Country: GLOBAL (domain)
 - External program handle: compilr
 - External program ID: 54
+- Offers rewards: no
 - Team ID: 1870
+- Thanks URL: https://compilr.com/forum/security-thanks
 
 </details>
 
@@ -4254,6 +4610,7 @@
 - Country: GLOBAL (domain)
 - External program handle: compliance_technologies_i
 - External program ID: 5423
+- Offers rewards: no
 - Team ID: 10010
 
 </details>
@@ -4269,7 +4626,9 @@
 - Country: GLOBAL (domain)
 - External program handle: composeio
 - External program ID: 221
+- Offers rewards: no
 - Team ID: 2025
+- Thanks URL: https://www.compose.io/security
 
 </details>
 
@@ -4281,6 +4640,7 @@
 - Country: GLOBAL (domain)
 - External program handle: comptia-old
 - External program ID: 7622
+- Offers rewards: no
 - Team ID: 13570
 
 </details>
@@ -4293,6 +4653,7 @@
 - Country: GLOBAL (domain)
 - External program handle: csiweb
 - External program ID: 7911
+- Offers rewards: no
 - Team ID: 29363
 
 </details>
@@ -4305,6 +4666,7 @@
 - Country: GLOBAL (domain)
 - External program handle: computerworld
 - External program ID: 6293
+- Offers rewards: no
 - Team ID: 11458
 
 </details>
@@ -4317,6 +4679,7 @@
 - Country: GLOBAL (domain)
 - External program handle: comtrade_com
 - External program ID: 5742
+- Offers rewards: no
 - Team ID: 10591
 
 </details>
@@ -4329,6 +4692,7 @@
 - Country: GLOBAL (domain)
 - External program handle: comunidades_net
 - External program ID: 4797
+- Offers rewards: no
 - Team ID: 8900
 
 </details>
@@ -4341,6 +4705,7 @@
 - Country: GLOBAL (domain)
 - External program handle: conedisonenergy
 - External program ID: 2572
+- Offers rewards: no
 - Team ID: 5474
 
 </details>
@@ -4353,6 +4718,7 @@
 - Country: GLOBAL (domain)
 - External program handle: conchoresources
 - External program ID: 2574
+- Offers rewards: no
 - Team ID: 5476
 
 </details>
@@ -4365,6 +4731,7 @@
 - Country: GLOBAL (domain)
 - External program handle: connexity
 - External program ID: 5041
+- Offers rewards: no
 - Team ID: 9337
 
 </details>
@@ -4377,6 +4744,7 @@
 - Country: GLOBAL (domain)
 - External program handle: conocophillips
 - External program ID: 2575
+- Offers rewards: no
 - Team ID: 5477
 
 </details>
@@ -4389,6 +4757,7 @@
 - Country: DE (domain)
 - External program handle: conrad_electronic
 - External program ID: 5621
+- Offers rewards: no
 - Team ID: 10352
 
 </details>
@@ -4401,6 +4770,7 @@
 - Country: GLOBAL (domain)
 - External program handle: consolenergy
 - External program ID: 2576
+- Offers rewards: no
 - Team ID: 5478
 
 </details>
@@ -4416,7 +4786,9 @@
 - Country: GLOBAL (domain)
 - External program handle: constantcontact
 - External program ID: 105
+- Offers rewards: no
 - Team ID: 1916
+- Thanks URL: http://www.constantcontact.com/legal/report-vulnerability
 
 </details>
 
@@ -4428,6 +4800,7 @@
 - Country: GLOBAL (domain)
 - External program handle: constellationbrands
 - External program ID: 2577
+- Offers rewards: no
 - Team ID: 5479
 
 </details>
@@ -4440,6 +4813,7 @@
 - Country: GLOBAL (domain)
 - External program handle: consumer_reports
 - External program ID: 6138
+- Offers rewards: no
 - Team ID: 11302
 
 </details>
@@ -4452,6 +4826,7 @@
 - Country: GLOBAL (domain)
 - External program handle: contabo_com
 - External program ID: 4903
+- Offers rewards: no
 - Team ID: 9098
 
 </details>
@@ -4464,6 +4839,7 @@
 - Country: GLOBAL (domain)
 - External program handle: contentful
 - External program ID: 5953
+- Offers rewards: yes
 - Team ID: 11059
 
 </details>
@@ -4476,6 +4852,7 @@
 - Country: GLOBAL (domain)
 - External program handle: continentalengineerings
 - External program ID: 2578
+- Offers rewards: no
 - Team ID: 5480
 
 </details>
@@ -4488,6 +4865,7 @@
 - Country: GLOBAL (domain)
 - External program handle: continentalresources2
 - External program ID: 2579
+- Offers rewards: no
 - Team ID: 5481
 
 </details>
@@ -4500,6 +4878,7 @@
 - Country: GLOBAL (domain)
 - External program handle: conversant
 - External program ID: 6128
+- Offers rewards: no
 - Team ID: 11292
 
 </details>
@@ -4512,6 +4891,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cooking_light
 - External program ID: 6290
+- Offers rewards: no
 - Team ID: 11455
 
 </details>
@@ -4524,6 +4904,7 @@
 - Country: NL (domain)
 - External program handle: coolblue
 - External program ID: 4395
+- Offers rewards: no
 - Team ID: 8309
 
 </details>
@@ -4536,6 +4917,7 @@
 - Country: GLOBAL (domain)
 - External program handle: copy
 - External program ID: 6623
+- Offers rewards: no
 - Team ID: 11824
 
 </details>
@@ -4548,6 +4930,7 @@
 - Country: GLOBAL (domain)
 - External program handle: core-security
 - External program ID: 4318
+- Offers rewards: no
 - Team ID: 8201
 
 </details>
@@ -4562,6 +4945,7 @@
 - Country: GLOBAL (domain)
 - External program handle: corel
 - External program ID: 4117
+- Offers rewards: no
 - Team ID: 7854
 
 </details>
@@ -4577,6 +4961,7 @@
 - Country: GLOBAL (domain)
 - External program handle: coreos
 - External program ID: 286
+- Offers rewards: no
 - Team ID: 2181
 
 </details>
@@ -4590,6 +4975,7 @@
 - Org type: education
 - External program handle: cornell_university
 - External program ID: 6171
+- Offers rewards: no
 - Team ID: 11335
 
 </details>
@@ -4602,6 +4988,7 @@
 - Country: GLOBAL (domain)
 - External program handle: corning
 - External program ID: 2580
+- Offers rewards: no
 - Team ID: 5482
 
 </details>
@@ -4614,6 +5001,7 @@
 - Country: GLOBAL (domain)
 - External program handle: corporationbank
 - External program ID: 2581
+- Offers rewards: no
 - Team ID: 5483
 
 </details>
@@ -4626,6 +5014,7 @@
 - Country: CL (domain)
 - External program handle: corpbanca
 - External program ID: 2582
+- Offers rewards: no
 - Team ID: 5484
 
 </details>
@@ -4638,6 +5027,7 @@
 - Country: GLOBAL (domain)
 - External program handle: corporate_sport_incentive
 - External program ID: 4597
+- Offers rewards: no
 - Team ID: 8604
 
 </details>
@@ -4650,6 +5040,7 @@
 - Country: IT (domain)
 - External program handle: corriere_della_sera
 - External program ID: 6055
+- Offers rewards: no
 - Team ID: 11219
 
 </details>
@@ -4662,6 +5053,7 @@
 - Country: BR (domain)
 - External program handle: cosanbrasil
 - External program ID: 2583
+- Offers rewards: no
 - Team ID: 5485
 
 </details>
@@ -4674,6 +5066,7 @@
 - Country: JP (domain)
 - External program handle: cosmooil
 - External program ID: 3870
+- Offers rewards: no
 - Team ID: 7297
 
 </details>
@@ -4686,6 +5079,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cost_plus_world_market
 - External program ID: 4910
+- Offers rewards: no
 - Team ID: 9111
 
 </details>
@@ -4698,6 +5092,7 @@
 - Country: GLOBAL (domain)
 - External program handle: costco-old
 - External program ID: 2584
+- Offers rewards: no
 - Team ID: 5486
 
 </details>
@@ -4710,6 +5105,7 @@
 - Country: AU (domain)
 - External program handle: cotton_on_kids
 - External program ID: 5614
+- Offers rewards: no
 - Team ID: 10335
 
 </details>
@@ -4722,6 +5118,7 @@
 - Country: GLOBAL (domain)
 - External program handle: coub
 - External program ID: 5734
+- Offers rewards: no
 - Team ID: 10574
 
 </details>
@@ -4734,6 +5131,7 @@
 - Country: GLOBAL (domain)
 - External program handle: counsyl
 - External program ID: 7421
+- Offers rewards: no
 - Team ID: 13125
 
 </details>
@@ -4746,6 +5144,7 @@
 - Country: GLOBAL (domain)
 - External program handle: counterparty-1
 - External program ID: 5495
+- Offers rewards: no
 - Team ID: 10148
 
 </details>
@@ -4758,6 +5157,7 @@
 - Country: CN (domain)
 - External program handle: countrygarden
 - External program ID: 3871
+- Offers rewards: no
 - Team ID: 7298
 
 </details>
@@ -4770,6 +5170,7 @@
 - Country: GLOBAL (domain)
 - External program handle: covidien
 - External program ID: 4338
+- Offers rewards: no
 - Team ID: 8221
 
 </details>
@@ -4782,6 +5183,7 @@
 - Country: GLOBAL (domain)
 - External program handle: covisint
 - External program ID: 5123
+- Offers rewards: no
 - Team ID: 9487
 
 </details>
@@ -4794,6 +5196,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cowan_systems
 - External program ID: 5872
+- Offers rewards: no
 - Team ID: 10916
 
 </details>
@@ -4806,6 +5209,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cox_communications
 - External program ID: 5141
+- Offers rewards: no
 - Team ID: 9512
 
 </details>
@@ -4818,6 +5222,7 @@
 - Country: TH (domain)
 - External program handle: cpall
 - External program ID: 3872
+- Offers rewards: no
 - Team ID: 7299
 
 </details>
@@ -4832,6 +5237,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cpanel
 - External program ID: 208
+- Offers rewards: yes
 - Team ID: 2013
 
 </details>
@@ -4846,6 +5252,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cpaperless
 - External program ID: 239
+- Offers rewards: no
 - Team ID: 2041
 
 </details>
@@ -4858,6 +5265,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cpmstar
 - External program ID: 6559
+- Offers rewards: no
 - Team ID: 11733
 
 </details>
@@ -4870,6 +5278,7 @@
 - Country: HK (domain)
 - External program handle: crenterprise
 - External program ID: 2587
+- Offers rewards: no
 - Team ID: 5489
 
 </details>
@@ -4884,6 +5293,7 @@
 - Country: GLOBAL (domain)
 - External program handle: craigslist
 - External program ID: 258
+- Offers rewards: no
 - Team ID: 2059
 
 </details>
@@ -4896,6 +5306,7 @@
 - Country: GLOBAL (domain)
 - External program handle: crash_move
 - External program ID: 4716
+- Offers rewards: no
 - Team ID: 8773
 
 </details>
@@ -4908,6 +5319,7 @@
 - Country: GLOBAL (domain)
 - External program handle: crate_and_barrel
 - External program ID: 6243
+- Offers rewards: no
 - Team ID: 11408
 
 </details>
@@ -4920,6 +5332,7 @@
 - Country: GLOBAL (domain)
 - External program handle: crazy-egg-1
 - External program ID: 5272
+- Offers rewards: no
 - Team ID: 9750
 
 </details>
@@ -4932,6 +5345,7 @@
 - Country: GLOBAL (domain)
 - External program handle: creatabu
 - External program ID: 5444
+- Offers rewards: no
 - Team ID: 10040
 
 </details>
@@ -4944,6 +5358,7 @@
 - Country: GLOBAL (domain)
 - External program handle: creately
 - External program ID: 4385
+- Offers rewards: no
 - Team ID: 8290
 
 </details>
@@ -4956,6 +5371,7 @@
 - Country: IT (domain)
 - External program handle: credem
 - External program ID: 2588
+- Offers rewards: no
 - Team ID: 5490
 
 </details>
@@ -4968,6 +5384,7 @@
 - Country: GLOBAL (domain)
 - External program handle: credicorp
 - External program ID: 3873
+- Offers rewards: no
 - Team ID: 7300
 
 </details>
@@ -4982,6 +5399,7 @@
 - Country: GLOBAL (domain)
 - External program handle: creditkarma_ep
 - External program ID: 304
+- Offers rewards: no
 - Team ID: 2498
 
 </details>
@@ -4994,6 +5412,7 @@
 - Country: JP (domain)
 - External program handle: saisoncard
 - External program ID: 3874
+- Offers rewards: no
 - Team ID: 7301
 
 </details>
@@ -5006,6 +5425,7 @@
 - Country: IT (domain)
 - External program handle: creval
 - External program ID: 3875
+- Offers rewards: no
 - Team ID: 7302
 
 </details>
@@ -5018,6 +5438,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cpgcorp
 - External program ID: 2591
+- Offers rewards: no
 - Team ID: 5493
 
 </details>
@@ -5030,6 +5451,7 @@
 - Country: GLOBAL (domain)
 - External program handle: crh
 - External program ID: 2592
+- Offers rewards: no
 - Team ID: 5494
 
 </details>
@@ -5042,6 +5464,7 @@
 - Country: GLOBAL (domain)
 - External program handle: crn
 - External program ID: 4982
+- Offers rewards: no
 - Team ID: 9220
 
 </details>
@@ -5056,7 +5479,9 @@
 - Country: GLOBAL (domain)
 - External program handle: crowdshield
 - External program ID: 299
+- Offers rewards: no
 - Team ID: 2411
+- Thanks URL: https://crowdshield.com/bug-bounty-list.php?bug_bounty_program=crowdshield
 
 </details>
 
@@ -5068,6 +5493,7 @@
 - Country: GLOBAL (domain)
 - External program handle: crowdstreet
 - External program ID: 7237
+- Offers rewards: no
 - Team ID: 12841
 
 </details>
@@ -5080,6 +5506,7 @@
 - Country: GLOBAL (domain)
 - External program handle: crowdynews
 - External program ID: 4127
+- Offers rewards: no
 - Team ID: 7872
 
 </details>
@@ -5092,6 +5519,7 @@
 - Country: GLOBAL (domain)
 - External program handle: crowe_horwath
 - External program ID: 7420
+- Offers rewards: no
 - Team ID: 13123
 
 </details>
@@ -5104,6 +5532,7 @@
 - Country: GLOBAL (domain)
 - External program handle: crowncastle
 - External program ID: 2593
+- Offers rewards: no
 - Team ID: 5495
 
 </details>
@@ -5116,6 +5545,7 @@
 - Country: GLOBAL (domain)
 - External program handle: crownholdingsinc
 - External program ID: 2594
+- Offers rewards: no
 - Team ID: 5496
 
 </details>
@@ -5128,6 +5558,7 @@
 - Country: GLOBAL (domain)
 - External program handle: crutchfield
 - External program ID: 5594
+- Offers rewards: no
 - Team ID: 10295
 
 </details>
@@ -5143,7 +5574,9 @@
 - Country: GLOBAL (domain)
 - External program handle: cryptocat
 - External program ID: 19
+- Offers rewards: yes
 - Team ID: 1839
+- Thanks URL: https://crypto.cat/bughunt/
 
 </details>
 
@@ -5155,6 +5588,7 @@
 - Country: GLOBAL (domain)
 - External program handle: creditagricole
 - External program ID: 2589
+- Offers rewards: no
 - Team ID: 5491
 
 </details>
@@ -5167,6 +5601,7 @@
 - Country: FR (domain)
 - External program handle: credit_agricole
 - External program ID: 4267
+- Offers rewards: no
 - Team ID: 8121
 
 </details>
@@ -5179,6 +5614,7 @@
 - Country: FR (domain)
 - External program handle: credit_mutuel
 - External program ID: 6214
+- Offers rewards: no
 - Team ID: 11378
 
 </details>
@@ -5191,6 +5627,7 @@
 - Country: AU (domain)
 - External program handle: csa_-_computer_systems_au
 - External program ID: 5380
+- Offers rewards: no
 - Team ID: 9921
 
 </details>
@@ -5203,6 +5640,7 @@
 - Country: GLOBAL (domain)
 - External program handle: csafe_global
 - External program ID: 6945
+- Offers rewards: no
 - Team ID: 12418
 
 </details>
@@ -5215,6 +5653,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cscnews
 - External program ID: 2595
+- Offers rewards: no
 - Team ID: 5497
 
 </details>
@@ -5227,6 +5666,7 @@
 - Country: GLOBAL (domain)
 - External program handle: csc
 - External program ID: 3806
+- Offers rewards: no
 - Team ID: 7094
 
 </details>
@@ -5239,6 +5679,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cscglobal
 - External program ID: 4648
+- Offers rewards: no
 - Team ID: 8686
 
 </details>
@@ -5251,6 +5692,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cseasywin_com
 - External program ID: 6811
+- Offers rewards: no
 - Team ID: 12164
 
 </details>
@@ -5263,6 +5705,7 @@
 - Country: AU (domain)
 - External program handle: csl
 - External program ID: 3782
+- Offers rewards: no
 - Team ID: 6684
 
 </details>
@@ -5275,6 +5718,7 @@
 - Country: GLOBAL (domain)
 - External program handle: csns
 - External program ID: 6882
+- Offers rewards: no
 - Team ID: 12287
 
 </details>
@@ -5287,6 +5731,7 @@
 - Country: CN (domain)
 - External program handle: csrcoltd
 - External program ID: 2596
+- Offers rewards: no
 - Team ID: 5498
 
 </details>
@@ -5299,6 +5744,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cstbrandsinc
 - External program ID: 2597
+- Offers rewards: no
 - Team ID: 5499
 
 </details>
@@ -5311,6 +5757,7 @@
 - Country: GLOBAL (domain)
 - External program handle: csx
 - External program ID: 2598
+- Offers rewards: no
 - Team ID: 5500
 
 </details>
@@ -5323,6 +5770,7 @@
 - Country: IN (domain)
 - External program handle: ctrls_datacenters
 - External program ID: 4738
+- Offers rewards: no
 - Team ID: 8827
 
 </details>
@@ -5336,6 +5784,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cubby
 - External program ID: 7566
+- Offers rewards: no
 - Team ID: 13387
 
 </details>
@@ -5348,6 +5797,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cult_of_mac
 - External program ID: 6423
+- Offers rewards: no
 - Team ID: 11597
 
 </details>
@@ -5360,6 +5810,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cummins
 - External program ID: 2599
+- Offers rewards: no
 - Team ID: 5501
 
 </details>
@@ -5373,6 +5824,7 @@
 - Org type: education
 - External program handle: cuny_j-school
 - External program ID: 6265
+- Offers rewards: no
 - Team ID: 11430
 
 </details>
@@ -5388,7 +5840,9 @@
 - Country: GLOBAL (domain)
 - External program handle: cupcakeio
 - External program ID: 240
+- Offers rewards: no
 - Team ID: 2042
+- Thanks URL: https://cupcake.io/security#fame
 
 </details>
 
@@ -5402,6 +5856,7 @@
 - Country: GLOBAL (domain)
 - External program handle: currencycloud-old
 - External program ID: 7844
+- Offers rewards: no
 - Team ID: 20237
 
 </details>
@@ -5415,6 +5870,7 @@
 - Country: GLOBAL (domain)
 - External program handle: curse
 - External program ID: 5656
+- Offers rewards: no
 - Team ID: 10408
 
 </details>
@@ -5430,6 +5886,7 @@
 - Country: CA (domain)
 - External program handle: customerinsight
 - External program ID: 57
+- Offers rewards: no
 - Team ID: 1873
 
 </details>
@@ -5444,6 +5901,7 @@
 - Country: GLOBAL (domain)
 - External program handle: customer-io
 - External program ID: 5224
+- Offers rewards: no
 - Team ID: 9680
 
 </details>
@@ -5456,6 +5914,7 @@
 - Country: GLOBAL (domain)
 - External program handle: customthread-1
 - External program ID: 6819
+- Offers rewards: no
 - Team ID: 12178
 
 </details>
@@ -5468,6 +5927,7 @@
 - Country: GLOBAL (domain)
 - External program handle: 245877698777362
 - External program ID: 2600
+- Offers rewards: no
 - Team ID: 5502
 
 </details>
@@ -5480,6 +5940,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cybercom_group
 - External program ID: 5306
+- Offers rewards: no
 - Team ID: 9810
 
 </details>
@@ -5492,6 +5953,7 @@
 - Country: IN (domain)
 - External program handle: cybercure_solutions
 - External program ID: 7347
+- Offers rewards: no
 - Team ID: 13020
 
 </details>
@@ -5504,6 +5966,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cyberlink
 - External program ID: 6405
+- Offers rewards: no
 - Team ID: 11579
 
 </details>
@@ -5516,6 +5979,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cyberlynk_network
 - External program ID: 4838
+- Offers rewards: no
 - Team ID: 8970
 
 </details>
@@ -5528,6 +5992,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cyberpatriot
 - External program ID: 6015
+- Offers rewards: no
 - Team ID: 11172
 
 </details>
@@ -5540,6 +6005,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cyberpoint_intl
 - External program ID: 5007
+- Offers rewards: no
 - Team ID: 9252
 
 </details>
@@ -5552,6 +6018,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cyberq_consulting
 - External program ID: 5701
+- Offers rewards: no
 - Team ID: 10492
 
 </details>
@@ -5564,6 +6031,7 @@
 - Country: IT (domain)
 - External program handle: cybrary
 - External program ID: 5552
+- Offers rewards: no
 - Team ID: 10244
 
 </details>

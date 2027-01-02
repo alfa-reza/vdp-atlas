@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "platform": "standoff365",
-  "synced_at": "2026-12-30",
+  "synced_at": "2027-01-02",
   "programs": [
     {
       "id": "standoff365-1",
@@ -77,11 +77,11 @@
         },
         "statistics": {
           "reports_accepted": 129,
-          "reports_total": 496,
+          "reports_total": 505,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T06:30:24Z",
-          "avg_first_response_seconds": 108187.08536016394,
-          "avg_decision_seconds": 733288.1469588163,
+          "avg_first_response_seconds": 106503.48304614754,
+          "avg_decision_seconds": 718625.7019718,
           "avg_reward_assignment_seconds": 2193025.8583314167,
           "rewards": {
             "rub": {
@@ -89,7 +89,7 @@
               "max": 400000,
               "total_bounties": 3525268,
               "average_bounty": 30654.50434782609,
-              "sum_last_period": 1284500
+              "sum_last_period": 1249500
             }
           }
         },
@@ -184,16 +184,16 @@
         "archived_at": null,
         "rating": {
           "status": "visible",
-          "value": 4.06
+          "value": 4.17
         },
         "statistics": {
           "reports_accepted": 171,
-          "reports_total": 644,
+          "reports_total": 663,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T12:27:30Z",
-          "avg_first_response_seconds": 198533.05851313332,
-          "avg_decision_seconds": 354541.53697042237,
-          "avg_reward_assignment_seconds": 2241682.8795741335,
+          "avg_first_response_seconds": 172270.7352115185,
+          "avg_decision_seconds": 336770.85066972295,
+          "avg_reward_assignment_seconds": 1901226.1719869166,
           "rewards": {
             "rub": {
               "min": 0,
@@ -302,16 +302,16 @@
           "reports_total": 641,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T08:45:04Z",
-          "avg_first_response_seconds": 117299.97548706,
+          "avg_first_response_seconds": 116170.58533393878,
           "avg_decision_seconds": 1350454.9221081864,
           "avg_reward_assignment_seconds": 3081497.6096158824,
           "rewards": {
             "rub": {
               "min": 0,
               "max": 500000,
-              "total_bounties": 10550050,
-              "average_bounty": 48173.74429223744,
-              "sum_last_period": 600000
+              "total_bounties": 10560050,
+              "average_bounty": 48000.22727272727,
+              "sum_last_period": 610000
             }
           }
         },
@@ -410,10 +410,10 @@
         },
         "statistics": {
           "reports_accepted": 113,
-          "reports_total": 402,
+          "reports_total": 413,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T16:43:29Z",
-          "avg_first_response_seconds": 105.57313220437956,
+          "avg_first_response_seconds": 102.87376726351351,
           "avg_decision_seconds": 588119.5225051747,
           "avg_reward_assignment_seconds": 1224092.3549786452,
           "rewards": {
@@ -521,11 +521,11 @@
         },
         "statistics": {
           "reports_accepted": 32,
-          "reports_total": 246,
+          "reports_total": 276,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-28T12:59:16Z",
-          "avg_first_response_seconds": 156938.1714095098,
-          "avg_decision_seconds": 547285.9633166923,
+          "avg_first_response_seconds": 156647.9445567,
+          "avg_decision_seconds": 491047.81125988375,
           "avg_reward_assignment_seconds": 6403041.304807,
           "rewards": {
             "rub": {
@@ -636,7 +636,7 @@
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T06:49:22Z",
           "avg_first_response_seconds": 1882532.0395241876,
-          "avg_decision_seconds": 761828.295975878,
+          "avg_decision_seconds": 768531.0208245802,
           "avg_reward_assignment_seconds": 5995707.611223667,
           "rewards": {
             "rub": {
@@ -743,12 +743,12 @@
         },
         "statistics": {
           "reports_accepted": 449,
-          "reports_total": 1404,
+          "reports_total": 1423,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T16:12:38Z",
-          "avg_first_response_seconds": 771.9234064117647,
-          "avg_decision_seconds": 271238.98530568584,
-          "avg_reward_assignment_seconds": 820971.0786347619,
+          "avg_first_response_seconds": 712.2195755686274,
+          "avg_decision_seconds": 269628.05629161495,
+          "avg_reward_assignment_seconds": 830263.152468122,
           "rewards": {
             "rub": {
               "min": 0,
@@ -856,10 +856,10 @@
         },
         "statistics": {
           "reports_accepted": 91,
-          "reports_total": 302,
+          "reports_total": 306,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-28T14:58:38Z",
-          "avg_first_response_seconds": 13690.46211904,
+          "avg_first_response_seconds": 11824.502775,
           "avg_decision_seconds": 388801.6983493818,
           "avg_reward_assignment_seconds": 501539.12180657143,
           "rewards": {
@@ -967,12 +967,12 @@
         },
         "statistics": {
           "reports_accepted": 176,
-          "reports_total": 572,
+          "reports_total": 583,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-25T08:44:34Z",
-          "avg_first_response_seconds": 1224060.045418,
-          "avg_decision_seconds": 2094299.9568842764,
-          "avg_reward_assignment_seconds": 2372745.024820625,
+          "avg_first_response_seconds": 1206375.0691336666,
+          "avg_decision_seconds": 2077373.2313339042,
+          "avg_reward_assignment_seconds": 2380788.701445643,
           "rewards": {
             "rub": {
               "min": 0,
@@ -1078,10 +1078,10 @@
         },
         "statistics": {
           "reports_accepted": 30,
-          "reports_total": 132,
+          "reports_total": 141,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-22T16:04:07Z",
-          "avg_first_response_seconds": 68.71124442857143,
+          "avg_first_response_seconds": 63.5783270625,
           "avg_decision_seconds": 509829.7916321111,
           "avg_reward_assignment_seconds": 1408123.324608,
           "rewards": {
@@ -1189,7 +1189,7 @@
         },
         "statistics": {
           "reports_accepted": 99,
-          "reports_total": 522,
+          "reports_total": 529,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-18T13:19:01Z",
           "avg_first_response_seconds": 1465367.8694437058,
@@ -1300,7 +1300,7 @@
         },
         "statistics": {
           "reports_accepted": 113,
-          "reports_total": 537,
+          "reports_total": 559,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T12:45:26Z",
           "avg_first_response_seconds": 1464720.252862,
@@ -1411,12 +1411,12 @@
         },
         "statistics": {
           "reports_accepted": 85,
-          "reports_total": 201,
+          "reports_total": 206,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-02T12:15:29Z",
-          "avg_first_response_seconds": 581346.65099,
-          "avg_decision_seconds": 1022139.1522421578,
-          "avg_reward_assignment_seconds": 1233857.172112,
+          "avg_first_response_seconds": 497009.06434727274,
+          "avg_decision_seconds": 973722.3169737647,
+          "avg_reward_assignment_seconds": 1138927.590049,
           "rewards": {
             "rub": {
               "min": 0,
@@ -1522,7 +1522,7 @@
         },
         "statistics": {
           "reports_accepted": 139,
-          "reports_total": 395,
+          "reports_total": 396,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-28T08:30:45Z",
           "avg_first_response_seconds": 609558.1993521819,
@@ -1633,7 +1633,7 @@
         },
         "statistics": {
           "reports_accepted": 31,
-          "reports_total": 179,
+          "reports_total": 183,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-17T10:29:16Z",
           "avg_first_response_seconds": 1400725.3206216667,
@@ -1749,7 +1749,7 @@
           "last_accepted_report_date": "2026-12-30T16:37:00Z",
           "avg_first_response_seconds": 172.57271515,
           "avg_decision_seconds": 374246.07226657897,
-          "avg_reward_assignment_seconds": 873877.0173478,
+          "avg_reward_assignment_seconds": 878786.0867769,
           "rewards": {
             "rub": {
               "min": 0,
@@ -1855,11 +1855,11 @@
         },
         "statistics": {
           "reports_accepted": 88,
-          "reports_total": 593,
+          "reports_total": 601,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-25T12:03:29Z",
-          "avg_first_response_seconds": 116627.36927956522,
-          "avg_decision_seconds": 251699.17426133566,
+          "avg_first_response_seconds": 121654.311269625,
+          "avg_decision_seconds": 252462.65564697888,
           "avg_reward_assignment_seconds": 1622512.1019106924,
           "rewards": {
             "rub": {
@@ -2077,10 +2077,10 @@
         },
         "statistics": {
           "reports_accepted": 49,
-          "reports_total": 220,
+          "reports_total": 227,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T14:06:04Z",
-          "avg_first_response_seconds": 69.10013371428572,
+          "avg_first_response_seconds": 65.06640492,
           "avg_decision_seconds": 261465.29119423075,
           "avg_reward_assignment_seconds": 819542.650268,
           "rewards": {
@@ -2192,7 +2192,7 @@
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-28T13:24:28Z",
           "avg_first_response_seconds": 3837.8866490714286,
-          "avg_decision_seconds": 643346.4574432222,
+          "avg_decision_seconds": 558224.3926536562,
           "avg_reward_assignment_seconds": 796948.0413745,
           "rewards": {
             "rub": {
@@ -2299,10 +2299,10 @@
         },
         "statistics": {
           "reports_accepted": 55,
-          "reports_total": 161,
+          "reports_total": 163,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-16T11:26:31Z",
-          "avg_first_response_seconds": 137.062093875,
+          "avg_first_response_seconds": 124.0214512,
           "avg_decision_seconds": 381577.16152541933,
           "avg_reward_assignment_seconds": 1662873.6178948334,
           "rewards": {
@@ -2521,10 +2521,10 @@
         },
         "statistics": {
           "reports_accepted": 93,
-          "reports_total": 223,
+          "reports_total": 231,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-26T07:14:38Z",
-          "avg_first_response_seconds": 92.31363807692308,
+          "avg_first_response_seconds": 108.22383871428572,
           "avg_decision_seconds": 521533.00173643476,
           "avg_reward_assignment_seconds": 1174075.4127044287,
           "rewards": {
@@ -2743,11 +2743,11 @@
         },
         "statistics": {
           "reports_accepted": 91,
-          "reports_total": 270,
+          "reports_total": 276,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-15T08:58:19Z",
           "avg_first_response_seconds": 441020.0312443333,
-          "avg_decision_seconds": 552944.7721907222,
+          "avg_decision_seconds": 550214.4076163437,
           "avg_reward_assignment_seconds": 1924209.17404,
           "rewards": {
             "rub": {
@@ -2755,7 +2755,7 @@
               "max": 500000,
               "total_bounties": 2592504,
               "average_bounty": 34111.89473684211,
-              "sum_last_period": 319500
+              "sum_last_period": 309500
             }
           }
         },
@@ -2854,7 +2854,7 @@
         },
         "statistics": {
           "reports_accepted": 373,
-          "reports_total": 885,
+          "reports_total": 886,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-21T16:47:35Z",
           "avg_first_response_seconds": 847588.1990976451,
@@ -2965,11 +2965,11 @@
         },
         "statistics": {
           "reports_accepted": 13,
-          "reports_total": 180,
+          "reports_total": 181,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-25T09:19:16Z",
           "avg_first_response_seconds": 62023.33152766667,
-          "avg_decision_seconds": 340848.58186156524,
+          "avg_decision_seconds": 349890.14971416665,
           "avg_reward_assignment_seconds": 1205610.21762525,
           "rewards": {
             "rub": {
@@ -3076,11 +3076,11 @@
         },
         "statistics": {
           "reports_accepted": 55,
-          "reports_total": 454,
+          "reports_total": 460,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T13:17:18Z",
           "avg_first_response_seconds": 175239.03033944,
-          "avg_decision_seconds": 294017.34313091525,
+          "avg_decision_seconds": 294761.13103161537,
           "avg_reward_assignment_seconds": 1738827.2068833334,
           "rewards": {
             "rub": {
@@ -3187,10 +3187,10 @@
         },
         "statistics": {
           "reports_accepted": 57,
-          "reports_total": 423,
+          "reports_total": 425,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-11-23T10:42:13Z",
-          "avg_first_response_seconds": 246107.89834325,
+          "avg_first_response_seconds": 240874.5879352857,
           "avg_decision_seconds": 228401.05110785455,
           "avg_reward_assignment_seconds": 1619248.06146475,
           "rewards": {
@@ -3298,11 +3298,11 @@
         },
         "statistics": {
           "reports_accepted": 44,
-          "reports_total": 338,
+          "reports_total": 343,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-29T14:40:29Z",
           "avg_first_response_seconds": 84064.48918259524,
-          "avg_decision_seconds": 1728479.66617686,
+          "avg_decision_seconds": 1758912.5635662042,
           "avg_reward_assignment_seconds": 3515846.12736875,
           "rewards": {
             "rub": {
@@ -3408,13 +3408,13 @@
           "value": 5
         },
         "statistics": {
-          "reports_accepted": 127,
-          "reports_total": 873,
+          "reports_accepted": 128,
+          "reports_total": 877,
           "reports_in_progress": null,
-          "last_accepted_report_date": "2026-12-30T10:51:44Z",
-          "avg_first_response_seconds": 88.43712260714285,
-          "avg_decision_seconds": 327006.411392427,
-          "avg_reward_assignment_seconds": 802641.9256225333,
+          "last_accepted_report_date": "2026-12-31T04:57:44Z",
+          "avg_first_response_seconds": 90.85089680645162,
+          "avg_decision_seconds": 333987.8568222135,
+          "avg_reward_assignment_seconds": 807421.4401535,
           "rewards": {
             "rub": {
               "min": 0,
@@ -3522,11 +3522,11 @@
         },
         "statistics": {
           "reports_accepted": 35,
-          "reports_total": 127,
+          "reports_total": 129,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-11-13T03:49:05Z",
           "avg_first_response_seconds": 154737.86303608332,
-          "avg_decision_seconds": 637781.2579749,
+          "avg_decision_seconds": 589408.8164222,
           "avg_reward_assignment_seconds": 1579971.060876,
           "rewards": {
             "rub": {
@@ -3637,7 +3637,7 @@
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-08-18T10:28:32Z",
           "avg_first_response_seconds": null,
-          "avg_decision_seconds": 99540.70280711111,
+          "avg_decision_seconds": 73930.97004071428,
           "avg_reward_assignment_seconds": null,
           "rewards": {
             "rub": {
@@ -3744,11 +3744,11 @@
         },
         "statistics": {
           "reports_accepted": 66,
-          "reports_total": 178,
+          "reports_total": 181,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T10:45:01Z",
-          "avg_first_response_seconds": 48081.63571414286,
-          "avg_decision_seconds": 832659.5759276563,
+          "avg_first_response_seconds": 49446.810130625,
+          "avg_decision_seconds": 809472.9879693333,
           "avg_reward_assignment_seconds": 860912.6060067143,
           "rewards": {
             "rub": {
@@ -3855,12 +3855,12 @@
         },
         "statistics": {
           "reports_accepted": 160,
-          "reports_total": 375,
+          "reports_total": 398,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T10:52:02Z",
-          "avg_first_response_seconds": 41748.2157885862,
-          "avg_decision_seconds": 575111.4516315385,
-          "avg_reward_assignment_seconds": 809119.462469,
+          "avg_first_response_seconds": 36036.7591474,
+          "avg_decision_seconds": 531344.8740787475,
+          "avg_reward_assignment_seconds": 819777.1025343793,
           "rewards": {
             "rub": {
               "min": 0,
@@ -3966,10 +3966,10 @@
         },
         "statistics": {
           "reports_accepted": 44,
-          "reports_total": 135,
+          "reports_total": 138,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-17T10:45:56Z",
-          "avg_first_response_seconds": 53.592020625,
+          "avg_first_response_seconds": 52.339923727272726,
           "avg_decision_seconds": 444204.3417749167,
           "avg_reward_assignment_seconds": 1087231.9888043334,
           "rewards": {
@@ -4076,12 +4076,12 @@
           "value": null
         },
         "statistics": {
-          "reports_accepted": 193,
-          "reports_total": 753,
+          "reports_accepted": 194,
+          "reports_total": 758,
           "reports_in_progress": null,
-          "last_accepted_report_date": "2026-12-18T21:15:00Z",
-          "avg_first_response_seconds": 1942.5530348571428,
-          "avg_decision_seconds": 227411.2472959139,
+          "last_accepted_report_date": "2026-12-31T12:50:42Z",
+          "avg_first_response_seconds": 1959.1241925862068,
+          "avg_decision_seconds": 225017.41614864054,
           "avg_reward_assignment_seconds": 542585.2626288667,
           "rewards": {
             "rub": {
@@ -4632,10 +4632,10 @@
         },
         "statistics": {
           "reports_accepted": 11,
-          "reports_total": 32,
+          "reports_total": 33,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-16T12:53:23Z",
-          "avg_first_response_seconds": 166596.6730682,
+          "avg_first_response_seconds": 151456.86487454546,
           "avg_decision_seconds": null,
           "avg_reward_assignment_seconds": null,
           "rewards": {
@@ -5076,10 +5076,10 @@
         },
         "statistics": {
           "reports_accepted": 54,
-          "reports_total": 144,
+          "reports_total": 154,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-28T10:51:23Z",
-          "avg_first_response_seconds": 215287.24295130436,
+          "avg_first_response_seconds": 206319.36989366668,
           "avg_decision_seconds": 1040564.2555635715,
           "avg_reward_assignment_seconds": null,
           "rewards": {
@@ -5187,7 +5187,7 @@
         },
         "statistics": {
           "reports_accepted": 21,
-          "reports_total": 64,
+          "reports_total": 74,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-28T12:24:05Z",
           "avg_first_response_seconds": 162823.85685958824,
@@ -5298,10 +5298,10 @@
         },
         "statistics": {
           "reports_accepted": 4,
-          "reports_total": 32,
+          "reports_total": 33,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-21T14:33:37Z",
-          "avg_first_response_seconds": 201599.52387195453,
+          "avg_first_response_seconds": 192839.37208926087,
           "avg_decision_seconds": 2852345.1753935,
           "avg_reward_assignment_seconds": 4577009.5916295,
           "rewards": {
@@ -5409,11 +5409,11 @@
         },
         "statistics": {
           "reports_accepted": 2,
-          "reports_total": 51,
+          "reports_total": 54,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-04-29T08:43:38Z",
           "avg_first_response_seconds": 144062.14647325806,
-          "avg_decision_seconds": 265340.97000025,
+          "avg_decision_seconds": 212305.0975314,
           "avg_reward_assignment_seconds": null,
           "rewards": {
             "rub": {
@@ -5520,11 +5520,11 @@
         },
         "statistics": {
           "reports_accepted": 76,
-          "reports_total": 260,
+          "reports_total": 268,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-18T14:42:07Z",
           "avg_first_response_seconds": 148641.77565442424,
-          "avg_decision_seconds": 174197.7575772,
+          "avg_decision_seconds": 145199.74504766666,
           "avg_reward_assignment_seconds": null,
           "rewards": {
             "rub": {
@@ -5532,7 +5532,7 @@
               "max": 500000,
               "total_bounties": 6445000,
               "average_bounty": 99153.84615384616,
-              "sum_last_period": 2611000
+              "sum_last_period": 2561000
             }
           }
         },
@@ -5853,10 +5853,10 @@
         },
         "statistics": {
           "reports_accepted": 30,
-          "reports_total": 80,
+          "reports_total": 81,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-11-18T15:03:48Z",
-          "avg_first_response_seconds": 640.5746902,
+          "avg_first_response_seconds": 536.8008886666667,
           "avg_decision_seconds": 227709.05312675,
           "avg_reward_assignment_seconds": 471130.53301666665,
           "rewards": {
@@ -5964,11 +5964,11 @@
         },
         "statistics": {
           "reports_accepted": 55,
-          "reports_total": 547,
+          "reports_total": 549,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T08:46:30Z",
-          "avg_first_response_seconds": 105849.68190324359,
-          "avg_decision_seconds": 620441.7485490276,
+          "avg_first_response_seconds": 107209.29780771429,
+          "avg_decision_seconds": 625581.0704742617,
           "avg_reward_assignment_seconds": 1743444.90765725,
           "rewards": {
             "rub": {
@@ -6075,10 +6075,10 @@
         },
         "statistics": {
           "reports_accepted": 45,
-          "reports_total": 169,
+          "reports_total": 174,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-09T04:02:45Z",
-          "avg_first_response_seconds": 41.924485142857144,
+          "avg_first_response_seconds": 41.23739625,
           "avg_decision_seconds": 377783.99706394115,
           "avg_reward_assignment_seconds": 1958746.8846015,
           "rewards": {
@@ -6186,11 +6186,11 @@
         },
         "statistics": {
           "reports_accepted": 33,
-          "reports_total": 1030,
+          "reports_total": 1034,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-11-25T07:01:23Z",
-          "avg_first_response_seconds": 136743.38128114035,
-          "avg_decision_seconds": 208853.00479131393,
+          "avg_first_response_seconds": 136476.20488483636,
+          "avg_decision_seconds": 210980.82502627515,
           "avg_reward_assignment_seconds": 1949742.166249,
           "rewards": {
             "rub": {
@@ -6297,12 +6297,12 @@
         },
         "statistics": {
           "reports_accepted": 35,
-          "reports_total": 417,
+          "reports_total": 419,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T08:29:48Z",
-          "avg_first_response_seconds": 127606.29865841666,
-          "avg_decision_seconds": 1037668.7733428539,
-          "avg_reward_assignment_seconds": 2862970.414676286,
+          "avg_first_response_seconds": 127642.68546037143,
+          "avg_decision_seconds": 1033227.0909115546,
+          "avg_reward_assignment_seconds": 3015280.3664383334,
           "rewards": {
             "rub": {
               "min": 0,
@@ -6408,10 +6408,10 @@
         },
         "statistics": {
           "reports_accepted": 158,
-          "reports_total": 557,
+          "reports_total": 563,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T11:13:22Z",
-          "avg_first_response_seconds": 89.24347652222222,
+          "avg_first_response_seconds": 87.78549523958333,
           "avg_decision_seconds": 416590.07886695745,
           "avg_reward_assignment_seconds": 763782.6440756667,
           "rewards": {
@@ -6630,11 +6630,11 @@
         },
         "statistics": {
           "reports_accepted": 38,
-          "reports_total": 345,
+          "reports_total": 346,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-16T11:48:28Z",
-          "avg_first_response_seconds": 909336.9995416842,
-          "avg_decision_seconds": 504324.64241434407,
+          "avg_first_response_seconds": 890323.0640777,
+          "avg_decision_seconds": 507288.02377923403,
           "avg_reward_assignment_seconds": 1937766.926329,
           "rewards": {
             "rub": {
@@ -6741,11 +6741,11 @@
         },
         "statistics": {
           "reports_accepted": 15,
-          "reports_total": 265,
+          "reports_total": 267,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-11-24T09:01:54Z",
           "avg_first_response_seconds": 438698.7837584444,
-          "avg_decision_seconds": 558696.9554760611,
+          "avg_decision_seconds": 552468.1552954522,
           "avg_reward_assignment_seconds": 3516889.34161,
           "rewards": {
             "rub": {
@@ -6852,11 +6852,11 @@
         },
         "statistics": {
           "reports_accepted": 7,
-          "reports_total": 249,
+          "reports_total": 252,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-04T11:34:41Z",
           "avg_first_response_seconds": 602293.8236332223,
-          "avg_decision_seconds": 557693.4140529685,
+          "avg_decision_seconds": 555193.3619088565,
           "avg_reward_assignment_seconds": 3372001.8858743333,
           "rewards": {
             "rub": {
@@ -6965,11 +6965,11 @@
         },
         "statistics": {
           "reports_accepted": 23,
-          "reports_total": 96,
+          "reports_total": 98,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-15T22:33:05Z",
           "avg_first_response_seconds": 63397.49884185106,
-          "avg_decision_seconds": 1622443.8468093888,
+          "avg_decision_seconds": 1600222.3502152192,
           "avg_reward_assignment_seconds": 3063005.6794398334,
           "rewards": {
             "rub": {
@@ -7076,7 +7076,7 @@
         },
         "statistics": {
           "reports_accepted": 15,
-          "reports_total": 148,
+          "reports_total": 150,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-11T08:26:21Z",
           "avg_first_response_seconds": 51834.682907925926,
@@ -7298,11 +7298,11 @@
         },
         "statistics": {
           "reports_accepted": 4,
-          "reports_total": 338,
+          "reports_total": 340,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-22T11:50:55Z",
-          "avg_first_response_seconds": 653426.6283913833,
-          "avg_decision_seconds": 728037.2570414008,
+          "avg_first_response_seconds": 642715.7281617869,
+          "avg_decision_seconds": 725321.7404944851,
           "avg_reward_assignment_seconds": 2922647.24130175,
           "rewards": {
             "rub": {
@@ -7409,11 +7409,11 @@
         },
         "statistics": {
           "reports_accepted": 5,
-          "reports_total": 271,
+          "reports_total": 279,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-24T09:22:20Z",
           "avg_first_response_seconds": 277234.7834141154,
-          "avg_decision_seconds": 1041160.6861858049,
+          "avg_decision_seconds": 1028618.1891225904,
           "avg_reward_assignment_seconds": 1103253.52801825,
           "rewards": {
             "rub": {
@@ -7442,7 +7442,7 @@
         "triage_enabled": true,
         "needs_kyc": false,
         "personal_entrepreneurs_allowed": false,
-        "participants_count": 821,
+        "participants_count": 834,
         "is_external_partner_program": false
       }
     },
@@ -7515,16 +7515,16 @@
         "finished_at": null,
         "archived_at": null,
         "rating": {
-          "status": "insufficient",
-          "value": null
+          "status": "visible",
+          "value": 4.43
         },
         "statistics": {
           "reports_accepted": 40,
-          "reports_total": 232,
+          "reports_total": 239,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-28T08:00:37Z",
-          "avg_first_response_seconds": 269461.06554805633,
-          "avg_decision_seconds": 363698.418944,
+          "avg_first_response_seconds": 265719.3233332917,
+          "avg_decision_seconds": 358684.1902698965,
           "avg_reward_assignment_seconds": 935950.1568816341,
           "rewards": {
             "rub": {
@@ -7742,11 +7742,11 @@
         },
         "statistics": {
           "reports_accepted": 481,
-          "reports_total": 1050,
+          "reports_total": 1053,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T14:06:23Z",
-          "avg_first_response_seconds": 56.486331642857145,
-          "avg_decision_seconds": 490409.4020383729,
+          "avg_first_response_seconds": 54.23152331111111,
+          "avg_decision_seconds": 493798.1410612414,
           "avg_reward_assignment_seconds": 1035924.298847,
           "rewards": {
             "rub": {
@@ -7853,7 +7853,7 @@
         },
         "statistics": {
           "reports_accepted": 133,
-          "reports_total": 906,
+          "reports_total": 910,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-11-27T22:51:25Z",
           "avg_first_response_seconds": 142789.39508515384,
@@ -8075,11 +8075,11 @@
         },
         "statistics": {
           "reports_accepted": 395,
-          "reports_total": 1232,
+          "reports_total": 1238,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T14:01:58Z",
-          "avg_first_response_seconds": 615236.5391477442,
-          "avg_decision_seconds": 709165.8147353207,
+          "avg_first_response_seconds": 624783.0586044565,
+          "avg_decision_seconds": 702539.9134560841,
           "avg_reward_assignment_seconds": 1912143.6979409412,
           "rewards": {
             "rub": {
@@ -8186,12 +8186,12 @@
         },
         "statistics": {
           "reports_accepted": 883,
-          "reports_total": 2699,
+          "reports_total": 2711,
           "reports_in_progress": null,
           "last_accepted_report_date": "2026-12-30T15:12:14Z",
-          "avg_first_response_seconds": 322886.0945021196,
-          "avg_decision_seconds": 410197.9342401388,
-          "avg_reward_assignment_seconds": 1066113.9030984242,
+          "avg_first_response_seconds": 323885.5484466923,
+          "avg_decision_seconds": 400760.96207894624,
+          "avg_reward_assignment_seconds": 1058632.9143837693,
           "rewards": {
             "rub": {
               "min": 0,
@@ -8296,12 +8296,12 @@
           "value": null
         },
         "statistics": {
-          "reports_accepted": 15,
+          "reports_accepted": 16,
           "reports_total": 44,
           "reports_in_progress": null,
-          "last_accepted_report_date": "2024-08-11T16:49:33Z",
+          "last_accepted_report_date": "2027-01-01T21:58:18Z",
           "avg_first_response_seconds": 83.446422,
-          "avg_decision_seconds": 194753.2513615,
+          "avg_decision_seconds": 267531.798167,
           "avg_reward_assignment_seconds": null,
           "rewards": {
             "rub": {

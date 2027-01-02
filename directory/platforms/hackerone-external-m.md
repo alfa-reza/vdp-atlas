@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **322 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **322 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>M*Modal</strong> · unverified external ref</summary>
@@ -13,6 +13,7 @@
 - Country: GLOBAL (domain)
 - External program handle: m_modal
 - External program ID: 7024
+- Offers rewards: no
 - Team ID: 12503
 
 </details>
@@ -25,6 +26,7 @@
 - Country: GLOBAL (domain)
 - External program handle: m-audio
 - External program ID: 4958
+- Offers rewards: no
 - Team ID: 9193
 
 </details>
@@ -37,6 +39,7 @@
 - Country: RU (domain)
 - External program handle: m_video
 - External program ID: 6132
+- Offers rewards: no
 - Team ID: 11296
 
 </details>
@@ -49,6 +52,7 @@
 - Country: GLOBAL (domain)
 - External program handle: m3_europe
 - External program ID: 6463
+- Offers rewards: no
 - Team ID: 11637
 
 </details>
@@ -61,6 +65,7 @@
 - Country: GR (domain)
 - External program handle: m_ri_nn_
 - External program ID: 4256
+- Offers rewards: no
 - Team ID: 8109
 
 </details>
@@ -75,6 +80,7 @@
 - Country: GLOBAL (domain)
 - External program handle: matest32198
 - External program ID: 8270
+- Offers rewards: yes
 - Team ID: 114097
 
 </details>
@@ -87,6 +93,7 @@
 - Country: CN (domain)
 - External program handle: maanshaniron26steelc
 - External program ID: 3063
+- Offers rewards: no
 - Team ID: 5965
 
 </details>
@@ -99,6 +106,7 @@
 - Country: GLOBAL (domain)
 - External program handle: macate_group
 - External program ID: 5968
+- Offers rewards: no
 - Team ID: 11086
 
 </details>
@@ -111,6 +119,7 @@
 - Country: GLOBAL (domain)
 - External program handle: macquariegroup
 - External program ID: 3064
+- Offers rewards: no
 - Team ID: 5966
 
 </details>
@@ -123,6 +132,7 @@
 - Country: GB (domain)
 - External program handle: macworld_uk
 - External program ID: 6312
+- Offers rewards: no
 - Team ID: 11486
 
 </details>
@@ -135,6 +145,7 @@
 - Country: GLOBAL (domain)
 - External program handle: macy
 - External program ID: 3065
+- Offers rewards: no
 - Team ID: 5967
 
 </details>
@@ -147,6 +158,7 @@
 - Country: GLOBAL (domain)
 - External program handle: made-com
 - External program ID: 6611
+- Offers rewards: no
 - Team ID: 11801
 
 </details>
@@ -159,6 +171,7 @@
 - Country: GLOBAL (domain)
 - External program handle: maersk_drilling
 - External program ID: 7115
+- Offers rewards: no
 - Team ID: 12645
 
 </details>
@@ -171,6 +184,7 @@
 - Country: GLOBAL (domain)
 - External program handle: maersk
 - External program ID: 3066
+- Offers rewards: no
 - Team ID: 5968
 
 </details>
@@ -183,6 +197,7 @@
 - Country: GLOBAL (domain)
 - External program handle: magazines_com
 - External program ID: 6909
+- Offers rewards: no
 - Team ID: 12377
 
 </details>
@@ -195,6 +210,7 @@
 - Country: GLOBAL (domain)
 - External program handle: magicbricks
 - External program ID: 4262
+- Offers rewards: no
 - Team ID: 8115
 
 </details>
@@ -210,7 +226,9 @@
 - Country: GLOBAL (domain)
 - External program handle: magix
 - External program ID: 190
+- Offers rewards: no
 - Team ID: 1997
+- Thanks URL: http://research.magix.com/
 
 </details>
 
@@ -222,6 +240,7 @@
 - Country: GLOBAL (domain)
 - External program handle: magnaint
 - External program ID: 3067
+- Offers rewards: no
 - Team ID: 5969
 
 </details>
@@ -234,6 +253,7 @@
 - Country: RU (domain)
 - External program handle: magnitinfo
 - External program ID: 3068
+- Offers rewards: no
 - Team ID: 5970
 
 </details>
@@ -246,6 +266,7 @@
 - Country: RU (domain)
 - External program handle: mmk2
 - External program ID: 3069
+- Offers rewards: no
 - Team ID: 5971
 
 </details>
@@ -258,6 +279,7 @@
 - Country: GLOBAL (domain)
 - External program handle: magnr
 - External program ID: 7195
+- Offers rewards: no
 - Team ID: 12782
 
 </details>
@@ -270,6 +292,7 @@
 - Country: GLOBAL (domain)
 - External program handle: magoosh
 - External program ID: 7211
+- Offers rewards: no
 - Team ID: 12804
 
 </details>
@@ -282,6 +305,7 @@
 - Country: GLOBAL (domain)
 - External program handle: magzter
 - External program ID: 5576
+- Offers rewards: no
 - Team ID: 10272
 
 </details>
@@ -297,7 +321,9 @@
 - Country: GLOBAL (domain)
 - External program handle: mahara
 - External program ID: 235
+- Offers rewards: no
 - Team ID: 2038
+- Thanks URL: https://wiki.mahara.org/index.php/Contributors#Security_Researchers
 
 </details>
 
@@ -309,6 +335,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mahindrarise
 - External program ID: 3070
+- Offers rewards: no
 - Team ID: 5972
 
 </details>
@@ -321,6 +348,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mahindra_logistics
 - External program ID: 7416
+- Offers rewards: no
 - Team ID: 13116
 
 </details>
@@ -333,6 +361,7 @@
 - Country: TW (domain)
 - External program handle: formosapetrochemicalco
 - External program ID: 3071
+- Offers rewards: no
 - Team ID: 5973
 
 </details>
@@ -346,6 +375,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mail-com
 - External program ID: 4503
+- Offers rewards: no
 - Team ID: 8464
 
 </details>
@@ -357,6 +387,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mailchimp
 - External program ID: 151
+- Offers rewards: no
 - Team ID: 228
 
 </details>
@@ -369,6 +400,7 @@
 - Country: GLOBAL (domain)
 - External program handle: major_league_gaming
 - External program ID: 7684
+- Offers rewards: no
 - Team ID: 13682
 
 </details>
@@ -381,6 +413,7 @@
 - Country: GLOBAL (domain)
 - External program handle: majorgeeks
 - External program ID: 6450
+- Offers rewards: no
 - Team ID: 11624
 
 </details>
@@ -393,6 +426,7 @@
 - Country: GLOBAL (domain)
 - External program handle: make_up_first_school
 - External program ID: 6854
+- Offers rewards: no
 - Team ID: 12241
 
 </details>
@@ -407,7 +441,9 @@
 - Country: GLOBAL (domain)
 - External program handle: makemytrip
 - External program ID: 6064
+- Offers rewards: yes
 - Team ID: 11228
+- Thanks URL: https://www.makemytrip.com/pwa/hlp/v3/bugbounty/
 
 </details>
 
@@ -419,6 +455,7 @@
 - Country: GLOBAL (domain)
 - External program handle: maker_media
 - External program ID: 7234
+- Offers rewards: no
 - Team ID: 12838
 
 </details>
@@ -431,6 +468,7 @@
 - Country: JP (domain)
 - External program handle: makita
 - External program ID: 3943
+- Offers rewards: no
 - Team ID: 7370
 
 </details>
@@ -443,6 +481,7 @@
 - Country: GLOBAL (domain)
 - External program handle: malaga_com
 - External program ID: 7718
+- Offers rewards: no
 - Team ID: 13731
 
 </details>
@@ -455,6 +494,7 @@
 - Country: ZA (domain)
 - External program handle: mama_money_27
 - External program ID: 4883
+- Offers rewards: no
 - Team ID: 9053
 
 </details>
@@ -467,6 +507,7 @@
 - Country: RU (domain)
 - External program handle: mamba
 - External program ID: 5822
+- Offers rewards: no
 - Team ID: 10802
 
 </details>
@@ -479,6 +520,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mamp
 - External program ID: 6817
+- Offers rewards: no
 - Team ID: 12175
 
 </details>
@@ -491,6 +533,7 @@
 - Country: RU (domain)
 - External program handle: manacost
 - External program ID: 7520
+- Offers rewards: no
 - Team ID: 13302
 
 </details>
@@ -503,6 +546,7 @@
 - Country: GLOBAL (domain)
 - External program handle: management_science_associ
 - External program ID: 5987
+- Offers rewards: no
 - Team ID: 11120
 
 </details>
@@ -517,7 +561,9 @@
 - Country: GLOBAL (domain)
 - External program handle: managewp
 - External program ID: 96
+- Offers rewards: yes
 - Team ID: 1907
+- Thanks URL: https://managewp.com/white-hat-reward
 
 </details>
 
@@ -529,6 +575,7 @@
 - Country: GB (domain)
 - External program handle: manchester_evening_news
 - External program ID: 6461
+- Offers rewards: no
 - Team ID: 11635
 
 </details>
@@ -541,6 +588,7 @@
 - Country: BR (domain)
 - External program handle: mandiccloudsolutions
 - External program ID: 4603
+- Offers rewards: no
 - Team ID: 8613
 
 </details>
@@ -553,6 +601,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mandrill
 - External program ID: 5483
+- Offers rewards: no
 - Team ID: 10125
 
 </details>
@@ -565,6 +614,7 @@
 - Country: GLOBAL (domain)
 - External program handle: manga_park
 - External program ID: 6426
+- Offers rewards: no
 - Team ID: 11600
 
 </details>
@@ -577,6 +627,7 @@
 - Country: GLOBAL (domain)
 - External program handle: manifestly
 - External program ID: 5600
+- Offers rewards: no
 - Team ID: 10310
 
 </details>
@@ -589,6 +640,7 @@
 - Country: GLOBAL (domain)
 - External program handle: manorama_online
 - External program ID: 6149
+- Offers rewards: no
 - Team ID: 11313
 
 </details>
@@ -601,6 +653,7 @@
 - Country: GLOBAL (domain)
 - External program handle: manpowergroup
 - External program ID: 3072
+- Offers rewards: no
 - Team ID: 5974
 
 </details>
@@ -614,6 +667,7 @@
 - Country: GLOBAL (domain)
 - External program handle: manulife
 - External program ID: 8100
+- Offers rewards: no
 - Team ID: 46766
 
 </details>
@@ -626,6 +680,7 @@
 - Country: GLOBAL (domain)
 - External program handle: maps_of_world
 - External program ID: 6486
+- Offers rewards: no
 - Team ID: 11660
 
 </details>
@@ -638,6 +693,7 @@
 - Country: GLOBAL (domain)
 - External program handle: maps_me
 - External program ID: 6714
+- Offers rewards: no
 - Team ID: 12018
 
 </details>
@@ -650,6 +706,7 @@
 - Country: CZ (domain)
 - External program handle: mapy_cz
 - External program ID: 6253
+- Offers rewards: no
 - Team ID: 11418
 
 </details>
@@ -663,6 +720,7 @@
 - Org type: education
 - External program handle: mar_baselios_college_of_e
 - External program ID: 4270
+- Offers rewards: no
 - Team ID: 8144
 
 </details>
@@ -675,6 +733,7 @@
 - Country: GLOBAL (domain)
 - External program handle: marapets
 - External program ID: 7506
+- Offers rewards: no
 - Team ID: 13274
 
 </details>
@@ -687,6 +746,7 @@
 - Country: GLOBAL (domain)
 - External program handle: marathonoil
 - External program ID: 3074
+- Offers rewards: no
 - Team ID: 5976
 
 </details>
@@ -699,6 +759,7 @@
 - Country: GLOBAL (domain)
 - External program handle: marathonpetroco
 - External program ID: 3075
+- Offers rewards: no
 - Team ID: 5977
 
 </details>
@@ -711,6 +772,7 @@
 - Country: GLOBAL (domain)
 - External program handle: marca_com
 - External program ID: 4522
+- Offers rewards: no
 - Team ID: 8492
 
 </details>
@@ -726,6 +788,7 @@
 - Org type: government
 - External program handle: maricopa_county
 - External program ID: 7975
+- Offers rewards: no
 - Team ID: 41462
 
 </details>
@@ -738,6 +801,7 @@
 - Country: FR (domain)
 - External program handle: marie_claire
 - External program ID: 6574
+- Offers rewards: no
 - Team ID: 11748
 
 </details>
@@ -750,6 +814,7 @@
 - Country: NL (domain)
 - External program handle: marinebedrijf
 - External program ID: 5392
+- Offers rewards: no
 - Team ID: 9940
 
 </details>
@@ -762,6 +827,7 @@
 - Country: GLOBAL (domain)
 - External program handle: market_analyst
 - External program ID: 4659
+- Offers rewards: no
 - Team ID: 8699
 
 </details>
@@ -774,6 +840,7 @@
 - Country: GLOBAL (domain)
 - External program handle: marketwatch
 - External program ID: 6068
+- Offers rewards: no
 - Team ID: 11232
 
 </details>
@@ -786,6 +853,7 @@
 - Country: GLOBAL (domain)
 - External program handle: markit
 - External program ID: 5424
+- Offers rewards: no
 - Team ID: 10011
 
 </details>
@@ -798,6 +866,7 @@
 - Country: GLOBAL (domain)
 - External program handle: markmonitor
 - External program ID: 4647
+- Offers rewards: no
 - Team ID: 8685
 
 </details>
@@ -810,6 +879,7 @@
 - Country: GLOBAL (domain)
 - External program handle: marmiton_org
 - External program ID: 6166
+- Offers rewards: no
 - Team ID: 11330
 
 </details>
@@ -822,6 +892,7 @@
 - Country: GLOBAL (domain)
 - External program handle: marriage-com
 - External program ID: 4559
+- Offers rewards: no
 - Team ID: 8546
 
 </details>
@@ -834,6 +905,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mmcglobal
 - External program ID: 3078
+- Offers rewards: no
 - Team ID: 5980
 
 </details>
@@ -846,6 +918,7 @@
 - Country: GLOBAL (domain)
 - External program handle: marshall_wace
 - External program ID: 5633
+- Offers rewards: no
 - Team ID: 10374
 
 </details>
@@ -858,6 +931,7 @@
 - Country: JP (domain)
 - External program handle: marubeni
 - External program ID: 3944
+- Offers rewards: no
 - Team ID: 7371
 
 </details>
@@ -870,6 +944,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mascocareers
 - External program ID: 3079
+- Offers rewards: no
 - Team ID: 5981
 
 </details>
@@ -882,6 +957,7 @@
 - Country: GLOBAL (domain)
 - External program handle: maserati
 - External program ID: 5412
+- Offers rewards: no
 - Team ID: 9990
 
 </details>
@@ -894,6 +970,7 @@
 - Country: GLOBAL (domain)
 - External program handle: masergy
 - External program ID: 5714
+- Offers rewards: no
 - Team ID: 10524
 
 </details>
@@ -906,6 +983,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mashable
 - External program ID: 4953
+- Offers rewards: no
 - Team ID: 9181
 
 </details>
@@ -918,6 +996,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mashreqtweets
 - External program ID: 3080
+- Offers rewards: no
 - Team ID: 5982
 
 </details>
@@ -933,7 +1012,9 @@
 - Org type: education
 - External program handle: mit
 - External program ID: 4482
+- Offers rewards: yes
 - Team ID: 8438
+- Thanks URL: https://bounty.mit.edu/#leaderboard
 
 </details>
 
@@ -945,6 +1026,7 @@
 - Country: GLOBAL (domain)
 - External program handle: massdrop
 - External program ID: 7170
+- Offers rewards: no
 - Team ID: 12749
 
 </details>
@@ -957,6 +1039,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mataharimall_com
 - External program ID: 4211
+- Offers rewards: no
 - Team ID: 8023
 
 </details>
@@ -971,6 +1054,7 @@
 - Country: GLOBAL (domain)
 - External program handle: match
 - External program ID: 5537
+- Offers rewards: yes
 - Team ID: 9633
 
 </details>
@@ -982,6 +1066,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mateco_eu
 - External program ID: 8073
+- Offers rewards: no
 - Team ID: 45529
 
 </details>
@@ -994,6 +1079,7 @@
 - Country: GLOBAL (domain)
 - External program handle: matrix_solutions
 - External program ID: 7146
+- Offers rewards: no
 - Team ID: 12716
 
 </details>
@@ -1006,6 +1092,7 @@
 - Country: DE (domain)
 - External program handle: max_planck_society_for_th
 - External program ID: 7231
+- Offers rewards: no
 - Team ID: 12833
 
 </details>
@@ -1018,6 +1105,7 @@
 - Country: GLOBAL (domain)
 - External program handle: maximic
 - External program ID: 3082
+- Offers rewards: no
 - Team ID: 5984
 
 </details>
@@ -1030,6 +1118,7 @@
 - Country: MY (domain)
 - External program handle: maxiscomms
 - External program ID: 3083
+- Offers rewards: no
 - Team ID: 5985
 
 </details>
@@ -1042,6 +1131,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mymaybank
 - External program ID: 3084
+- Offers rewards: no
 - Team ID: 5986
 
 </details>
@@ -1054,6 +1144,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mayo-clinic-rochester
 - External program ID: 5179
+- Offers rewards: no
 - Team ID: 9573
 
 </details>
@@ -1066,6 +1157,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mayor_gavin_newsom
 - External program ID: 7055
+- Offers rewards: no
 - Team ID: 12548
 
 </details>
@@ -1078,6 +1170,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mazda_motor_corporation
 - External program ID: 7453
+- Offers rewards: no
 - Team ID: 13175
 
 </details>
@@ -1090,6 +1183,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mbc1
 - External program ID: 5421
+- Offers rewards: no
 - Team ID: 10005
 
 </details>
@@ -1102,6 +1196,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mbtagifts
 - External program ID: 5810
+- Offers rewards: no
 - Team ID: 10783
 
 </details>
@@ -1114,6 +1209,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mcafee_secure
 - External program ID: 7621
+- Offers rewards: no
 - Team ID: 13568
 
 </details>
@@ -1126,6 +1222,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mccormickspices
 - External program ID: 3085
+- Offers rewards: no
 - Team ID: 5987
 
 </details>
@@ -1138,6 +1235,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mcdonald_s
 - External program ID: 4492
+- Offers rewards: no
 - Team ID: 8448
 
 </details>
@@ -1150,6 +1248,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mhfi
 - External program ID: 3087
+- Offers rewards: no
 - Team ID: 5989
 
 </details>
@@ -1162,6 +1261,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mckesson_ext
 - External program ID: 3088
+- Offers rewards: no
 - Team ID: 5990
 
 </details>
@@ -1176,6 +1276,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mckinsey-company
 - External program ID: 5648
+- Offers rewards: no
 - Team ID: 10392
 
 </details>
@@ -1188,6 +1289,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mcs_training
 - External program ID: 7319
+- Offers rewards: no
 - Team ID: 12977
 
 </details>
@@ -1200,6 +1302,7 @@
 - Country: GLOBAL (domain)
 - External program handle: meadjohnson
 - External program ID: 3089
+- Offers rewards: no
 - Team ID: 5991
 
 </details>
@@ -1212,6 +1315,7 @@
 - Country: GLOBAL (domain)
 - External program handle: westrockco
 - External program ID: 3090
+- Offers rewards: no
 - Team ID: 5992
 
 </details>
@@ -1225,6 +1329,7 @@
 - Org type: government
 - External program handle: meb
 - External program ID: 6851
+- Offers rewards: no
 - Team ID: 12233
 
 </details>
@@ -1237,6 +1342,7 @@
 - Country: GLOBAL (domain)
 - External program handle: med-bay
 - External program ID: 7030
+- Offers rewards: no
 - Team ID: 12510
 
 </details>
@@ -1250,6 +1356,7 @@
 - Country: GLOBAL (domain)
 - External program handle: media_markt
 - External program ID: 6837
+- Offers rewards: no
 - Team ID: 12214
 
 </details>
@@ -1262,6 +1369,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mediacom_communications
 - External program ID: 7713
+- Offers rewards: no
 - Team ID: 13725
 
 </details>
@@ -1274,6 +1382,7 @@
 - Country: IT (domain)
 - External program handle: mediaset_sp_a
 - External program ID: 5998
+- Offers rewards: no
 - Team ID: 11146
 
 </details>
@@ -1288,7 +1397,9 @@
 - Country: GLOBAL (domain)
 - External program handle: mediatek
 - External program ID: 8194
+- Offers rewards: no
 - Team ID: 54772
+- Thanks URL: https://corp.mediatek.com/product-security-acknowledgements
 
 </details>
 
@@ -1302,6 +1413,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mediawiki
 - External program ID: 255
+- Offers rewards: no
 - Team ID: 2056
 
 </details>
@@ -1314,6 +1426,7 @@
 - Country: GLOBAL (domain)
 - External program handle: medicinenet
 - External program ID: 6176
+- Offers rewards: no
 - Team ID: 11340
 
 </details>
@@ -1326,6 +1439,7 @@
 - Country: IT (domain)
 - External program handle: mediobanca
 - External program ID: 3092
+- Offers rewards: no
 - Team ID: 5994
 
 </details>
@@ -1338,6 +1452,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mediolanum
 - External program ID: 3945
+- Offers rewards: no
 - Team ID: 7372
 
 </details>
@@ -1350,6 +1465,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mediotiempo
 - External program ID: 6345
+- Offers rewards: no
 - Team ID: 11519
 
 </details>
@@ -1362,6 +1478,7 @@
 - Country: JP (domain)
 - External program handle: medipalholdingscorporat
 - External program ID: 3093
+- Offers rewards: no
 - Team ID: 5995
 
 </details>
@@ -1374,6 +1491,7 @@
 - Country: FR (domain)
 - External program handle: medisite
 - External program ID: 6563
+- Offers rewards: no
 - Team ID: 11737
 
 </details>
@@ -1386,6 +1504,7 @@
 - Country: GLOBAL (domain)
 - External program handle: meditech
 - External program ID: 5737
+- Offers rewards: no
 - Team ID: 10583
 
 </details>
@@ -1401,7 +1520,9 @@
 - Country: GLOBAL (domain)
 - External program handle: medium
 - External program ID: 141
+- Offers rewards: no
 - Team ID: 50
+- Thanks URL: https://medium.com/humans.txt
 
 </details>
 
@@ -1413,6 +1534,7 @@
 - Country: GLOBAL (domain)
 - External program handle: medscape
 - External program ID: 6236
+- Offers rewards: no
 - Team ID: 11401
 
 </details>
@@ -1427,6 +1549,7 @@
 - Country: GLOBAL (domain)
 - External program handle: medtronic
 - External program ID: 2585
+- Offers rewards: no
 - Team ID: 5487
 
 </details>
@@ -1440,6 +1563,7 @@
 - Country: GLOBAL (domain)
 - External program handle: meetic
 - External program ID: 3809
+- Offers rewards: yes
 - Team ID: 7147
 
 </details>
@@ -1452,6 +1576,7 @@
 - Country: GLOBAL (domain)
 - External program handle: meetme
 - External program ID: 5042
+- Offers rewards: no
 - Team ID: 9341
 
 </details>
@@ -1464,6 +1589,7 @@
 - Country: TW (domain)
 - External program handle: megaholdings
 - External program ID: 3946
+- Offers rewards: no
 - Team ID: 7373
 
 </details>
@@ -1476,6 +1602,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mega_international
 - External program ID: 7458
+- Offers rewards: no
 - Team ID: 13182
 
 </details>
@@ -1491,6 +1618,7 @@
 - Country: NZ (domain)
 - External program handle: megaprivacy
 - External program ID: 187
+- Offers rewards: yes
 - Team ID: 1994
 
 </details>
@@ -1504,6 +1632,7 @@
 - Country: RU (domain)
 - External program handle: megafonru
 - External program ID: 3094
+- Offers rewards: no
 - Team ID: 5996
 
 </details>
@@ -1516,6 +1645,7 @@
 - Country: RU (domain)
 - External program handle: megagroup_russia
 - External program ID: 4790
+- Offers rewards: no
 - Team ID: 8893
 
 </details>
@@ -1528,6 +1658,7 @@
 - Country: GLOBAL (domain)
 - External program handle: meijiholdings
 - External program ID: 3095
+- Offers rewards: no
 - Team ID: 5997
 
 </details>
@@ -1539,6 +1670,7 @@
 - Country: GLOBAL (domain)
 - External program handle: meitu
 - External program ID: 8057
+- Offers rewards: no
 - Team ID: 43446
 
 </details>
@@ -1551,6 +1683,7 @@
 - Country: GLOBAL (domain)
 - External program handle: meizu
 - External program ID: 6645
+- Offers rewards: no
 - Team ID: 11876
 
 </details>
@@ -1563,6 +1696,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mcecareer
 - External program ID: 3096
+- Offers rewards: no
 - Team ID: 5998
 
 </details>
@@ -1578,7 +1712,9 @@
 - Country: GLOBAL (domain)
 - External program handle: meldium
 - External program ID: 172
+- Offers rewards: no
 - Team ID: 1980
+- Thanks URL: https://www.meldium.com/security_faq
 
 </details>
 
@@ -1590,6 +1726,7 @@
 - Country: GLOBAL (domain)
 - External program handle: memberium_-_wordpress_inf
 - External program ID: 7642
+- Offers rewards: no
 - Team ID: 13606
 
 </details>
@@ -1602,6 +1739,7 @@
 - Country: GLOBAL (domain)
 - External program handle: memecenter
 - External program ID: 6446
+- Offers rewards: no
 - Team ID: 11620
 
 </details>
@@ -1614,6 +1752,7 @@
 - Country: GLOBAL (domain)
 - External program handle: memrise
 - External program ID: 7521
+- Offers rewards: no
 - Team ID: 13304
 
 </details>
@@ -1627,7 +1766,9 @@
 - Country: GLOBAL (domain)
 - External program handle: menupages
 - External program ID: 7759
+- Offers rewards: no
 - Team ID: 14873
+- Thanks URL: https://hackerone.com/menupages/thanks
 
 </details>
 
@@ -1641,7 +1782,9 @@
 - Country: GLOBAL (domain)
 - External program handle: meraki
 - External program ID: 50
+- Offers rewards: yes
 - Team ID: 1866
+- Thanks URL: https://bugcrowd.com/ciscomeraki/hall-of-fame
 
 </details>
 
@@ -1653,6 +1796,7 @@
 - Country: PH (domain)
 - External program handle: manilaelectriccompany
 - External program ID: 3097
+- Offers rewards: no
 - Team ID: 5999
 
 </details>
@@ -1665,6 +1809,7 @@
 - Country: ES (domain)
 - External program handle: mercadona
 - External program ID: 7341
+- Offers rewards: no
 - Team ID: 13013
 
 </details>
@@ -1677,6 +1822,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mercedes-benz_espana
 - External program ID: 5057
+- Offers rewards: no
 - Team ID: 9373
 
 </details>
@@ -1689,6 +1835,7 @@
 - Country: TW (domain)
 - External program handle: 25e425b8258925e52595
 - External program ID: 3099
+- Offers rewards: no
 - Team ID: 6001
 
 </details>
@@ -1701,6 +1848,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mercury_news
 - External program ID: 6323
+- Offers rewards: no
 - Team ID: 11497
 
 </details>
@@ -1713,6 +1861,7 @@
 - Country: GLOBAL (domain)
 - External program handle: merdeka
 - External program ID: 6125
+- Offers rewards: no
 - Team ID: 11289
 
 </details>
@@ -1725,6 +1874,7 @@
 - Country: GLOBAL (domain)
 - External program handle: meridianlink
 - External program ID: 5350
+- Offers rewards: no
 - Team ID: 9876
 
 </details>
@@ -1737,6 +1887,7 @@
 - Country: GLOBAL (domain)
 - External program handle: meritnation_com
 - External program ID: 5690
+- Offers rewards: no
 - Team ID: 10468
 
 </details>
@@ -1749,6 +1900,7 @@
 - Country: GLOBAL (domain)
 - External program handle: meritzgroup
 - External program ID: 3947
+- Offers rewards: no
 - Team ID: 7374
 
 </details>
@@ -1761,6 +1913,7 @@
 - Country: GLOBAL (domain)
 - External program handle: merlin_entertainments_plc
 - External program ID: 7239
+- Offers rewards: no
 - Team ID: 12845
 
 </details>
@@ -1774,6 +1927,7 @@
 - Org type: education
 - External program handle: mertons_australia
 - External program ID: 4998
+- Offers rewards: no
 - Team ID: 9236
 
 </details>
@@ -1786,6 +1940,7 @@
 - Country: GLOBAL (domain)
 - External program handle: metacert-security
 - External program ID: 7193
+- Offers rewards: no
 - Team ID: 12779
 
 </details>
@@ -1797,6 +1952,7 @@
 - Country: GLOBAL (domain)
 - External program handle: metago
 - External program ID: 8004
+- Offers rewards: no
 - Team ID: 42347
 
 </details>
@@ -1809,6 +1965,7 @@
 - Country: GLOBAL (domain)
 - External program handle: metallurgicalcorporation
 - External program ID: 3100
+- Offers rewards: no
 - Team ID: 6002
 
 </details>
@@ -1820,6 +1977,7 @@
 - Country: GLOBAL (domain)
 - External program handle: metaswitch
 - External program ID: 7963
+- Offers rewards: no
 - Team ID: 37112
 
 </details>
@@ -1832,6 +1990,7 @@
 - Country: GLOBAL (domain)
 - External program handle: metcashltd
 - External program ID: 3101
+- Offers rewards: no
 - Team ID: 6003
 
 </details>
@@ -1844,6 +2003,7 @@
 - Country: IT (domain)
 - External program handle: meteo_it
 - External program ID: 6472
+- Offers rewards: no
 - Team ID: 11646
 
 </details>
@@ -1855,6 +2015,7 @@
 - Country: GLOBAL (domain)
 - External program handle: meteor
 - External program ID: 4339
+- Offers rewards: no
 - Team ID: 166
 
 </details>
@@ -1867,6 +2028,7 @@
 - Country: GLOBAL (domain)
 - External program handle: metlife
 - External program ID: 3102
+- Offers rewards: no
 - Team ID: 6004
 
 </details>
@@ -1879,6 +2041,7 @@
 - Country: GLOBAL (domain)
 - External program handle: metricstream
 - External program ID: 5512
+- Offers rewards: no
 - Team ID: 10175
 
 </details>
@@ -1891,6 +2054,7 @@
 - Country: CA (domain)
 - External program handle: metroontario
 - External program ID: 3103
+- Offers rewards: no
 - Team ID: 6005
 
 </details>
@@ -1903,6 +2067,7 @@
 - Country: DE (domain)
 - External program handle: mglmetrogrouplogistics
 - External program ID: 3104
+- Offers rewards: no
 - Team ID: 6006
 
 </details>
@@ -1915,6 +2080,7 @@
 - Country: GLOBAL (domain)
 - External program handle: metromile
 - External program ID: 5199
+- Offers rewards: no
 - Team ID: 9616
 
 </details>
@@ -1927,6 +2093,7 @@
 - Country: FR (domain)
 - External program handle: metronews
 - External program ID: 6266
+- Offers rewards: no
 - Team ID: 11431
 
 </details>
@@ -1939,6 +2106,7 @@
 - Country: PH (domain)
 - External program handle: metropolitanbanktrust
 - External program ID: 3105
+- Offers rewards: no
 - Team ID: 6007
 
 </details>
@@ -1951,6 +2119,7 @@
 - Country: GLOBAL (domain)
 - External program handle: metsogroup
 - External program ID: 3106
+- Offers rewards: no
 - Team ID: 6008
 
 </details>
@@ -1963,6 +2132,7 @@
 - Country: IT (domain)
 - External program handle: mf_labs
 - External program ID: 7153
+- Offers rewards: no
 - Team ID: 12729
 
 </details>
@@ -1975,6 +2145,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mgmresortsintl
 - External program ID: 3107
+- Offers rewards: no
 - Team ID: 6009
 
 </details>
@@ -1987,6 +2158,7 @@
 - Country: GLOBAL (domain)
 - External program handle: michaelkors
 - External program ID: 3108
+- Offers rewards: no
 - Team ID: 6010
 
 </details>
@@ -1999,6 +2171,7 @@
 - Country: GLOBAL (domain)
 - External program handle: michelin
 - External program ID: 3109
+- Offers rewards: no
 - Team ID: 6011
 
 </details>
@@ -2011,6 +2184,7 @@
 - Country: GLOBAL (domain)
 - External program handle: microfocus
 - External program ID: 4050
+- Offers rewards: no
 - Team ID: 7526
 
 </details>
@@ -2023,6 +2197,7 @@
 - Country: GLOBAL (domain)
 - External program handle: microchiptech
 - External program ID: 3110
+- Offers rewards: no
 - Team ID: 6012
 
 </details>
@@ -2035,6 +2210,7 @@
 - Country: GLOBAL (domain)
 - External program handle: micromarketmonitor
 - External program ID: 5547
+- Offers rewards: no
 - Team ID: 10236
 
 </details>
@@ -2047,6 +2223,7 @@
 - Country: GLOBAL (domain)
 - External program handle: microntech
 - External program ID: 3111
+- Offers rewards: no
 - Team ID: 6013
 
 </details>
@@ -2059,6 +2236,7 @@
 - Country: GLOBAL (domain)
 - External program handle: micros-systems
 - External program ID: 5630
+- Offers rewards: no
 - Team ID: 10369
 
 </details>
@@ -2071,6 +2249,7 @@
 - Country: GLOBAL (domain)
 - External program handle: microworkers
 - External program ID: 7445
+- Offers rewards: no
 - Team ID: 13164
 
 </details>
@@ -2085,7 +2264,9 @@
 - Country: GLOBAL (domain)
 - External program handle: midas
 - External program ID: 5733
+- Offers rewards: no
 - Team ID: 10573
+- Thanks URL: https://security.midas.network/credits
 
 </details>
 
@@ -2098,6 +2279,7 @@
 - Org type: education
 - External program handle: middle-tennessee-state-un
 - External program ID: 4539
+- Offers rewards: no
 - Team ID: 8519
 
 </details>
@@ -2110,6 +2292,7 @@
 - Country: CN (domain)
 - External program handle: midea
 - External program ID: 3112
+- Offers rewards: no
 - Team ID: 6014
 
 </details>
@@ -2122,6 +2305,7 @@
 - Country: GLOBAL (domain)
 - External program handle: migme
 - External program ID: 5834
+- Offers rewards: no
 - Team ID: 10835
 
 </details>
@@ -2134,6 +2318,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mike_holt
 - External program ID: 7090
+- Offers rewards: no
 - Team ID: 12613
 
 </details>
@@ -2146,6 +2331,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mikrotik
 - External program ID: 5071
+- Offers rewards: no
 - Team ID: 9394
 
 </details>
@@ -2158,6 +2344,7 @@
 - Country: GLOBAL (domain)
 - External program handle: milesight
 - External program ID: 4088
+- Offers rewards: no
 - Team ID: 7776
 
 </details>
@@ -2171,6 +2358,7 @@
 - Org type: education
 - External program handle: military_institute_of_sci
 - External program ID: 4514
+- Offers rewards: no
 - Team ID: 8482
 
 </details>
@@ -2183,6 +2371,7 @@
 - Country: GLOBAL (domain)
 - External program handle: military_com
 - External program ID: 6457
+- Offers rewards: no
 - Team ID: 11631
 
 </details>
@@ -2195,6 +2384,7 @@
 - Country: GLOBAL (domain)
 - External program handle: millenium
 - External program ID: 6806
+- Offers rewards: no
 - Team ID: 12155
 
 </details>
@@ -2207,6 +2397,7 @@
 - Country: PT (domain)
 - External program handle: maismillennium
 - External program ID: 3113
+- Offers rewards: no
 - Team ID: 6015
 
 </details>
@@ -2219,6 +2410,7 @@
 - Country: GLOBAL (domain)
 - External program handle: millicom
 - External program ID: 3114
+- Offers rewards: no
 - Team ID: 6016
 
 </details>
@@ -2230,6 +2422,7 @@
 - Country: GLOBAL (domain)
 - External program handle: millicom_da
 - External program ID: 8137
+- Offers rewards: no
 - Team ID: 50693
 
 </details>
@@ -2242,6 +2435,7 @@
 - Country: TR (domain)
 - External program handle: milliyet
 - External program ID: 6044
+- Offers rewards: no
 - Team ID: 11208
 
 </details>
@@ -2254,6 +2448,7 @@
 - Country: GLOBAL (domain)
 - External program handle: milsoft_utility_solutions
 - External program ID: 5342
+- Offers rewards: no
 - Team ID: 9864
 
 </details>
@@ -2266,6 +2461,7 @@
 - Country: GLOBAL (domain)
 - External program handle: milwaukee_journal_sentine
 - External program ID: 6448
+- Offers rewards: no
 - Team ID: 11622
 
 </details>
@@ -2280,6 +2476,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mimecast
 - External program ID: 8146
+- Offers rewards: no
 - Team ID: 51457
 
 </details>
@@ -2292,6 +2489,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mindflyte
 - External program ID: 7496
+- Offers rewards: no
 - Team ID: 13257
 
 </details>
@@ -2304,6 +2502,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mindsdotcom
 - External program ID: 7851
+- Offers rewards: no
 - Team ID: 20999
 
 </details>
@@ -2316,6 +2515,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mine_safety_and_health_ne
 - External program ID: 5988
+- Offers rewards: no
 - Team ID: 11121
 
 </details>
@@ -2328,6 +2528,7 @@
 - Country: GLOBAL (domain)
 - External program handle: minecraft
 - External program ID: 4427
+- Offers rewards: no
 - Team ID: 8351
 
 </details>
@@ -2340,6 +2541,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mineplex
 - External program ID: 5024
+- Offers rewards: no
 - Team ID: 9295
 
 </details>
@@ -2352,6 +2554,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mingpaool
 - External program ID: 6541
+- Offers rewards: no
 - Team ID: 11715
 
 </details>
@@ -2364,6 +2567,7 @@
 - Country: BR (domain)
 - External program handle: minha_vida
 - External program ID: 6465
+- Offers rewards: no
 - Team ID: 11639
 
 </details>
@@ -2376,6 +2580,7 @@
 - Country: GLOBAL (domain)
 - External program handle: miniclip_oldanddead
 - External program ID: 4112
+- Offers rewards: no
 - Team ID: 7848
 
 </details>
@@ -2389,6 +2594,7 @@
 - Org type: government
 - External program handle: ministerio_del_interior
 - External program ID: 5549
+- Offers rewards: no
 - Team ID: 10238
 
 </details>
@@ -2402,6 +2608,7 @@
 - Org type: government
 - External program handle: ministerio_del_interior_o
 - External program ID: 5548
+- Offers rewards: no
 - Team ID: 10237
 
 </details>
@@ -2414,6 +2621,7 @@
 - Country: GE (domain)
 - External program handle: ministry_of_finance_of_ge
 - External program ID: 5019
+- Offers rewards: no
 - Team ID: 9274
 
 </details>
@@ -2427,6 +2635,7 @@
 - Org type: government
 - External program handle: ministerio_da_fazenda
 - External program ID: 6187
+- Offers rewards: no
 - Team ID: 11351
 
 </details>
@@ -2439,6 +2648,7 @@
 - Country: CN (domain)
 - External program handle: minmetals
 - External program ID: 3948
+- Offers rewards: no
 - Team ID: 7375
 
 </details>
@@ -2451,6 +2661,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mios
 - External program ID: 4552
+- Offers rewards: no
 - Team ID: 8535
 
 </details>
@@ -2463,6 +2674,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mirchifun
 - External program ID: 6751
+- Offers rewards: no
 - Team ID: 12077
 
 </details>
@@ -2475,6 +2687,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mirrorcreator
 - External program ID: 6838
+- Offers rewards: no
 - Team ID: 12215
 
 </details>
@@ -2487,6 +2700,7 @@
 - Country: RU (domain)
 - External program handle: mirtesen_ru
 - External program ID: 6203
+- Offers rewards: no
 - Team ID: 11367
 
 </details>
@@ -2499,6 +2713,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mirvac
 - External program ID: 6950
+- Offers rewards: no
 - Team ID: 12423
 
 </details>
@@ -2511,6 +2726,7 @@
 - Country: MY (domain)
 - External program handle: miscberhad
 - External program ID: 3115
+- Offers rewards: no
 - Team ID: 6017
 
 </details>
@@ -2524,6 +2740,7 @@
 - Org type: education
 - External program handle: misr_university_for_scien
 - External program ID: 5718
+- Offers rewards: no
 - Team ID: 10540
 
 </details>
@@ -2536,6 +2753,7 @@
 - Country: JP (domain)
 - External program handle: mitsubishichemicaleurop
 - External program ID: 3116
+- Offers rewards: no
 - Team ID: 6018
 
 </details>
@@ -2548,6 +2766,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mitsubishicorporation
 - External program ID: 3117
+- Offers rewards: no
 - Team ID: 6019
 
 </details>
@@ -2560,6 +2779,7 @@
 - Country: JP (domain)
 - External program handle: mitsubishiestatecoltd
 - External program ID: 3118
+- Offers rewards: no
 - Team ID: 6020
 
 </details>
@@ -2572,6 +2792,7 @@
 - Country: JP (domain)
 - External program handle: mhiheavyindustriescol
 - External program ID: 3119
+- Offers rewards: no
 - Team ID: 6021
 
 </details>
@@ -2584,6 +2805,7 @@
 - Country: JP (domain)
 - External program handle: mitsubishimaterials
 - External program ID: 3949
+- Offers rewards: no
 - Team ID: 7376
 
 </details>
@@ -2596,6 +2818,7 @@
 - Country: JP (domain)
 - External program handle: mitsubishimotors
 - External program ID: 3950
+- Offers rewards: no
 - Team ID: 7377
 
 </details>
@@ -2608,6 +2831,7 @@
 - Country: JP (domain)
 - External program handle: mitsubishiufjtrustinte
 - External program ID: 3120
+- Offers rewards: no
 - Team ID: 6022
 
 </details>
@@ -2620,6 +2844,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mitsui26coaustralia
 - External program ID: 3121
+- Offers rewards: no
 - Team ID: 6023
 
 </details>
@@ -2632,6 +2857,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mitsuichemicalsgroup
 - External program ID: 3122
+- Offers rewards: no
 - Team ID: 6024
 
 </details>
@@ -2644,6 +2870,7 @@
 - Country: JP (domain)
 - External program handle: mitsuifudosan
 - External program ID: 3123
+- Offers rewards: no
 - Team ID: 6025
 
 </details>
@@ -2656,6 +2883,7 @@
 - Country: JP (domain)
 - External program handle: 208488459186003
 - External program ID: 3124
+- Offers rewards: no
 - Team ID: 6026
 
 </details>
@@ -2668,6 +2896,7 @@
 - Country: GLOBAL (domain)
 - External program handle: miui
 - External program ID: 4823
+- Offers rewards: no
 - Team ID: 8939
 
 </details>
@@ -2680,6 +2909,7 @@
 - Country: JP (domain)
 - External program handle: mizuhofinancialgroup
 - External program ID: 3125
+- Offers rewards: no
 - Team ID: 6027
 
 </details>
@@ -2692,6 +2922,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mjma3_com
 - External program ID: 4124
+- Offers rewards: no
 - Team ID: 7867
 
 </details>
@@ -2704,6 +2935,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mlb-advanced-media
 - External program ID: 4452
+- Offers rewards: no
 - Team ID: 8399
 
 </details>
@@ -2716,6 +2948,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mmiholdingslimited
 - External program ID: 3126
+- Offers rewards: no
 - Team ID: 6028
 
 </details>
@@ -2728,6 +2961,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mobikwik
 - External program ID: 5498
+- Offers rewards: no
 - Team ID: 10155
 
 </details>
@@ -2740,6 +2974,7 @@
 - Country: DE (domain)
 - External program handle: mobilede
 - External program ID: 6056
+- Offers rewards: no
 - Team ID: 11220
 
 </details>
@@ -2753,6 +2988,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mobileiron
 - External program ID: 8177
+- Offers rewards: yes
 - Team ID: 48850
 
 </details>
@@ -2765,6 +3001,7 @@
 - Country: SA (domain)
 - External program handle: mobily
 - External program ID: 3127
+- Offers rewards: no
 - Team ID: 6029
 
 </details>
@@ -2776,6 +3013,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mobisystems-android
 - External program ID: 8001
+- Offers rewards: no
 - Team ID: 42334
 
 </details>
@@ -2788,6 +3026,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mobrand
 - External program ID: 7540
+- Offers rewards: no
 - Team ID: 13337
 
 </details>
@@ -2800,6 +3039,7 @@
 - Country: GLOBAL (domain)
 - External program handle: modsecurity
 - External program ID: 4935
+- Offers rewards: no
 - Team ID: 9147
 
 </details>
@@ -2815,6 +3055,7 @@
 - Country: GLOBAL (domain)
 - External program handle: moduscsr
 - External program ID: 249
+- Offers rewards: no
 - Team ID: 2051
 
 </details>
@@ -2828,6 +3069,7 @@
 - Org type: education
 - External program handle: mohanlal_sukhadia_univers
 - External program ID: 4672
+- Offers rewards: no
 - Team ID: 8713
 
 </details>
@@ -2840,6 +3082,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mohawkindustries
 - External program ID: 3128
+- Offers rewards: no
 - Team ID: 6030
 
 </details>
@@ -2852,6 +3095,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mojim
 - External program ID: 6547
+- Offers rewards: no
 - Team ID: 11721
 
 </details>
@@ -2864,6 +3108,7 @@
 - Country: HU (domain)
 - External program handle: mymolo
 - External program ID: 3129
+- Offers rewards: no
 - Team ID: 6031
 
 </details>
@@ -2876,6 +3121,7 @@
 - Country: GLOBAL (domain)
 - External program handle: molex
 - External program ID: 7318
+- Offers rewards: no
 - Team ID: 12976
 
 </details>
@@ -2888,6 +3134,7 @@
 - Country: GLOBAL (domain)
 - External program handle: molodejj_tv
 - External program ID: 4858
+- Offers rewards: no
 - Team ID: 9004
 
 </details>
@@ -2900,6 +3147,7 @@
 - Country: GLOBAL (domain)
 - External program handle: molsoncoors
 - External program ID: 3130
+- Offers rewards: no
 - Team ID: 6032
 
 </details>
@@ -2912,6 +3160,7 @@
 - Country: GLOBAL (domain)
 - External program handle: momondo
 - External program ID: 4184
+- Offers rewards: no
 - Team ID: 7985
 
 </details>
@@ -2924,6 +3173,7 @@
 - Country: GLOBAL (domain)
 - External program handle: monaco_card
 - External program ID: 7900
+- Offers rewards: no
 - Team ID: 27991
 
 </details>
@@ -2936,6 +3186,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mondigroup
 - External program ID: 3132
+- Offers rewards: no
 - Team ID: 6034
 
 </details>
@@ -2948,6 +3199,7 @@
 - Country: RU (domain)
 - External program handle: moneta_ru
 - External program ID: 5602
+- Offers rewards: no
 - Team ID: 10316
 
 </details>
@@ -2960,6 +3212,7 @@
 - Country: PL (domain)
 - External program handle: money_pl
 - External program ID: 6338
+- Offers rewards: no
 - Team ID: 11512
 
 </details>
@@ -2972,6 +3225,7 @@
 - Country: GLOBAL (domain)
 - External program handle: moneycontrol
 - External program ID: 5683
+- Offers rewards: no
 - Team ID: 10453
 
 </details>
@@ -2984,6 +3238,7 @@
 - Country: GLOBAL (domain)
 - External program handle: moneysavingexpert_com
 - External program ID: 4461
+- Offers rewards: no
 - Team ID: 8415
 
 </details>
@@ -2996,6 +3251,7 @@
 - Country: GLOBAL (domain)
 - External program handle: moneysupermarket_com
 - External program ID: 6677
+- Offers rewards: no
 - Team ID: 11945
 
 </details>
@@ -3008,6 +3264,7 @@
 - Country: GLOBAL (domain)
 - External program handle: monkey_http_server
 - External program ID: 5882
+- Offers rewards: no
 - Team ID: 10934
 
 </details>
@@ -3020,6 +3277,7 @@
 - Country: GLOBAL (domain)
 - External program handle: monkeymedia
 - External program ID: 4285
+- Offers rewards: no
 - Team ID: 8159
 
 </details>
@@ -3032,6 +3290,7 @@
 - Country: GLOBAL (domain)
 - External program handle: monotaro_co
 - External program ID: 6313
+- Offers rewards: no
 - Team ID: 11487
 
 </details>
@@ -3044,6 +3303,7 @@
 - Country: GLOBAL (domain)
 - External program handle: monsantoco
 - External program ID: 3133
+- Offers rewards: no
 - Team ID: 6035
 
 </details>
@@ -3056,6 +3316,7 @@
 - Country: GLOBAL (domain)
 - External program handle: monsterbeveragecorporat
 - External program ID: 3134
+- Offers rewards: no
 - Team ID: 6036
 
 </details>
@@ -3068,6 +3329,7 @@
 - Country: GLOBAL (domain)
 - External program handle: monster_india
 - External program ID: 4551
+- Offers rewards: no
 - Team ID: 8534
 
 </details>
@@ -3081,6 +3343,7 @@
 - Org type: education
 - External program handle: montana_state_university
 - External program ID: 6956
+- Offers rewards: no
 - Team ID: 12429
 
 </details>
@@ -3093,6 +3356,7 @@
 - Country: PH (domain)
 - External program handle: montenegro_shipping_lines
 - External program ID: 7110
+- Offers rewards: no
 - Team ID: 12638
 
 </details>
@@ -3107,7 +3371,9 @@
 - Country: GLOBAL (domain)
 - External program handle: moodle
 - External program ID: 156
+- Offers rewards: no
 - Team ID: 1964
+- Thanks URL: https://moodle.org/security/
 
 </details>
 
@@ -3119,6 +3385,7 @@
 - Country: GLOBAL (domain)
 - External program handle: moodysratings
 - External program ID: 3135
+- Offers rewards: no
 - Team ID: 6037
 
 </details>
@@ -3131,6 +3398,7 @@
 - Country: GLOBAL (domain)
 - External program handle: morganstanley
 - External program ID: 3136
+- Offers rewards: no
 - Team ID: 6038
 
 </details>
@@ -3143,6 +3411,7 @@
 - Country: GLOBAL (domain)
 - External program handle: morpace
 - External program ID: 5114
+- Offers rewards: no
 - Team ID: 9473
 
 </details>
@@ -3155,6 +3424,7 @@
 - Country: GLOBAL (domain)
 - External program handle: morrisons
 - External program ID: 3137
+- Offers rewards: no
 - Team ID: 6039
 
 </details>
@@ -3168,7 +3438,9 @@
 - Country: GLOBAL (domain)
 - External program handle: morrtalsec
 - External program ID: 8239
+- Offers rewards: no
 - Team ID: 84432
+- Thanks URL: http://hackerone.com/morrtalsec/security/thanks
 
 </details>
 
@@ -3179,6 +3451,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mortaltestsec
 - External program ID: 8237
+- Offers rewards: no
 - Team ID: 84429
 
 </details>
@@ -3191,6 +3464,7 @@
 - Country: RU (domain)
 - External program handle: moscow_aviation_institute
 - External program ID: 4799
+- Offers rewards: no
 - Team ID: 8902
 
 </details>
@@ -3203,6 +3477,7 @@
 - Country: GLOBAL (domain)
 - External program handle: motion-stride
 - External program ID: 5710
+- Offers rewards: no
 - Team ID: 10516
 
 </details>
@@ -3215,6 +3490,7 @@
 - Country: GR (domain)
 - External program handle: motoroil
 - External program ID: 3951
+- Offers rewards: no
 - Team ID: 7378
 
 </details>
@@ -3230,6 +3506,7 @@
 - Country: GLOBAL (domain)
 - External program handle: motorolasolutions
 - External program ID: 157
+- Offers rewards: no
 - Team ID: 1965
 
 </details>
@@ -3244,6 +3521,7 @@
 - Country: GLOBAL (domain)
 - External program handle: motorola
 - External program ID: 7877
+- Offers rewards: no
 - Team ID: 24258
 
 </details>
@@ -3256,6 +3534,7 @@
 - Country: GLOBAL (domain)
 - External program handle: movoto-online-real-estate
 - External program ID: 6357
+- Offers rewards: no
 - Team ID: 11531
 
 </details>
@@ -3268,6 +3547,7 @@
 - Country: GLOBAL (domain)
 - External program handle: moxie
 - External program ID: 5501
+- Offers rewards: no
 - Team ID: 10158
 
 </details>
@@ -3280,6 +3560,7 @@
 - Country: IT (domain)
 - External program handle: mp_la_cicogna
 - External program ID: 7228
+- Offers rewards: no
 - Team ID: 12830
 
 </details>
@@ -3292,6 +3573,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mp3teca
 - External program ID: 4358
+- Offers rewards: no
 - Team ID: 8249
 
 </details>
@@ -3304,6 +3586,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mql5_community
 - External program ID: 5095
+- Offers rewards: no
 - Team ID: 9431
 
 </details>
@@ -3316,6 +3599,7 @@
 - Country: GLOBAL (domain)
 - External program handle: msadhd
 - External program ID: 3952
+- Offers rewards: no
 - Team ID: 7379
 
 </details>
@@ -3328,6 +3612,7 @@
 - Country: GLOBAL (domain)
 - External program handle: msc_industrial_direct_co
 - External program ID: 4928
+- Offers rewards: no
 - Team ID: 9136
 
 </details>
@@ -3340,6 +3625,7 @@
 - Country: GLOBAL (domain)
 - External program handle: msd_co
 - External program ID: 7607
+- Offers rewards: no
 - Team ID: 13465
 
 </details>
@@ -3352,6 +3638,7 @@
 - Country: GLOBAL (domain)
 - External program handle: msi_-_micro-star_internat
 - External program ID: 6600
+- Offers rewards: no
 - Team ID: 11786
 
 </details>
@@ -3364,6 +3651,7 @@
 - Country: GLOBAL (domain)
 - External program handle: msnbc
 - External program ID: 7196
+- Offers rewards: no
 - Team ID: 12783
 
 </details>
@@ -3376,6 +3664,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mssl_advanced_polymers
 - External program ID: 7590
+- Offers rewards: no
 - Team ID: 13434
 
 </details>
@@ -3388,6 +3677,7 @@
 - Country: BR (domain)
 - External program handle: mstech
 - External program ID: 5879
+- Offers rewards: no
 - Team ID: 10931
 
 </details>
@@ -3400,6 +3690,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mtc_kitchen
 - External program ID: 4299
+- Offers rewards: no
 - Team ID: 8179
 
 </details>
@@ -3412,6 +3703,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mthai
 - External program ID: 4393
+- Offers rewards: no
 - Team ID: 8304
 
 </details>
@@ -3425,6 +3717,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mtnloaded
 - External program ID: 3138
+- Offers rewards: no
 - Team ID: 6040
 
 </details>
@@ -3437,6 +3730,7 @@
 - Country: HK (domain)
 - External program handle: mtrcorporationltd
 - External program ID: 3139
+- Offers rewards: no
 - Team ID: 6041
 
 </details>
@@ -3449,6 +3743,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mts_systems
 - External program ID: 4660
+- Offers rewards: no
 - Team ID: 8700
 
 </details>
@@ -3461,6 +3756,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mtv
 - External program ID: 6081
+- Offers rewards: no
 - Team ID: 11245
 
 </details>
@@ -3473,6 +3769,7 @@
 - Country: GLOBAL (domain)
 - External program handle: muhammad_ali
 - External program ID: 5675
+- Offers rewards: no
 - Team ID: 10441
 
 </details>
@@ -3485,6 +3782,7 @@
 - Country: GLOBAL (domain)
 - External program handle: muji_limited
 - External program ID: 6348
+- Offers rewards: no
 - Team ID: 11522
 
 </details>
@@ -3498,6 +3796,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mulesoft
 - External program ID: 8096
+- Offers rewards: no
 - Team ID: 25983
 
 </details>
@@ -3510,6 +3809,7 @@
 - Country: GLOBAL (domain)
 - External program handle: munichre
 - External program ID: 3140
+- Offers rewards: no
 - Team ID: 6042
 
 </details>
@@ -3523,6 +3823,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mural_ext
 - External program ID: 7825
+- Offers rewards: no
 - Team ID: 17782
 
 </details>
@@ -3535,6 +3836,7 @@
 - Country: GLOBAL (domain)
 - External program handle: murphyoil
 - External program ID: 3141
+- Offers rewards: no
 - Team ID: 6043
 
 </details>
@@ -3547,6 +3849,7 @@
 - Country: GLOBAL (domain)
 - External program handle: murphyusa
 - External program ID: 3142
+- Offers rewards: no
 - Team ID: 6044
 
 </details>
@@ -3559,6 +3862,7 @@
 - Country: JP (domain)
 - External program handle: musashinobank
 - External program ID: 3953
+- Offers rewards: no
 - Team ID: 7380
 
 </details>
@@ -3572,6 +3876,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mux
 - External program ID: 8134
+- Offers rewards: yes
 - Team ID: 49010
 
 </details>
@@ -3584,6 +3889,7 @@
 - Country: US (domain)
 - External program handle: mva_-_beltsville
 - External program ID: 6942
+- Offers rewards: no
 - Team ID: 12415
 
 </details>
@@ -3597,6 +3903,7 @@
 - Country: RU (domain)
 - External program handle: mvideo
 - External program ID: 8170
+- Offers rewards: no
 - Team ID: 53110
 
 </details>
@@ -3609,6 +3916,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mx_trade
 - External program ID: 5705
+- Offers rewards: no
 - Team ID: 10497
 
 </details>
@@ -3621,6 +3929,7 @@
 - Country: GLOBAL (domain)
 - External program handle: my_modern_met
 - External program ID: 6575
+- Offers rewards: no
 - Team ID: 11749
 
 </details>
@@ -3633,6 +3942,7 @@
 - Country: GLOBAL (domain)
 - External program handle: my_name_art_online_greeti
 - External program ID: 7584
+- Offers rewards: no
 - Team ID: 13425
 
 </details>
@@ -3645,6 +3955,7 @@
 - Country: GLOBAL (domain)
 - External program handle: my_shopping_box
 - External program ID: 6799
+- Offers rewards: no
 - Team ID: 12148
 
 </details>
@@ -3657,6 +3968,7 @@
 - Country: GLOBAL (domain)
 - External program handle: my_com
 - External program ID: 5283
+- Offers rewards: no
 - Team ID: 9766
 
 </details>
@@ -3669,6 +3981,7 @@
 - Country: GLOBAL (domain)
 - External program handle: myaffiliates
 - External program ID: 6667
+- Offers rewards: no
 - Team ID: 11929
 
 </details>
@@ -3681,6 +3994,7 @@
 - Country: GLOBAL (domain)
 - External program handle: myanimelist
 - External program ID: 5909
+- Offers rewards: no
 - Team ID: 10975
 
 </details>
@@ -3693,6 +4007,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mybank
 - External program ID: 5785
+- Offers rewards: no
 - Team ID: 10720
 
 </details>
@@ -3705,6 +4020,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mybb
 - External program ID: 4372
+- Offers rewards: no
 - Team ID: 8267
 
 </details>
@@ -3717,6 +4033,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mybet_com
 - External program ID: 6315
+- Offers rewards: no
 - Team ID: 11489
 
 </details>
@@ -3729,6 +4046,7 @@
 - Country: ZA (domain)
 - External program handle: mybroadband
 - External program ID: 6291
+- Offers rewards: no
 - Team ID: 11456
 
 </details>
@@ -3741,6 +4059,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mycommerce
 - External program ID: 7472
+- Offers rewards: no
 - Team ID: 13209
 
 </details>
@@ -3753,6 +4072,7 @@
 - Country: IN (domain)
 - External program handle: mygov_in
 - External program ID: 5817
+- Offers rewards: no
 - Team ID: 10793
 
 </details>
@@ -3765,6 +4085,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mylannews
 - External program ID: 3143
+- Offers rewards: no
 - Team ID: 6045
 
 </details>
@@ -3777,6 +4098,7 @@
 - Country: JP (domain)
 - External program handle: mynavi_2015
 - External program ID: 6101
+- Offers rewards: no
 - Team ID: 11265
 
 </details>
@@ -3789,6 +4111,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mynet
 - External program ID: 6073
+- Offers rewards: no
 - Team ID: 11237
 
 </details>
@@ -3804,7 +4127,9 @@
 - Country: GLOBAL (domain)
 - External program handle: myntra
 - External program ID: 260
+- Offers rewards: no
 - Team ID: 2061
+- Thanks URL: http://www.myntra.com/security/whitehat
 
 </details>
 
@@ -3817,6 +4142,7 @@
 - Country: GLOBAL (domain)
 - External program handle: myob
 - External program ID: 7859
+- Offers rewards: no
 - Team ID: 22405
 
 </details>
@@ -3829,6 +4155,7 @@
 - Country: GLOBAL (domain)
 - External program handle: myprotein
 - External program ID: 5351
+- Offers rewards: no
 - Team ID: 9877
 
 </details>
@@ -3841,6 +4168,7 @@
 - Country: GLOBAL (domain)
 - External program handle: myproviderguide
 - External program ID: 7497
+- Offers rewards: no
 - Team ID: 13258
 
 </details>
@@ -3853,6 +4181,7 @@
 - Country: GLOBAL (domain)
 - External program handle: myrecipes_com
 - External program ID: 6223
+- Offers rewards: no
 - Team ID: 11387
 
 </details>
@@ -3865,6 +4194,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mysmartprice-web-technolo
 - External program ID: 4145
+- Offers rewards: no
 - Team ID: 7902
 
 </details>
@@ -3877,6 +4207,7 @@
 - Country: GLOBAL (domain)
 - External program handle: myspace
 - External program ID: 4934
+- Offers rewards: no
 - Team ID: 9145
 
 </details>
@@ -3889,6 +4220,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mysql
 - External program ID: 5354
+- Offers rewards: no
 - Team ID: 9884
 
 </details>
@@ -3901,6 +4233,7 @@
 - Country: FR (domain)
 - External program handle: mytf1
 - External program ID: 7516
+- Offers rewards: no
 - Team ID: 13296
 
 </details>
@@ -3913,6 +4246,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mytheresa_com
 - External program ID: 7653
+- Offers rewards: no
 - Team ID: 13625
 
 </details>
@@ -3925,6 +4259,7 @@
 - Country: DE (domain)
 - External program handle: mytoys-de-1
 - External program ID: 6413
+- Offers rewards: no
 - Team ID: 11587
 
 </details>
@@ -3937,6 +4272,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mz-internal
 - External program ID: 4413
+- Offers rewards: no
 - Team ID: 7056
 
 </details>

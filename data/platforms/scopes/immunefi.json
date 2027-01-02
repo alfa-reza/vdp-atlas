@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "platform": "immunefi",
-  "synced_at": "2026-12-30",
+  "synced_at": "2027-01-02",
   "scopes": {
     "immunefi-0x": {
       "in_scope": [
@@ -12860,7 +12860,7 @@
           "description": "PriceFeed"
         },
         {
-          "target": "https://www.immunefi.com",
+          "target": "https://immunefi.com",
           "type": "smart_contract",
           "is_primacy_of_impact": true,
           "id": "4HYfZT6dn9zLJVjQ7E7U4N",
@@ -25189,20 +25189,20 @@
           "description": "vbUSDC LayerZero Share OFT Adapter"
         },
         {
+          "target": "https://immunefi.com",
+          "type": "smart_contract",
+          "is_primacy_of_impact": true,
+          "id": "99380",
+          "added_at": "2026-03-27T10:52:01Z",
+          "revision": 0,
+          "description": "Primacy of Impact"
+        },
+        {
           "target": "https://immunefi.com/bug-bounty/katana/information/",
           "type": "smart_contract",
           "is_primacy_of_impact": false,
           "id": "db_e257abdb-7f50-4b2e-83d1-c016f775a0e9",
           "added_at": "2026-02-11T17:00:18Z",
-          "revision": 0,
-          "description": "Primacy of Impact"
-        },
-        {
-          "target": "https://katana.network/",
-          "type": "smart_contract",
-          "is_primacy_of_impact": true,
-          "id": "99380",
-          "added_at": "2026-03-27T10:52:01Z",
           "revision": 0,
           "description": "Primacy of Impact"
         },
@@ -28509,7 +28509,7 @@
           "description": "Release candidate Branch - excluding /contracts/modules/assessment and /contracts/modules/governance"
         },
         {
-          "target": "https://www.immunefi.com",
+          "target": "https://immunefi.com",
           "type": "smart_contract",
           "is_primacy_of_impact": true,
           "id": "CePIxGjswXK11sBTMvml2",
@@ -36062,11 +36062,29 @@
           "description": "rskj"
         },
         {
-          "target": "https://immunefi.com/bug-bounty/rootstocklabs",
+          "target": "https://immunefi.com",
+          "type": "blockchain_dlt",
+          "is_primacy_of_impact": true,
+          "id": "99186",
+          "added_at": "2026-03-12T22:49:13Z",
+          "revision": 0,
+          "description": "Primacy of Impact"
+        },
+        {
+          "target": "https://immunefi.com",
           "type": "smart_contract",
           "is_primacy_of_impact": true,
           "id": "db_70ee9995-6d01-49a8-ab94-964bc13dc02a",
           "added_at": "2026-02-10T11:17:53Z",
+          "revision": 0,
+          "description": "Primacy of Impact"
+        },
+        {
+          "target": "https://immunefi.com",
+          "type": "websites_and_applications",
+          "is_primacy_of_impact": true,
+          "id": "99185",
+          "added_at": "2026-03-12T22:49:13Z",
           "revision": 0,
           "description": "Primacy of Impact"
         },
@@ -36150,24 +36168,6 @@
           "added_at": "2026-09-03T04:30:53Z",
           "revision": 0,
           "description": "RIF Token"
-        },
-        {
-          "target": "https://www.rootstocklabs.com/",
-          "type": "blockchain_dlt",
-          "is_primacy_of_impact": true,
-          "id": "99186",
-          "added_at": "2026-03-12T22:49:13Z",
-          "revision": 0,
-          "description": "Primacy of Impact"
-        },
-        {
-          "target": "https://www.rootstocklabs.com/",
-          "type": "websites_and_applications",
-          "is_primacy_of_impact": true,
-          "id": "99185",
-          "added_at": "2026-03-12T22:49:13Z",
-          "revision": 0,
-          "description": "Primacy of Impact"
         }
       ],
       "out_of_scope": []
@@ -43016,7 +43016,7 @@
           "description": "withdraw-data-stx-v2"
         },
         {
-          "target": "https://www.immunefi.com",
+          "target": "https://immunefi.com",
           "type": "smart_contract",
           "is_primacy_of_impact": true,
           "id": "1DWQQVvDyeFV90ffdkiFub",

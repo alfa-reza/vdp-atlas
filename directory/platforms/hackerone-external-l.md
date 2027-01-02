@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **169 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **169 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>L Brands</strong> · unverified external ref</summary>
@@ -13,6 +13,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lbrands
 - External program ID: 3018
+- Offers rewards: no
 - Team ID: 5920
 
 </details>
@@ -25,6 +26,7 @@
 - Country: GLOBAL (domain)
 - External program handle: l_t_technology_services_l
 - External program ID: 4564
+- Offers rewards: no
 - Team ID: 8556
 
 </details>
@@ -37,6 +39,7 @@
 - Country: FR (domain)
 - External program handle: l_etudiant
 - External program ID: 6561
+- Offers rewards: no
 - Team ID: 11735
 
 </details>
@@ -49,6 +52,7 @@
 - Country: FR (domain)
 - External program handle: l_express
 - External program ID: 7316
+- Offers rewards: no
 - Team ID: 12974
 
 </details>
@@ -61,6 +65,7 @@
 - Country: GLOBAL (domain)
 - External program handle: loreal_dp
 - External program ID: 3020
+- Offers rewards: no
 - Team ID: 5922
 
 </details>
@@ -73,6 +78,7 @@
 - Country: FR (domain)
 - External program handle: l_equipe
 - External program ID: 6103
+- Offers rewards: no
 - Team ID: 11267
 
 </details>
@@ -85,6 +91,7 @@
 - Country: GLOBAL (domain)
 - External program handle: l3communications
 - External program ID: 3019
+- Offers rewards: no
 - Team ID: 5921
 
 </details>
@@ -97,6 +104,7 @@
 - Country: ES (domain)
 - External program handle: la_caixa
 - External program ID: 6110
+- Offers rewards: no
 - Team ID: 11274
 
 </details>
@@ -109,6 +117,7 @@
 - Country: IT (domain)
 - External program handle: la_gazzetta_dello_sport
 - External program ID: 4563
+- Offers rewards: no
 - Team ID: 8555
 
 </details>
@@ -121,6 +130,7 @@
 - Country: CA (domain)
 - External program handle: la_presse
 - External program ID: 6274
+- Offers rewards: no
 - Team ID: 11439
 
 </details>
@@ -133,6 +143,7 @@
 - Country: IT (domain)
 - External program handle: la-repubblica
 - External program ID: 4562
+- Offers rewards: no
 - Team ID: 8554
 
 </details>
@@ -145,6 +156,7 @@
 - Country: GLOBAL (domain)
 - External program handle: la_villette
 - External program ID: 7643
+- Offers rewards: no
 - Team ID: 13607
 
 </details>
@@ -157,6 +169,7 @@
 - Country: GLOBAL (domain)
 - External program handle: labcorp
 - External program ID: 3021
+- Offers rewards: no
 - Team ID: 5923
 
 </details>
@@ -168,6 +181,7 @@
 - Country: GLOBAL (domain)
 - External program handle: labite
 - External program ID: 7763
+- Offers rewards: no
 - Team ID: 14877
 - Team name: LAbite
 
@@ -181,6 +195,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lacoste_s_a
 - External program ID: 4876
+- Offers rewards: no
 - Team ID: 9041
 
 </details>
@@ -193,6 +208,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lafargegroup
 - External program ID: 3022
+- Offers rewards: no
 - Team ID: 5924
 
 </details>
@@ -205,6 +221,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lagardere
 - External program ID: 3023
+- Offers rewards: no
 - Team ID: 5925
 
 </details>
@@ -218,6 +235,7 @@
 - Org type: education
 - External program handle: lagos_state_poly
 - External program ID: 6599
+- Offers rewards: no
 - Team ID: 11785
 
 </details>
@@ -230,6 +248,7 @@
 - Country: PH (domain)
 - External program handle: lagunaresorts_group
 - External program ID: 6866
+- Offers rewards: no
 - Team ID: 12260
 
 </details>
@@ -242,6 +261,7 @@
 - Country: GLOBAL (domain)
 - External program handle: landsecurities
 - External program ID: 3024
+- Offers rewards: no
 - Team ID: 5926
 
 </details>
@@ -254,6 +274,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lanxess
 - External program ID: 3025
+- Offers rewards: no
 - Team ID: 5927
 
 </details>
@@ -266,6 +287,7 @@
 - Country: GLOBAL (domain)
 - External program handle: laravel
 - External program ID: 7934
+- Offers rewards: no
 - Team ID: 31823
 
 </details>
@@ -278,6 +300,7 @@
 - Country: GLOBAL (domain)
 - External program handle: larsentoubrolimited
 - External program ID: 3026
+- Offers rewards: no
 - Team ID: 5928
 
 </details>
@@ -290,6 +313,7 @@
 - Country: GLOBAL (domain)
 - External program handle: las_vegas_review-journal
 - External program ID: 6406
+- Offers rewards: no
 - Team ID: 11580
 
 </details>
@@ -302,6 +326,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lasvegassands
 - External program ID: 3027
+- Offers rewards: no
 - Team ID: 5929
 
 </details>
@@ -314,6 +339,7 @@
 - Country: GLOBAL (domain)
 - External program handle: last_minute_holidays
 - External program ID: 5408
+- Offers rewards: no
 - Team ID: 9971
 
 </details>
@@ -326,6 +352,7 @@
 - Country: GLOBAL (domain)
 - External program handle: last-fm
 - External program ID: 6736
+- Offers rewards: no
 - Team ID: 12053
 
 </details>
@@ -340,7 +367,9 @@
 - Country: GLOBAL (domain)
 - External program handle: lastpass
 - External program ID: 129
+- Offers rewards: yes
 - Team ID: 1939
+- Thanks URL: https://www.lastpass.com/security
 
 </details>
 
@@ -353,6 +382,7 @@
 - Country: GLOBAL (domain)
 - External program handle: latch
 - External program ID: 8202
+- Offers rewards: yes
 - Team ID: 42329
 
 </details>
@@ -367,7 +397,9 @@
 - Country: GLOBAL (domain)
 - External program handle: launchkey
 - External program ID: 267
+- Offers rewards: no
 - Team ID: 2068
+- Thanks URL: https://docs.launchkey.com/hacker/index.html
 
 </details>
 
@@ -379,6 +411,7 @@
 - Country: GLOBAL (domain)
 - External program handle: launchsquad
 - External program ID: 7187
+- Offers rewards: no
 - Team ID: 12770
 
 </details>
@@ -391,6 +424,7 @@
 - Country: CA (domain)
 - External program handle: blaurentienne
 - External program ID: 3029
+- Offers rewards: no
 - Team ID: 5931
 
 </details>
@@ -403,6 +437,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lavu
 - External program ID: 4784
+- Offers rewards: no
 - Team ID: 8887
 
 </details>
@@ -415,6 +450,7 @@
 - Country: GLOBAL (domain)
 - External program handle: law_office_of_j_ross_macb
 - External program ID: 4388
+- Offers rewards: no
 - Team ID: 8295
 
 </details>
@@ -427,6 +463,7 @@
 - Country: GLOBAL (domain)
 - External program handle: layer
 - External program ID: 4867
+- Offers rewards: no
 - Team ID: 9024
 
 </details>
@@ -439,6 +476,7 @@
 - Country: TH (domain)
 - External program handle: lazada_deprecatedth
 - External program ID: 6892
+- Offers rewards: no
 - Team ID: 12325
 
 </details>
@@ -450,6 +488,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lbetech
 - External program ID: 8021
+- Offers rewards: no
 - Team ID: 42556
 
 </details>
@@ -463,6 +502,7 @@
 - Org type: government
 - External program handle: lbnl_technology
 - External program ID: 4110
+- Offers rewards: no
 - Team ID: 7846
 
 </details>
@@ -475,6 +515,7 @@
 - Country: FR (domain)
 - External program handle: le_figaro
 - External program ID: 6059
+- Offers rewards: no
 - Team ID: 11223
 
 </details>
@@ -487,6 +528,7 @@
 - Country: FR (domain)
 - External program handle: lefigaro
 - External program ID: 7903
+- Offers rewards: no
 - Team ID: 28373
 
 </details>
@@ -499,6 +541,7 @@
 - Country: GLOBAL (domain)
 - External program handle: le_journal_du_net
 - External program ID: 5209
+- Offers rewards: no
 - Team ID: 9647
 
 </details>
@@ -511,6 +554,7 @@
 - Country: FR (domain)
 - External program handle: le_monde
 - External program ID: 4442
+- Offers rewards: no
 - Team ID: 8384
 
 </details>
@@ -523,6 +567,7 @@
 - Country: GLOBAL (domain)
 - External program handle: league_of_draven
 - External program ID: 6595
+- Offers rewards: no
 - Team ID: 11776
 
 </details>
@@ -535,6 +580,7 @@
 - Country: GLOBAL (domain)
 - External program handle: learcorporation
 - External program ID: 3030
+- Offers rewards: no
 - Team ID: 5932
 
 </details>
@@ -547,6 +593,7 @@
 - Country: GLOBAL (domain)
 - External program handle: legacy-com
 - External program ID: 6113
+- Offers rewards: no
 - Team ID: 11277
 
 </details>
@@ -559,6 +606,7 @@
 - Country: GLOBAL (domain)
 - External program handle: legalandgeneral
 - External program ID: 3031
+- Offers rewards: no
 - Team ID: 5933
 
 </details>
@@ -571,6 +619,7 @@
 - Country: IT (domain)
 - External program handle: leggo
 - External program ID: 6514
+- Offers rewards: no
 - Team ID: 11688
 
 </details>
@@ -583,6 +632,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lego_group
 - External program ID: 5870
+- Offers rewards: no
 - Team ID: 10908
 
 </details>
@@ -595,6 +645,7 @@
 - Country: GLOBAL (domain)
 - External program handle: legrand
 - External program ID: 3032
+- Offers rewards: no
 - Team ID: 5934
 
 </details>
@@ -607,6 +658,7 @@
 - Country: GLOBAL (domain)
 - External program handle: leguide_com
 - External program ID: 6371
+- Offers rewards: no
 - Team ID: 11545
 
 </details>
@@ -619,6 +671,7 @@
 - Country: GLOBAL (domain)
 - External program handle: len_epp
 - External program ID: 7430
+- Offers rewards: no
 - Team ID: 13142
 
 </details>
@@ -631,6 +684,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lendlease
 - External program ID: 3033
+- Offers rewards: no
 - Team ID: 5935
 
 </details>
@@ -643,6 +697,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lendinvest
 - External program ID: 5211
+- Offers rewards: no
 - Team ID: 9653
 
 </details>
@@ -655,6 +710,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lennar_inactive
 - External program ID: 3034
+- Offers rewards: no
 - Team ID: 5936
 
 </details>
@@ -669,7 +725,9 @@
 - Country: GLOBAL (domain)
 - External program handle: lenovo
 - External program ID: 3035
+- Offers rewards: no
 - Team ID: 5937
+- Thanks URL: https://support.lenovo.com/us/en/product_security
 
 </details>
 
@@ -681,6 +739,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lenskart
 - External program ID: 4260
+- Offers rewards: no
 - Team ID: 8113
 
 </details>
@@ -693,6 +752,7 @@
 - Country: RU (domain)
 - External program handle: lenta_ru
 - External program ID: 6052
+- Offers rewards: no
 - Team ID: 11216
 
 </details>
@@ -704,6 +764,7 @@
 - Country: GLOBAL (domain)
 - External program handle: leomaster_android
 - External program ID: 8030
+- Offers rewards: no
 - Team ID: 42709
 
 </details>
@@ -716,6 +777,7 @@
 - Country: GLOBAL (domain)
 - External program handle: leshi_internet_informatio
 - External program ID: 6074
+- Offers rewards: no
 - Team ID: 11238
 
 </details>
@@ -730,6 +792,7 @@
 - Country: GLOBAL (domain)
 - External program handle: let_s_encrypt
 - External program ID: 5976
+- Offers rewards: no
 - Team ID: 11101
 
 </details>
@@ -742,6 +805,7 @@
 - Country: GLOBAL (domain)
 - External program handle: leucadianationalcorpora
 - External program ID: 3036
+- Offers rewards: no
 - Team ID: 5938
 
 </details>
@@ -754,6 +818,7 @@
 - Country: GLOBAL (domain)
 - External program handle: level3
 - External program ID: 3037
+- Offers rewards: no
 - Team ID: 5939
 
 </details>
@@ -766,6 +831,7 @@
 - Country: GLOBAL (domain)
 - External program handle: level-seven
 - External program ID: 5352
+- Offers rewards: no
 - Team ID: 9879
 
 </details>
@@ -780,7 +846,9 @@
 - Country: GLOBAL (domain)
 - External program handle: thelevelup
 - External program ID: 309
+- Offers rewards: no
 - Team ID: 3077
+- Thanks URL: https://www.thelevelup.com/security-response
 
 </details>
 
@@ -792,6 +860,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lever
 - External program ID: 5688
+- Offers rewards: no
 - Team ID: 10458
 
 </details>
@@ -804,6 +873,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lewisville_isd
 - External program ID: 7129
+- Offers rewards: no
 - Team ID: 12684
 
 </details>
@@ -816,6 +886,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lexisnexis
 - External program ID: 6530
+- Offers rewards: no
 - Team ID: 11704
 
 </details>
@@ -828,6 +899,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lexity
 - External program ID: 4434
+- Offers rewards: no
 - Team ID: 8362
 
 </details>
@@ -841,7 +913,9 @@
 - Country: GLOBAL (domain)
 - External program handle: lge
 - External program ID: 4571
+- Offers rewards: yes
 - Team ID: 8566
+- Thanks URL: https://lgsecurity.lge.com/security_updates_mobile.html
 
 </details>
 
@@ -853,6 +927,7 @@
 - Country: KR (domain)
 - External program handle: lgsangnam
 - External program ID: 3042
+- Offers rewards: no
 - Team ID: 5944
 
 </details>
@@ -865,6 +940,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lifunglimited
 - External program ID: 3043
+- Offers rewards: no
 - Team ID: 5945
 
 </details>
@@ -877,6 +953,7 @@
 - Country: ES (domain)
 - External program handle: liberbank
 - External program ID: 3044
+- Offers rewards: no
 - Team ID: 5946
 
 </details>
@@ -889,6 +966,7 @@
 - Country: GLOBAL (domain)
 - External program handle: libertyglobal
 - External program ID: 3045
+- Offers rewards: no
 - Team ID: 5947
 
 </details>
@@ -901,6 +979,7 @@
 - Country: GLOBAL (domain)
 - External program handle: libertymedia
 - External program ID: 3046
+- Offers rewards: no
 - Team ID: 5948
 
 </details>
@@ -913,6 +992,7 @@
 - Country: GLOBAL (domain)
 - External program handle: libertyinteractivecorpo
 - External program ID: 3047
+- Offers rewards: no
 - Team ID: 5949
 
 </details>
@@ -927,6 +1007,7 @@
 - Country: GLOBAL (domain)
 - External program handle: librato
 - External program ID: 38
+- Offers rewards: no
 - Team ID: 1856
 
 </details>
@@ -939,6 +1020,7 @@
 - Country: GLOBAL (domain)
 - External program handle: liburan_asyik
 - External program ID: 7611
+- Offers rewards: no
 - Team ID: 13509
 
 </details>
@@ -951,6 +1033,7 @@
 - Country: GLOBAL (domain)
 - External program handle: libya_telecom
 - External program ID: 4191
+- Offers rewards: no
 - Team ID: 7997
 
 </details>
@@ -963,6 +1046,7 @@
 - Country: GLOBAL (domain)
 - External program handle: libya_telecom_technology
 - External program ID: 7052
+- Offers rewards: no
 - Team ID: 12545
 
 </details>
@@ -975,6 +1059,7 @@
 - Country: CZ (domain)
 - External program handle: lidovky_cz
 - External program ID: 6535
+- Offers rewards: no
 - Team ID: 11709
 
 </details>
@@ -987,6 +1072,7 @@
 - Country: GLOBAL (domain)
 - External program handle: life_time_fitness
 - External program ID: 6876
+- Offers rewards: no
 - Team ID: 12273
 
 </details>
@@ -999,6 +1085,7 @@
 - Country: HU (domain)
 - External program handle: life_hu
 - External program ID: 6578
+- Offers rewards: no
 - Team ID: 11752
 
 </details>
@@ -1010,6 +1097,7 @@
 - Country: GLOBAL (domain)
 - External program handle: life360-old
 - External program ID: 7988
+- Offers rewards: no
 - Team ID: 42124
 
 </details>
@@ -1022,6 +1110,7 @@
 - Country: GLOBAL (domain)
 - External program handle: liferay
 - External program ID: 5222
+- Offers rewards: no
 - Team ID: 9673
 
 </details>
@@ -1034,6 +1123,7 @@
 - Country: KR (domain)
 - External program handle: liginsurancecoltd0025
 - External program ID: 3048
+- Offers rewards: no
 - Team ID: 5950
 
 </details>
@@ -1046,6 +1136,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lighten_software
 - External program ID: 6982
+- Offers rewards: no
 - Team ID: 12455
 
 </details>
@@ -1058,6 +1149,7 @@
 - Country: ZA (domain)
 - External program handle: lightstone
 - External program ID: 4815
+- Offers rewards: no
 - Team ID: 8929
 
 </details>
@@ -1070,6 +1162,7 @@
 - Country: GLOBAL (domain)
 - External program handle: like4like_org
 - External program ID: 6247
+- Offers rewards: no
 - Team ID: 11412
 
 </details>
@@ -1082,6 +1175,7 @@
 - Country: GLOBAL (domain)
 - External program handle: likesrock
 - External program ID: 4348
+- Offers rewards: no
 - Team ID: 8234
 
 </details>
@@ -1094,6 +1188,7 @@
 - Country: GLOBAL (domain)
 - External program handle: hellolily
 - External program ID: 7845
+- Offers rewards: no
 - Team ID: 20250
 
 </details>
@@ -1106,6 +1201,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lin_chung_yun
 - External program ID: 6040
+- Offers rewards: no
 - Team ID: 11204
 
 </details>
@@ -1118,6 +1214,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lincolnfingroup
 - External program ID: 3049
+- Offers rewards: no
 - Team ID: 5951
 
 </details>
@@ -1130,6 +1227,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lineartech
 - External program ID: 3050
+- Offers rewards: no
 - Team ID: 5952
 
 </details>
@@ -1142,6 +1240,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lineup_builder
 - External program ID: 4751
+- Offers rewards: no
 - Team ID: 8843
 
 </details>
@@ -1154,6 +1253,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lingohub
 - External program ID: 4770
+- Offers rewards: no
 - Team ID: 8869
 
 </details>
@@ -1166,6 +1266,7 @@
 - Country: VN (domain)
 - External program handle: link_circle
 - External program ID: 6926
+- Offers rewards: no
 - Team ID: 12398
 
 </details>
@@ -1178,6 +1279,7 @@
 - Country: GLOBAL (domain)
 - External program handle: linkreit
 - External program ID: 4030
+- Offers rewards: no
 - Team ID: 7457
 
 </details>
@@ -1192,6 +1294,7 @@
 - Country: GLOBAL (domain)
 - External program handle: linksys
 - External program ID: 3801
+- Offers rewards: no
 - Team ID: 7087
 
 </details>
@@ -1206,6 +1309,7 @@
 - Country: GLOBAL (domain)
 - External program handle: linode
 - External program ID: 4332
+- Offers rewards: yes
 - Team ID: 8213
 
 </details>
@@ -1220,6 +1324,7 @@
 - Country: GLOBAL (domain)
 - External program handle: linuxkernel
 - External program ID: 4041
+- Offers rewards: no
 - Team ID: 7490
 
 </details>
@@ -1232,6 +1337,7 @@
 - Country: GLOBAL (domain)
 - External program handle: linux_polska
 - External program ID: 4874
+- Offers rewards: no
 - Team ID: 9037
 
 </details>
@@ -1244,6 +1350,7 @@
 - Country: GLOBAL (domain)
 - External program handle: linux_com
 - External program ID: 6668
+- Offers rewards: no
 - Team ID: 11932
 
 </details>
@@ -1256,6 +1363,7 @@
 - Country: GLOBAL (domain)
 - External program handle: linux_org
 - External program ID: 5084
+- Offers rewards: no
 - Team ID: 9416
 
 </details>
@@ -1268,6 +1376,7 @@
 - Country: GLOBAL (domain)
 - External program handle: linuxacademy_com
 - External program ID: 5963
+- Offers rewards: no
 - Team ID: 11075
 
 </details>
@@ -1280,6 +1389,7 @@
 - Country: GLOBAL (domain)
 - External program handle: liputan6_com
 - External program ID: 4210
+- Offers rewards: no
 - Team ID: 8022
 
 </details>
@@ -1292,6 +1402,7 @@
 - Country: GLOBAL (domain)
 - External program handle: liquid_web
 - External program ID: 4243
+- Offers rewards: no
 - Team ID: 8082
 
 </details>
@@ -1304,6 +1415,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lisk
 - External program ID: 7500
+- Offers rewards: no
 - Team ID: 13261
 
 </details>
@@ -1316,6 +1428,7 @@
 - Country: GLOBAL (domain)
 - External program handle: litmos-com
 - External program ID: 5164
+- Offers rewards: no
 - Team ID: 9550
 
 </details>
@@ -1328,6 +1441,7 @@
 - Country: GLOBAL (domain)
 - External program handle: live365
 - External program ID: 6573
+- Offers rewards: no
 - Team ID: 11747
 
 </details>
@@ -1341,6 +1455,7 @@
 - Country: GLOBAL (domain)
 - External program handle: liveagent
 - External program ID: 6828
+- Offers rewards: no
 - Team ID: 12202
 
 </details>
@@ -1353,6 +1468,7 @@
 - Country: GLOBAL (domain)
 - External program handle: livechat-3
 - External program ID: 4568
+- Offers rewards: no
 - Team ID: 8561
 
 </details>
@@ -1365,6 +1481,7 @@
 - Country: GLOBAL (domain)
 - External program handle: livedoor
 - External program ID: 6027
+- Offers rewards: no
 - Team ID: 11191
 
 </details>
@@ -1377,6 +1494,7 @@
 - Country: JP (domain)
 - External program handle: livedoor_blog
 - External program ID: 6049
+- Offers rewards: no
 - Team ID: 11213
 
 </details>
@@ -1389,6 +1507,7 @@
 - Country: GLOBAL (domain)
 - External program handle: livefyre
 - External program ID: 7145
+- Offers rewards: no
 - Team ID: 12714
 
 </details>
@@ -1401,6 +1520,7 @@
 - Country: RU (domain)
 - External program handle: liveinternet_ru
 - External program ID: 7636
+- Offers rewards: no
 - Team ID: 13599
 
 </details>
@@ -1413,6 +1533,7 @@
 - Country: GLOBAL (domain)
 - External program handle: livejasmin
 - External program ID: 5491
+- Offers rewards: no
 - Team ID: 10141
 
 </details>
@@ -1425,6 +1546,7 @@
 - Country: GLOBAL (domain)
 - External program handle: liveplan
 - External program ID: 5470
+- Offers rewards: no
 - Team ID: 10095
 
 </details>
@@ -1437,6 +1559,7 @@
 - Country: GLOBAL (domain)
 - External program handle: liverail
 - External program ID: 5133
+- Offers rewards: no
 - Team ID: 9501
 
 </details>
@@ -1449,6 +1572,7 @@
 - Country: GB (domain)
 - External program handle: liverpool_echo
 - External program ID: 6484
+- Offers rewards: no
 - Team ID: 11658
 
 </details>
@@ -1461,6 +1585,7 @@
 - Country: GLOBAL (domain)
 - External program handle: liverpool_fc
 - External program ID: 6347
+- Offers rewards: no
 - Team ID: 11521
 
 </details>
@@ -1473,6 +1598,7 @@
 - Country: GLOBAL (domain)
 - External program handle: livestrong_com
 - External program ID: 6080
+- Offers rewards: no
 - Team ID: 11244
 
 </details>
@@ -1485,6 +1611,7 @@
 - Country: NL (domain)
 - External program handle: living_comfort
 - External program ID: 7039
+- Offers rewards: no
 - Team ID: 12524
 
 </details>
@@ -1497,6 +1624,7 @@
 - Country: GLOBAL (domain)
 - External program handle: livingsocial
 - External program ID: 5492
+- Offers rewards: no
 - Team ID: 10142
 
 </details>
@@ -1509,6 +1637,7 @@
 - Country: JP (domain)
 - External program handle: lixilgroup
 - External program ID: 3051
+- Offers rewards: no
 - Team ID: 5953
 
 </details>
@@ -1521,6 +1650,7 @@
 - Country: TR (domain)
 - External program handle: ligtv
 - External program ID: 6285
+- Offers rewards: no
 - Team ID: 11450
 
 </details>
@@ -1533,6 +1663,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lkqcorp
 - External program ID: 3052
+- Offers rewards: no
 - Team ID: 5954
 
 </details>
@@ -1545,6 +1676,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lloyd_s_of_london
 - External program ID: 6660
+- Offers rewards: no
 - Team ID: 11906
 
 </details>
@@ -1557,6 +1689,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lloyds_bank
 - External program ID: 4322
+- Offers rewards: no
 - Team ID: 8205
 
 </details>
@@ -1569,6 +1702,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lloydsbankinggroup
 - External program ID: 3053
+- Offers rewards: no
 - Team ID: 5955
 
 </details>
@@ -1581,6 +1715,7 @@
 - Country: GLOBAL (domain)
 - External program handle: load-impact-1
 - External program ID: 4382
+- Offers rewards: no
 - Team ID: 8287
 
 </details>
@@ -1593,6 +1728,7 @@
 - Country: GLOBAL (domain)
 - External program handle: loandepot
 - External program ID: 5845
+- Offers rewards: no
 - Team ID: 10851
 
 </details>
@@ -1605,6 +1741,7 @@
 - Country: GLOBAL (domain)
 - External program handle: local_tel
 - External program ID: 4892
+- Offers rewards: no
 - Team ID: 9076
 
 </details>
@@ -1617,6 +1754,7 @@
 - Country: GLOBAL (domain)
 - External program handle: local-com
 - External program ID: 6244
+- Offers rewards: no
 - Team ID: 11409
 
 </details>
@@ -1629,6 +1767,7 @@
 - Country: GLOBAL (domain)
 - External program handle: localiza_rent_a_car
 - External program ID: 7483
+- Offers rewards: no
 - Team ID: 13229
 
 </details>
@@ -1641,6 +1780,7 @@
 - Country: GLOBAL (domain)
 - External program handle: location_com
 - External program ID: 6815
+- Offers rewards: no
 - Team ID: 12170
 
 </details>
@@ -1652,6 +1792,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lockkey
 - External program ID: 8083
+- Offers rewards: yes
 - Team ID: 47452
 
 </details>
@@ -1664,6 +1805,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lockheedmartin
 - External program ID: 3054
+- Offers rewards: no
 - Team ID: 5956
 
 </details>
@@ -1676,6 +1818,7 @@
 - Country: GLOBAL (domain)
 - External program handle: loewscorporation
 - External program ID: 3055
+- Offers rewards: no
 - Team ID: 5957
 
 </details>
@@ -1689,6 +1832,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rescue
 - External program ID: 5535
+- Offers rewards: no
 - Team ID: 10216
 
 </details>
@@ -1702,6 +1846,7 @@
 - Org type: education
 - External program handle: lsbu
 - External program ID: 4059
+- Offers rewards: no
 - Team ID: 7560
 
 </details>
@@ -1714,6 +1859,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lsegplc
 - External program ID: 3056
+- Offers rewards: no
 - Team ID: 5958
 
 </details>
@@ -1726,6 +1872,7 @@
 - Country: GLOBAL (domain)
 - External program handle: longforproperties
 - External program ID: 3057
+- Offers rewards: no
 - Team ID: 5959
 
 </details>
@@ -1738,6 +1885,7 @@
 - Country: GLOBAL (domain)
 - External program handle: loop-commerce
 - External program ID: 4889
+- Offers rewards: no
 - Team ID: 9068
 
 </details>
@@ -1750,6 +1898,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lootmarket_com
 - External program ID: 5753
+- Offers rewards: no
 - Team ID: 10639
 
 </details>
@@ -1762,6 +1911,7 @@
 - Country: GLOBAL (domain)
 - External program handle: los_angeles_times
 - External program ID: 6735
+- Offers rewards: no
 - Team ID: 12052
 
 </details>
@@ -1774,6 +1924,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lotteshopping
 - External program ID: 3941
+- Offers rewards: no
 - Team ID: 7368
 
 </details>
@@ -1786,6 +1937,7 @@
 - Country: CZ (domain)
 - External program handle: loupak_cz
 - External program ID: 7349
+- Offers rewards: no
 - Team ID: 13022
 
 </details>
@@ -1798,6 +1950,7 @@
 - Country: AT (domain)
 - External program handle: lovely_days_2008
 - External program ID: 7173
+- Offers rewards: no
 - Team ID: 12752
 
 </details>
@@ -1810,6 +1963,7 @@
 - Country: RU (domain)
 - External program handle: loveplanet
 - External program ID: 4862
+- Offers rewards: no
 - Team ID: 9014
 
 </details>
@@ -1822,6 +1976,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lovoo
 - External program ID: 4477
+- Offers rewards: no
 - Team ID: 8432
 
 </details>
@@ -1835,6 +1990,7 @@
 - Org type: government
 - External program handle: lpdp_kementerian_keuangan
 - External program ID: 5697
+- Offers rewards: no
 - Team ID: 10486
 
 </details>
@@ -1847,6 +2003,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lpl_financial
 - External program ID: 4426
+- Offers rewards: no
 - Team ID: 8350
 
 </details>
@@ -1859,6 +2016,7 @@
 - Country: LT (domain)
 - External program handle: lrytas_lt
 - External program ID: 6340
+- Offers rewards: no
 - Team ID: 11514
 
 </details>
@@ -1871,6 +2029,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lubbockpower_light
 - External program ID: 5846
+- Offers rewards: no
 - Team ID: 10856
 
 </details>
@@ -1883,6 +2042,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lucid-colloids
 - External program ID: 5575
+- Offers rewards: no
 - Team ID: 10271
 
 </details>
@@ -1895,6 +2055,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lufthansa
 - External program ID: 7824
+- Offers rewards: no
 - Team ID: 17653
 
 </details>
@@ -1907,6 +2068,7 @@
 - Country: GLOBAL (domain)
 - External program handle: luisaviaroma_com
 - External program ID: 7650
+- Offers rewards: no
 - Team ID: 13622
 
 </details>
@@ -1919,6 +2081,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lukoilengl
 - External program ID: 3059
+- Offers rewards: no
 - Team ID: 5961
 
 </details>
@@ -1931,6 +2094,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lululemon_athletica
 - External program ID: 5986
+- Offers rewards: no
 - Team ID: 11114
 
 </details>
@@ -1943,6 +2107,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lunarline
 - External program ID: 5904
+- Offers rewards: no
 - Team ID: 10963
 
 </details>
@@ -1955,6 +2120,7 @@
 - Country: SE (domain)
 - External program handle: lundbergforetagen
 - External program ID: 3940
+- Offers rewards: no
 - Team ID: 7367
 
 </details>
@@ -1967,6 +2133,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lutron_electronics
 - External program ID: 5003
+- Offers rewards: no
 - Team ID: 9246
 
 </details>
@@ -1979,6 +2146,7 @@
 - Country: IT (domain)
 - External program handle: luxottica
 - External program ID: 3942
+- Offers rewards: no
 - Team ID: 7369
 
 </details>
@@ -1991,6 +2159,7 @@
 - Country: CH (domain)
 - External program handle: luzernerkb
 - External program ID: 3060
+- Offers rewards: no
 - Team ID: 5962
 
 </details>
@@ -2003,6 +2172,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lycos
 - External program ID: 5327
+- Offers rewards: no
 - Team ID: 9844
 
 </details>
@@ -2016,6 +2186,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lyft
 - External program ID: 4276
+- Offers rewards: yes
 - Team ID: 1792
 
 </details>
@@ -2028,6 +2199,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lynda-com
 - External program ID: 5154
+- Offers rewards: no
 - Team ID: 9534
 
 </details>
@@ -2040,6 +2212,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lyondellbasell
 - External program ID: 3061
+- Offers rewards: no
 - Team ID: 5963
 
 </details>
@@ -2052,6 +2225,7 @@
 - Country: GLOBAL (domain)
 - External program handle: lyst_external
 - External program ID: 7409
+- Offers rewards: no
 - Team ID: 13103
 
 </details>

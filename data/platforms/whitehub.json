@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "platform": "whitehub",
-  "synced_at": "2026-12-30",
+  "synced_at": "2027-01-02",
   "programs": [
     {
       "id": "wh-cystack",
@@ -18,7 +18,7 @@
       "reward_currency": "USD",
       "safe_harbor": "unknown",
       "scope_in_count": 7,
-      "scope_out_count": 14,
+      "scope_out_count": 16,
       "submission_state": "open",
       "managed": true,
       "platform_data": {
@@ -28,7 +28,7 @@
         "status_label": null,
         "managed_by_whitehub": true,
         "reward_range_label": "Points - 100 USD",
-        "accepted_reports": 198,
+        "accepted_reports": 205,
         "rewarded_reports": 16,
         "listing_position": 1,
         "listing_name": "CyStack",
@@ -319,7 +319,7 @@
         "status_label": null,
         "managed_by_whitehub": false,
         "reward_range_label": "Points only",
-        "accepted_reports": 37,
+        "accepted_reports": 43,
         "rewarded_reports": 0,
         "listing_position": 7,
         "listing_name": "NukeViet",

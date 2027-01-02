@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **289 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **289 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>PACCAR</strong> · unverified external ref</summary>
@@ -13,6 +13,7 @@
 - Country: GLOBAL (domain)
 - External program handle: paccar
 - External program ID: 3240
+- Offers rewards: no
 - Team ID: 6142
 
 </details>
@@ -25,6 +26,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pacificrubialesenergy
 - External program ID: 3241
+- Offers rewards: no
 - Team ID: 6143
 
 </details>
@@ -37,6 +39,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pca
 - External program ID: 3780
+- Offers rewards: no
 - Team ID: 6682
 
 </details>
@@ -49,6 +52,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pacta
 - External program ID: 4882
+- Offers rewards: no
 - Team ID: 9052
 
 </details>
@@ -61,6 +65,7 @@
 - Country: JP (domain)
 - External program handle: pad_sexy
 - External program ID: 6384
+- Offers rewards: no
 - Team ID: 11558
 
 </details>
@@ -73,6 +78,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pagely
 - External program ID: 4924
+- Offers rewards: no
 - Team ID: 9131
 
 </details>
@@ -86,6 +92,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pajgps
 - External program ID: 8254
+- Offers rewards: no
 - Team ID: 96976
 
 </details>
@@ -98,6 +105,7 @@
 - Country: GLOBAL (domain)
 - External program handle: psocl
 - External program ID: 3242
+- Offers rewards: no
 - Team ID: 6144
 
 </details>
@@ -110,6 +118,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pallcorporation
 - External program ID: 3243
+- Offers rewards: no
 - Team ID: 6145
 
 </details>
@@ -122,6 +131,7 @@
 - Country: GLOBAL (domain)
 - External program handle: palms_casino_resort
 - External program ID: 5257
+- Offers rewards: no
 - Team ID: 9716
 
 </details>
@@ -136,6 +146,7 @@
 - Country: GLOBAL (domain)
 - External program handle: palo-alto-networks
 - External program ID: 4297
+- Offers rewards: no
 - Team ID: 8176
 
 </details>
@@ -149,6 +160,7 @@
 - Country: GLOBAL (domain)
 - External program handle: palo-alto-software
 - External program ID: 4296
+- Offers rewards: no
 - Team ID: 8175
 
 </details>
@@ -161,6 +173,7 @@
 - Country: GLOBAL (domain)
 - External program handle: paltalk
 - External program ID: 5046
+- Offers rewards: no
 - Team ID: 9351
 
 </details>
@@ -173,6 +186,7 @@
 - Country: GLOBAL (domain)
 - External program handle: panda_security
 - External program ID: 6877
+- Offers rewards: no
 - Team ID: 12276
 
 </details>
@@ -186,6 +200,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pandora
 - External program ID: 5343
+- Offers rewards: no
 - Team ID: 9866
 
 </details>
@@ -198,6 +213,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pandoraas
 - External program ID: 3244
+- Offers rewards: no
 - Team ID: 6146
 
 </details>
@@ -210,6 +226,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pandora-tv
 - External program ID: 6680
+- Offers rewards: no
 - Team ID: 11955
 
 </details>
@@ -222,6 +239,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pangdaautomobiletrade
 - External program ID: 3245
+- Offers rewards: no
 - Team ID: 6147
 
 </details>
@@ -234,6 +252,7 @@
 - Country: GLOBAL (domain)
 - External program handle: panorama_audiovisual
 - External program ID: 4259
+- Offers rewards: no
 - Team ID: 8112
 
 </details>
@@ -246,6 +265,7 @@
 - Country: GLOBAL (domain)
 - External program handle: panorama9
 - External program ID: 7223
+- Offers rewards: no
 - Team ID: 12822
 
 </details>
@@ -258,6 +278,7 @@
 - Country: ES (domain)
 - External program handle: pantalla90
 - External program ID: 7215
+- Offers rewards: no
 - Team ID: 12808
 
 </details>
@@ -270,6 +291,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pantip_com
 - External program ID: 7449
+- Offers rewards: no
 - Team ID: 13170
 
 </details>
@@ -285,6 +307,7 @@
 - Country: GLOBAL (domain)
 - External program handle: panzurastorage
 - External program ID: 11
+- Offers rewards: no
 - Team ID: 1831
 
 </details>
@@ -297,6 +320,7 @@
 - Country: FR (domain)
 - External program handle: pap
 - External program ID: 7257
+- Offers rewards: no
 - Team ID: 12875
 
 </details>
@@ -309,6 +333,7 @@
 - Country: GLOBAL (domain)
 - External program handle: papaly
 - External program ID: 4850
+- Offers rewards: no
 - Team ID: 8990
 
 </details>
@@ -322,6 +347,7 @@
 - Country: GLOBAL (domain)
 - External program handle: withpaper
 - External program ID: 8227
+- Offers rewards: yes
 - Team ID: 73875
 
 </details>
@@ -334,6 +360,7 @@
 - Country: LI (domain)
 - External program handle: paper-li
 - External program ID: 4555
+- Offers rewards: no
 - Team ID: 8538
 
 </details>
@@ -346,6 +373,7 @@
 - Country: GLOBAL (domain)
 - External program handle: parallels
 - External program ID: 7242
+- Offers rewards: no
 - Team ID: 12851
 
 </details>
@@ -358,6 +386,7 @@
 - Country: GLOBAL (domain)
 - External program handle: parasut-com
 - External program ID: 5518
+- Offers rewards: no
 - Team ID: 10185
 
 </details>
@@ -370,6 +399,7 @@
 - Country: GLOBAL (domain)
 - External program handle: parenting
 - External program ID: 6553
+- Offers rewards: no
 - Team ID: 11727
 
 </details>
@@ -382,6 +412,7 @@
 - Country: GLOBAL (domain)
 - External program handle: parkeraerospace
 - External program ID: 3246
+- Offers rewards: no
 - Team ID: 6148
 
 </details>
@@ -394,6 +425,7 @@
 - Country: GLOBAL (domain)
 - External program handle: parking-panda
 - External program ID: 7571
+- Offers rewards: no
 - Team ID: 13392
 
 </details>
@@ -406,6 +438,7 @@
 - Country: GLOBAL (domain)
 - External program handle: parkio
 - External program ID: 7312
+- Offers rewards: no
 - Team ID: 12969
 
 </details>
@@ -418,6 +451,7 @@
 - Country: GLOBAL (domain)
 - External program handle: parlay-app
 - External program ID: 4785
+- Offers rewards: no
 - Team ID: 8888
 
 </details>
@@ -430,6 +464,7 @@
 - Country: IT (domain)
 - External program handle: parmalat
 - External program ID: 3247
+- Offers rewards: no
 - Team ID: 6149
 
 </details>
@@ -442,6 +477,7 @@
 - Country: BR (domain)
 - External program handle: parperfeito
 - External program ID: 6388
+- Offers rewards: no
 - Team ID: 11562
 
 </details>
@@ -456,7 +492,9 @@
 - Country: GLOBAL (domain)
 - External program handle: parseit
 - External program ID: 161
+- Offers rewards: yes
 - Team ID: 1969
+- Thanks URL: https://www.facebook.com/whitehat/thanks/
 
 </details>
 
@@ -468,6 +506,7 @@
 - Country: GLOBAL (domain)
 - External program handle: particleb
 - External program ID: 8169
+- Offers rewards: no
 - Team ID: 52594
 
 </details>
@@ -480,6 +519,7 @@
 - Country: GLOBAL (domain)
 - External program handle: partnerrenews
 - External program ID: 3248
+- Offers rewards: no
 - Team ID: 6150
 
 </details>
@@ -492,6 +532,7 @@
 - Country: GLOBAL (domain)
 - External program handle: party_city
 - External program ID: 5595
+- Offers rewards: no
 - Team ID: 10297
 
 </details>
@@ -504,6 +545,7 @@
 - Country: FR (domain)
 - External program handle: paruvendu_fr
 - External program ID: 6310
+- Offers rewards: no
 - Team ID: 11484
 
 </details>
@@ -515,6 +557,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nextdoors
 - External program ID: 7952
+- Offers rewards: no
 - Team ID: 34458
 
 </details>
@@ -527,6 +570,7 @@
 - Country: GLOBAL (domain)
 - External program handle: passion-capital
 - External program ID: 7101
+- Offers rewards: no
 - Team ID: 12627
 
 </details>
@@ -539,6 +583,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pastebin
 - External program ID: 5477
+- Offers rewards: no
 - Team ID: 10106
 
 </details>
@@ -551,7 +596,9 @@
 - Country: GLOBAL (domain)
 - External program handle: pastecoin
 - External program ID: 138
+- Offers rewards: yes
 - Team ID: 1948
+- Thanks URL: https://www.pastecoin.com/bug_bounty
 
 </details>
 
@@ -565,6 +612,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pastesio
 - External program ID: 8212
+- Offers rewards: no
 - Team ID: 58424
 
 </details>
@@ -577,6 +625,7 @@
 - Country: GLOBAL (domain)
 - External program handle: patagonia
 - External program ID: 7655
+- Offers rewards: no
 - Team ID: 13628
 
 </details>
@@ -589,6 +638,7 @@
 - Country: GLOBAL (domain)
 - External program handle: patience_overrated
 - External program ID: 6353
+- Offers rewards: no
 - Team ID: 11527
 
 </details>
@@ -601,6 +651,7 @@
 - Country: NL (domain)
 - External program handle: patrick_loonstra
 - External program ID: 6872
+- Offers rewards: no
 - Team ID: 12267
 
 </details>
@@ -613,6 +664,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pawloyalty
 - External program ID: 4997
+- Offers rewards: no
 - Team ID: 9235
 
 </details>
@@ -625,6 +677,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pawoon
 - External program ID: 4187
+- Offers rewards: no
 - Team ID: 7988
 
 </details>
@@ -637,6 +690,7 @@
 - Country: GLOBAL (domain)
 - External program handle: paybyweb
 - External program ID: 7299
+- Offers rewards: no
 - Team ID: 12952
 
 </details>
@@ -649,6 +703,7 @@
 - Country: GLOBAL (domain)
 - External program handle: paychex
 - External program ID: 3249
+- Offers rewards: no
 - Team ID: 6151
 
 </details>
@@ -664,6 +719,7 @@
 - Country: AU (domain)
 - External program handle: paychoice-payment-gateway
 - External program ID: 26
+- Offers rewards: no
 - Team ID: 1844
 
 </details>
@@ -679,7 +735,9 @@
 - Country: GLOBAL (domain)
 - External program handle: paymill
 - External program ID: 44
+- Offers rewards: no
 - Team ID: 1862
+- Thanks URL: https://developers.paymill.com/en/security/security-standards/
 
 </details>
 
@@ -691,6 +749,7 @@
 - Country: GLOBAL (domain)
 - External program handle: payoneer_old
 - External program ID: 4744
+- Offers rewards: no
 - Team ID: 8834
 
 </details>
@@ -703,6 +762,7 @@
 - Country: GLOBAL (domain)
 - External program handle: paysafe
 - External program ID: 4640
+- Offers rewards: no
 - Team ID: 8666
 
 </details>
@@ -715,6 +775,7 @@
 - Country: GLOBAL (domain)
 - External program handle: paysafecard
 - External program ID: 7253
+- Offers rewards: yes
 - Team ID: 12869
 
 </details>
@@ -727,6 +788,7 @@
 - Country: GLOBAL (domain)
 - External program handle: payscale
 - External program ID: 6275
+- Offers rewards: no
 - Team ID: 11440
 
 </details>
@@ -739,6 +801,7 @@
 - Country: GLOBAL (domain)
 - External program handle: payza
 - External program ID: 5703
+- Offers rewards: no
 - Team ID: 10495
 
 </details>
@@ -751,6 +814,7 @@
 - Country: GLOBAL (domain)
 - External program handle: delawarecityrefiningco
 - External program ID: 3250
+- Offers rewards: no
 - Team ID: 6152
 
 </details>
@@ -763,6 +827,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pbs_kids
 - External program ID: 6233
+- Offers rewards: no
 - Team ID: 11398
 
 </details>
@@ -775,6 +840,7 @@
 - Country: DE (domain)
 - External program handle: pc_games
 - External program ID: 5660
+- Offers rewards: no
 - Team ID: 10418
 
 </details>
@@ -787,6 +853,7 @@
 - Country: TW (domain)
 - External program handle: pchome_online
 - External program ID: 6084
+- Offers rewards: no
 - Team ID: 11248
 
 </details>
@@ -799,6 +866,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pchome_net
 - External program ID: 6039
+- Offers rewards: no
 - Team ID: 11203
 
 </details>
@@ -811,6 +879,7 @@
 - Country: CN (domain)
 - External program handle: pclady
 - External program ID: 6043
+- Offers rewards: no
 - Team ID: 11207
 
 </details>
@@ -823,6 +892,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pcloud-ag
 - External program ID: 6625
+- Offers rewards: no
 - Team ID: 11826
 
 </details>
@@ -835,6 +905,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pcmag
 - External program ID: 7073
+- Offers rewards: no
 - Team ID: 12576
 
 </details>
@@ -847,6 +918,7 @@
 - Country: CN (domain)
 - External program handle: pconline
 - External program ID: 6031
+- Offers rewards: no
 - Team ID: 11195
 
 </details>
@@ -859,6 +931,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pcworld
 - External program ID: 6111
+- Offers rewards: no
 - Team ID: 11275
 
 </details>
@@ -871,6 +944,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pdf_buddy
 - External program ID: 7433
+- Offers rewards: no
 - Team ID: 13146
 
 </details>
@@ -883,6 +957,7 @@
 - Country: GLOBAL (domain)
 - External program handle: peabodyenergy
 - External program ID: 3251
+- Offers rewards: no
 - Team ID: 6153
 
 </details>
@@ -895,6 +970,7 @@
 - Country: GLOBAL (domain)
 - External program handle: peapod
 - External program ID: 4949
+- Offers rewards: no
 - Team ID: 9170
 
 </details>
@@ -907,6 +983,7 @@
 - Country: GLOBAL (domain)
 - External program handle: thephoenixgroup13367
 - External program ID: 3252
+- Offers rewards: no
 - Team ID: 6154
 
 </details>
@@ -919,6 +996,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pearsonplc
 - External program ID: 3253
+- Offers rewards: no
 - Team ID: 6155
 
 </details>
@@ -930,6 +1008,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pearson_da
 - External program ID: 8136
+- Offers rewards: no
 - Team ID: 50669
 
 </details>
@@ -942,6 +1021,7 @@
 - Country: GLOBAL (domain)
 - External program handle: peerlyst
 - External program ID: 5952
+- Offers rewards: no
 - Team ID: 11058
 
 </details>
@@ -954,6 +1034,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pegasystems_external
 - External program ID: 5402
+- Offers rewards: no
 - Team ID: 9961
 
 </details>
@@ -966,6 +1047,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pegatron
 - External program ID: 3254
+- Offers rewards: no
 - Team ID: 6156
 
 </details>
@@ -978,6 +1060,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pembinapipelinecorporat
 - External program ID: 3255
+- Offers rewards: no
 - Team ID: 6157
 
 </details>
@@ -990,6 +1073,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pengpos
 - External program ID: 5505
+- Offers rewards: no
 - Team ID: 10162
 
 </details>
@@ -1003,6 +1087,7 @@
 - Org type: education
 - External program handle: penn
 - External program ID: 4105
+- Offers rewards: no
 - Team ID: 7841
 
 </details>
@@ -1016,6 +1101,7 @@
 - Org type: education
 - External program handle: penn_state_university
 - External program ID: 4944
+- Offers rewards: no
 - Team ID: 9156
 
 </details>
@@ -1028,6 +1114,7 @@
 - Country: GLOBAL (domain)
 - External program handle: penskecars
 - External program ID: 3256
+- Offers rewards: no
 - Team ID: 6158
 
 </details>
@@ -1040,6 +1127,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pentair
 - External program ID: 3257
+- Offers rewards: no
 - Team ID: 6159
 
 </details>
@@ -1052,6 +1140,7 @@
 - Country: GLOBAL (domain)
 - External program handle: people_hr
 - External program ID: 5159
+- Offers rewards: no
 - Team ID: 9541
 
 </details>
@@ -1064,6 +1153,7 @@
 - Country: GLOBAL (domain)
 - External program handle: people_magazine
 - External program ID: 6065
+- Offers rewards: no
 - Team ID: 11229
 
 </details>
@@ -1076,6 +1166,7 @@
 - Country: CN (domain)
 - External program handle: people_s_daily
 - External program ID: 6583
+- Offers rewards: no
 - Team ID: 11757
 
 </details>
@@ -1088,6 +1179,7 @@
 - Country: GLOBAL (domain)
 - External program handle: peoplesunitedbank
 - External program ID: 3258
+- Offers rewards: no
 - Team ID: 6160
 
 </details>
@@ -1100,6 +1192,7 @@
 - Country: GLOBAL (domain)
 - External program handle: perch
 - External program ID: 7268
+- Offers rewards: no
 - Team ID: 12895
 
 </details>
@@ -1111,6 +1204,7 @@
 - Country: GLOBAL (domain)
 - External program handle: perfect_corp
 - External program ID: 8024
+- Offers rewards: no
 - Team ID: 42581
 
 </details>
@@ -1125,6 +1219,7 @@
 - Country: GLOBAL (domain)
 - External program handle: perl
 - External program ID: 4078
+- Offers rewards: no
 - Team ID: 7727
 
 </details>
@@ -1137,6 +1232,7 @@
 - Country: IE (domain)
 - External program handle: permanenttsb
 - External program ID: 3967
+- Offers rewards: no
 - Team ID: 7394
 
 </details>
@@ -1149,6 +1245,7 @@
 - Country: FR (domain)
 - External program handle: pernodricard
 - External program ID: 3260
+- Offers rewards: no
 - Team ID: 6162
 
 </details>
@@ -1161,6 +1258,7 @@
 - Country: GLOBAL (domain)
 - External program handle: perrigocareers
 - External program ID: 3261
+- Offers rewards: no
 - Team ID: 6163
 
 </details>
@@ -1174,6 +1272,7 @@
 - Country: GLOBAL (domain)
 - External program handle: personalcapital
 - External program ID: 7860
+- Offers rewards: no
 - Team ID: 22433
 
 </details>
@@ -1186,6 +1285,7 @@
 - Country: GLOBAL (domain)
 - External program handle: peru_com_peru
 - External program ID: 6346
+- Offers rewards: no
 - Team ID: 11520
 
 </details>
@@ -1198,6 +1298,7 @@
 - Country: GLOBAL (domain)
 - External program handle: petardaspty
 - External program ID: 7157
+- Offers rewards: no
 - Team ID: 12733
 
 </details>
@@ -1210,6 +1311,7 @@
 - Country: GLOBAL (domain)
 - External program handle: petrorabigh
 - External program ID: 3262
+- Offers rewards: no
 - Team ID: 6164
 
 </details>
@@ -1222,6 +1324,7 @@
 - Country: BR (domain)
 - External program handle: petrobras
 - External program ID: 3263
+- Offers rewards: no
 - Team ID: 6165
 
 </details>
@@ -1234,6 +1337,7 @@
 - Country: CN (domain)
 - External program handle: chinapetro
 - External program ID: 3264
+- Offers rewards: no
 - Team ID: 6166
 
 </details>
@@ -1246,6 +1350,7 @@
 - Country: GLOBAL (domain)
 - External program handle: petrofac3
 - External program ID: 3265
+- Offers rewards: no
 - Team ID: 6167
 
 </details>
@@ -1258,6 +1363,7 @@
 - Country: GLOBAL (domain)
 - External program handle: petrolink
 - External program ID: 5900
+- Offers rewards: no
 - Team ID: 10957
 
 </details>
@@ -1270,6 +1376,7 @@
 - Country: GLOBAL (domain)
 - External program handle: petronaschemicalsgroup
 - External program ID: 3266
+- Offers rewards: no
 - Team ID: 6168
 
 </details>
@@ -1282,6 +1389,7 @@
 - Country: MY (domain)
 - External program handle: petronas
 - External program ID: 3267
+- Offers rewards: no
 - Team ID: 6169
 
 </details>
@@ -1294,6 +1402,7 @@
 - Country: GLOBAL (domain)
 - External program handle: petsmart
 - External program ID: 3268
+- Offers rewards: no
 - Team ID: 6170
 
 </details>
@@ -1306,6 +1415,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pgecorporation
 - External program ID: 3270
+- Offers rewards: no
 - Team ID: 6172
 
 </details>
@@ -1318,6 +1428,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pgi
 - External program ID: 6628
+- Offers rewards: no
 - Team ID: 11838
 
 </details>
@@ -1330,6 +1441,7 @@
 - Country: ID (domain)
 - External program handle: ptperusahaangasnegara
 - External program ID: 3271
+- Offers rewards: no
 - Team ID: 6173
 
 </details>
@@ -1342,6 +1454,7 @@
 - Country: PL (domain)
 - External program handle: pgnigsa
 - External program ID: 3272
+- Offers rewards: no
 - Team ID: 6174
 
 </details>
@@ -1354,6 +1467,7 @@
 - Country: GLOBAL (domain)
 - External program handle: insidepmi
 - External program ID: 3273
+- Offers rewards: no
 - Team ID: 6175
 
 </details>
@@ -1368,6 +1482,7 @@
 - Country: GLOBAL (domain)
 - External program handle: philips
 - External program ID: 3274
+- Offers rewards: no
 - Team ID: 6176
 
 </details>
@@ -1380,6 +1495,7 @@
 - Country: GLOBAL (domain)
 - External program handle: phillips66co
 - External program ID: 3275
+- Offers rewards: no
 - Team ID: 6177
 
 </details>
@@ -1392,6 +1508,7 @@
 - Country: GLOBAL (domain)
 - External program handle: philly_com
 - External program ID: 6221
+- Offers rewards: no
 - Team ID: 11385
 
 </details>
@@ -1404,6 +1521,7 @@
 - Country: GLOBAL (domain)
 - External program handle: phishme
 - External program ID: 6727
+- Offers rewards: no
 - Team ID: 12041
 
 </details>
@@ -1416,6 +1534,7 @@
 - Country: GLOBAL (domain)
 - External program handle: phiten
 - External program ID: 4300
+- Offers rewards: no
 - Team ID: 8180
 
 </details>
@@ -1428,6 +1547,7 @@
 - Country: GLOBAL (domain)
 - External program handle: phoenix_new_media_ltd_-_i
 - External program ID: 6034
+- Offers rewards: no
 - Team ID: 11198
 
 </details>
@@ -1440,6 +1560,7 @@
 - Country: GLOBAL (domain)
 - External program handle: phoronix
 - External program ID: 5457
+- Offers rewards: no
 - Team ID: 10063
 
 </details>
@@ -1452,6 +1573,7 @@
 - Country: GLOBAL (domain)
 - External program handle: photobucket
 - External program ID: 7726
+- Offers rewards: no
 - Team ID: 13747
 
 </details>
@@ -1464,6 +1586,7 @@
 - Country: GLOBAL (domain)
 - External program handle: photoshelter
 - External program ID: 5982
+- Offers rewards: no
 - Team ID: 11108
 
 </details>
@@ -1478,6 +1601,7 @@
 - Country: GLOBAL (domain)
 - External program handle: php
 - External program ID: 4077
+- Offers rewards: no
 - Team ID: 7725
 
 </details>
@@ -1490,6 +1614,7 @@
 - Country: GLOBAL (domain)
 - External program handle: phpfox
 - External program ID: 7460
+- Offers rewards: no
 - Team ID: 13185
 
 </details>
@@ -1502,6 +1627,7 @@
 - Country: BE (domain)
 - External program handle: phpro
 - External program ID: 7033
+- Offers rewards: no
 - Team ID: 12514
 
 </details>
@@ -1514,6 +1640,7 @@
 - Country: IT (domain)
 - External program handle: pianetadonna
 - External program ID: 6500
+- Offers rewards: no
 - Team ID: 11674
 
 </details>
@@ -1526,6 +1653,7 @@
 - Country: GLOBAL (domain)
 - External program handle: entrepreneurial-advisory-
 - External program ID: 4545
+- Offers rewards: no
 - Team ID: 8526
 
 </details>
@@ -1538,6 +1666,7 @@
 - Country: GLOBAL (domain)
 - External program handle: picsartdeprecated
 - External program ID: 7993
+- Offers rewards: no
 - Team ID: 42231
 
 </details>
@@ -1550,6 +1679,7 @@
 - Country: GLOBAL (domain)
 - External program handle: picturepush
 - External program ID: 6810
+- Offers rewards: no
 - Team ID: 12163
 
 </details>
@@ -1565,6 +1695,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pidginim
 - External program ID: 232
+- Offers rewards: no
 - Team ID: 2035
 
 </details>
@@ -1577,6 +1708,7 @@
 - Country: GLOBAL (domain)
 - External program handle: piedpiper
 - External program ID: 7748
+- Offers rewards: no
 - Team ID: 14020
 
 </details>
@@ -1592,6 +1724,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pikapay
 - External program ID: 113
+- Offers rewards: no
 - Team ID: 1923
 
 </details>
@@ -1604,6 +1737,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pinganinsurancegroupc
 - External program ID: 3276
+- Offers rewards: no
 - Team ID: 6178
 
 </details>
@@ -1618,6 +1752,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pingboard
 - External program ID: 7890
+- Offers rewards: no
 - Team ID: 25775
 
 </details>
@@ -1629,6 +1764,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pinguo
 - External program ID: 8025
+- Offers rewards: no
 - Team ID: 42626
 
 </details>
@@ -1643,7 +1779,9 @@
 - Country: GLOBAL (domain)
 - External program handle: pinterest
 - External program ID: 180
+- Offers rewards: yes
 - Team ID: 1987
+- Thanks URL: https://bugcrowd.com/pinterest/hall-of-fame
 
 </details>
 
@@ -1655,6 +1793,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pioneernaturalresources
 - External program ID: 3277
+- Offers rewards: no
 - Team ID: 6179
 
 </details>
@@ -1667,6 +1806,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pipl-external
 - External program ID: 5461
+- Offers rewards: no
 - Team ID: 10069
 
 </details>
@@ -1679,6 +1819,7 @@
 - Country: GR (domain)
 - External program handle: winbanktweets
 - External program ID: 3278
+- Offers rewards: no
 - Team ID: 6180
 
 </details>
@@ -1691,6 +1832,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pirelliusa
 - External program ID: 3279
+- Offers rewards: no
 - Team ID: 6181
 
 </details>
@@ -1703,6 +1845,7 @@
 - Country: GLOBAL (domain)
 - External program handle: piriform
 - External program ID: 4964
+- Offers rewards: no
 - Team ID: 9199
 
 </details>
@@ -1715,6 +1858,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pitchfork
 - External program ID: 6191
+- Offers rewards: no
 - Team ID: 11355
 
 </details>
@@ -1727,6 +1871,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pittsburgh_post-gazette
 - External program ID: 6506
+- Offers rewards: no
 - Team ID: 11680
 
 </details>
@@ -1741,7 +1886,9 @@
 - Country: GLOBAL (domain)
 - External program handle: pivotal
 - External program ID: 3798
+- Offers rewards: no
 - Team ID: 7019
+- Thanks URL: http://pivotal.io/security
 
 </details>
 
@@ -1755,6 +1902,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pivx-project
 - External program ID: 7971
+- Offers rewards: no
 - Team ID: 28370
 
 </details>
@@ -1767,6 +1915,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pixabay
 - External program ID: 7171
+- Offers rewards: no
 - Team ID: 12750
 
 </details>
@@ -1779,6 +1928,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pixate-2
 - External program ID: 5284
+- Offers rewards: no
 - Team ID: 9767
 
 </details>
@@ -1791,6 +1941,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pixlr
 - External program ID: 4649
+- Offers rewards: no
 - Team ID: 8687
 
 </details>
@@ -1803,6 +1954,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pixnet_digital_media
 - External program ID: 6029
+- Offers rewards: no
 - Team ID: 11193
 
 </details>
@@ -1815,6 +1967,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pixopa_web-to-print
 - External program ID: 7499
+- Offers rewards: no
 - Team ID: 13260
 
 </details>
@@ -1827,6 +1980,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pizza_hut
 - External program ID: 5910
+- Offers rewards: no
 - Team ID: 10977
 
 </details>
@@ -1839,6 +1993,7 @@
 - Country: PL (domain)
 - External program handle: pkobankpolski
 - External program ID: 3280
+- Offers rewards: no
 - Team ID: 6182
 
 </details>
@@ -1851,6 +2006,7 @@
 - Country: FR (domain)
 - External program handle: planet_fr
 - External program ID: 6333
+- Offers rewards: no
 - Team ID: 11507
 
 </details>
@@ -1864,6 +2020,7 @@
 - Country: GLOBAL (domain)
 - External program handle: plangrid
 - External program ID: 4410
+- Offers rewards: no
 - Team ID: 1725
 
 </details>
@@ -1876,6 +2033,7 @@
 - Country: RU (domain)
 - External program handle: platiza
 - External program ID: 5468
+- Offers rewards: no
 - Team ID: 10087
 
 </details>
@@ -1888,6 +2046,7 @@
 - Country: PL (domain)
 - External program handle: play
 - External program ID: 6358
+- Offers rewards: no
 - Team ID: 11532
 
 </details>
@@ -1900,6 +2059,7 @@
 - Country: GLOBAL (domain)
 - External program handle: playpark
 - External program ID: 5065
+- Offers rewards: no
 - Team ID: 9386
 
 </details>
@@ -1911,6 +2071,7 @@
 - Country: GLOBAL (domain)
 - External program handle: playtronics
 - External program ID: 3794
+- Offers rewards: no
 - Team ID: 6765
 
 </details>
@@ -1923,6 +2084,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pldtmedia
 - External program ID: 3281
+- Offers rewards: no
 - Team ID: 6183
 
 </details>
@@ -1936,6 +2098,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pof
 - External program ID: 8106
+- Offers rewards: yes
 - Team ID: 295
 
 </details>
@@ -1949,6 +2112,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pleo
 - External program ID: 8072
+- Offers rewards: yes
 - Team ID: 21820
 
 </details>
@@ -1961,6 +2125,7 @@
 - Country: GLOBAL (domain)
 - External program handle: plex-systems
 - External program ID: 4808
+- Offers rewards: no
 - Team ID: 8917
 
 </details>
@@ -1974,6 +2139,7 @@
 - Country: GLOBAL (domain)
 - External program handle: plotly
 - External program ID: 5193
+- Offers rewards: yes
 - Team ID: 9601
 
 </details>
@@ -1986,6 +2152,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pluralsight_
 - External program ID: 5022
+- Offers rewards: no
 - Team ID: 9279
 
 </details>
@@ -1998,6 +2165,7 @@
 - Country: FR (domain)
 - External program handle: pmu
 - External program ID: 7269
+- Offers rewards: no
 - Team ID: 12897
 
 </details>
@@ -2010,6 +2178,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pncnews
 - External program ID: 3282
+- Offers rewards: no
 - Team ID: 6184
 
 </details>
@@ -2025,7 +2194,9 @@
 - Country: GLOBAL (domain)
 - External program handle: pocket
 - External program ID: 16
+- Offers rewards: yes
 - Team ID: 1836
+- Thanks URL: https://www.mozilla.org/en-US/security/bug-bounty/hall-of-fame/
 
 </details>
 
@@ -2037,6 +2208,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pocket-lint
 - External program ID: 6513
+- Offers rewards: no
 - Team ID: 11687
 
 </details>
@@ -2049,6 +2221,7 @@
 - Country: GLOBAL (domain)
 - External program handle: podemos_com_madrid
 - External program ID: 7338
+- Offers rewards: no
 - Team ID: 13010
 
 </details>
@@ -2061,6 +2234,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pogo-com
 - External program ID: 5974
+- Offers rewards: no
 - Team ID: 11097
 
 </details>
@@ -2073,6 +2247,7 @@
 - Country: FI (domain)
 - External program handle: pohjola
 - External program ID: 3968
+- Offers rewards: no
 - Team ID: 7395
 
 </details>
@@ -2085,6 +2260,7 @@
 - Country: GR (domain)
 - External program handle: pointer
 - External program ID: 4255
+- Offers rewards: no
 - Team ID: 8108
 
 </details>
@@ -2097,6 +2273,7 @@
 - Country: GLOBAL (domain)
 - External program handle: points
 - External program ID: 4885
+- Offers rewards: no
 - Team ID: 9064
 
 </details>
@@ -2109,6 +2286,7 @@
 - Country: GLOBAL (domain)
 - External program handle: polarisdefense
 - External program ID: 3283
+- Offers rewards: no
 - Team ID: 6185
 
 </details>
@@ -2121,6 +2299,7 @@
 - Country: GLOBAL (domain)
 - External program handle: policy-bazaar
 - External program ID: 5689
+- Offers rewards: no
 - Team ID: 10467
 
 </details>
@@ -2133,6 +2312,7 @@
 - Country: IT (domain)
 - External program handle: polin
 - External program ID: 4334
+- Offers rewards: no
 - Team ID: 8217
 
 </details>
@@ -2145,6 +2325,7 @@
 - Country: RO (domain)
 - External program handle: politehnica_university_of
 - External program ID: 5435
+- Offers rewards: no
 - Team ID: 10026
 
 </details>
@@ -2158,6 +2339,7 @@
 - Org type: education
 - External program handle: politeknik_batam
 - External program ID: 5713
+- Offers rewards: no
 - Team ID: 10523
 
 </details>
@@ -2170,6 +2352,7 @@
 - Country: GLOBAL (domain)
 - External program handle: poloniex_exchange
 - External program ID: 7531
+- Offers rewards: no
 - Team ID: 13318
 
 </details>
@@ -2182,6 +2365,7 @@
 - Country: GB (domain)
 - External program handle: polska_tax_wka_w_londynie
 - External program ID: 4712
+- Offers rewards: no
 - Team ID: 8768
 
 </details>
@@ -2194,6 +2378,7 @@
 - Country: GLOBAL (domain)
 - External program handle: polyrealestategroupco
 - External program ID: 3284
+- Offers rewards: no
 - Team ID: 6186
 
 </details>
@@ -2206,6 +2391,7 @@
 - Country: GLOBAL (domain)
 - External program handle: polymail
 - External program ID: 5975
+- Offers rewards: no
 - Team ID: 11098
 
 </details>
@@ -2218,6 +2404,7 @@
 - Country: GLOBAL (domain)
 - External program handle: polyusgoldint
 - External program ID: 3285
+- Offers rewards: no
 - Team ID: 6187
 
 </details>
@@ -2230,6 +2417,7 @@
 - Country: GLOBAL (domain)
 - External program handle: polyvore
 - External program ID: 4384
+- Offers rewards: no
 - Team ID: 8289
 
 </details>
@@ -2242,6 +2430,7 @@
 - Country: DE (domain)
 - External program handle: poppen_de
 - External program ID: 7206
+- Offers rewards: no
 - Team ID: 12798
 
 </details>
@@ -2254,6 +2443,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bancopopulardepuertor
 - External program ID: 3286
+- Offers rewards: no
 - Team ID: 6188
 
 </details>
@@ -2266,6 +2456,7 @@
 - Country: GLOBAL (domain)
 - External program handle: porntube_com
 - External program ID: 4288
+- Offers rewards: no
 - Team ID: 8161
 
 </details>
@@ -2278,6 +2469,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pornyeah
 - External program ID: 6433
+- Offers rewards: no
 - Team ID: 11607
 
 </details>
@@ -2290,6 +2482,7 @@
 - Country: GLOBAL (domain)
 - External program handle: porscheautomobilholding
 - External program ID: 3287
+- Offers rewards: no
 - Team ID: 6189
 
 </details>
@@ -2302,6 +2495,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eletrobras
 - External program ID: 3288
+- Offers rewards: no
 - Team ID: 6190
 
 </details>
@@ -2314,6 +2508,7 @@
 - Country: BR (domain)
 - External program handle: portoseguro
 - External program ID: 3289
+- Offers rewards: no
 - Team ID: 6191
 
 </details>
@@ -2326,6 +2521,7 @@
 - Country: PT (domain)
 - External program handle: portugaltelecom
 - External program ID: 3290
+- Offers rewards: no
 - Team ID: 6192
 
 </details>
@@ -2338,6 +2534,7 @@
 - Country: GLOBAL (domain)
 - External program handle: portugalio
 - External program ID: 7218
+- Offers rewards: no
 - Team ID: 12817
 
 </details>
@@ -2350,6 +2547,7 @@
 - Country: GLOBAL (domain)
 - External program handle: poscoway
 - External program ID: 3291
+- Offers rewards: no
 - Team ID: 6193
 
 </details>
@@ -2361,6 +2559,7 @@
 - Country: GLOBAL (domain)
 - External program handle: poshmark
 - External program ID: 8008
+- Offers rewards: no
 - Team ID: 42412
 
 </details>
@@ -2373,6 +2572,7 @@
 - Country: GLOBAL (domain)
 - External program handle: positivetechnologies
 - External program ID: 7285
+- Offers rewards: no
 - Team ID: 12916
 
 </details>
@@ -2385,6 +2585,7 @@
 - Country: GLOBAL (domain)
 - External program handle: post_affiliate_pro
 - External program ID: 7921
+- Offers rewards: no
 - Team ID: 30271
 
 </details>
@@ -2397,6 +2598,7 @@
 - Country: TR (domain)
 - External program handle: posta
 - External program ID: 6462
+- Offers rewards: no
 - Team ID: 11636
 
 </details>
@@ -2409,6 +2611,7 @@
 - Country: IT (domain)
 - External program handle: poste_italiane
 - External program ID: 5719
+- Offers rewards: no
 - Team ID: 10542
 
 </details>
@@ -2421,6 +2624,7 @@
 - Country: DE (domain)
 - External program handle: posteo
 - External program ID: 7232
+- Offers rewards: no
 - Team ID: 12834
 
 </details>
@@ -2433,6 +2637,7 @@
 - Country: GLOBAL (domain)
 - External program handle: postjung
 - External program ID: 6570
+- Offers rewards: no
 - Team ID: 11744
 
 </details>
@@ -2447,7 +2652,9 @@
 - Country: GLOBAL (domain)
 - External program handle: postmarkapp
 - External program ID: 158
+- Offers rewards: no
 - Team ID: 1966
+- Thanks URL: http://support.postmarkapp.com/customer/portal/articles/1317130-responsible-disclosure-policy
 
 </details>
 
@@ -2459,6 +2666,7 @@
 - Country: GLOBAL (domain)
 - External program handle: potashcorp
 - External program ID: 3292
+- Offers rewards: no
 - Team ID: 6194
 
 </details>
@@ -2471,6 +2679,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pottery_barn
 - External program ID: 6617
+- Offers rewards: no
 - Team ID: 11809
 
 </details>
@@ -2483,6 +2692,7 @@
 - Country: TW (domain)
 - External program handle: pouchengroup
 - External program ID: 3293
+- Offers rewards: no
 - Team ID: 6195
 
 </details>
@@ -2495,6 +2705,7 @@
 - Country: GLOBAL (domain)
 - External program handle: powerassetmanagementli
 - External program ID: 3294
+- Offers rewards: no
 - Team ID: 6196
 
 </details>
@@ -2507,6 +2718,7 @@
 - Country: GLOBAL (domain)
 - External program handle: powercorporationofcana
 - External program ID: 3295
+- Offers rewards: no
 - Team ID: 6197
 
 </details>
@@ -2519,6 +2731,7 @@
 - Country: GLOBAL (domain)
 - External program handle: powerfinancecorporation
 - External program ID: 3296
+- Offers rewards: no
 - Team ID: 6198
 
 </details>
@@ -2531,6 +2744,7 @@
 - Country: GLOBAL (domain)
 - External program handle: powergrid
 - External program ID: 3297
+- Offers rewards: no
 - Team ID: 6199
 
 </details>
@@ -2543,6 +2757,7 @@
 - Country: GLOBAL (domain)
 - External program handle: power_ball
 - External program ID: 4510
+- Offers rewards: no
 - Team ID: 8474
 
 </details>
@@ -2555,6 +2770,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ppgindustries
 - External program ID: 3298
+- Offers rewards: no
 - Team ID: 6200
 
 </details>
@@ -2567,6 +2783,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pplcorporation
 - External program ID: 3299
+- Offers rewards: no
 - Team ID: 6201
 
 </details>
@@ -2579,6 +2796,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pr_newswire
 - External program ID: 4641
+- Offers rewards: no
 - Team ID: 8669
 
 </details>
@@ -2591,6 +2809,7 @@
 - Country: GLOBAL (domain)
 - External program handle: practo-1
 - External program ID: 5771
+- Offers rewards: no
 - Team ID: 10684
 
 </details>
@@ -2603,6 +2822,7 @@
 - Country: GLOBAL (domain)
 - External program handle: prada
 - External program ID: 3787
+- Offers rewards: no
 - Team ID: 6689
 
 </details>
@@ -2615,6 +2835,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pramati_technologies_pvt
 - External program ID: 5861
+- Offers rewards: no
 - Team ID: 10892
 
 </details>
@@ -2627,6 +2848,7 @@
 - Country: GLOBAL (domain)
 - External program handle: praxairinc
 - External program ID: 3300
+- Offers rewards: no
 - Team ID: 6202
 
 </details>
@@ -2639,6 +2861,7 @@
 - Country: GLOBAL (domain)
 - External program handle: precisioncastparts
 - External program ID: 3301
+- Offers rewards: no
 - Team ID: 6203
 
 </details>
@@ -2651,6 +2874,7 @@
 - Country: GLOBAL (domain)
 - External program handle: premier_league
 - External program ID: 4362
+- Offers rewards: no
 - Team ID: 8257
 
 </details>
@@ -2663,6 +2887,7 @@
 - Country: GLOBAL (domain)
 - External program handle: prenotaora
 - External program ID: 5935
+- Offers rewards: no
 - Team ID: 11026
 
 </details>
@@ -2675,6 +2900,7 @@
 - Country: GLOBAL (domain)
 - External program handle: prestashop
 - External program ID: 5977
+- Offers rewards: no
 - Team ID: 11102
 
 </details>
@@ -2689,6 +2915,7 @@
 - Country: GLOBAL (domain)
 - External program handle: prezi
 - External program ID: 131
+- Offers rewards: no
 - Team ID: 14604
 
 </details>
@@ -2701,6 +2928,7 @@
 - Country: GLOBAL (domain)
 - External program handle: prezzip
 - External program ID: 4617
+- Offers rewards: no
 - Team ID: 8637
 
 </details>
@@ -2713,6 +2941,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pricebaba
 - External program ID: 5578
+- Offers rewards: no
 - Team ID: 10274
 
 </details>
@@ -2725,6 +2954,7 @@
 - Country: GLOBAL (domain)
 - External program handle: prime_timetable
 - External program ID: 7731
+- Offers rewards: no
 - Team ID: 13754
 
 </details>
@@ -2738,6 +2968,7 @@
 - Org type: education
 - External program handle: princeton-university-inve
 - External program ID: 4540
+- Offers rewards: no
 - Team ID: 8520
 
 </details>
@@ -2750,6 +2981,7 @@
 - Country: IN (domain)
 - External program handle: printo
 - External program ID: 7537
+- Offers rewards: no
 - Team ID: 13331
 
 </details>
@@ -2762,6 +2994,7 @@
 - Country: GB (domain)
 - External program handle: prinx
 - External program ID: 4517
+- Offers rewards: no
 - Team ID: 8485
 
 </details>
@@ -2774,6 +3007,7 @@
 - Country: GLOBAL (domain)
 - External program handle: prisjakt
 - External program ID: 7064
+- Offers rewards: no
 - Team ID: 12563
 
 </details>
@@ -2785,6 +3019,7 @@
 - Country: GLOBAL (domain)
 - External program handle: privatbank
 - External program ID: 7053
+- Offers rewards: no
 - Team ID: 12546
 
 </details>
@@ -2797,6 +3032,7 @@
 - Country: GLOBAL (domain)
 - External program handle: proflowers
 - External program ID: 4929
+- Offers rewards: no
 - Team ID: 9137
 
 </details>
@@ -2809,6 +3045,7 @@
 - Country: RU (domain)
 - External program handle: prog-school_ru
 - External program ID: 4389
+- Offers rewards: no
 - Team ID: 8298
 
 </details>
@@ -2823,6 +3060,7 @@
 - Country: GLOBAL (domain)
 - External program handle: progressivecorp
 - External program ID: 3305
+- Offers rewards: no
 - Team ID: 6207
 
 </details>
@@ -2835,6 +3073,7 @@
 - Country: GLOBAL (domain)
 - External program handle: proguides
 - External program ID: 4656
+- Offers rewards: no
 - Team ID: 8696
 
 </details>
@@ -2847,6 +3086,7 @@
 - Country: GLOBAL (domain)
 - External program handle: project_greenlight
 - External program ID: 5443
+- Offers rewards: no
 - Team ID: 10039
 
 </details>
@@ -2858,6 +3098,7 @@
 - Country: GLOBAL (domain)
 - External program handle: project-sopris
 - External program ID: 7840
+- Offers rewards: yes
 - Team ID: 19575
 
 </details>
@@ -2870,6 +3111,7 @@
 - Country: GLOBAL (domain)
 - External program handle: project-manager-1
 - External program ID: 5564
+- Offers rewards: no
 - Team ID: 10260
 
 </details>
@@ -2882,6 +3124,7 @@
 - Country: GLOBAL (domain)
 - External program handle: prologis
 - External program ID: 3306
+- Offers rewards: no
 - Team ID: 6208
 
 </details>
@@ -2894,6 +3137,7 @@
 - Country: GLOBAL (domain)
 - External program handle: promoter-io
 - External program ID: 5506
+- Offers rewards: no
 - Team ID: 10163
 
 </details>
@@ -2906,6 +3150,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pronote
 - External program ID: 5741
+- Offers rewards: no
 - Team ID: 10590
 
 </details>
@@ -2919,6 +3164,7 @@
 - Country: GLOBAL (domain)
 - External program handle: proofpoint
 - External program ID: 4086
+- Offers rewards: no
 - Team ID: 7767
 
 </details>
@@ -2931,6 +3177,7 @@
 - Country: GLOBAL (domain)
 - External program handle: proprofs-1
 - External program ID: 7142
+- Offers rewards: no
 - Team ID: 12708
 
 </details>
@@ -2943,6 +3190,7 @@
 - Country: MX (domain)
 - External program handle: prosa
 - External program ID: 5672
+- Offers rewards: no
 - Team ID: 10437
 
 </details>
@@ -2955,6 +3203,7 @@
 - Country: GLOBAL (domain)
 - External program handle: prosiebensat1mediaag
 - External program ID: 3307
+- Offers rewards: no
 - Team ID: 6209
 
 </details>
@@ -2967,6 +3216,7 @@
 - Country: GLOBAL (domain)
 - External program handle: prosper_marketplace
 - External program ID: 7648
+- Offers rewards: no
 - Team ID: 13616
 
 </details>
@@ -2979,6 +3229,7 @@
 - Country: GLOBAL (domain)
 - External program handle: protectivelife
 - External program ID: 3308
+- Offers rewards: no
 - Team ID: 6210
 
 </details>
@@ -2991,6 +3242,7 @@
 - Country: GLOBAL (domain)
 - External program handle: prothom_alo
 - External program ID: 6083
+- Offers rewards: no
 - Team ID: 11247
 
 </details>
@@ -3003,6 +3255,7 @@
 - Country: GLOBAL (domain)
 - External program handle: protonmaildotch
 - External program ID: 7913
+- Offers rewards: no
 - Team ID: 29433
 
 </details>
@@ -3015,6 +3268,7 @@
 - Country: RO (domain)
 - External program handle: protv_sa
 - External program ID: 4291
+- Offers rewards: no
 - Team ID: 8167
 
 </details>
@@ -3029,6 +3283,7 @@
 - Country: GLOBAL (domain)
 - External program handle: proximus
 - External program ID: 3309
+- Offers rewards: no
 - Team ID: 6211
 
 </details>
@@ -3041,6 +3296,7 @@
 - Country: GB (domain)
 - External program handle: prudential
 - External program ID: 3969
+- Offers rewards: no
 - Team ID: 7396
 
 </details>
@@ -3053,6 +3309,7 @@
 - Country: GLOBAL (domain)
 - External program handle: prysmian
 - External program ID: 3970
+- Offers rewards: no
 - Team ID: 7397
 
 </details>
@@ -3065,6 +3322,7 @@
 - Country: GLOBAL (domain)
 - External program handle: psanews
 - External program ID: 3311
+- Offers rewards: no
 - Team ID: 6213
 
 </details>
@@ -3076,6 +3334,7 @@
 - Country: GLOBAL (domain)
 - External program handle: psafe
 - External program ID: 8019
+- Offers rewards: no
 - Team ID: 42530
 
 </details>
@@ -3088,6 +3347,7 @@
 - Country: GLOBAL (domain)
 - External program handle: psegnews
 - External program ID: 3312
+- Offers rewards: no
 - Team ID: 6214
 
 </details>
@@ -3100,6 +3360,7 @@
 - Country: GLOBAL (domain)
 - External program handle: psychcentral_com
 - External program ID: 6381
+- Offers rewards: no
 - Team ID: 11555
 
 </details>
@@ -3112,6 +3373,7 @@
 - Country: GLOBAL (domain)
 - External program handle: psychologies
 - External program ID: 7321
+- Offers rewards: no
 - Team ID: 12979
 
 </details>
@@ -3124,6 +3386,7 @@
 - Country: ID (domain)
 - External program handle: bankmandiri
 - External program ID: 3313
+- Offers rewards: no
 - Team ID: 6215
 
 </details>
@@ -3136,6 +3399,7 @@
 - Country: ID (domain)
 - External program handle: pt_bank_mandiri
 - External program ID: 6715
+- Offers rewards: no
 - Team ID: 12020
 
 </details>
@@ -3148,6 +3412,7 @@
 - Country: ID (domain)
 - External program handle: ptbankrakyatindonesia
 - External program ID: 3314
+- Offers rewards: no
 - Team ID: 6216
 
 </details>
@@ -3160,6 +3425,7 @@
 - Country: ID (domain)
 - External program handle: pt_datacomm_diangraha
 - External program ID: 5502
+- Offers rewards: no
 - Team ID: 10159
 
 </details>
@@ -3172,6 +3438,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ptsemenindonesia
 - External program ID: 3315
+- Offers rewards: no
 - Team ID: 6217
 
 </details>
@@ -3184,6 +3451,7 @@
 - Country: ID (domain)
 - External program handle: pt_maxindo
 - External program ID: 4478
+- Offers rewards: no
 - Team ID: 8434
 
 </details>
@@ -3196,6 +3464,7 @@
 - Country: GLOBAL (domain)
 - External program handle: 612473492126842
 - External program ID: 3316
+- Offers rewards: no
 - Team ID: 6218
 
 </details>
@@ -3208,6 +3477,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pttcompanylimited
 - External program ID: 3317
+- Offers rewards: no
 - Team ID: 6219
 
 </details>
@@ -3220,6 +3490,7 @@
 - Country: GR (domain)
 - External program handle: ppcsa
 - External program ID: 3318
+- Offers rewards: no
 - Team ID: 6220
 
 </details>
@@ -3232,6 +3503,7 @@
 - Country: GLOBAL (domain)
 - External program handle: publicstorage
 - External program ID: 3319
+- Offers rewards: no
 - Team ID: 6221
 
 </details>
@@ -3244,6 +3516,7 @@
 - Country: GLOBAL (domain)
 - External program handle: publicisgroupe
 - External program ID: 3320
+- Offers rewards: no
 - Team ID: 6222
 
 </details>
@@ -3256,6 +3529,7 @@
 - Country: GLOBAL (domain)
 - External program handle: publipt_com
 - External program ID: 6498
+- Offers rewards: no
 - Team ID: 11672
 
 </details>
@@ -3268,6 +3542,7 @@
 - Country: GLOBAL (domain)
 - External program handle: publishers_clearing_house
 - External program ID: 7467
+- Offers rewards: no
 - Team ID: 13203
 
 </details>
@@ -3279,6 +3554,7 @@
 - Country: GLOBAL (domain)
 - External program handle: publish-placeholder
 - External program ID: 7937
+- Offers rewards: no
 - Team ID: 32152
 
 </details>
@@ -3291,6 +3567,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pubmatic
 - External program ID: 6564
+- Offers rewards: no
 - Team ID: 11738
 
 </details>
@@ -3303,6 +3580,7 @@
 - Country: PL (domain)
 - External program handle: pudelek
 - External program ID: 6170
+- Offers rewards: no
 - Team ID: 11334
 
 </details>
@@ -3318,6 +3596,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pullreview
 - External program ID: 67
+- Offers rewards: no
 - Team ID: 1883
 
 </details>
@@ -3330,6 +3609,7 @@
 - Country: NG (domain)
 - External program handle: pulse_nigeria
 - External program ID: 6495
+- Offers rewards: no
 - Team ID: 11669
 
 </details>
@@ -3343,6 +3623,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pulse_secure
 - External program ID: 8176
+- Offers rewards: yes
 - Team ID: 43613
 
 </details>
@@ -3355,6 +3636,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pulsesecure_old
 - External program ID: 4616
+- Offers rewards: no
 - Team ID: 8636
 
 </details>
@@ -3367,6 +3649,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pulsk_com
 - External program ID: 4422
+- Offers rewards: no
 - Team ID: 8346
 
 </details>
@@ -3379,6 +3662,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pultegroup
 - External program ID: 3321
+- Offers rewards: no
 - Team ID: 6223
 
 </details>
@@ -3391,6 +3675,7 @@
 - Country: IN (domain)
 - External program handle: punjabnationalbank
 - External program ID: 3322
+- Offers rewards: no
 - Team ID: 6224
 
 </details>
@@ -3406,7 +3691,9 @@
 - Country: GLOBAL (domain)
 - External program handle: puppetlabs
 - External program ID: 51
+- Offers rewards: no
 - Team ID: 1867
+- Thanks URL: https://puppetlabs.com/security/acknowledgments/
 
 </details>
 
@@ -3418,6 +3705,7 @@
 - Country: GLOBAL (domain)
 - External program handle: purdue_federal_cu
 - External program ID: 5325
+- Offers rewards: no
 - Team ID: 9840
 
 </details>
@@ -3431,6 +3719,7 @@
 - Org type: education
 - External program handle: purdue-university-main-ca
 - External program ID: 4103
+- Offers rewards: no
 - Team ID: 7839
 
 </details>
@@ -3445,7 +3734,9 @@
 - Country: GLOBAL (domain)
 - External program handle: purevpn
 - External program ID: 226
+- Offers rewards: no
 - Team ID: 2029
+- Thanks URL: https://bugcrowd.com/purevpn/hall-of-fame
 
 </details>
 
@@ -3457,6 +3748,7 @@
 - Country: US (domain)
 - External program handle: purple-communications
 - External program ID: 6964
+- Offers rewards: no
 - Team ID: 12437
 
 </details>
@@ -3469,6 +3761,7 @@
 - Country: GLOBAL (domain)
 - External program handle: purse
 - External program ID: 6864
+- Offers rewards: no
 - Team ID: 12257
 
 </details>
@@ -3481,6 +3774,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pusher
 - External program ID: 4573
+- Offers rewards: no
 - Team ID: 8572
 
 </details>
@@ -3493,6 +3787,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pvhcorp
 - External program ID: 3323
+- Offers rewards: no
 - Team ID: 6225
 
 </details>
@@ -3505,6 +3800,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pwc
 - External program ID: 6537
+- Offers rewards: no
 - Team ID: 11711
 
 </details>
@@ -3517,6 +3813,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pyramyd_air
 - External program ID: 4493
+- Offers rewards: no
 - Team ID: 8449
 
 </details>
@@ -3529,6 +3826,7 @@
 - Country: PL (domain)
 - External program handle: pomoctomoc
 - External program ID: 3324
+- Offers rewards: no
 - Team ID: 6226
 
 </details>

@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **230 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **230 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>n-tv</strong> · unverified external ref · DE</summary>
@@ -13,6 +13,7 @@
 - Country: DE (domain)
 - External program handle: n-tv
 - External program ID: 6186
+- Offers rewards: no
 - Team ID: 11350
 
 </details>
@@ -25,6 +26,7 @@
 - Country: DE (domain)
 - External program handle: n24
 - External program ID: 6327
+- Offers rewards: no
 - Team ID: 11501
 
 </details>
@@ -38,6 +40,7 @@
 - Country: GLOBAL (domain)
 - External program handle: n26
 - External program ID: 7819
+- Offers rewards: yes
 - Team ID: 8930
 
 </details>
@@ -50,6 +53,7 @@
 - Country: GLOBAL (domain)
 - External program handle: naborsindustries
 - External program ID: 3144
+- Offers rewards: no
 - Team ID: 6046
 
 </details>
@@ -62,6 +66,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nadorcity_com
 - External program ID: 5780
+- Offers rewards: no
 - Team ID: 10712
 
 </details>
@@ -74,6 +79,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nagios
 - External program ID: 6888
+- Offers rewards: no
 - Team ID: 12314
 
 </details>
@@ -86,6 +92,7 @@
 - Country: GLOBAL (domain)
 - External program handle: name-com-1
 - External program ID: 5473
+- Offers rewards: no
 - Team ID: 10101
 
 </details>
@@ -98,6 +105,7 @@
 - Country: GLOBAL (domain)
 - External program handle: namecheap
 - External program ID: 7618
+- Offers rewards: yes
 - Team ID: 13565
 
 </details>
@@ -110,6 +118,7 @@
 - Country: GLOBAL (domain)
 - External program handle: namepage
 - External program ID: 7415
+- Offers rewards: no
 - Team ID: 13114
 
 </details>
@@ -122,6 +131,7 @@
 - Country: TW (domain)
 - External program handle: nanyaplastics
 - External program ID: 3145
+- Offers rewards: no
 - Team ID: 6047
 
 </details>
@@ -134,6 +144,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nanorep
 - External program ID: 6957
+- Offers rewards: no
 - Team ID: 12430
 
 </details>
@@ -146,6 +157,7 @@
 - Country: JP (domain)
 - External program handle: nantobank
 - External program ID: 3954
+- Offers rewards: no
 - Team ID: 7381
 
 </details>
@@ -161,6 +173,7 @@
 - Org type: government
 - External program handle: nasa
 - External program ID: 4045
+- Offers rewards: no
 - Team ID: 7504
 
 </details>
@@ -173,6 +186,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nascar
 - External program ID: 5014
+- Offers rewards: no
 - Team ID: 9260
 
 </details>
@@ -185,6 +199,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nasdaq
 - External program ID: 3146
+- Offers rewards: no
 - Team ID: 6048
 
 </details>
@@ -197,6 +212,7 @@
 - Country: GLOBAL (domain)
 - External program handle: naspers
 - External program ID: 3147
+- Offers rewards: no
 - Team ID: 6049
 
 </details>
@@ -209,6 +225,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nasty-gal
 - External program ID: 5950
+- Offers rewards: no
 - Team ID: 11055
 
 </details>
@@ -221,6 +238,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nab
 - External program ID: 3148
+- Offers rewards: no
 - Team ID: 6050
 
 </details>
@@ -233,6 +251,7 @@
 - Country: AU (domain)
 - External program handle: national_australia_bank
 - External program ID: 6704
+- Offers rewards: no
 - Team ID: 11999
 
 </details>
@@ -245,6 +264,7 @@
 - Country: GLOBAL (domain)
 - External program handle: abudhabifinancialservi
 - External program ID: 3149
+- Offers rewards: no
 - Team ID: 6051
 
 </details>
@@ -257,6 +277,7 @@
 - Country: BE (domain)
 - External program handle: nationalbankofbelgium
 - External program ID: 3150
+- Offers rewards: no
 - Team ID: 6052
 
 </details>
@@ -269,6 +290,7 @@
 - Country: CA (domain)
 - External program handle: nationalbank
 - External program ID: 3151
+- Offers rewards: no
 - Team ID: 6053
 
 </details>
@@ -281,6 +303,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nbkfans
 - External program ID: 3152
+- Offers rewards: no
 - Team ID: 6054
 
 </details>
@@ -293,6 +316,7 @@
 - Country: GLOBAL (domain)
 - External program handle: national_football_league
 - External program ID: 7485
+- Offers rewards: no
 - Team ID: 13232
 
 </details>
@@ -305,6 +329,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nationalgriduk
 - External program ID: 3153
+- Offers rewards: no
 - Team ID: 6055
 
 </details>
@@ -317,6 +342,7 @@
 - Country: GLOBAL (domain)
 - External program handle: national-hockey-league
 - External program ID: 5036
+- Offers rewards: no
 - Team ID: 9331
 
 </details>
@@ -331,6 +357,7 @@
 - Org type: government
 - External program handle: national_institutes_of_he
 - External program ID: 4541
+- Offers rewards: no
 - Team ID: 8521
 
 </details>
@@ -343,6 +370,7 @@
 - Country: GLOBAL (domain)
 - External program handle: novglobal
 - External program ID: 3154
+- Offers rewards: no
 - Team ID: 6056
 
 </details>
@@ -355,6 +383,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nationalpipecoltd
 - External program ID: 3155
+- Offers rewards: no
 - Team ID: 6057
 
 </details>
@@ -368,6 +397,7 @@
 - Org type: government
 - External program handle: national_security_agency
 - External program ID: 5853
+- Offers rewards: no
 - Team ID: 10876
 
 </details>
@@ -381,6 +411,7 @@
 - Org type: education
 - External program handle: national_university
 - External program ID: 4106
+- Offers rewards: no
 - Team ID: 7842
 
 </details>
@@ -393,6 +424,7 @@
 - Country: NL (domain)
 - External program handle: nationale-nederlanden
 - External program ID: 7539
+- Offers rewards: no
 - Team ID: 13334
 
 </details>
@@ -405,6 +437,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nationbuilder
 - External program ID: 4304
+- Offers rewards: no
 - Team ID: 8187
 
 </details>
@@ -417,6 +450,7 @@
 - Country: GB (domain)
 - External program handle: nationwide_building_socie
 - External program ID: 6656
+- Offers rewards: no
 - Team ID: 11902
 
 </details>
@@ -429,6 +463,7 @@
 - Country: GLOBAL (domain)
 - External program handle: natixiscom
 - External program ID: 3156
+- Offers rewards: no
 - Team ID: 6058
 
 </details>
@@ -441,6 +476,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nato-hq-1
 - External program ID: 5166
+- Offers rewards: no
 - Team ID: 9552
 
 </details>
@@ -453,6 +489,7 @@
 - Country: GLOBAL (domain)
 - External program handle: natural_balance_pet_foods
 - External program ID: 6972
+- Offers rewards: no
 - Team ID: 12445
 
 </details>
@@ -465,6 +502,7 @@
 - Country: GLOBAL (domain)
 - External program handle: naturalhr
 - External program ID: 5160
+- Offers rewards: no
 - Team ID: 9540
 
 </details>
@@ -477,6 +515,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nature-education
 - External program ID: 6199
+- Offers rewards: no
 - Team ID: 11363
 
 </details>
@@ -489,6 +528,7 @@
 - Country: GLOBAL (domain)
 - External program handle: naughty_america
 - External program ID: 7291
+- Offers rewards: no
 - Team ID: 12933
 
 </details>
@@ -502,6 +542,7 @@
 - Country: GLOBAL (domain)
 - External program handle: naukri_com
 - External program ID: 4549
+- Offers rewards: no
 - Team ID: 8532
 
 </details>
@@ -514,6 +555,7 @@
 - Country: GLOBAL (domain)
 - External program handle: naukrigulf_com
 - External program ID: 6548
+- Offers rewards: no
 - Team ID: 11722
 
 </details>
@@ -527,7 +569,9 @@
 - Country: GLOBAL (domain)
 - External program handle: naver_whale
 - External program ID: 3172
+- Offers rewards: yes
 - Team ID: 6074
+- Thanks URL: https://bugbounty.whale.naver.com/
 
 </details>
 
@@ -539,6 +583,7 @@
 - Country: GLOBAL (domain)
 - External program handle: navitaire
 - External program ID: 4373
+- Offers rewards: no
 - Team ID: 8268
 
 </details>
@@ -551,6 +596,7 @@
 - Country: PL (domain)
 - External program handle: nazwa_pl
 - External program ID: 5152
+- Offers rewards: no
 - Team ID: 9532
 
 </details>
@@ -563,6 +609,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nba_ep
 - External program ID: 4848
+- Offers rewards: no
 - Team ID: 8987
 
 </details>
@@ -575,6 +622,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nbc_new_york
 - External program ID: 4939
+- Offers rewards: no
 - Team ID: 9151
 
 </details>
@@ -587,6 +635,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nbc_news
 - External program ID: 6051
+- Offers rewards: no
 - Team ID: 11215
 
 </details>
@@ -599,6 +648,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nbc_sports
 - External program ID: 6097
+- Offers rewards: no
 - Team ID: 11261
 
 </details>
@@ -611,6 +661,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nbs
 - External program ID: 4444
+- Offers rewards: no
 - Team ID: 8388
 
 </details>
@@ -625,6 +676,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nbx
 - External program ID: 8189
+- Offers rewards: no
 - Team ID: 54947
 
 </details>
@@ -637,6 +689,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ncb_libya
 - External program ID: 4487
+- Offers rewards: no
 - Team ID: 8443
 
 </details>
@@ -649,6 +702,7 @@
 - Country: SE (domain)
 - External program handle: nccab
 - External program ID: 3157
+- Offers rewards: no
 - Team ID: 6059
 
 </details>
@@ -661,6 +715,7 @@
 - Country: BD (domain)
 - External program handle: ncc_bank
 - External program ID: 7040
+- Offers rewards: no
 - Team ID: 12525
 
 </details>
@@ -673,6 +728,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ncc_group
 - External program ID: 4446
+- Offers rewards: no
 - Team ID: 8392
 
 </details>
@@ -685,6 +741,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nccer
 - External program ID: 6977
+- Offers rewards: no
 - Team ID: 12450
 
 </details>
@@ -697,6 +754,7 @@
 - Country: NP (domain)
 - External program handle: ncell
 - External program ID: 5527
+- Offers rewards: no
 - Team ID: 10207
 
 </details>
@@ -709,6 +767,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ncrcorporation
 - External program ID: 3158
+- Offers rewards: no
 - Team ID: 6060
 
 </details>
@@ -723,6 +782,7 @@
 - Org type: government
 - External program handle: ncsc_uk
 - External program ID: 8118
+- Offers rewards: no
 - Team ID: 27422
 
 </details>
@@ -737,6 +797,7 @@
 - Country: NL (domain)
 - External program handle: ncsc
 - External program ID: 243
+- Offers rewards: yes
 - Team ID: 2045
 
 </details>
@@ -748,6 +809,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ncsoft_old
 - External program ID: 8066
+- Offers rewards: no
 - Team ID: 44845
 
 </details>
@@ -760,6 +822,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nct
 - External program ID: 6234
+- Offers rewards: no
 - Team ID: 11399
 
 </details>
@@ -772,6 +835,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ndtv
 - External program ID: 6038
+- Offers rewards: no
 - Team ID: 11202
 
 </details>
@@ -783,6 +847,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nearplace
 - External program ID: 7914
+- Offers rewards: no
 - Team ID: 29556
 
 </details>
@@ -795,6 +860,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nelnet
 - External program ID: 3159
+- Offers rewards: no
 - Team ID: 6061
 
 </details>
@@ -807,6 +873,7 @@
 - Country: GLOBAL (domain)
 - External program handle: neopets
 - External program ID: 7507
+- Offers rewards: no
 - Team ID: 13275
 
 </details>
@@ -819,6 +886,7 @@
 - Country: IN (domain)
 - External program handle: neoscript_in
 - External program ID: 7199
+- Offers rewards: no
 - Team ID: 12789
 
 </details>
@@ -831,6 +899,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nepal_com
 - External program ID: 5663
+- Offers rewards: no
 - Team ID: 10423
 
 </details>
@@ -844,6 +913,7 @@
 - Org type: government
 - External program handle: nersc
 - External program ID: 4714
+- Offers rewards: no
 - Team ID: 8770
 
 </details>
@@ -858,7 +928,9 @@
 - Country: GLOBAL (domain)
 - External program handle: nest
 - External program ID: 4447
+- Offers rewards: yes
 - Team ID: 8394
+- Thanks URL: https://www.google.com/about/appsecurity/hall-of-fame/
 
 </details>
 
@@ -870,6 +942,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nestecorp
 - External program ID: 3160
+- Offers rewards: no
 - Team ID: 6062
 
 </details>
@@ -882,6 +955,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nestle
 - External program ID: 3161
+- Offers rewards: no
 - Team ID: 6063
 
 </details>
@@ -894,6 +968,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nestle_nespresso
 - External program ID: 6003
+- Offers rewards: no
 - Team ID: 11151
 
 </details>
@@ -906,6 +981,7 @@
 - Country: GLOBAL (domain)
 - External program handle: net-a-porter
 - External program ID: 6812
+- Offers rewards: no
 - Team ID: 12165
 
 </details>
@@ -921,7 +997,9 @@
 - Country: GLOBAL (domain)
 - External program handle: netapp
 - External program ID: 205
+- Offers rewards: no
 - Team ID: 2011
+- Thanks URL: https://kb.netapp.com/support/index?page=content&channel=SECURITY_ADVISORY
 
 </details>
 
@@ -935,6 +1013,7 @@
 - Country: GLOBAL (domain)
 - External program handle: netbeans_ide
 - External program ID: 7586
+- Offers rewards: no
 - Team ID: 13427
 
 </details>
@@ -947,6 +1026,7 @@
 - Country: GLOBAL (domain)
 - External program handle: netboundary
 - External program ID: 4984
+- Offers rewards: no
 - Team ID: 9222
 
 </details>
@@ -959,6 +1039,7 @@
 - Country: GLOBAL (domain)
 - External program handle: netbsd_foundation
 - External program ID: 7333
+- Offers rewards: no
 - Team ID: 12999
 
 </details>
@@ -971,6 +1052,7 @@
 - Country: GLOBAL (domain)
 - External program handle: netcraft
 - External program ID: 4993
+- Offers rewards: no
 - Team ID: 9231
 
 </details>
@@ -983,6 +1065,7 @@
 - Country: CN (domain)
 - External program handle: netdragononlinegaming
 - External program ID: 3162
+- Offers rewards: no
 - Team ID: 6064
 
 </details>
@@ -995,6 +1078,7 @@
 - Country: GLOBAL (domain)
 - External program handle: netease
 - External program ID: 3805
+- Offers rewards: no
 - Team ID: 7093
 
 </details>
@@ -1007,6 +1091,7 @@
 - Country: GLOBAL (domain)
 - External program handle: netease_youdao
 - External program ID: 6054
+- Offers rewards: no
 - Team ID: 11218
 
 </details>
@@ -1019,6 +1104,7 @@
 - Country: GLOBAL (domain)
 - External program handle: neteller
 - External program ID: 4169
+- Offers rewards: no
 - Team ID: 7946
 
 </details>
@@ -1031,6 +1117,7 @@
 - Country: GLOBAL (domain)
 - External program handle: netfirms
 - External program ID: 7274
+- Offers rewards: no
 - Team ID: 12902
 
 </details>
@@ -1043,6 +1130,7 @@
 - Country: GLOBAL (domain)
 - External program handle: netikus_net
 - External program ID: 7468
+- Offers rewards: no
 - Team ID: 13205
 
 </details>
@@ -1054,6 +1142,7 @@
 - Country: GLOBAL (domain)
 - External program handle: netlift
 - External program ID: 5460
+- Offers rewards: no
 - Team ID: 10068
 
 </details>
@@ -1066,6 +1155,7 @@
 - Country: GLOBAL (domain)
 - External program handle: netmagic-solutions
 - External program ID: 4967
+- Offers rewards: no
 - Team ID: 9202
 
 </details>
@@ -1078,6 +1168,7 @@
 - Country: TR (domain)
 - External program handle: netsis
 - External program ID: 7070
+- Offers rewards: no
 - Team ID: 12573
 
 </details>
@@ -1090,6 +1181,7 @@
 - Country: NO (domain)
 - External program handle: nettavisen_sport
 - External program ID: 6361
+- Offers rewards: no
 - Team ID: 11535
 
 </details>
@@ -1102,6 +1194,7 @@
 - Country: BR (domain)
 - External program handle: netvasco
 - External program ID: 6443
+- Offers rewards: no
 - Team ID: 11617
 
 </details>
@@ -1114,6 +1207,7 @@
 - Country: GLOBAL (domain)
 - External program handle: network_information_cente
 - External program ID: 4207
+- Offers rewards: no
 - Team ID: 8016
 
 </details>
@@ -1126,6 +1220,7 @@
 - Country: GLOBAL (domain)
 - External program handle: network_intelligence
 - External program ID: 5381
+- Offers rewards: no
 - Team ID: 9922
 
 </details>
@@ -1138,6 +1233,7 @@
 - Country: GLOBAL (domain)
 - External program handle: new_american_funding
 - External program ID: 6968
+- Offers rewards: no
 - Team ID: 12441
 
 </details>
@@ -1150,6 +1246,7 @@
 - Country: GLOBAL (domain)
 - External program handle: newchinalifeinsurancec
 - External program ID: 3163
+- Offers rewards: no
 - Team ID: 6065
 
 </details>
@@ -1162,6 +1259,7 @@
 - Country: GLOBAL (domain)
 - External program handle: newhopeliuhecoltd
 - External program ID: 3164
+- Offers rewards: no
 - Team ID: 6066
 
 </details>
@@ -1174,6 +1272,7 @@
 - Country: GLOBAL (domain)
 - External program handle: new_look
 - External program ID: 6286
+- Offers rewards: no
 - Team ID: 11451
 
 </details>
@@ -1186,6 +1285,7 @@
 - Country: GLOBAL (domain)
 - External program handle: new_tech_network
 - External program ID: 5962
+- Offers rewards: no
 - Team ID: 11074
 
 </details>
@@ -1199,6 +1299,7 @@
 - Country: SE (domain)
 - External program handle: newwork
 - External program ID: 4280
+- Offers rewards: no
 - Team ID: 8154
 
 </details>
@@ -1211,6 +1312,7 @@
 - Country: HK (domain)
 - External program handle: newworld
 - External program ID: 3955
+- Offers rewards: no
 - Team ID: 7382
 
 </details>
@@ -1223,6 +1325,7 @@
 - Country: GLOBAL (domain)
 - External program handle: new_york_city
 - External program ID: 4239
+- Offers rewards: no
 - Team ID: 8077
 
 </details>
@@ -1235,6 +1338,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nycb
 - External program ID: 3165
+- Offers rewards: no
 - Team ID: 6067
 
 </details>
@@ -1247,6 +1351,7 @@
 - Country: GLOBAL (domain)
 - External program handle: new_york_computer_forensi
 - External program ID: 7131
+- Offers rewards: no
 - Team ID: 12687
 
 </details>
@@ -1259,6 +1364,7 @@
 - Country: GLOBAL (domain)
 - External program handle: new_york_daily_news
 - External program ID: 6058
+- Offers rewards: no
 - Team ID: 11222
 
 </details>
@@ -1271,6 +1377,7 @@
 - Country: GLOBAL (domain)
 - External program handle: new_york_magazine
 - External program ID: 4604
+- Offers rewards: no
 - Team ID: 8614
 
 </details>
@@ -1283,6 +1390,7 @@
 - Country: GLOBAL (domain)
 - External program handle: new_york_post
 - External program ID: 5289
+- Offers rewards: no
 - Team ID: 9776
 
 </details>
@@ -1296,6 +1404,7 @@
 - Country: GLOBAL (domain)
 - External program handle: new-york-times
 - External program ID: 4806
+- Offers rewards: no
 - Team ID: 8915
 
 </details>
@@ -1311,6 +1420,7 @@
 - Org type: education
 - External program handle: nyu
 - External program ID: 4044
+- Offers rewards: no
 - Team ID: 7494
 
 </details>
@@ -1323,6 +1433,7 @@
 - Country: AU (domain)
 - External program handle: newbiz_futures_pty
 - External program ID: 7503
+- Offers rewards: no
 - Team ID: 13269
 
 </details>
@@ -1334,6 +1445,7 @@
 - Country: GLOBAL (domain)
 - External program handle: newborntown
 - External program ID: 8049
+- Offers rewards: no
 - Team ID: 43342
 
 </details>
@@ -1346,6 +1458,7 @@
 - Country: AU (domain)
 - External program handle: newcrestmining
 - External program ID: 3166
+- Offers rewards: no
 - Team ID: 6068
 
 </details>
@@ -1358,6 +1471,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nwlrubbermaid
 - External program ID: 3167
+- Offers rewards: no
 - Team ID: 6069
 
 </details>
@@ -1370,6 +1484,7 @@
 - Country: GLOBAL (domain)
 - External program handle: newgrounds_com
 - External program ID: 7222
+- Offers rewards: no
 - Team ID: 12821
 
 </details>
@@ -1382,6 +1497,7 @@
 - Country: GLOBAL (domain)
 - External program handle: newmont
 - External program ID: 3168
+- Offers rewards: no
 - Team ID: 6070
 
 </details>
@@ -1396,7 +1512,9 @@
 - Country: GLOBAL (domain)
 - External program handle: newsreview
 - External program ID: 7925
+- Offers rewards: no
 - Team ID: 30612
+- Thanks URL: https://www.newsreview.com/gyrobase/acknowledgements
 
 </details>
 
@@ -1408,6 +1526,7 @@
 - Country: GLOBAL (domain)
 - External program handle: newscorp
 - External program ID: 3169
+- Offers rewards: no
 - Team ID: 6071
 
 </details>
@@ -1420,6 +1539,7 @@
 - Country: AU (domain)
 - External program handle: news_com_au
 - External program ID: 4786
+- Offers rewards: no
 - Team ID: 8889
 
 </details>
@@ -1432,6 +1552,7 @@
 - Country: GLOBAL (domain)
 - External program handle: news24
 - External program ID: 5629
+- Offers rewards: no
 - Team ID: 10368
 
 </details>
@@ -1444,6 +1565,7 @@
 - Country: GLOBAL (domain)
 - External program handle: newslinq
 - External program ID: 6581
+- Offers rewards: no
 - Team ID: 11755
 
 </details>
@@ -1456,6 +1578,7 @@
 - Country: GLOBAL (domain)
 - External program handle: newsmax_media
 - External program ID: 6269
+- Offers rewards: no
 - Team ID: 11434
 
 </details>
@@ -1468,6 +1591,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nexcess
 - External program ID: 6908
+- Offers rewards: no
 - Team ID: 14309
 - Team name: Nexcess.net
 
@@ -1481,6 +1605,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nexmo
 - External program ID: 5271
+- Offers rewards: no
 - Team ID: 9743
 
 </details>
@@ -1493,6 +1618,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nexon
 - External program ID: 5145
+- Offers rewards: no
 - Team ID: 9522
 
 </details>
@@ -1505,6 +1631,7 @@
 - Country: GLOBAL (domain)
 - External program handle: next_media_interactive
 - External program ID: 6133
+- Offers rewards: no
 - Team ID: 11297
 
 </details>
@@ -1517,6 +1644,7 @@
 - Country: GB (domain)
 - External program handle: nextonline
 - External program ID: 3170
+- Offers rewards: no
 - Team ID: 6072
 
 </details>
@@ -1529,6 +1657,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fpl
 - External program ID: 3171
+- Offers rewards: no
 - Team ID: 6073
 
 </details>
@@ -1541,6 +1670,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nextgenupdate
 - External program ID: 4628
+- Offers rewards: no
 - Team ID: 8651
 
 </details>
@@ -1553,6 +1683,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ngelag_com
 - External program ID: 5563
+- Offers rewards: no
 - Team ID: 10258
 
 </details>
@@ -1567,7 +1698,9 @@
 - Country: GLOBAL (domain)
 - External program handle: nginx
 - External program ID: 4080
+- Offers rewards: no
 - Team ID: 7729
+- Thanks URL: http://nginx.org/en/security_advisories.html
 
 </details>
 
@@ -1579,6 +1712,7 @@
 - Country: AT (domain)
 - External program handle: ngojobs_at
 - External program ID: 5150
+- Offers rewards: no
 - Team ID: 9529
 
 </details>
@@ -1591,6 +1725,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nguy_n_t_n_dung
 - External program ID: 6178
+- Offers rewards: no
 - Team ID: 11342
 
 </details>
@@ -1603,6 +1738,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nhanhoa_com
 - External program ID: 6987
+- Offers rewards: no
 - Team ID: 12460
 
 </details>
@@ -1615,6 +1751,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nationalhydroelectricp
 - External program ID: 3173
+- Offers rewards: no
 - Team ID: 6075
 
 </details>
@@ -1627,6 +1764,7 @@
 - Country: BE (domain)
 - External program handle: nhs_inactive
 - External program ID: 6924
+- Offers rewards: no
 - Team ID: 12396
 
 </details>
@@ -1639,7 +1777,9 @@
 - Country: GLOBAL (domain)
 - External program handle: nhuov_store
 - External program ID: 8243
+- Offers rewards: no
 - Team ID: 84865
+- Thanks URL: https://nhuov.store
 
 </details>
 
@@ -1651,6 +1791,7 @@
 - Country: AT (domain)
 - External program handle: nic_at_gmbh
 - External program ID: 6795
+- Offers rewards: no
 - Team ID: 12136
 
 </details>
@@ -1663,6 +1804,7 @@
 - Country: GLOBAL (domain)
 - External program handle: niche-com
 - External program ID: 4164
+- Offers rewards: no
 - Team ID: 7939
 
 </details>
@@ -1675,6 +1817,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nicorgas
 - External program ID: 3174
+- Offers rewards: no
 - Team ID: 6076
 
 </details>
@@ -1687,6 +1830,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nidecmotorsandactuator
 - External program ID: 3175
+- Offers rewards: no
 - Team ID: 6077
 
 </details>
@@ -1699,6 +1843,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nielsen
 - External program ID: 3176
+- Offers rewards: no
 - Team ID: 6078
 
 </details>
@@ -1712,6 +1857,7 @@
 - Org type: government
 - External program handle: nigeria_portal
 - External program ID: 4607
+- Offers rewards: no
 - Team ID: 8617
 
 </details>
@@ -1724,6 +1870,7 @@
 - Country: GLOBAL (domain)
 - External program handle: niit
 - External program ID: 5706
+- Offers rewards: no
 - Team ID: 10505
 
 </details>
@@ -1736,6 +1883,7 @@
 - Country: GLOBAL (domain)
 - External program handle: niitimperia
 - External program ID: 6953
+- Offers rewards: no
 - Team ID: 12426
 
 </details>
@@ -1749,6 +1897,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nike
 - External program ID: 3177
+- Offers rewards: no
 - Team ID: 6079
 
 </details>
@@ -1761,6 +1910,7 @@
 - Country: JP (domain)
 - External program handle: nikon
 - External program ID: 4031
+- Offers rewards: no
 - Team ID: 7458
 
 </details>
@@ -1773,6 +1923,7 @@
 - Country: GLOBAL (domain)
 - External program handle: niksun
 - External program ID: 5899
+- Offers rewards: no
 - Team ID: 10956
 
 </details>
@@ -1785,6 +1936,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nimber
 - External program ID: 5524
+- Offers rewards: no
 - Team ID: 10195
 
 </details>
@@ -1797,6 +1949,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nimbuzz
 - External program ID: 5735
+- Offers rewards: no
 - Team ID: 10578
 
 </details>
@@ -1809,6 +1962,7 @@
 - Country: AU (domain)
 - External program handle: ninenetworkaustralia
 - External program ID: 3178
+- Offers rewards: no
 - Team ID: 6080
 
 </details>
@@ -1821,6 +1975,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nine_west
 - External program ID: 7652
+- Offers rewards: no
 - Team ID: 13624
 
 </details>
@@ -1833,6 +1988,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ning
 - External program ID: 6104
+- Offers rewards: no
 - Team ID: 11268
 
 </details>
@@ -1845,6 +2001,7 @@
 - Country: CN (domain)
 - External program handle: ningxiaelectricpowerco
 - External program ID: 3179
+- Offers rewards: no
 - Team ID: 6081
 
 </details>
@@ -1857,6 +2014,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ninja_van
 - External program ID: 6644
+- Offers rewards: no
 - Team ID: 11875
 
 </details>
@@ -1869,6 +2027,7 @@
 - Country: JP (domain)
 - External program handle: nipponexpress
 - External program ID: 3956
+- Offers rewards: no
 - Team ID: 7383
 
 </details>
@@ -1881,6 +2040,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nipponpaper
 - External program ID: 3957
+- Offers rewards: no
 - Team ID: 7384
 
 </details>
@@ -1893,6 +2053,7 @@
 - Country: JP (domain)
 - External program handle: nippontelegraphandtele
 - External program ID: 3180
+- Offers rewards: no
 - Team ID: 6082
 
 </details>
@@ -1905,6 +2066,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nyklogisticsbelgium
 - External program ID: 3181
+- Offers rewards: no
 - Team ID: 6083
 
 </details>
@@ -1917,6 +2079,7 @@
 - Country: JP (domain)
 - External program handle: ncbank
 - External program ID: 3958
+- Offers rewards: no
 - Team ID: 7385
 
 </details>
@@ -1929,6 +2092,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nisoil
 - External program ID: 4430
+- Offers rewards: no
 - Team ID: 8357
 
 </details>
@@ -1941,6 +2105,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nisource
 - External program ID: 3182
+- Offers rewards: no
 - Team ID: 6084
 
 </details>
@@ -1953,6 +2118,7 @@
 - Country: JP (domain)
 - External program handle: nissanjp
 - External program ID: 3183
+- Offers rewards: no
 - Team ID: 6085
 
 </details>
@@ -1964,6 +2130,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nissanusa
 - External program ID: 8101
+- Offers rewards: no
 - Team ID: 48967
 
 </details>
@@ -1976,6 +2143,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nitrado
 - External program ID: 7179
+- Offers rewards: no
 - Team ID: 12762
 
 </details>
@@ -1991,7 +2159,9 @@
 - Country: GLOBAL (domain)
 - External program handle: nitrousio
 - External program ID: 217
+- Offers rewards: no
 - Team ID: 2021
+- Thanks URL: http://help.nitrous.io/admin-security-response/
 
 </details>
 
@@ -2003,6 +2173,7 @@
 - Country: JP (domain)
 - External program handle: nittodenkoasiatechnica
 - External program ID: 3184
+- Offers rewards: no
 - Team ID: 6086
 
 </details>
@@ -2015,6 +2186,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nj_transit
 - External program ID: 4792
+- Offers rewards: no
 - Team ID: 8895
 
 </details>
@@ -2027,6 +2199,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nj_com
 - External program ID: 4908
+- Offers rewards: no
 - Team ID: 9109
 
 </details>
@@ -2039,6 +2212,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nlmkgroup
 - External program ID: 3185
+- Offers rewards: no
 - Team ID: 6087
 
 </details>
@@ -2051,6 +2225,7 @@
 - Country: IN (domain)
 - External program handle: nmdclimited
 - External program ID: 3186
+- Offers rewards: no
 - Team ID: 6088
 
 </details>
@@ -2063,6 +2238,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nn_by
 - External program ID: 7092
+- Offers rewards: no
 - Team ID: 12615
 
 </details>
@@ -2076,6 +2252,7 @@
 - Org type: government
 - External program handle: nnlm_ner
 - External program ID: 4111
+- Offers rewards: no
 - Team ID: 7847
 
 </details>
@@ -2088,6 +2265,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nnpc_group
 - External program ID: 4429
+- Offers rewards: no
 - Team ID: 8355
 
 </details>
@@ -2100,6 +2278,7 @@
 - Country: GLOBAL (domain)
 - External program handle: no-ip
 - External program ID: 4663
+- Offers rewards: no
 - Team ID: 8703
 
 </details>
@@ -2113,6 +2292,7 @@
 - Org type: government
 - External program handle: noaa_national_oceanic_atm
 - External program ID: 4485
+- Offers rewards: no
 - Team ID: 8441
 
 </details>
@@ -2125,6 +2305,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nobel_web_ab
 - External program ID: 7480
+- Offers rewards: no
 - Team ID: 13224
 
 </details>
@@ -2137,6 +2318,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nobledrilling
 - External program ID: 3187
+- Offers rewards: no
 - Team ID: 6089
 
 </details>
@@ -2149,6 +2331,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nobleenergy
 - External program ID: 3188
+- Offers rewards: no
 - Team ID: 6090
 
 </details>
@@ -2161,6 +2344,7 @@
 - Country: GLOBAL (domain)
 - External program handle: noblegroup
 - External program ID: 3189
+- Offers rewards: no
 - Team ID: 6091
 
 </details>
@@ -2173,6 +2357,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nobroker
 - External program ID: 7690
+- Offers rewards: no
 - Team ID: 13688
 
 </details>
@@ -2185,6 +2370,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nok-nok-labs
 - External program ID: 5954
+- Offers rewards: no
 - Team ID: 11061
 
 </details>
@@ -2197,6 +2383,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nomadlist-1
 - External program ID: 5686
+- Offers rewards: no
 - Team ID: 10456
 
 </details>
@@ -2209,6 +2396,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nomadix
 - External program ID: 5180
+- Offers rewards: no
 - Team ID: 9574
 
 </details>
@@ -2221,6 +2409,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nomura
 - External program ID: 3190
+- Offers rewards: no
 - Team ID: 6092
 
 </details>
@@ -2233,6 +2422,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nonamehosts_-_eu_vps
 - External program ID: 4690
+- Offers rewards: no
 - Team ID: 8735
 
 </details>
@@ -2245,6 +2435,7 @@
 - Country: NL (domain)
 - External program handle: noordlease
 - External program ID: 5409
+- Offers rewards: no
 - Team ID: 9972
 
 </details>
@@ -2257,6 +2448,7 @@
 - Country: ID (domain)
 - External program handle: noosc
 - External program ID: 5504
+- Offers rewards: no
 - Team ID: 10161
 
 </details>
@@ -2269,6 +2461,7 @@
 - Country: GR (domain)
 - External program handle: nooz_gr
 - External program ID: 7576
+- Offers rewards: no
 - Team ID: 13402
 
 </details>
@@ -2281,6 +2474,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nordea
 - External program ID: 3191
+- Offers rewards: no
 - Team ID: 6093
 
 </details>
@@ -2293,6 +2487,7 @@
 - Country: FI (domain)
 - External program handle: nordea_pankki_suomi
 - External program ID: 4194
+- Offers rewards: no
 - Team ID: 8001
 
 </details>
@@ -2305,6 +2500,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nordstrom
 - External program ID: 3192
+- Offers rewards: no
 - Team ID: 6094
 
 </details>
@@ -2317,6 +2513,7 @@
 - Country: GLOBAL (domain)
 - External program handle: norfolk_admirals
 - External program ID: 5784
+- Offers rewards: no
 - Team ID: 10719
 
 </details>
@@ -2329,6 +2526,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nscorp
 - External program ID: 3193
+- Offers rewards: no
 - Team ID: 6095
 
 </details>
@@ -2341,6 +2539,7 @@
 - Country: GLOBAL (domain)
 - External program handle: norskhydroasa
 - External program ID: 3194
+- Offers rewards: no
 - Team ID: 6096
 
 </details>
@@ -2353,6 +2552,7 @@
 - Country: JP (domain)
 - External program handle: northpacificbank
 - External program ID: 3959
+- Offers rewards: no
 - Team ID: 7386
 
 </details>
@@ -2365,6 +2565,7 @@
 - Country: GLOBAL (domain)
 - External program handle: northern_ct_chapter_of_th
 - External program ID: 5088
+- Offers rewards: no
 - Team ID: 9420
 
 </details>
@@ -2377,6 +2578,7 @@
 - Country: GLOBAL (domain)
 - External program handle: northropgrumman
 - External program ID: 3196
+- Offers rewards: no
 - Team ID: 6098
 
 </details>
@@ -2390,6 +2592,7 @@
 - Org type: education
 - External program handle: northwestern_university
 - External program ID: 6339
+- Offers rewards: no
 - Team ID: 11513
 
 </details>
@@ -2402,6 +2605,7 @@
 - Country: GLOBAL (domain)
 - External program handle: norton
 - External program ID: 5867
+- Offers rewards: no
 - Team ID: 10901
 
 </details>
@@ -2414,6 +2618,7 @@
 - Country: NL (domain)
 - External program handle: nos
 - External program ID: 6009
+- Offers rewards: no
 - Team ID: 11163
 
 </details>
@@ -2426,6 +2631,7 @@
 - Country: GLOBAL (domain)
 - External program handle: novartis
 - External program ID: 3197
+- Offers rewards: no
 - Team ID: 6099
 
 </details>
@@ -2438,6 +2644,7 @@
 - Country: RU (domain)
 - External program handle: oaonovatek
 - External program ID: 3198
+- Offers rewards: no
 - Team ID: 6100
 
 </details>
@@ -2450,6 +2657,7 @@
 - Country: GLOBAL (domain)
 - External program handle: novell
 - External program ID: 7569
+- Offers rewards: no
 - Team ID: 13390
 
 </details>
@@ -2462,6 +2670,7 @@
 - Country: GLOBAL (domain)
 - External program handle: novonordisk
 - External program ID: 3199
+- Offers rewards: no
 - Team ID: 6101
 
 </details>
@@ -2474,6 +2683,7 @@
 - Country: GLOBAL (domain)
 - External program handle: novomatic
 - External program ID: 7574
+- Offers rewards: no
 - Team ID: 13399
 
 </details>
@@ -2486,6 +2696,7 @@
 - Country: RU (domain)
 - External program handle: novosibirsk_region
 - External program ID: 4865
+- Offers rewards: no
 - Team ID: 9017
 
 </details>
@@ -2498,6 +2709,7 @@
 - Country: RU (domain)
 - External program handle: novosibirsk_state_technic
 - External program ID: 7494
+- Offers rewards: no
 - Team ID: 13246
 
 </details>
@@ -2510,6 +2722,7 @@
 - Country: GLOBAL (domain)
 - External program handle: novozymes
 - External program ID: 3200
+- Offers rewards: no
 - Team ID: 6102
 
 </details>
@@ -2522,6 +2735,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nrgenergy
 - External program ID: 3201
+- Offers rewards: no
 - Team ID: 6103
 
 </details>
@@ -2534,6 +2748,7 @@
 - Country: NO (domain)
 - External program handle: nrk
 - External program ID: 4846
+- Offers rewards: no
 - Team ID: 8985
 
 </details>
@@ -2548,6 +2763,7 @@
 - Country: NL (domain)
 - External program handle: nederlandsespoorwegen
 - External program ID: 284
+- Offers rewards: no
 - Team ID: 2125
 
 </details>
@@ -2560,6 +2776,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ns1
 - External program ID: 7470
+- Offers rewards: no
 - Team ID: 13207
 
 </details>
@@ -2572,6 +2789,7 @@
 - Country: NO (domain)
 - External program handle: nsb
 - External program ID: 5431
+- Offers rewards: no
 - Team ID: 10020
 
 </details>
@@ -2584,6 +2802,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nsfocus
 - External program ID: 7360
+- Offers rewards: no
 - Team ID: 13038
 
 </details>
@@ -2596,6 +2815,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nsk
 - External program ID: 3202
+- Offers rewards: no
 - Team ID: 6104
 
 </details>
@@ -2608,6 +2828,7 @@
 - Country: IN (domain)
 - External program handle: ntpclimited
 - External program ID: 3203
+- Offers rewards: no
 - Team ID: 6105
 
 </details>
@@ -2620,6 +2841,7 @@
 - Country: JP (domain)
 - External program handle: ntv
 - External program ID: 6260
+- Offers rewards: no
 - Team ID: 11425
 
 </details>
@@ -2632,6 +2854,7 @@
 - Country: GLOBAL (domain)
 - External program handle: northeastutilities
 - External program ID: 3204
+- Offers rewards: no
 - Team ID: 6106
 
 </details>
@@ -2644,6 +2867,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nu-fashion
 - External program ID: 5081
+- Offers rewards: no
 - Team ID: 9406
 
 </details>
@@ -2656,6 +2880,7 @@
 - Country: NL (domain)
 - External program handle: nu_nl
 - External program ID: 5839
+- Offers rewards: no
 - Team ID: 10844
 
 </details>
@@ -2668,6 +2893,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nucorcorporation
 - External program ID: 3205
+- Offers rewards: no
 - Team ID: 6107
 
 </details>
@@ -2680,6 +2906,7 @@
 - Country: DE (domain)
 - External program handle: nuernberger
 - External program ID: 3206
+- Offers rewards: no
 - Team ID: 6108
 
 </details>
@@ -2692,6 +2919,7 @@
 - Country: CL (domain)
 - External program handle: nuevo_pudahuel
 - External program ID: 5550
+- Offers rewards: no
 - Team ID: 10239
 
 </details>
@@ -2705,6 +2933,7 @@
 - Country: NL (domain)
 - External program handle: nuon
 - External program ID: 297
+- Offers rewards: yes
 - Team ID: 2391
 
 </details>
@@ -2717,6 +2946,7 @@
 - Country: IT (domain)
 - External program handle: nuovi_cantieri_apuania
 - External program ID: 4697
+- Offers rewards: no
 - Team ID: 8744
 
 </details>
@@ -2729,6 +2959,7 @@
 - Country: KZ (domain)
 - External program handle: nur_kz
 - External program ID: 4152
+- Offers rewards: no
 - Team ID: 7918
 
 </details>
@@ -2741,6 +2972,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nutrisystem
 - External program ID: 7307
+- Offers rewards: no
 - Team ID: 12963
 
 </details>
@@ -2755,7 +2987,9 @@
 - Country: GLOBAL (domain)
 - External program handle: nvidia
 - External program ID: 114
+- Offers rewards: no
 - Team ID: 1924
+- Thanks URL: http://www.nvidia.com/object/product-security.html
 
 </details>
 
@@ -2768,6 +3002,7 @@
 - Org type: government
 - External program handle: nws
 - External program ID: 6098
+- Offers rewards: no
 - Team ID: 11262
 
 </details>
@@ -2780,6 +3015,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nxp
 - External program ID: 3207
+- Offers rewards: no
 - Team ID: 6109
 
 </details>
@@ -2793,6 +3029,7 @@
 - Org type: government
 - External program handle: nyc_department_of_educati
 - External program ID: 5835
+- Offers rewards: no
 - Team ID: 10836
 
 </details>
@@ -2807,6 +3044,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nylas-old
 - External program ID: 7818
+- Offers rewards: no
 - Team ID: 16923
 
 </details>

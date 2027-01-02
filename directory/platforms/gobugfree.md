@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md)
 
 > [!NOTE]
-> **29 public programs** synced from GoBugFree (last synced `2026-12-30`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Safe harbor is omitted when unknown. Hosted listings are not counted as hand-verified self-hosted programs.
+> **28 public programs** synced from GoBugFree (last synced `2027-01-02`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Safe harbor is omitted when unknown. Hosted listings are not counted as hand-verified self-hosted programs.
 
 <details>
 <summary><strong>Abacus Research</strong> · paused · bounty 50-5,000 CHF · scope 6 in / 0 out</summary>
@@ -163,36 +163,6 @@
 - Status: Active
 - Verification label: Requires: ID verification
 - Verification level: identity
-- Visibility: Public
-
-</details>
-
-<details>
-<summary><strong>Calenso (Vulnerability Disclosure Program)</strong> · open · no bounty · scope 1 in / 1 out</summary>
-
-- Program: https://app.gobugfree.com/public/engagements/calenso/calenso-vdp
-- Website: https://calenso.com
-
-**Scope & rewards**
-
-- Scope: 1 in (web: 1) / 1 out (other: 1), key `scopes["gbf-calenso-calenso-vdp"]` in [platform-wide JSON snapshot](../../data/platforms/scopes/gobugfree.json)
-- Reward: no bounty
-
-**Eligibility**
-
-- Managed: yes
-
-**Metadata**
-
-- Country: CH (platform)
-- Assets in scope stat: 1
-- Company name: Calenso AG
-- Company slug: calenso
-- Engagement path: calenso/calenso-vdp
-- Program slug: calenso-vdp
-- Program type: VDP
-- Scope groups: Not in scope · out · 1 assets; In Scope · in · 1 assets
-- Status: Active
 - Visibility: Public
 
 </details>

@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **147 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **147 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>U.S. Air Force</strong> · unverified external ref</summary>
@@ -14,6 +14,7 @@
 - Org type: government
 - External program handle: u_s_air_force
 - External program ID: 6791
+- Offers rewards: no
 - Team ID: 12125
 
 </details>
@@ -27,6 +28,7 @@
 - Org type: government
 - External program handle: u_s_census_bureau
 - External program ID: 4909
+- Offers rewards: no
 - Team ID: 9110
 
 </details>
@@ -40,6 +42,7 @@
 - Org type: government
 - External program handle: u_s_department_of_housing
 - External program ID: 6691
+- Offers rewards: no
 - Team ID: 11970
 
 </details>
@@ -53,6 +56,7 @@
 - Org type: government
 - External program handle: u_s_gao
 - External program ID: 6859
+- Offers rewards: no
 - Team ID: 12246
 
 </details>
@@ -66,6 +70,7 @@
 - Org type: government
 - External program handle: u_s_navy
 - External program ID: 6007
+- Offers rewards: no
 - Team ID: 11159
 
 </details>
@@ -78,6 +83,7 @@
 - Country: GLOBAL (domain)
 - External program handle: u_s_news_world_report
 - External program ID: 6108
+- Offers rewards: no
 - Team ID: 11272
 
 </details>
@@ -90,6 +96,7 @@
 - Country: GLOBAL (domain)
 - External program handle: uafrica_com
 - External program ID: 4857
+- Offers rewards: no
 - Team ID: 9003
 
 </details>
@@ -102,6 +109,7 @@
 - Country: CA (domain)
 - External program handle: ubc
 - External program ID: 6429
+- Offers rewards: no
 - Team ID: 11603
 
 </details>
@@ -114,6 +122,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ube_america
 - External program ID: 5603
+- Offers rewards: no
 - Team ID: 10319
 
 </details>
@@ -126,6 +135,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ubereats
 - External program ID: 7477
+- Offers rewards: no
 - Team ID: 13214
 
 </details>
@@ -138,6 +148,7 @@
 - Country: AU (domain)
 - External program handle: uberglobal
 - External program ID: 5339
+- Offers rewards: no
 - Team ID: 9860
 
 </details>
@@ -150,6 +161,7 @@
 - Country: IT (domain)
 - External program handle: ubibanca
 - External program ID: 3642
+- Offers rewards: no
 - Team ID: 6544
 
 </details>
@@ -162,6 +174,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ubsamericas
 - External program ID: 3643
+- Offers rewards: no
 - Team ID: 6545
 
 </details>
@@ -174,6 +187,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ubuntu
 - External program ID: 6671
+- Offers rewards: no
 - Team ID: 11935
 
 </details>
@@ -189,6 +203,7 @@
 - Org type: education
 - External program handle: uc_berkeley
 - External program ID: 4538
+- Offers rewards: no
 - Team ID: 8518
 
 </details>
@@ -202,6 +217,7 @@
 - Org type: education
 - External program handle: uc-davis
 - External program ID: 4483
+- Offers rewards: no
 - Team ID: 8439
 
 </details>
@@ -214,6 +230,7 @@
 - Country: GLOBAL (domain)
 - External program handle: uc_global
 - External program ID: 7141
+- Offers rewards: no
 - Team ID: 12706
 
 </details>
@@ -227,6 +244,7 @@
 - Org type: education
 - External program handle: uc_santa_barbara
 - External program ID: 6477
+- Offers rewards: no
 - Team ID: 11651
 
 </details>
@@ -239,6 +257,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ucbnews
 - External program ID: 3644
+- Offers rewards: no
 - Team ID: 6546
 
 </details>
@@ -251,6 +270,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ucobank
 - External program ID: 3645
+- Offers rewards: no
 - Team ID: 6547
 
 </details>
@@ -263,6 +283,7 @@
 - Country: RU (domain)
 - External program handle: ucoz
 - External program ID: 5481
+- Offers rewards: no
 - Team ID: 10121
 
 </details>
@@ -275,6 +296,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ucuzlukcu
 - External program ID: 6879
+- Offers rewards: no
 - Team ID: 12282
 
 </details>
@@ -286,6 +308,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ucweb
 - External program ID: 8037
+- Offers rewards: no
 - Team ID: 42800
 
 </details>
@@ -298,6 +321,7 @@
 - Country: GLOBAL (domain)
 - External program handle: udaff
 - External program ID: 4863
+- Offers rewards: no
 - Team ID: 9015
 
 </details>
@@ -310,6 +334,7 @@
 - Country: GLOBAL (domain)
 - External program handle: uefi_forum
 - External program ID: 5299
+- Offers rewards: no
 - Team ID: 9796
 
 </details>
@@ -321,6 +346,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ufoto
 - External program ID: 8031
+- Offers rewards: no
 - Team ID: 42710
 
 </details>
@@ -333,6 +359,7 @@
 - Country: BR (domain)
 - External program handle: ufpa
 - External program ID: 7249
+- Offers rewards: no
 - Team ID: 12865
 
 </details>
@@ -345,6 +372,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ufxcom
 - External program ID: 7803
+- Offers rewards: no
 - Team ID: 15781
 
 </details>
@@ -358,6 +386,7 @@
 - Org type: education
 - External program handle: uga
 - External program ID: 6441
+- Offers rewards: no
 - Team ID: 11615
 
 </details>
@@ -370,6 +399,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ugicorporation
 - External program ID: 3646
+- Offers rewards: no
 - Team ID: 6548
 
 </details>
@@ -382,6 +412,7 @@
 - Country: GLOBAL (domain)
 - External program handle: uievolution
 - External program ID: 5667
+- Offers rewards: no
 - Team ID: 10429
 
 </details>
@@ -394,6 +425,7 @@
 - Country: GLOBAL (domain)
 - External program handle: uipath
 - External program ID: 8093
+- Offers rewards: no
 - Team ID: 36435
 
 </details>
@@ -407,6 +439,7 @@
 - Org type: education
 - External program handle: uits_at_iu
 - External program ID: 4590
+- Offers rewards: no
 - Team ID: 8591
 
 </details>
@@ -419,6 +452,7 @@
 - Country: FR (domain)
 - External program handle: ulco
 - External program ID: 6790
+- Offers rewards: no
 - Team ID: 12124
 
 </details>
@@ -431,6 +465,7 @@
 - Country: RU (domain)
 - External program handle: ulmart
 - External program ID: 5559
+- Offers rewards: no
 - Team ID: 10253
 
 </details>
@@ -443,6 +478,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ulta_beauty
 - External program ID: 7656
+- Offers rewards: no
 - Team ID: 13629
 
 </details>
@@ -455,6 +491,7 @@
 - Country: GLOBAL (domain)
 - External program handle: umicoregroup
 - External program ID: 3647
+- Offers rewards: no
 - Team ID: 6549
 
 </details>
@@ -467,6 +504,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ummah_welfare_trust
 - External program ID: 5373
+- Offers rewards: no
 - Team ID: 9908
 
 </details>
@@ -479,6 +517,7 @@
 - Country: MY (domain)
 - External program handle: umw_holdings_berhad
 - External program ID: 5620
+- Offers rewards: no
 - Team ID: 10345
 
 </details>
@@ -491,6 +530,7 @@
 - Country: GLOBAL (domain)
 - External program handle: un_environment
 - External program ID: 4440
+- Offers rewards: no
 - Team ID: 8382
 
 </details>
@@ -503,6 +543,7 @@
 - Country: GLOBAL (domain)
 - External program handle: underdog-io
 - External program ID: 6826
+- Offers rewards: no
 - Team ID: 12200
 
 </details>
@@ -515,6 +556,7 @@
 - Country: ES (domain)
 - External program handle: uned
 - External program ID: 7737
+- Offers rewards: no
 - Team ID: 13763
 
 </details>
@@ -527,6 +569,7 @@
 - Country: GLOBAL (domain)
 - External program handle: uneecops
 - External program ID: 7519
+- Offers rewards: no
 - Team ID: 13301
 
 </details>
@@ -539,6 +582,7 @@
 - Country: GLOBAL (domain)
 - External program handle: unian
 - External program ID: 6359
+- Offers rewards: no
 - Team ID: 11533
 
 </details>
@@ -551,6 +595,7 @@
 - Country: GLOBAL (domain)
 - External program handle: unibailrodamco
 - External program ID: 3648
+- Offers rewards: no
 - Team ID: 6550
 
 </details>
@@ -563,6 +608,7 @@
 - Country: GLOBAL (domain)
 - External program handle: unibet_group
 - External program ID: 7317
+- Offers rewards: no
 - Team ID: 12975
 
 </details>
@@ -575,6 +621,7 @@
 - Country: GLOBAL (domain)
 - External program handle: unicef
 - External program ID: 4780
+- Offers rewards: no
 - Team ID: 8882
 
 </details>
@@ -587,6 +634,7 @@
 - Country: JP (domain)
 - External program handle: ughi
 - External program ID: 3649
+- Offers rewards: no
 - Team ID: 6551
 
 </details>
@@ -599,6 +647,7 @@
 - Country: GLOBAL (domain)
 - External program handle: unicreditpr
 - External program ID: 3650
+- Offers rewards: no
 - Team ID: 6552
 
 </details>
@@ -611,6 +660,7 @@
 - Country: GLOBAL (domain)
 - External program handle: unicredit-start-lab-finte
 - External program ID: 5787
+- Offers rewards: no
 - Team ID: 10722
 
 </details>
@@ -623,6 +673,7 @@
 - Country: CZ (domain)
 - External program handle: unicredit_bank
 - External program ID: 7029
+- Offers rewards: no
 - Team ID: 12509
 
 </details>
@@ -637,7 +688,9 @@
 - Country: GLOBAL (domain)
 - External program handle: unilever
 - External program ID: 2185
+- Offers rewards: no
 - Team ID: 5049
+- Thanks URL: https://bugcrowd.com/unilever-vdp/hall-of-fame
 
 </details>
 
@@ -649,6 +702,7 @@
 - Country: IN (domain)
 - External program handle: unionbankofindia
 - External program ID: 3651
+- Offers rewards: no
 - Team ID: 6553
 
 </details>
@@ -661,6 +715,7 @@
 - Country: AE (domain)
 - External program handle: unionnationalbank
 - External program ID: 3652
+- Offers rewards: no
 - Team ID: 6554
 
 </details>
@@ -673,6 +728,7 @@
 - Country: GLOBAL (domain)
 - External program handle: unionpacific
 - External program ID: 3653
+- Offers rewards: no
 - Team ID: 6555
 
 </details>
@@ -685,6 +741,7 @@
 - Country: IT (domain)
 - External program handle: ugfassicurazioni
 - External program ID: 3654
+- Offers rewards: no
 - Team ID: 6556
 
 </details>
@@ -697,6 +754,7 @@
 - Country: GLOBAL (domain)
 - External program handle: uniqaat
 - External program ID: 3655
+- Offers rewards: no
 - Team ID: 6557
 
 </details>
@@ -710,6 +768,7 @@
 - Org type: government
 - External program handle: unique_identification_aut
 - External program ID: 5818
+- Offers rewards: no
 - Team ID: 10794
 
 </details>
@@ -722,6 +781,7 @@
 - Country: GLOBAL (domain)
 - External program handle: uniregistry
 - External program ID: 5731
+- Offers rewards: no
 - Team ID: 10569
 
 </details>
@@ -734,6 +794,7 @@
 - Country: GLOBAL (domain)
 - External program handle: unisoc
 - External program ID: 8157
+- Offers rewards: no
 - Team ID: 49302
 
 </details>
@@ -746,6 +807,7 @@
 - Country: GLOBAL (domain)
 - External program handle: unisys
 - External program ID: 5889
+- Offers rewards: no
 - Team ID: 10942
 
 </details>
@@ -758,6 +820,7 @@
 - Country: GLOBAL (domain)
 - External program handle: unitag-2
 - External program ID: 5707
+- Offers rewards: no
 - Team ID: 10506
 
 </details>
@@ -773,7 +836,9 @@
 - Country: GLOBAL (domain)
 - External program handle: unitag
 - External program ID: 95
+- Offers rewards: no
 - Team ID: 1906
+- Thanks URL: https://www.unitag.io/security#hall-of-fame
 
 </details>
 
@@ -787,6 +852,7 @@
 - Country: GLOBAL (domain)
 - External program handle: united
 - External program ID: 25
+- Offers rewards: yes
 - Team ID: 1843
 
 </details>
@@ -799,6 +865,7 @@
 - Country: RU (domain)
 - External program handle: ucrusal
 - External program ID: 3656
+- Offers rewards: no
 - Team ID: 6558
 
 </details>
@@ -811,6 +878,7 @@
 - Country: GLOBAL (domain)
 - External program handle: united-domains-1
 - External program ID: 5232
+- Offers rewards: no
 - Team ID: 9690
 
 </details>
@@ -823,6 +891,7 @@
 - Country: GLOBAL (domain)
 - External program handle: united-nations
 - External program ID: 6297
+- Offers rewards: no
 - Team ID: 11462
 
 </details>
@@ -835,6 +904,7 @@
 - Country: GLOBAL (domain)
 - External program handle: united_online_software_de
 - External program ID: 5687
+- Offers rewards: no
 - Team ID: 10457
 
 </details>
@@ -847,6 +917,7 @@
 - Country: GLOBAL (domain)
 - External program handle: miljteamas
 - External program ID: 2184
+- Offers rewards: no
 - Team ID: 5048
 
 </details>
@@ -859,6 +930,7 @@
 - Country: GLOBAL (domain)
 - External program handle: unitedrentals
 - External program ID: 3657
+- Offers rewards: no
 - Team ID: 6559
 
 </details>
@@ -872,6 +944,7 @@
 - Org type: government
 - External program handle: united_states
 - External program ID: 6598
+- Offers rewards: no
 - Team ID: 11780
 
 </details>
@@ -884,6 +957,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ussteel
 - External program ID: 3658
+- Offers rewards: no
 - Team ID: 6560
 
 </details>
@@ -896,6 +970,7 @@
 - Country: GLOBAL (domain)
 - External program handle: utc
 - External program ID: 3659
+- Offers rewards: no
 - Team ID: 6561
 
 </details>
@@ -908,6 +983,7 @@
 - Country: GLOBAL (domain)
 - External program handle: unitedutilities
 - External program ID: 3660
+- Offers rewards: no
 - Team ID: 6562
 
 </details>
@@ -920,6 +996,7 @@
 - Country: GLOBAL (domain)
 - External program handle: unitedhealthgrp
 - External program ID: 3661
+- Offers rewards: no
 - Team ID: 6563
 
 </details>
@@ -932,6 +1009,7 @@
 - Country: GLOBAL (domain)
 - External program handle: unity_4tech_4
 - External program ID: 6632
+- Offers rewards: no
 - Team ID: 11847
 
 </details>
@@ -945,6 +1023,7 @@
 - Org type: education
 - External program handle: univ_del_salvador
 - External program ID: 4507
+- Offers rewards: no
 - Team ID: 8470
 
 </details>
@@ -957,6 +1036,7 @@
 - Country: DE (domain)
 - External program handle: univention
 - External program ID: 7178
+- Offers rewards: no
 - Team ID: 12759
 
 </details>
@@ -969,6 +1049,7 @@
 - Country: GLOBAL (domain)
 - External program handle: uhsinc
 - External program ID: 3662
+- Offers rewards: no
 - Team ID: 6564
 
 </details>
@@ -981,6 +1062,7 @@
 - Country: GLOBAL (domain)
 - External program handle: universal_sompo_general_i
 - External program ID: 7736
+- Offers rewards: no
 - Team ID: 13762
 
 </details>
@@ -993,6 +1075,7 @@
 - Country: ES (domain)
 - External program handle: universidad_de_murcia
 - External program ID: 5038
+- Offers rewards: no
 - Team ID: 9333
 
 </details>
@@ -1006,6 +1089,7 @@
 - Org type: education
 - External program handle: universidad_ucatec
 - External program ID: 7175
+- Offers rewards: no
 - Team ID: 12755
 
 </details>
@@ -1018,6 +1102,7 @@
 - Country: PT (domain)
 - External program handle: universidade_porto
 - External program ID: 7205
+- Offers rewards: no
 - Team ID: 12797
 
 </details>
@@ -1031,6 +1116,7 @@
 - Org type: education
 - External program handle: universitas_pasundan
 - External program ID: 5063
+- Offers rewards: no
 - Team ID: 9381
 
 </details>
@@ -1044,6 +1130,7 @@
 - Org type: education
 - External program handle: universitat_oberta_de_cat
 - External program ID: 5332
+- Offers rewards: no
 - Team ID: 9851
 
 </details>
@@ -1056,6 +1143,7 @@
 - Country: BE (domain)
 - External program handle: universiteit_leuven_ku_le
 - External program ID: 5538
+- Offers rewards: no
 - Team ID: 10222
 
 </details>
@@ -1068,6 +1156,7 @@
 - Country: NL (domain)
 - External program handle: university_medical_center
 - External program ID: 7085
+- Offers rewards: no
 - Team ID: 12607
 
 </details>
@@ -1080,6 +1169,7 @@
 - Country: DE (domain)
 - External program handle: university_of_applied_sci
 - External program ID: 5091
+- Offers rewards: no
 - Team ID: 9424
 
 </details>
@@ -1092,6 +1182,7 @@
 - Country: GLOBAL (domain)
 - External program handle: university_of_calicut
 - External program ID: 4455
+- Offers rewards: no
 - Team ID: 8403
 
 </details>
@@ -1105,6 +1196,7 @@
 - Org type: education
 - External program handle: uc-irvine-experiential-le
 - External program ID: 6368
+- Offers rewards: no
 - Team ID: 11542
 
 </details>
@@ -1118,6 +1210,7 @@
 - Org type: education
 - External program handle: ucla
 - External program ID: 4053
+- Offers rewards: no
 - Team ID: 7553
 
 </details>
@@ -1132,6 +1225,7 @@
 - Org type: education
 - External program handle: university_of_cambridge
 - External program ID: 5393
+- Offers rewards: no
 - Team ID: 9942
 
 </details>
@@ -1145,6 +1239,7 @@
 - Org type: education
 - External program handle: university_of_central_flo
 - External program ID: 5206
+- Offers rewards: no
 - Team ID: 9634
 
 </details>
@@ -1158,6 +1253,7 @@
 - Org type: education
 - External program handle: university-of-chicago-1
 - External program ID: 6301
+- Offers rewards: no
 - Team ID: 11466
 
 </details>
@@ -1171,6 +1267,7 @@
 - Org type: education
 - External program handle: uconn
 - External program ID: 4055
+- Offers rewards: no
 - Team ID: 7555
 
 </details>
@@ -1184,6 +1281,7 @@
 - Org type: education
 - External program handle: university_of_greenwich
 - External program ID: 7624
+- Offers rewards: no
 - Team ID: 13574
 
 </details>
@@ -1197,6 +1295,7 @@
 - Org type: education
 - External program handle: university-of-illinois-ur
 - External program ID: 6213
+- Offers rewards: no
 - Team ID: 11377
 
 </details>
@@ -1210,6 +1309,7 @@
 - Org type: education
 - External program handle: university_of_ilorin
 - External program ID: 6629
+- Offers rewards: no
 - Team ID: 11841
 
 </details>
@@ -1223,6 +1323,7 @@
 - Org type: education
 - External program handle: university_of_mississippi
 - External program ID: 7432
+- Offers rewards: no
 - Team ID: 13145
 
 </details>
@@ -1236,6 +1337,7 @@
 - Org type: education
 - External program handle: university_of_north_carol
 - External program ID: 5371
+- Offers rewards: no
 - Team ID: 9906
 
 </details>
@@ -1249,6 +1351,7 @@
 - Org type: education
 - External program handle: university_of_oxford
 - External program ID: 6317
+- Offers rewards: no
 - Team ID: 11491
 
 </details>
@@ -1262,6 +1365,7 @@
 - Org type: education
 - External program handle: university_of_pittsburgh
 - External program ID: 6940
+- Offers rewards: no
 - Team ID: 12413
 
 </details>
@@ -1275,6 +1379,7 @@
 - Org type: education
 - External program handle: university_of_south_carol
 - External program ID: 4484
+- Offers rewards: no
 - Team ID: 8440
 
 </details>
@@ -1288,6 +1393,7 @@
 - Org type: education
 - External program handle: university-of-southern-ca
 - External program ID: 4488
+- Offers rewards: no
 - Team ID: 8444
 
 </details>
@@ -1300,6 +1406,7 @@
 - Country: FR (domain)
 - External program handle: university_of_technology_
 - External program ID: 5652
+- Offers rewards: no
 - Team ID: 10401
 
 </details>
@@ -1313,6 +1420,7 @@
 - Org type: education
 - External program handle: university_of_tsukuba
 - External program ID: 7284
+- Offers rewards: no
 - Team ID: 12915
 
 </details>
@@ -1326,6 +1434,7 @@
 - Org type: education
 - External program handle: university_of_utah
 - External program ID: 7617
+- Offers rewards: no
 - Team ID: 13564
 
 </details>
@@ -1341,6 +1450,7 @@
 - Org type: education
 - External program handle: uw
 - External program ID: 4052
+- Offers rewards: no
 - Team ID: 7552
 
 </details>
@@ -1354,6 +1464,7 @@
 - Org type: education
 - External program handle: university-of-washington
 - External program ID: 7481
+- Offers rewards: no
 - Team ID: 13225
 
 </details>
@@ -1366,6 +1477,7 @@
 - Country: CA (domain)
 - External program handle: uwaterloo
 - External program ID: 8264
+- Offers rewards: no
 - Team ID: 107633
 
 </details>
@@ -1378,6 +1490,7 @@
 - Country: DE (domain)
 - External program handle: universitat_konstanz
 - External program ID: 4346
+- Offers rewards: no
 - Team ID: 8232
 
 </details>
@@ -1391,6 +1504,7 @@
 - Org type: education
 - External program handle: universit_t_wien
 - External program ID: 4748
+- Offers rewards: no
 - Team ID: 8838
 
 </details>
@@ -1404,6 +1518,7 @@
 - Org type: education
 - External program handle: univerzitet_u_bg
 - External program ID: 6900
+- Offers rewards: no
 - Team ID: 12353
 
 </details>
@@ -1416,6 +1531,7 @@
 - Country: GLOBAL (domain)
 - External program handle: uniway
 - External program ID: 7669
+- Offers rewards: no
 - Team ID: 13652
 
 </details>
@@ -1428,6 +1544,7 @@
 - Country: GLOBAL (domain)
 - External program handle: unric
 - External program ID: 7596
+- Offers rewards: no
 - Team ID: 13445
 
 </details>
@@ -1440,6 +1557,7 @@
 - Country: GLOBAL (domain)
 - External program handle: untangle
 - External program ID: 5673
+- Offers rewards: no
 - Team ID: 10438
 
 </details>
@@ -1452,6 +1570,7 @@
 - Country: GLOBAL (domain)
 - External program handle: unum
 - External program ID: 3663
+- Offers rewards: no
 - Team ID: 6565
 
 </details>
@@ -1464,6 +1583,7 @@
 - Country: JP (domain)
 - External program handle: unygroup
 - External program ID: 4017
+- Offers rewards: no
 - Team ID: 7444
 
 </details>
@@ -1476,6 +1596,7 @@
 - Country: CA (domain)
 - External program handle: uoft_news
 - External program ID: 6398
+- Offers rewards: no
 - Team ID: 11572
 
 </details>
@@ -1488,6 +1609,7 @@
 - Country: GLOBAL (domain)
 - External program handle: updown_io
 - External program ID: 4596
+- Offers rewards: no
 - Team ID: 8603
 
 </details>
@@ -1500,6 +1622,7 @@
 - Country: GLOBAL (domain)
 - External program handle: upmnews
 - External program ID: 3664
+- Offers rewards: no
 - Team ID: 6566
 
 </details>
@@ -1512,6 +1635,7 @@
 - Country: SE (domain)
 - External program handle: uppsala_university
 - External program ID: 5410
+- Offers rewards: no
 - Team ID: 9974
 
 </details>
@@ -1524,6 +1648,7 @@
 - Country: GLOBAL (domain)
 - External program handle: uptobox_com
 - External program ID: 5635
+- Offers rewards: no
 - Team ID: 10378
 
 </details>
@@ -1536,6 +1661,7 @@
 - Country: GLOBAL (domain)
 - External program handle: uptodate
 - External program ID: 5965
+- Offers rewards: no
 - Team ID: 11083
 
 </details>
@@ -1548,6 +1674,7 @@
 - Country: GLOBAL (domain)
 - External program handle: upverter
 - External program ID: 5955
+- Offers rewards: no
 - Team ID: 11063
 
 </details>
@@ -1562,6 +1689,7 @@
 - Country: GLOBAL (domain)
 - External program handle: upwork
 - External program ID: 222
+- Offers rewards: no
 - Team ID: 2026
 
 </details>
@@ -1574,6 +1702,7 @@
 - Country: RU (domain)
 - External program handle: ural_federal_university
 - External program ID: 7712
+- Offers rewards: no
 - Team ID: 13724
 
 </details>
@@ -1586,6 +1715,7 @@
 - Country: GLOBAL (domain)
 - External program handle: uralkalinews
 - External program ID: 3665
+- Offers rewards: no
 - Team ID: 6567
 
 </details>
@@ -1598,6 +1728,7 @@
 - Country: GLOBAL (domain)
 - External program handle: urban-massage
 - External program ID: 5617
+- Offers rewards: no
 - Team ID: 10339
 
 </details>
@@ -1610,6 +1741,7 @@
 - Country: GLOBAL (domain)
 - External program handle: url2png
 - External program ID: 4914
+- Offers rewards: no
 - Team ID: 9115
 
 </details>
@@ -1622,6 +1754,7 @@
 - Country: GLOBAL (domain)
 - External program handle: urscorporation
 - External program ID: 3666
+- Offers rewards: no
 - Team ID: 6568
 
 </details>
@@ -1635,6 +1768,7 @@
 - Org type: government
 - External program handle: us_army
 - External program ID: 5781
+- Offers rewards: no
 - Team ID: 10713
 
 </details>
@@ -1647,6 +1781,7 @@
 - Country: GLOBAL (domain)
 - External program handle: us_bcsd
 - External program ID: 6731
+- Offers rewards: no
 - Team ID: 12047
 
 </details>
@@ -1660,6 +1795,7 @@
 - Org type: government
 - External program handle: fed_us
 - External program ID: 7893
+- Offers rewards: no
 - Team ID: 26545
 
 </details>
@@ -1673,6 +1809,7 @@
 - Org type: government
 - External program handle: us_geological_survey
 - External program ID: 6370
+- Offers rewards: no
 - Team ID: 11544
 
 </details>
@@ -1685,6 +1822,7 @@
 - Country: GLOBAL (domain)
 - External program handle: usa_network
 - External program ID: 5932
+- Offers rewards: no
 - Team ID: 11022
 
 </details>
@@ -1697,6 +1835,7 @@
 - Country: GLOBAL (domain)
 - External program handle: usa_today
 - External program ID: 6041
+- Offers rewards: no
 - Team ID: 11205
 
 </details>
@@ -1710,6 +1849,7 @@
 - Country: GLOBAL (domain)
 - External program handle: usaa
 - External program ID: 4060
+- Offers rewards: yes
 - Team ID: 6842
 
 </details>
@@ -1722,6 +1862,7 @@
 - Country: GLOBAL (domain)
 - External program handle: usag
 - External program ID: 6102
+- Offers rewards: no
 - Team ID: 11266
 
 </details>
@@ -1734,6 +1875,7 @@
 - Country: GLOBAL (domain)
 - External program handle: usana_health_sciences
 - External program ID: 7326
+- Offers rewards: no
 - Team ID: 12984
 
 </details>
@@ -1747,6 +1889,7 @@
 - Org type: government
 - External program handle: usepa
 - External program ID: 6414
+- Offers rewards: no
 - Team ID: 11588
 
 </details>
@@ -1760,6 +1903,7 @@
 - Org type: education
 - External program handle: usf
 - External program ID: 4333
+- Offers rewards: no
 - Team ID: 8215
 
 </details>
@@ -1772,6 +1916,7 @@
 - Country: GLOBAL (domain)
 - External program handle: uship-com
 - External program ID: 4943
+- Offers rewards: no
 - Team ID: 9155
 
 </details>
@@ -1785,6 +1930,7 @@
 - Org type: government
 - External program handle: utah_gov
 - External program ID: 4109
+- Offers rewards: no
 - Team ID: 7845
 
 </details>
@@ -1797,6 +1943,7 @@
 - Country: GLOBAL (domain)
 - External program handle: utv
 - External program ID: 7603
+- Offers rewards: no
 - Team ID: 13457
 
 </details>
@@ -1809,6 +1956,7 @@
 - Country: GLOBAL (domain)
 - External program handle: uwiseismic_research
 - External program ID: 4795
+- Offers rewards: no
 - Team ID: 8898
 
 </details>
@@ -1823,6 +1971,7 @@
 - Country: NL (domain)
 - External program handle: uwv
 - External program ID: 4932
+- Offers rewards: no
 - Team ID: 9143
 
 </details>

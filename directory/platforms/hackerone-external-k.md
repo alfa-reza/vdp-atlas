@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **119 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **119 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>K Line</strong> · unverified external ref · JP</summary>
@@ -13,6 +13,7 @@
 - Country: JP (domain)
 - External program handle: kline
 - External program ID: 3928
+- Offers rewards: no
 - Team ID: 7355
 
 </details>
@@ -25,6 +26,7 @@
 - Country: GLOBAL (domain)
 - External program handle: k12
 - External program ID: 6569
+- Offers rewards: no
 - Team ID: 11743
 
 </details>
@@ -37,6 +39,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kabam
 - External program ID: 4524
+- Offers rewards: no
 - Team ID: 8494
 
 </details>
@@ -50,6 +53,7 @@
 - Org type: education
 - External program handle: kacst
 - External program ID: 4955
+- Offers rewards: no
 - Team ID: 9183
 
 </details>
@@ -64,6 +68,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kadince
 - External program ID: 215
+- Offers rewards: no
 - Team ID: 2019
 
 </details>
@@ -76,6 +81,7 @@
 - Country: PL (domain)
 - External program handle: kafeteria_pl
 - External program ID: 6545
+- Offers rewards: no
 - Team ID: 11719
 
 </details>
@@ -88,6 +94,7 @@
 - Country: JP (domain)
 - External program handle: kagoshimabank
 - External program ID: 3929
+- Offers rewards: no
 - Team ID: 7356
 
 </details>
@@ -100,6 +107,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kaisagroup
 - External program ID: 3930
+- Offers rewards: no
 - Team ID: 7357
 
 </details>
@@ -112,6 +120,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kaiser_permanente
 - External program ID: 5129
+- Offers rewards: no
 - Team ID: 9494
 
 </details>
@@ -124,6 +133,7 @@
 - Country: FI (domain)
 - External program handle: kajaani_university_of_app
 - External program ID: 4196
+- Offers rewards: no
 - Team ID: 8003
 
 </details>
@@ -136,6 +146,7 @@
 - Country: JP (domain)
 - External program handle: kajima
 - External program ID: 3931
+- Offers rewards: no
 - Team ID: 7358
 
 </details>
@@ -147,6 +158,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kakao_corp
 - External program ID: 8027
+- Offers rewards: no
 - Team ID: 42630
 
 </details>
@@ -159,6 +171,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kalb-tv
 - External program ID: 5337
+- Offers rewards: no
 - Team ID: 9858
 
 </details>
@@ -174,6 +187,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kaneva
 - External program ID: 231
+- Offers rewards: no
 - Team ID: 2034
 
 </details>
@@ -186,6 +200,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kansascitysouthernrail
 - External program ID: 2979
+- Offers rewards: no
 - Team ID: 5881
 
 </details>
@@ -198,6 +213,7 @@
 - Country: JP (domain)
 - External program handle: kaocorp
 - External program ID: 3932
+- Offers rewards: no
 - Team ID: 7359
 
 </details>
@@ -210,6 +226,7 @@
 - Country: BE (domain)
 - External program handle: kapaza
 - External program ID: 7035
+- Offers rewards: no
 - Team ID: 12516
 
 </details>
@@ -222,6 +239,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kapook_com
 - External program ID: 4392
+- Offers rewards: no
 - Team ID: 8303
 
 </details>
@@ -234,6 +252,7 @@
 - Country: GLOBAL (domain)
 - External program handle: karar_haber
 - External program ID: 5674
+- Offers rewards: no
 - Team ID: 10440
 
 </details>
@@ -246,6 +265,7 @@
 - Country: KZ (domain)
 - External program handle: kaspi_bank
 - External program ID: 4159
+- Offers rewards: no
 - Team ID: 7932
 
 </details>
@@ -257,6 +277,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kate_mobile
 - External program ID: 7980
+- Offers rewards: no
 - Team ID: 42040
 
 </details>
@@ -269,6 +290,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kaufmich_com
 - External program ID: 7207
+- Offers rewards: no
 - Team ID: 12799
 
 </details>
@@ -281,6 +303,7 @@
 - Country: JP (domain)
 - External program handle: kawasakiheavyindustries
 - External program ID: 2980
+- Offers rewards: no
 - Team ID: 5882
 
 </details>
@@ -293,6 +316,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kbkookmin
 - External program ID: 3933
+- Offers rewards: no
 - Team ID: 7360
 
 </details>
@@ -305,6 +329,7 @@
 - Country: BE (domain)
 - External program handle: kbc_bank_verzekering
 - External program ID: 6737
+- Offers rewards: no
 - Team ID: 12054
 
 </details>
@@ -317,6 +342,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kc_jones_plating_company
 - External program ID: 6971
+- Offers rewards: no
 - Team ID: 12444
 
 </details>
@@ -329,6 +355,7 @@
 - Country: KZ (domain)
 - External program handle: kcell_activ
 - External program ID: 4160
+- Offers rewards: no
 - Team ID: 7934
 
 </details>
@@ -341,6 +368,7 @@
 - Country: GLOBAL (domain)
 - External program handle: auofficial
 - External program ID: 2982
+- Offers rewards: no
 - Team ID: 5884
 
 </details>
@@ -353,6 +381,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kds
 - External program ID: 7735
+- Offers rewards: no
 - Team ID: 13761
 
 </details>
@@ -367,6 +396,7 @@
 - Country: GLOBAL (domain)
 - External program handle: keeper-security
 - External program ID: 7888
+- Offers rewards: no
 - Team ID: 25067
 
 </details>
@@ -379,6 +409,7 @@
 - Country: GLOBAL (domain)
 - External program handle: keil
 - External program ID: 4489
+- Offers rewards: no
 - Team ID: 8445
 
 </details>
@@ -391,6 +422,7 @@
 - Country: JP (domain)
 - External program handle: keiyobank
 - External program ID: 3934
+- Offers rewards: no
 - Team ID: 7361
 
 </details>
@@ -403,6 +435,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kelloggcompany
 - External program ID: 2983
+- Offers rewards: no
 - Team ID: 5885
 
 </details>
@@ -415,6 +448,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kensington
 - External program ID: 6789
+- Offers rewards: no
 - Team ID: 12123
 
 </details>
@@ -427,6 +461,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kepcorp
 - External program ID: 3935
+- Offers rewards: no
 - Team ID: 7362
 
 </details>
@@ -439,6 +474,7 @@
 - Country: GLOBAL (domain)
 - External program handle: keringgroup
 - External program ID: 2984
+- Offers rewards: no
 - Team ID: 5886
 
 </details>
@@ -451,6 +487,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kerrygroup
 - External program ID: 2985
+- Offers rewards: no
 - Team ID: 5887
 
 </details>
@@ -463,6 +500,7 @@
 - Country: FI (domain)
 - External program handle: keskooyj
 - External program ID: 2986
+- Offers rewards: no
 - Team ID: 5888
 
 </details>
@@ -475,6 +513,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kettlebell_training_usa
 - External program ID: 6709
+- Offers rewards: no
 - Team ID: 12010
 
 </details>
@@ -487,6 +526,7 @@
 - Country: GLOBAL (domain)
 - External program handle: keybank_ep
 - External program ID: 2987
+- Offers rewards: no
 - Team ID: 5889
 
 </details>
@@ -499,6 +539,7 @@
 - Country: JP (domain)
 - External program handle: keyence
 - External program ID: 3936
+- Offers rewards: no
 - Team ID: 7363
 
 </details>
@@ -511,6 +552,7 @@
 - Country: GLOBAL (domain)
 - External program handle: keyword_revealer
 - External program ID: 5137
+- Offers rewards: no
 - Team ID: 9506
 
 </details>
@@ -523,6 +565,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kfit
 - External program ID: 7350
+- Offers rewards: no
 - Team ID: 13023
 
 </details>
@@ -535,6 +578,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kghminternational
 - External program ID: 2988
+- Offers rewards: no
 - Team ID: 5890
 
 </details>
@@ -549,6 +593,7 @@
 - Country: GLOBAL (domain)
 - External program handle: khoros
 - External program ID: 4067
+- Offers rewards: no
 - Team ID: 7633
 
 </details>
@@ -561,6 +606,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kia_motors_america
 - External program ID: 5469
+- Offers rewards: no
 - Team ID: 10093
 
 </details>
@@ -574,6 +620,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kiavi
 - External program ID: 8121
+- Offers rewards: no
 - Team ID: 42705
 
 </details>
@@ -586,6 +633,7 @@
 - Country: CR (domain)
 - External program handle: kickasstorrents
 - External program ID: 4946
+- Offers rewards: no
 - Team ID: 9164
 
 </details>
@@ -598,6 +646,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kickresume
 - External program ID: 4768
+- Offers rewards: no
 - Team ID: 8865
 
 </details>
@@ -610,6 +659,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kidshealth
 - External program ID: 6494
+- Offers rewards: no
 - Team ID: 11668
 
 </details>
@@ -622,6 +672,7 @@
 - Country: CA (domain)
 - External program handle: kijiji
 - External program ID: 6752
+- Offers rewards: no
 - Team ID: 12078
 
 </details>
@@ -634,6 +685,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kik
 - External program ID: 5210
+- Offers rewards: no
 - Team ID: 9650
 
 </details>
@@ -646,6 +698,7 @@
 - Country: MX (domain)
 - External program handle: kcmconsultoressc
 - External program ID: 2989
+- Offers rewards: no
 - Team ID: 5891
 
 </details>
@@ -658,6 +711,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kccorp
 - External program ID: 2990
+- Offers rewards: no
 - Team ID: 5892
 
 </details>
@@ -670,6 +724,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kindermorgan
 - External program ID: 2991
+- Offers rewards: no
 - Team ID: 5893
 
 </details>
@@ -682,6 +737,7 @@
 - Country: NL (domain)
 - External program handle: kindergarden
 - External program ID: 4311
+- Offers rewards: no
 - Team ID: 8194
 
 </details>
@@ -694,6 +750,7 @@
 - Country: GLOBAL (domain)
 - External program handle: king
 - External program ID: 3786
+- Offers rewards: no
 - Team ID: 6688
 
 </details>
@@ -706,6 +763,7 @@
 - Country: SA (domain)
 - External program handle: kingdomkhc
 - External program ID: 2992
+- Offers rewards: no
 - Team ID: 5894
 
 </details>
@@ -718,6 +776,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kinja_deals
 - External program ID: 5812
+- Offers rewards: no
 - Team ID: 10786
 
 </details>
@@ -730,6 +789,7 @@
 - Country: RU (domain)
 - External program handle: kinopoisk
 - External program ID: 5466
+- Offers rewards: no
 - Team ID: 10079
 
 </details>
@@ -742,6 +802,7 @@
 - Country: JP (domain)
 - External program handle: kintetsu
 - External program ID: 3937
+- Offers rewards: no
 - Team ID: 7364
 
 </details>
@@ -754,6 +815,7 @@
 - Country: JP (domain)
 - External program handle: kirinholdings
 - External program ID: 2993
+- Offers rewards: no
 - Team ID: 5895
 
 </details>
@@ -768,6 +830,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kissflow
 - External program ID: 280
+- Offers rewards: no
 - Team ID: 2121
 
 </details>
@@ -780,6 +843,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kixeye
 - External program ID: 6874
+- Offers rewards: no
 - Team ID: 12271
 
 </details>
@@ -792,6 +856,7 @@
 - Country: GLOBAL (domain)
 - External program handle: klatencorinfo
 - External program ID: 2994
+- Offers rewards: no
 - Team ID: 5896
 
 </details>
@@ -804,6 +869,7 @@
 - Country: GLOBAL (domain)
 - External program handle: klarna_vdp
 - External program ID: 8217
+- Offers rewards: no
 - Team ID: 47188
 
 </details>
@@ -816,6 +882,7 @@
 - Country: RU (domain)
 - External program handle: km_online
 - External program ID: 4137
+- Offers rewards: no
 - Team ID: 7888
 
 </details>
@@ -828,6 +895,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kmart
 - External program ID: 5926
+- Offers rewards: no
 - Team ID: 11009
 
 </details>
@@ -840,6 +908,7 @@
 - Country: NL (domain)
 - External program handle: knab
 - External program ID: 6706
+- Offers rewards: no
 - Team ID: 12002
 
 </details>
@@ -852,6 +921,7 @@
 - Country: NL (domain)
 - External program handle: knob
 - External program ID: 6705
+- Offers rewards: no
 - Team ID: 12001
 
 </details>
@@ -864,6 +934,7 @@
 - Country: GLOBAL (domain)
 - External program handle: knovel
 - External program ID: 6016
+- Offers rewards: no
 - Team ID: 11175
 
 </details>
@@ -877,6 +948,7 @@
 - Country: GLOBAL (domain)
 - External program handle: knowbe4
 - External program ID: 6728
+- Offers rewards: yes
 - Team ID: 12042
 
 </details>
@@ -889,6 +961,7 @@
 - Country: JP (domain)
 - External program handle: kobelcomachineryasiapt
 - External program ID: 2995
+- Offers rewards: no
 - Team ID: 5897
 
 </details>
@@ -902,6 +975,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kodak
 - External program ID: 2997
+- Offers rewards: no
 - Team ID: 5899
 
 </details>
@@ -914,6 +988,7 @@
 - Country: GLOBAL (domain)
 - External program handle: koding
 - External program ID: 7088
+- Offers rewards: no
 - Team ID: 12611
 
 </details>
@@ -926,6 +1001,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kogama
 - External program ID: 5425
+- Offers rewards: no
 - Team ID: 10012
 
 </details>
@@ -938,6 +1014,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kohls
 - External program ID: 2998
+- Offers rewards: no
 - Team ID: 5900
 
 </details>
@@ -950,6 +1027,7 @@
 - Country: KZ (domain)
 - External program handle: kolesa_kz_old
 - External program ID: 4150
+- Offers rewards: no
 - Team ID: 7916
 
 </details>
@@ -962,6 +1040,7 @@
 - Country: GLOBAL (domain)
 - External program handle: komatsubrasilinternatio
 - External program ID: 2999
+- Offers rewards: no
 - Team ID: 5901
 
 </details>
@@ -975,6 +1054,7 @@
 - Country: NL (domain)
 - External program handle: kombijdepolitie
 - External program ID: 298
+- Offers rewards: no
 - Team ID: 2392
 
 </details>
@@ -987,6 +1067,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kompas_com
 - External program ID: 5863
+- Offers rewards: no
 - Team ID: 10896
 
 </details>
@@ -999,6 +1080,7 @@
 - Country: PL (domain)
 - External program handle: komputronik
 - External program ID: 6834
+- Offers rewards: no
 - Team ID: 12211
 
 </details>
@@ -1011,6 +1093,7 @@
 - Country: RU (domain)
 - External program handle: komsomolskaya_pravda
 - External program ID: 6153
+- Offers rewards: no
 - Team ID: 11317
 
 </details>
@@ -1023,6 +1106,7 @@
 - Country: GLOBAL (domain)
 - External program handle: konecorporation
 - External program ID: 3000
+- Offers rewards: no
 - Team ID: 5902
 
 </details>
@@ -1035,6 +1119,7 @@
 - Country: JP (domain)
 - External program handle: konicaminoltabusinesst
 - External program ID: 3001
+- Offers rewards: no
 - Team ID: 5903
 
 </details>
@@ -1047,6 +1132,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ahold
 - External program ID: 3002
+- Offers rewards: no
 - Team ID: 5904
 
 </details>
@@ -1059,6 +1145,7 @@
 - Country: GLOBAL (domain)
 - External program handle: koninklijke_visio
 - External program ID: 6895
+- Offers rewards: no
 - Team ID: 12332
 
 </details>
@@ -1071,6 +1158,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kontrolfreek
 - External program ID: 4122
+- Offers rewards: no
 - Team ID: 7864
 
 </details>
@@ -1083,6 +1171,7 @@
 - Country: KR (domain)
 - External program handle: koreaelectricpowercorp
 - External program ID: 3003
+- Offers rewards: no
 - Team ID: 5905
 
 </details>
@@ -1095,6 +1184,7 @@
 - Country: KR (domain)
 - External program handle: koreagascorporationh
 - External program ID: 3004
+- Offers rewards: no
 - Team ID: 5906
 
 </details>
@@ -1107,6 +1197,7 @@
 - Country: GLOBAL (domain)
 - External program handle: korealifeinsurancecomp
 - External program ID: 3005
+- Offers rewards: no
 - Team ID: 5907
 
 </details>
@@ -1119,6 +1210,7 @@
 - Country: GLOBAL (domain)
 - External program handle: koreanairke
 - External program ID: 3006
+- Offers rewards: no
 - Team ID: 5908
 
 </details>
@@ -1131,6 +1223,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kotakbankltd
 - External program ID: 3007
+- Offers rewards: no
 - Team ID: 5909
 
 </details>
@@ -1143,6 +1236,7 @@
 - Country: TR (domain)
 - External program handle: kocholding
 - External program ID: 2996
+- Offers rewards: no
 - Team ID: 5898
 
 </details>
@@ -1156,6 +1250,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kpn
 - External program ID: 68
+- Offers rewards: no
 - Team ID: 1884
 
 </details>
@@ -1168,6 +1263,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kraftfoods
 - External program ID: 3008
+- Offers rewards: no
 - Team ID: 5910
 
 </details>
@@ -1180,6 +1276,7 @@
 - Country: GLOBAL (domain)
 - External program handle: krcoupons
 - External program ID: 7634
+- Offers rewards: no
 - Team ID: 13595
 
 </details>
@@ -1192,6 +1289,7 @@
 - Country: KZ (domain)
 - External program handle: krisha_kz
 - External program ID: 7022
+- Offers rewards: no
 - Team ID: 12500
 
 </details>
@@ -1204,6 +1302,7 @@
 - Country: TH (domain)
 - External program handle: krungthaibankpublicco
 - External program ID: 3009
+- Offers rewards: no
 - Team ID: 5911
 
 </details>
@@ -1216,6 +1315,7 @@
 - Country: GLOBAL (domain)
 - External program handle: krungsrisimple
 - External program ID: 3010
+- Offers rewards: no
 - Team ID: 5912
 
 </details>
@@ -1228,6 +1328,7 @@
 - Country: IN (domain)
 - External program handle: ksrtc
 - External program ID: 5941
+- Offers rewards: no
 - Team ID: 11038
 
 </details>
@@ -1240,6 +1341,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kt
 - External program ID: 3011
+- Offers rewards: no
 - Team ID: 5913
 
 </details>
@@ -1252,6 +1354,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ktngcorp
 - External program ID: 3012
+- Offers rewards: no
 - Team ID: 5914
 
 </details>
@@ -1264,6 +1367,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ktt
 - External program ID: 7579
+- Offers rewards: no
 - Team ID: 13410
 
 </details>
@@ -1276,6 +1380,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ku6_media_co
 - External program ID: 6239
+- Offers rewards: no
 - Team ID: 11404
 
 </details>
@@ -1288,6 +1393,7 @@
 - Country: JP (domain)
 - External program handle: kubotacorporation
 - External program ID: 3013
+- Offers rewards: no
 - Team ID: 5915
 
 </details>
@@ -1300,6 +1406,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kuku_io
 - External program ID: 5507
+- Offers rewards: no
 - Team ID: 10165
 
 </details>
@@ -1312,6 +1419,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kulzy-media
 - External program ID: 5573
+- Offers rewards: no
 - Team ID: 10269
 
 </details>
@@ -1324,6 +1432,7 @@
 - Country: AT (domain)
 - External program handle: kurier
 - External program ID: 7241
+- Offers rewards: no
 - Team ID: 12849
 
 </details>
@@ -1336,6 +1445,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kuwaitfinancehouse
 - External program ID: 3015
+- Offers rewards: no
 - Team ID: 5917
 
 </details>
@@ -1348,6 +1458,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kuwaitprojectscompanyh
 - External program ID: 3016
+- Offers rewards: no
 - Team ID: 5918
 
 </details>
@@ -1360,6 +1471,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kweichowmoutaicoltd
 - External program ID: 3017
+- Offers rewards: no
 - Team ID: 5919
 
 </details>
@@ -1372,6 +1484,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kwik_trip
 - External program ID: 5322
+- Offers rewards: no
 - Team ID: 9834
 
 </details>
@@ -1384,6 +1497,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kwmu-fm
 - External program ID: 5018
+- Offers rewards: no
 - Team ID: 9273
 
 </details>
@@ -1396,6 +1510,7 @@
 - Country: GLOBAL (domain)
 - External program handle: kxtu-ld
 - External program ID: 7548
+- Offers rewards: no
 - Team ID: 13350
 
 </details>
@@ -1409,6 +1524,7 @@
 - Org type: government
 - External program handle: ky_state_archives
 - External program ID: 6002
+- Offers rewards: no
 - Team ID: 11150
 
 </details>
@@ -1421,6 +1537,7 @@
 - Country: JP (domain)
 - External program handle: kyocera
 - External program ID: 3938
+- Offers rewards: no
 - Team ID: 7365
 
 </details>
@@ -1436,7 +1553,9 @@
 - Country: GLOBAL (domain)
 - External program handle: kyupcloud
 - External program ID: 195
+- Offers rewards: yes
 - Team ID: 2002
+- Thanks URL: https://kyup.com/bounty
 
 </details>
 
@@ -1448,6 +1567,7 @@
 - Country: JP (domain)
 - External program handle: kyuden
 - External program ID: 3939
+- Offers rewards: no
 - Team ID: 7366
 
 </details>

@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **151 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **151 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>O'Reilly Automotive</strong> · unverified external ref</summary>
@@ -13,6 +13,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oreillyauto
 - External program ID: 3208
+- Offers rewards: no
 - Team ID: 6110
 
 </details>
@@ -25,6 +26,7 @@
 - Country: GLOBAL (domain)
 - External program handle: o-reilly-media
 - External program ID: 7602
+- Offers rewards: no
 - Team ID: 13455
 
 </details>
@@ -37,6 +39,7 @@
 - Country: CZ (domain)
 - External program handle: o2_czech_republic
 - External program ID: 7227
+- Offers rewards: no
 - Team ID: 12828
 
 </details>
@@ -49,6 +52,7 @@
 - Country: PL (domain)
 - External program handle: o2_pl
 - External program ID: 6106
+- Offers rewards: no
 - Team ID: 11270
 
 </details>
@@ -61,6 +65,7 @@
 - Country: JP (domain)
 - External program handle: obayashicorp
 - External program ID: 3209
+- Offers rewards: no
 - Team ID: 6111
 
 </details>
@@ -73,6 +78,7 @@
 - Country: CA (domain)
 - External program handle: obj_ottawa_news
 - External program ID: 5577
+- Offers rewards: no
 - Team ID: 10273
 
 </details>
@@ -85,6 +91,7 @@
 - Country: ES (domain)
 - External program handle: obrascnhuartelansa
 - External program ID: 3210
+- Offers rewards: no
 - Team ID: 6112
 
 </details>
@@ -97,6 +104,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oxypetroleum
 - External program ID: 3211
+- Offers rewards: no
 - Team ID: 6113
 
 </details>
@@ -109,6 +117,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ocean_bank
 - External program ID: 5205
+- Offers rewards: no
 - Team ID: 9628
 
 </details>
@@ -121,6 +130,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ocean_glass_co
 - External program ID: 6800
+- Offers rewards: no
 - Team ID: 12149
 
 </details>
@@ -133,6 +143,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oceaneering
 - External program ID: 3212
+- Offers rewards: no
 - Team ID: 6114
 
 </details>
@@ -145,6 +156,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ocso_fl_news
 - External program ID: 6014
+- Offers rewards: no
 - Team ID: 11171
 
 </details>
@@ -159,7 +171,9 @@
 - Country: GLOBAL (domain)
 - External program handle: oculus
 - External program ID: 223
+- Offers rewards: yes
 - Team ID: 2027
+- Thanks URL: https://www.facebook.com/whitehat/thanks
 
 </details>
 
@@ -171,6 +185,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oculus_vr
 - External program ID: 5319
+- Offers rewards: no
 - Team ID: 9830
 
 </details>
@@ -183,6 +198,7 @@
 - Country: JP (domain)
 - External program handle: odakyu
 - External program ID: 3961
+- Offers rewards: no
 - Team ID: 7388
 
 </details>
@@ -197,7 +213,9 @@
 - Country: GLOBAL (domain)
 - External program handle: odoo
 - External program ID: 3793
+- Offers rewards: no
 - Team ID: 6743
+- Thanks URL: https://www.odoo.com/page/responsible-disclosure
 
 </details>
 
@@ -211,6 +229,7 @@
 - Country: GLOBAL (domain)
 - External program handle: offers
 - External program ID: 213
+- Offers rewards: no
 - Team ID: 2018
 
 </details>
@@ -224,6 +243,7 @@
 - Org type: government
 - External program handle: official_gazette_ph
 - External program ID: 7240
+- Offers rewards: no
 - Team ID: 12847
 
 </details>
@@ -236,6 +256,7 @@
 - Country: DE (domain)
 - External program handle: ofm
 - External program ID: 7568
+- Offers rewards: no
 - Team ID: 13389
 
 </details>
@@ -248,6 +269,7 @@
 - Country: JP (domain)
 - External program handle: ogakikyoritsubankltd
 - External program ID: 3213
+- Offers rewards: no
 - Team ID: 6115
 
 </details>
@@ -260,6 +282,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ogande
 - External program ID: 3214
+- Offers rewards: no
 - Team ID: 6116
 
 </details>
@@ -271,6 +294,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ogq
 - External program ID: 8052
+- Offers rewards: no
 - Team ID: 43405
 
 </details>
@@ -283,6 +307,7 @@
 - Country: BR (domain)
 - External program handle: digaoi
 - External program ID: 3215
+- Offers rewards: no
 - Team ID: 6117
 
 </details>
@@ -295,6 +320,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ongc
 - External program ID: 3216
+- Offers rewards: no
 - Team ID: 6118
 
 </details>
@@ -307,6 +333,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oilgasdevelopmentcom
 - External program ID: 3217
+- Offers rewards: no
 - Team ID: 6119
 
 </details>
@@ -319,6 +346,7 @@
 - Country: JP (domain)
 - External program handle: oitabank
 - External program ID: 3962
+- Offers rewards: no
 - Team ID: 7389
 
 </details>
@@ -331,6 +359,7 @@
 - Country: JP (domain)
 - External program handle: ojiholdingscorporation
 - External program ID: 3218
+- Offers rewards: no
 - Team ID: 6120
 
 </details>
@@ -343,6 +372,7 @@
 - Country: RU (domain)
 - External program handle: norilsknickel
 - External program ID: 3219
+- Offers rewards: no
 - Team ID: 6121
 
 </details>
@@ -355,6 +385,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ok_com
 - External program ID: 4893
+- Offers rewards: no
 - Team ID: 9078
 
 </details>
@@ -368,6 +399,7 @@
 - Country: GLOBAL (domain)
 - External program handle: okcupid
 - External program ID: 8088
+- Offers rewards: yes
 - Team ID: 29612
 
 </details>
@@ -382,6 +414,7 @@
 - Country: GLOBAL (domain)
 - External program handle: okta
 - External program ID: 7744
+- Offers rewards: no
 - Team ID: 1432
 
 </details>
@@ -396,7 +429,9 @@
 - Country: GLOBAL (domain)
 - External program handle: olacabs
 - External program ID: 3795
+- Offers rewards: yes
 - Team ID: 6779
+- Thanks URL: https://www.olacabs.com/whitehat?page=hallOfFame
 
 </details>
 
@@ -408,6 +443,7 @@
 - Country: GLOBAL (domain)
 - External program handle: olam
 - External program ID: 3220
+- Offers rewards: no
 - Team ID: 6122
 
 </details>
@@ -423,7 +459,9 @@
 - Country: GLOBAL (domain)
 - External program handle: olark
 - External program ID: 254
+- Offers rewards: yes
 - Team ID: 2055
+- Thanks URL: https://www.olark.com/help/security
 
 </details>
 
@@ -436,6 +474,7 @@
 - Org type: education
 - External program handle: old_dominion_university
 - External program ID: 7632
+- Offers rewards: no
 - Team ID: 13589
 
 </details>
@@ -448,6 +487,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oldmutual
 - External program ID: 3221
+- Offers rewards: no
 - Team ID: 6123
 
 </details>
@@ -460,6 +500,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oldrepublic
 - External program ID: 3963
+- Offers rewards: no
 - Team ID: 7390
 
 </details>
@@ -472,6 +513,7 @@
 - Country: GLOBAL (domain)
 - External program handle: old_republic_national_tit
 - External program ID: 5347
+- Offers rewards: no
 - Team ID: 9872
 
 </details>
@@ -484,6 +526,7 @@
 - Country: GLOBAL (domain)
 - External program handle: old_republic_title
 - External program ID: 5346
+- Offers rewards: no
 - Team ID: 9871
 
 </details>
@@ -496,6 +539,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oliver_wong
 - External program ID: 4592
+- Offers rewards: no
 - Team ID: 8598
 
 </details>
@@ -507,6 +551,7 @@
 - Country: GLOBAL (domain)
 - External program handle: olsera_com
 - External program ID: 4186
+- Offers rewards: no
 - Team ID: 7987
 
 </details>
@@ -519,6 +564,7 @@
 - Country: IN (domain)
 - External program handle: olx_in
 - External program ID: 4143
+- Offers rewards: no
 - Team ID: 7900
 
 </details>
@@ -531,6 +577,7 @@
 - Country: JP (domain)
 - External program handle: olympus
 - External program ID: 4032
+- Offers rewards: no
 - Team ID: 7459
 
 </details>
@@ -543,6 +590,7 @@
 - Country: GLOBAL (domain)
 - External program handle: omegle
 - External program ID: 4851
+- Offers rewards: no
 - Team ID: 8991
 
 </details>
@@ -555,6 +603,7 @@
 - Country: GLOBAL (domain)
 - External program handle: omnicom
 - External program ID: 3222
+- Offers rewards: no
 - Team ID: 6124
 
 </details>
@@ -567,6 +616,7 @@
 - Country: GLOBAL (domain)
 - External program handle: omnyx
 - External program ID: 6695
+- Offers rewards: no
 - Team ID: 11986
 
 </details>
@@ -579,6 +629,7 @@
 - Country: JP (domain)
 - External program handle: omronhealthcarecoltd
 - External program ID: 3223
+- Offers rewards: no
 - Team ID: 6125
 
 </details>
@@ -591,6 +642,7 @@
 - Country: GLOBAL (domain)
 - External program handle: omv
 - External program ID: 3224
+- Offers rewards: no
 - Team ID: 6126
 
 </details>
@@ -603,6 +655,7 @@
 - Country: GLOBAL (domain)
 - External program handle: aeon2
 - External program ID: 3225
+- Offers rewards: no
 - Team ID: 6127
 
 </details>
@@ -615,6 +668,7 @@
 - Country: GLOBAL (domain)
 - External program handle: on_cc
 - External program ID: 6300
+- Offers rewards: no
 - Team ID: 11465
 
 </details>
@@ -626,6 +680,7 @@
 - Country: GLOBAL (domain)
 - External program handle: one_app_ltd
 - External program ID: 7989
+- Offers rewards: no
 - Team ID: 42128
 
 </details>
@@ -639,6 +694,7 @@
 - Country: GLOBAL (domain)
 - External program handle: one_identity
 - External program ID: 7929
+- Offers rewards: no
 - Team ID: 31041
 
 </details>
@@ -651,6 +707,7 @@
 - Country: GLOBAL (domain)
 - External program handle: one_up_accounting
 - External program ID: 6707
+- Offers rewards: no
 - Team ID: 12006
 
 </details>
@@ -663,6 +720,7 @@
 - Country: GLOBAL (domain)
 - External program handle: one_com
 - External program ID: 7216
+- Offers rewards: no
 - Team ID: 12812
 
 </details>
@@ -675,6 +733,7 @@
 - Country: GLOBAL (domain)
 - External program handle: one2ad
 - External program ID: 5584
+- Offers rewards: no
 - Team ID: 10281
 
 </details>
@@ -687,6 +746,7 @@
 - Country: GLOBAL (domain)
 - External program handle: onecard
 - External program ID: 7620
+- Offers rewards: no
 - Team ID: 13567
 
 </details>
@@ -699,6 +759,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oneindia_com
 - External program ID: 6118
+- Offers rewards: no
 - Team ID: 11282
 
 </details>
@@ -713,7 +774,9 @@
 - Country: GLOBAL (domain)
 - External program handle: onelogin
 - External program ID: 7745
+- Offers rewards: no
 - Team ID: 1075
+- Thanks URL: https://www.onelogin.com/whitehat
 
 </details>
 
@@ -727,7 +790,9 @@
 - Country: GLOBAL (domain)
 - External program handle: onepagecrm
 - External program ID: 99
+- Offers rewards: no
 - Team ID: 1910
+- Thanks URL: https://bugcrowd.com/onepagecrm/hall-of-fame
 
 </details>
 
@@ -741,7 +806,9 @@
 - Country: GLOBAL (domain)
 - External program handle: oneplus_old
 - External program ID: 7876
+- Offers rewards: yes
 - Team ID: 24257
+- Thanks URL: https://security.oneplus.com/charts.html
 
 </details>
 
@@ -753,6 +820,7 @@
 - Country: PL (domain)
 - External program handle: onet
 - External program ID: 5536
+- Offers rewards: no
 - Team ID: 10217
 
 </details>
@@ -765,6 +833,7 @@
 - Country: GLOBAL (domain)
 - External program handle: onguard
 - External program ID: 7730
+- Offers rewards: no
 - Team ID: 13753
 
 </details>
@@ -777,6 +846,7 @@
 - Country: GLOBAL (domain)
 - External program handle: new-york-game-center
 - External program ID: 5067
+- Offers rewards: no
 - Team ID: 9389
 
 </details>
@@ -789,6 +859,7 @@
 - Country: PH (domain)
 - External program handle: onlinejobs_ph
 - External program ID: 7541
+- Offers rewards: no
 - Team ID: 13338
 
 </details>
@@ -801,6 +872,7 @@
 - Country: GLOBAL (domain)
 - External program handle: onliner_by
 - External program ID: 4855
+- Offers rewards: no
 - Team ID: 8999
 
 </details>
@@ -814,6 +886,7 @@
 - Country: GLOBAL (domain)
 - External program handle: onna_tech
 - External program ID: 8090
+- Offers rewards: no
 - Team ID: 45095
 
 </details>
@@ -827,6 +900,7 @@
 - Country: GLOBAL (domain)
 - External program handle: onshape
 - External program ID: 7185
+- Offers rewards: yes
 - Team ID: 12768
 
 </details>
@@ -839,6 +913,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ontur_butik_otel
 - External program ID: 7708
+- Offers rewards: no
 - Team ID: 13718
 
 </details>
@@ -851,6 +926,7 @@
 - Country: DE (domain)
 - External program handle: onvista
 - External program ID: 6492
+- Offers rewards: no
 - Team ID: 11666
 
 </details>
@@ -863,6 +939,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oo_com_au
 - External program ID: 5843
+- Offers rewards: no
 - Team ID: 10848
 
 </details>
@@ -875,6 +952,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ooredoo_group
 - External program ID: 7358
+- Offers rewards: no
 - Team ID: 13036
 
 </details>
@@ -887,6 +965,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ooredoo_tunisie
 - External program ID: 7356
+- Offers rewards: no
 - Team ID: 13034
 
 </details>
@@ -899,6 +978,7 @@
 - Country: BE (domain)
 - External program handle: oost-vlaanderen
 - External program ID: 6673
+- Offers rewards: no
 - Team ID: 11938
 
 </details>
@@ -911,6 +991,7 @@
 - Country: AU (domain)
 - External program handle: opal_card
 - External program ID: 7080
+- Offers rewards: no
 - Team ID: 12595
 
 </details>
@@ -923,6 +1004,7 @@
 - Country: GLOBAL (domain)
 - External program handle: open_russia
 - External program ID: 6724
+- Offers rewards: no
 - Team ID: 12038
 
 </details>
@@ -935,6 +1017,7 @@
 - Country: GLOBAL (domain)
 - External program handle: open_source_bimserver
 - External program ID: 4864
+- Offers rewards: no
 - Team ID: 9016
 
 </details>
@@ -948,6 +1031,7 @@
 - Country: GLOBAL (domain)
 - External program handle: open-ai
 - External program ID: 8219
+- Offers rewards: no
 - Team ID: 62284
 
 </details>
@@ -963,6 +1047,7 @@
 - Country: GLOBAL (domain)
 - External program handle: openbsd
 - External program ID: 174
+- Offers rewards: no
 - Team ID: 1981
 
 </details>
@@ -977,6 +1062,7 @@
 - Country: GLOBAL (domain)
 - External program handle: opencart
 - External program ID: 4497
+- Offers rewards: no
 - Team ID: 8454
 
 </details>
@@ -991,6 +1077,7 @@
 - Country: GLOBAL (domain)
 - External program handle: openclass
 - External program ID: 10
+- Offers rewards: no
 - Team ID: 1830
 
 </details>
@@ -1003,6 +1090,7 @@
 - Country: GLOBAL (domain)
 - External program handle: opendns
 - External program ID: 5178
+- Offers rewards: no
 - Team ID: 9570
 
 </details>
@@ -1015,6 +1103,7 @@
 - Country: GLOBAL (domain)
 - External program handle: opendoor-old
 - External program ID: 4034
+- Offers rewards: no
 - Team ID: 7461
 
 </details>
@@ -1027,6 +1116,7 @@
 - Country: GLOBAL (domain)
 - External program handle: opengov
 - External program ID: 7162
+- Offers rewards: no
 - Team ID: 12740
 
 </details>
@@ -1038,6 +1128,7 @@
 - Country: GLOBAL (domain)
 - External program handle: opennms
 - External program ID: 8075
+- Offers rewards: no
 - Team ID: 45688
 
 </details>
@@ -1052,6 +1143,7 @@
 - Country: GLOBAL (domain)
 - External program handle: openshift
 - External program ID: 4058
+- Offers rewards: no
 - Team ID: 7558
 
 </details>
@@ -1066,7 +1158,9 @@
 - Country: GLOBAL (domain)
 - External program handle: openssl
 - External program ID: 4079
+- Offers rewards: no
 - Team ID: 7728
+- Thanks URL: https://www.openssl.org/news/vulnerabilities.html
 
 </details>
 
@@ -1080,7 +1174,9 @@
 - Country: GLOBAL (domain)
 - External program handle: openstack
 - External program ID: 4176
+- Offers rewards: no
 - Team ID: 7961
+- Thanks URL: https://security.openstack.org/ossalist.html
 
 </details>
 
@@ -1095,7 +1191,9 @@
 - Country: GLOBAL (domain)
 - External program handle: opentext
 - External program ID: 140
+- Offers rewards: no
 - Team ID: 1950
+- Thanks URL: http://www.opentext.com/who-we-are/copyright-information/security-acknowledgements
 
 </details>
 
@@ -1107,6 +1205,7 @@
 - Country: GLOBAL (domain)
 - External program handle: operator
 - External program ID: 4895
+- Offers rewards: no
 - Team ID: 9081
 
 </details>
@@ -1119,6 +1218,7 @@
 - Country: DE (domain)
 - External program handle: opodo_de
 - External program ID: 6509
+- Offers rewards: no
 - Team ID: 11683
 
 </details>
@@ -1132,6 +1232,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oppo_old
 - External program ID: 7875
+- Offers rewards: no
 - Team ID: 24256
 
 </details>
@@ -1144,6 +1245,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oppo_digital
 - External program ID: 5607
+- Offers rewards: no
 - Team ID: 10323
 
 </details>
@@ -1156,6 +1258,7 @@
 - Country: GLOBAL (domain)
 - External program handle: opportunity
 - External program ID: 7238
+- Offers rewards: no
 - Team ID: 12844
 
 </details>
@@ -1168,6 +1271,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oprahwinfrey_network
 - External program ID: 6397
+- Offers rewards: no
 - Team ID: 11571
 
 </details>
@@ -1180,6 +1284,7 @@
 - Country: GLOBAL (domain)
 - External program handle: opsgenie
 - External program ID: 4705
+- Offers rewards: no
 - Team ID: 8759
 
 </details>
@@ -1192,6 +1297,7 @@
 - Country: GLOBAL (domain)
 - External program handle: opskins
 - External program ID: 5752
+- Offers rewards: no
 - Team ID: 10638
 
 </details>
@@ -1206,6 +1312,7 @@
 - Country: GLOBAL (domain)
 - External program handle: optimizely
 - External program ID: 8198
+- Offers rewards: no
 - Team ID: 56019
 
 </details>
@@ -1218,6 +1325,7 @@
 - Country: GLOBAL (domain)
 - External program handle: optiv
 - External program ID: 4414
+- Offers rewards: no
 - Team ID: 2915
 
 </details>
@@ -1231,6 +1339,7 @@
 - Country: GLOBAL (domain)
 - External program handle: mylong-io
 - External program ID: 8221
+- Offers rewards: no
 - Team ID: 62712
 
 </details>
@@ -1244,6 +1353,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oracle
 - External program ID: 165
+- Offers rewards: no
 - Team ID: 1973
 
 </details>
@@ -1256,6 +1366,7 @@
 - Country: GLOBAL (domain)
 - External program handle: orangegrouppr
 - External program ID: 3226
+- Offers rewards: no
 - Team ID: 6128
 
 </details>
@@ -1268,6 +1379,7 @@
 - Country: GB (domain)
 - External program handle: orange_business_uk
 - External program ID: 6857
+- Offers rewards: no
 - Team ID: 12244
 
 </details>
@@ -1280,6 +1392,7 @@
 - Country: DO (domain)
 - External program handle: orange_dominicana
 - External program ID: 5420
+- Offers rewards: no
 - Team ID: 10004
 
 </details>
@@ -1292,6 +1405,7 @@
 - Country: FR (domain)
 - External program handle: orange_france
 - External program ID: 4531
+- Offers rewards: no
 - Team ID: 8504
 
 </details>
@@ -1304,6 +1418,7 @@
 - Country: PL (domain)
 - External program handle: orange_polska
 - External program ID: 4675
+- Offers rewards: no
 - Team ID: 8716
 
 </details>
@@ -1316,6 +1431,7 @@
 - Country: RO (domain)
 - External program handle: orange_romania
 - External program ID: 7094
+- Offers rewards: no
 - Team ID: 12618
 
 </details>
@@ -1328,6 +1444,7 @@
 - Country: TN (domain)
 - External program handle: orange_tunisie
 - External program ID: 7367
+- Offers rewards: no
 - Team ID: 13047
 
 </details>
@@ -1340,6 +1457,7 @@
 - Country: NL (domain)
 - External program handle: ordina
 - External program ID: 4167
+- Offers rewards: no
 - Team ID: 7943
 
 </details>
@@ -1352,6 +1470,7 @@
 - Country: AT (domain)
 - External program handle: orf
 - External program ID: 4148
+- Offers rewards: no
 - Team ID: 7907
 
 </details>
@@ -1364,6 +1483,7 @@
 - Country: GLOBAL (domain)
 - External program handle: orica_explosives_usa
 - External program ID: 6948
+- Offers rewards: no
 - Team ID: 12421
 
 </details>
@@ -1376,6 +1496,7 @@
 - Country: GLOBAL (domain)
 - External program handle: orica
 - External program ID: 3227
+- Offers rewards: no
 - Team ID: 6129
 
 </details>
@@ -1388,6 +1509,7 @@
 - Country: JP (domain)
 - External program handle: orico
 - External program ID: 3964
+- Offers rewards: no
 - Team ID: 7391
 
 </details>
@@ -1400,6 +1522,7 @@
 - Country: IN (domain)
 - External program handle: orientalbankofcommerce
 - External program ID: 3228
+- Offers rewards: no
 - Team ID: 6130
 
 </details>
@@ -1412,6 +1535,7 @@
 - Country: JP (domain)
 - External program handle: orientalland
 - External program ID: 3965
+- Offers rewards: no
 - Team ID: 7392
 
 </details>
@@ -1424,6 +1548,7 @@
 - Country: GLOBAL (domain)
 - External program handle: origin
 - External program ID: 5591
+- Offers rewards: no
 - Team ID: 10290
 
 </details>
@@ -1436,6 +1561,7 @@
 - Country: AU (domain)
 - External program handle: originenergy
 - External program ID: 3229
+- Offers rewards: no
 - Team ID: 6131
 
 </details>
@@ -1448,6 +1574,7 @@
 - Country: JP (domain)
 - External program handle: orixcorporation
 - External program ID: 3230
+- Offers rewards: no
 - Team ID: 6132
 
 </details>
@@ -1460,6 +1587,7 @@
 - Country: GLOBAL (domain)
 - External program handle: orklaasa
 - External program ID: 3231
+- Offers rewards: no
 - Team ID: 6133
 
 </details>
@@ -1472,6 +1600,7 @@
 - Country: PL (domain)
 - External program handle: pknorlen
 - External program ID: 3232
+- Offers rewards: no
 - Team ID: 6134
 
 </details>
@@ -1484,6 +1613,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ormat_technologies
 - External program ID: 7597
+- Offers rewards: no
 - Team ID: 13448
 
 </details>
@@ -1496,6 +1626,7 @@
 - Country: GLOBAL (domain)
 - External program handle: orori
 - External program ID: 4702
+- Offers rewards: no
 - Team ID: 8755
 
 </details>
@@ -1508,6 +1639,7 @@
 - Country: DE (domain)
 - External program handle: orwo_net_ag
 - External program ID: 7364
+- Offers rewards: no
 - Team ID: 13043
 
 </details>
@@ -1520,6 +1652,7 @@
 - Country: JP (domain)
 - External program handle: ruwaispowercompany
 - External program ID: 3233
+- Offers rewards: no
 - Team ID: 6135
 
 </details>
@@ -1532,6 +1665,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oscar-insurance
 - External program ID: 4269
+- Offers rewards: no
 - Team ID: 8143
 
 </details>
@@ -1544,6 +1678,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oscommerce
 - External program ID: 4533
+- Offers rewards: no
 - Team ID: 8508
 
 </details>
@@ -1556,6 +1691,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oshkoshcorporation
 - External program ID: 3234
+- Offers rewards: no
 - Team ID: 6136
 
 </details>
@@ -1568,6 +1704,7 @@
 - Country: GLOBAL (domain)
 - External program handle: osisoft
 - External program ID: 5340
+- Offers rewards: no
 - Team ID: 9862
 
 </details>
@@ -1580,6 +1717,7 @@
 - Country: GLOBAL (domain)
 - External program handle: osramcom
 - External program ID: 3235
+- Offers rewards: no
 - Team ID: 6137
 
 </details>
@@ -1592,6 +1730,7 @@
 - Country: GLOBAL (domain)
 - External program handle: osxdaily
 - External program ID: 6320
+- Offers rewards: no
 - Team ID: 11494
 
 </details>
@@ -1604,6 +1743,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nomosinteractive
 - External program ID: 3236
+- Offers rewards: no
 - Team ID: 6138
 
 </details>
@@ -1617,6 +1757,7 @@
 - Org type: government
 - External program handle: otoritas_jasa_keuangan
 - External program ID: 7454
+- Offers rewards: no
 - Team ID: 13176
 
 </details>
@@ -1629,6 +1770,7 @@
 - Country: HU (domain)
 - External program handle: otpbankhu
 - External program ID: 3237
+- Offers rewards: no
 - Team ID: 6139
 
 </details>
@@ -1641,6 +1783,7 @@
 - Country: RO (domain)
 - External program handle: otp_bank_romania_s_a_
 - External program ID: 4495
+- Offers rewards: no
 - Team ID: 8451
 
 </details>
@@ -1653,6 +1796,7 @@
 - Country: GLOBAL (domain)
 - External program handle: otsuka
 - External program ID: 3966
+- Offers rewards: no
 - Team ID: 7393
 
 </details>
@@ -1665,6 +1809,7 @@
 - Country: FR (domain)
 - External program handle: ouest-france
 - External program ID: 6281
+- Offers rewards: no
 - Team ID: 11446
 
 </details>
@@ -1677,6 +1822,7 @@
 - Country: HU (domain)
 - External program handle: ourfashion_hungary
 - External program ID: 6270
+- Offers rewards: no
 - Team ID: 11435
 
 </details>
@@ -1689,6 +1835,7 @@
 - Country: GLOBAL (domain)
 - External program handle: outdoorlink
 - External program ID: 4069
+- Offers rewards: no
 - Team ID: 7670
 
 </details>
@@ -1701,6 +1848,7 @@
 - Country: GLOBAL (domain)
 - External program handle: outfit7
 - External program ID: 5273
+- Offers rewards: no
 - Team ID: 9751
 
 </details>
@@ -1713,6 +1861,7 @@
 - Country: GLOBAL (domain)
 - External program handle: outokumpu
 - External program ID: 3238
+- Offers rewards: no
 - Team ID: 6140
 
 </details>
@@ -1727,7 +1876,9 @@
 - Country: NL (domain)
 - External program handle: ovchipkaart
 - External program ID: 283
+- Offers rewards: yes
 - Team ID: 2124
+- Thanks URL: http://www.ov-chipkaart.nl/klantenservice/contact/responsibledisclosure/halloffame/
 
 </details>
 
@@ -1739,6 +1890,7 @@
 - Country: GLOBAL (domain)
 - External program handle: overclock_net
 - External program ID: 5162
+- Offers rewards: no
 - Team ID: 9547
 
 </details>
@@ -1751,6 +1903,7 @@
 - Country: RU (domain)
 - External program handle: overclockers_ru
 - External program ID: 6344
+- Offers rewards: no
 - Team ID: 11518
 
 </details>
@@ -1763,6 +1916,7 @@
 - Country: GLOBAL (domain)
 - External program handle: overdrivecom
 - External program ID: 7899
+- Offers rewards: no
 - Team ID: 27909
 
 </details>
@@ -1777,7 +1931,9 @@
 - Country: GLOBAL (domain)
 - External program handle: ovh-group
 - External program ID: 4247
+- Offers rewards: yes
 - Team ID: 8092
+- Thanks URL: https://bountyfactory.io/ovh/ovh#HoF
 
 </details>
 
@@ -1789,6 +1945,7 @@
 - Country: GLOBAL (domain)
 - External program handle: owbunkermiddleeast
 - External program ID: 3239
+- Offers rewards: no
 - Team ID: 6141
 
 </details>
@@ -1801,6 +1958,7 @@
 - Country: GLOBAL (domain)
 - External program handle: owasp_foundation
 - External program ID: 5044
+- Offers rewards: no
 - Team ID: 9347
 
 </details>
@@ -1813,6 +1971,7 @@
 - Country: GLOBAL (domain)
 - External program handle: owler-1
 - External program ID: 5830
+- Offers rewards: no
 - Team ID: 10828
 
 </details>
@@ -1825,6 +1984,7 @@
 - Country: GLOBAL (domain)
 - External program handle: owneriq
 - External program ID: 4397
+- Offers rewards: no
 - Team ID: 8311
 
 </details>
@@ -1837,6 +1997,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oxford_journals
 - External program ID: 6364
+- Offers rewards: no
 - Team ID: 11538
 
 </details>
@@ -1849,6 +2010,7 @@
 - Country: GLOBAL (domain)
 - External program handle: oxygen_xml_editor
 - External program ID: 5061
+- Offers rewards: no
 - Team ID: 9378
 
 </details>
@@ -1861,6 +2023,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ozibox
 - External program ID: 6624
+- Offers rewards: no
 - Team ID: 11825
 
 </details>

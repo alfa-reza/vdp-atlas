@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **210 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **210 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>E Mart Co</strong> · unverified external ref</summary>
@@ -13,6 +13,7 @@
 - Country: GLOBAL (domain)
 - External program handle: 25ec259d25b425eb25a7
 - External program ID: 2658
+- Offers rewards: no
 - Team ID: 5560
 
 </details>
@@ -25,6 +26,7 @@
 - Country: GLOBAL (domain)
 - External program handle: etrade
 - External program ID: 2660
+- Offers rewards: no
 - Team ID: 5562
 
 </details>
@@ -37,6 +39,7 @@
 - Country: US (domain)
 - External program handle: e-careers
 - External program ID: 7838
+- Offers rewards: no
 - Team ID: 19617
 
 </details>
@@ -49,6 +52,7 @@
 - Country: GLOBAL (domain)
 - External program handle: e-coin-1
 - External program ID: 5727
+- Offers rewards: no
 - Team ID: 10562
 
 </details>
@@ -60,6 +64,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ecorp-ext
 - External program ID: 8248
+- Offers rewards: no
 - Team ID: 88196
 
 </details>
@@ -74,7 +79,9 @@
 - Country: GLOBAL (domain)
 - External program handle: e-goi
 - External program ID: 5191
+- Offers rewards: yes
 - Team ID: 9595
+- Thanks URL: https://www.e-goi.com/bug-bounty-program/
 
 </details>
 
@@ -86,6 +93,7 @@
 - Country: GLOBAL (domain)
 - External program handle: e_leclerc
 - External program ID: 6556
+- Offers rewards: no
 - Team ID: 11730
 
 </details>
@@ -98,6 +106,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eonsede
 - External program ID: 2659
+- Offers rewards: no
 - Team ID: 5561
 
 </details>
@@ -110,6 +119,7 @@
 - Country: RU (domain)
 - External program handle: e96_ru
 - External program ID: 4948
+- Offers rewards: no
 - Team ID: 9166
 
 </details>
@@ -122,6 +132,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ead
 - External program ID: 6517
+- Offers rewards: no
 - Team ID: 11691
 
 </details>
@@ -134,6 +145,7 @@
 - Country: GLOBAL (domain)
 - External program handle: earthlink
 - External program ID: 6151
+- Offers rewards: no
 - Team ID: 11315
 
 </details>
@@ -146,6 +158,7 @@
 - Country: JP (domain)
 - External program handle: thetokyostation
 - External program ID: 2661
+- Offers rewards: no
 - Team ID: 5563
 
 </details>
@@ -158,6 +171,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eastmanchemco
 - External program ID: 2663
+- Offers rewards: no
 - Team ID: 5565
 
 </details>
@@ -169,6 +183,7 @@
 - Country: GLOBAL (domain)
 - External program handle: easyinc
 - External program ID: 8013
+- Offers rewards: no
 - Team ID: 42457
 
 </details>
@@ -181,6 +196,7 @@
 - Country: GLOBAL (domain)
 - External program handle: easy-taxi
 - External program ID: 7288
+- Offers rewards: no
 - Team ID: 12928
 
 </details>
@@ -193,6 +209,7 @@
 - Country: TW (domain)
 - External program handle: easycard
 - External program ID: 7697
+- Offers rewards: no
 - Team ID: 13701
 
 </details>
@@ -205,6 +222,7 @@
 - Country: GLOBAL (domain)
 - External program handle: easyjet
 - External program ID: 2179
+- Offers rewards: no
 - Team ID: 5043
 
 </details>
@@ -217,6 +235,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eatingwell
 - External program ID: 6408
+- Offers rewards: no
 - Team ID: 11582
 
 </details>
@@ -229,6 +248,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eatoncorp
 - External program ID: 2664
+- Offers rewards: no
 - Team ID: 5566
 
 </details>
@@ -241,6 +261,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eba_clearing
 - External program ID: 5786
+- Offers rewards: no
 - Team ID: 10721
 
 </details>
@@ -253,6 +274,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ebates
 - External program ID: 4033
+- Offers rewards: no
 - Team ID: 7460
 
 </details>
@@ -265,6 +287,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ebaum-s-world-2
 - External program ID: 5336
+- Offers rewards: no
 - Team ID: 9857
 
 </details>
@@ -277,6 +300,7 @@
 - Country: KR (domain)
 - External program handle: ebay_auction_korea
 - External program ID: 6082
+- Offers rewards: no
 - Team ID: 11246
 
 </details>
@@ -289,6 +313,7 @@
 - Country: IN (domain)
 - External program handle: ebay_india
 - External program ID: 7134
+- Offers rewards: no
 - Team ID: 12692
 
 </details>
@@ -303,7 +328,9 @@
 - Country: GLOBAL (domain)
 - External program handle: ebay-old
 - External program ID: 271
+- Offers rewards: no
 - Team ID: 1272
+- Thanks URL: https://pages.ebay.com/securitycenter/security_researchers_acknowledgements.html
 
 </details>
 
@@ -315,6 +342,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ebrun
 - External program ID: 6198
+- Offers rewards: no
 - Team ID: 11362
 
 </details>
@@ -327,6 +355,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ecardsystems
 - External program ID: 4138
+- Offers rewards: no
 - Team ID: 7889
 
 </details>
@@ -339,6 +368,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eci_groups
 - External program ID: 6965
+- Offers rewards: no
 - Team ID: 12438
 
 </details>
@@ -351,6 +381,7 @@
 - Country: PL (domain)
 - External program handle: eclear_firma_sprzatajaca
 - External program ID: 5858
+- Offers rewards: no
 - Team ID: 10886
 
 </details>
@@ -366,7 +397,9 @@
 - Country: GLOBAL (domain)
 - External program handle: eclipsefdn
 - External program ID: 81
+- Offers rewards: no
 - Team ID: 1896
+- Thanks URL: http://www.eclipse.org/security/known.php
 
 </details>
 
@@ -378,6 +411,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eclipse_foundation
 - External program ID: 5665
+- Offers rewards: no
 - Team ID: 10426
 
 </details>
@@ -390,6 +424,7 @@
 - Country: BR (domain)
 - External program handle: eclon_security
 - External program ID: 4842
+- Offers rewards: no
 - Team ID: 8974
 
 </details>
@@ -402,6 +437,7 @@
 - Country: GLOBAL (domain)
 - External program handle: groupecobank
 - External program ID: 2665
+- Offers rewards: no
 - Team ID: 5567
 
 </details>
@@ -415,6 +451,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ecobee
 - External program ID: 8141
+- Offers rewards: no
 - Team ID: 33932
 
 </details>
@@ -427,6 +464,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ecolab
 - External program ID: 2666
+- Offers rewards: no
 - Team ID: 5568
 
 </details>
@@ -439,6 +477,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ecopetrolsa
 - External program ID: 2667
+- Offers rewards: no
 - Team ID: 5569
 
 </details>
@@ -451,6 +490,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ecwid
 - External program ID: 5553
+- Offers rewards: no
 - Team ID: 10246
 
 </details>
@@ -463,6 +503,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eddie_bauer
 - External program ID: 6431
+- Offers rewards: no
 - Team ID: 11605
 
 </details>
@@ -475,6 +516,7 @@
 - Country: GLOBAL (domain)
 - External program handle: edenor_s_a_
 - External program ID: 4316
+- Offers rewards: no
 - Team ID: 8199
 
 </details>
@@ -487,6 +529,7 @@
 - Country: FR (domain)
 - External program handle: edfofficiel
 - External program ID: 2668
+- Offers rewards: no
 - Team ID: 5570
 
 </details>
@@ -501,6 +544,7 @@
 - Country: GLOBAL (domain)
 - External program handle: edgewall
 - External program ID: 7846
+- Offers rewards: no
 - Team ID: 20268
 
 </details>
@@ -513,6 +557,7 @@
 - Country: GLOBAL (domain)
 - External program handle: edisonintl
 - External program ID: 2669
+- Offers rewards: no
 - Team ID: 5571
 
 </details>
@@ -525,6 +570,7 @@
 - Country: GLOBAL (domain)
 - External program handle: edmodo
 - External program ID: 4204
+- Offers rewards: no
 - Team ID: 8013
 
 </details>
@@ -537,6 +583,7 @@
 - Country: GLOBAL (domain)
 - External program handle: edmunds_associates
 - External program ID: 4428
+- Offers rewards: no
 - Team ID: 8352
 
 </details>
@@ -549,6 +596,7 @@
 - Country: GLOBAL (domain)
 - External program handle: edmunds-com
 - External program ID: 6867
+- Offers rewards: no
 - Team ID: 12261
 
 </details>
@@ -561,6 +609,7 @@
 - Country: PT (domain)
 - External program handle: edp
 - External program ID: 2670
+- Offers rewards: no
 - Team ID: 5572
 
 </details>
@@ -574,6 +623,7 @@
 - Org type: education
 - External program handle: educause
 - External program ID: 4802
+- Offers rewards: no
 - Team ID: 8910
 
 </details>
@@ -586,6 +636,7 @@
 - Country: IN (domain)
 - External program handle: edusystem_technoserve_pri
 - External program ID: 6923
+- Offers rewards: no
 - Team ID: 12395
 
 </details>
@@ -598,6 +649,7 @@
 - Country: GLOBAL (domain)
 - External program handle: edwardslifesciences
 - External program ID: 2671
+- Offers rewards: no
 - Team ID: 5573
 
 </details>
@@ -612,6 +664,7 @@
 - Country: GLOBAL (domain)
 - External program handle: edx
 - External program ID: 7174
+- Offers rewards: no
 - Team ID: 12754
 
 </details>
@@ -624,6 +677,7 @@
 - Country: GB (domain)
 - External program handle: ee
 - External program ID: 4635
+- Offers rewards: no
 - Team ID: 8660
 
 </details>
@@ -636,6 +690,7 @@
 - Country: GLOBAL (domain)
 - External program handle: empresadeenergadebog
 - External program ID: 2672
+- Offers rewards: no
 - Team ID: 5574
 
 </details>
@@ -649,6 +704,7 @@
 - Org type: education
 - External program handle: ef_education_first
 - External program ID: 5969
+- Offers rewards: no
 - Team ID: 11087
 
 </details>
@@ -661,6 +717,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eforce_software
 - External program ID: 7079
+- Offers rewards: no
 - Team ID: 12590
 
 </details>
@@ -673,6 +730,7 @@
 - Country: GLOBAL (domain)
 - External program handle: efron_consulting
 - External program ID: 4449
+- Offers rewards: no
 - Team ID: 8396
 
 </details>
@@ -685,6 +743,7 @@
 - Country: GLOBAL (domain)
 - External program handle: egegen
 - External program ID: 5298
+- Offers rewards: no
 - Team ID: 9795
 
 </details>
@@ -697,6 +756,7 @@
 - Country: GLOBAL (domain)
 - External program handle: egghead_io
 - External program ID: 5638
+- Offers rewards: no
 - Team ID: 10381
 
 </details>
@@ -709,6 +769,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ego-car-rental-company-3
 - External program ID: 6045
+- Offers rewards: no
 - Team ID: 11209
 
 </details>
@@ -721,6 +782,7 @@
 - Country: GLOBAL (domain)
 - External program handle: egym-1
 - External program ID: 5389
+- Offers rewards: no
 - Team ID: 9937
 
 </details>
@@ -733,6 +795,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eharmony
 - External program ID: 5012
+- Offers rewards: no
 - Team ID: 9257
 
 </details>
@@ -745,6 +808,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ehost
 - External program ID: 4091
+- Offers rewards: no
 - Team ID: 7820
 
 </details>
@@ -757,6 +821,7 @@
 - Country: BR (domain)
 - External program handle: ehow_brasil
 - External program ID: 6562
+- Offers rewards: no
 - Team ID: 11736
 
 </details>
@@ -769,6 +834,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ehow_en_espanol
 - External program ID: 6173
+- Offers rewards: no
 - Team ID: 11337
 
 </details>
@@ -781,6 +847,7 @@
 - Country: GLOBAL (domain)
 - External program handle: sharephp
 - External program ID: 2673
+- Offers rewards: no
 - Team ID: 5575
 
 </details>
@@ -793,6 +860,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eigen-innovations-inc
 - External program ID: 5960
+- Offers rewards: no
 - Team ID: 11072
 
 </details>
@@ -805,6 +873,7 @@
 - Country: JP (domain)
 - External program handle: eisaiasia
 - External program ID: 2674
+- Offers rewards: no
 - Team ID: 5576
 
 </details>
@@ -817,6 +886,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ekoodo
 - External program ID: 6907
+- Offers rewards: no
 - Team ID: 12369
 
 </details>
@@ -829,6 +899,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eksi_sozluk
 - External program ID: 6017
+- Offers rewards: no
 - Team ID: 11176
 
 </details>
@@ -841,6 +912,7 @@
 - Country: GLOBAL (domain)
 - External program handle: el_correo
 - External program ID: 6512
+- Offers rewards: no
 - Team ID: 11686
 
 </details>
@@ -853,6 +925,7 @@
 - Country: ES (domain)
 - External program handle: el_corte_ingles
 - External program ID: 7342
+- Offers rewards: no
 - Team ID: 13014
 
 </details>
@@ -865,6 +938,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pinnaclewestcapitalcor
 - External program ID: 2675
+- Offers rewards: no
 - Team ID: 5577
 
 </details>
@@ -877,6 +951,7 @@
 - Country: GLOBAL (domain)
 - External program handle: el_heraldo_ltda
 - External program ID: 5677
+- Offers rewards: no
 - Team ID: 10444
 
 </details>
@@ -889,6 +964,7 @@
 - Country: MX (domain)
 - External program handle: el_informador
 - External program ID: 6536
+- Offers rewards: no
 - Team ID: 11710
 
 </details>
@@ -901,6 +977,7 @@
 - Country: GLOBAL (domain)
 - External program handle: el_pais
 - External program ID: 5995
+- Offers rewards: no
 - Team ID: 11138
 
 </details>
@@ -913,6 +990,7 @@
 - Country: MX (domain)
 - External program handle: liverpoolmx
 - External program ID: 3886
+- Offers rewards: no
 - Team ID: 7313
 
 </details>
@@ -925,6 +1003,7 @@
 - Country: GLOBAL (domain)
 - External program handle: el_tiempo
 - External program ID: 5676
+- Offers rewards: no
 - Team ID: 10443
 
 </details>
@@ -937,6 +1016,7 @@
 - Country: GLOBAL (domain)
 - External program handle: el_universo
 - External program ID: 6207
+- Offers rewards: no
 - Team ID: 11371
 
 </details>
@@ -949,6 +1029,7 @@
 - Country: GLOBAL (domain)
 - External program handle: elaph
 - External program ID: 6554
+- Offers rewards: no
 - Team ID: 11728
 
 </details>
@@ -961,6 +1042,7 @@
 - Country: ES (domain)
 - External program handle: eldiario_es
 - External program ID: 6380
+- Offers rewards: no
 - Team ID: 11554
 
 </details>
@@ -973,6 +1055,7 @@
 - Country: RU (domain)
 - External program handle: eldorado
 - External program ID: 7414
+- Offers rewards: no
 - Team ID: 13113
 
 </details>
@@ -985,6 +1068,7 @@
 - Country: JP (domain)
 - External program handle: jpower
 - External program ID: 2676
+- Offers rewards: no
 - Team ID: 5578
 
 </details>
@@ -997,6 +1081,7 @@
 - Country: GLOBAL (domain)
 - External program handle: electroluxgroup
 - External program ID: 2677
+- Offers rewards: no
 - Team ID: 5579
 
 </details>
@@ -1009,6 +1094,7 @@
 - Country: GLOBAL (domain)
 - External program handle: electronic_arts
 - External program ID: 4800
+- Offers rewards: no
 - Team ID: 8903
 
 </details>
@@ -1023,7 +1109,9 @@
 - Country: GLOBAL (domain)
 - External program handle: eff
 - External program ID: 2165
+- Offers rewards: yes
 - Team ID: 5029
+- Thanks URL: https://www.eff.org/security/hall-of-fame
 
 </details>
 
@@ -1035,6 +1123,7 @@
 - Country: GLOBAL (domain)
 - External program handle: trifexus
 - External program ID: 2678
+- Offers rewards: no
 - Team ID: 5580
 
 </details>
@@ -1047,6 +1136,7 @@
 - Country: GLOBAL (domain)
 - External program handle: elias
 - External program ID: 6846
+- Offers rewards: no
 - Team ID: 12228
 
 </details>
@@ -1059,6 +1149,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eligius_mining_pool
 - External program ID: 4415
+- Offers rewards: no
 - Team ID: 8336
 
 </details>
@@ -1073,6 +1164,7 @@
 - Country: FI (domain)
 - External program handle: elisa
 - External program ID: 7950
+- Offers rewards: yes
 - Team ID: 23538
 
 </details>
@@ -1087,7 +1179,9 @@
 - Country: GLOBAL (domain)
 - External program handle: ellucian
 - External program ID: 8166
+- Offers rewards: no
 - Team ID: 50614
+- Thanks URL: https://www.ellucian.com/security-researcher-hall-of-fame
 
 </details>
 
@@ -1099,6 +1193,7 @@
 - Country: GLOBAL (domain)
 - External program handle: elotrolado
 - External program ID: 6438
+- Offers rewards: no
 - Team ID: 11612
 
 </details>
@@ -1111,6 +1206,7 @@
 - Country: GLOBAL (domain)
 - External program handle: emaardubai
 - External program ID: 2679
+- Offers rewards: no
 - Team ID: 5581
 
 </details>
@@ -1123,6 +1219,7 @@
 - Country: RO (domain)
 - External program handle: emag
 - External program ID: 4292
+- Offers rewards: no
 - Team ID: 8168
 
 </details>
@@ -1135,6 +1232,7 @@
 - Country: GLOBAL (domain)
 - External program handle: embassy_of_india_us
 - External program ID: 4654
+- Offers rewards: no
 - Team ID: 8693
 
 </details>
@@ -1148,6 +1246,7 @@
 - Org type: education
 - External program handle: embl-ebi
 - External program ID: 7322
+- Offers rewards: no
 - Team ID: 12980
 
 </details>
@@ -1160,6 +1259,7 @@
 - Country: GLOBAL (domain)
 - External program handle: embraersa
 - External program ID: 2680
+- Offers rewards: no
 - Team ID: 5582
 
 </details>
@@ -1174,6 +1274,7 @@
 - Country: GLOBAL (domain)
 - External program handle: emc
 - External program ID: 202
+- Offers rewards: no
 - Team ID: 2008
 
 </details>
@@ -1186,6 +1287,7 @@
 - Country: GLOBAL (domain)
 - External program handle: emdgroup
 - External program ID: 2681
+- Offers rewards: no
 - Team ID: 5583
 
 </details>
@@ -1198,6 +1300,7 @@
 - Country: GLOBAL (domain)
 - External program handle: emedicinehealth
 - External program ID: 6475
+- Offers rewards: no
 - Team ID: 11649
 
 </details>
@@ -1210,6 +1313,7 @@
 - Country: GLOBAL (domain)
 - External program handle: emersonnews
 - External program ID: 2682
+- Offers rewards: no
 - Team ID: 5584
 
 </details>
@@ -1222,6 +1326,7 @@
 - Country: GLOBAL (domain)
 - External program handle: emfurn
 - External program ID: 5388
+- Offers rewards: no
 - Team ID: 9936
 
 </details>
@@ -1235,7 +1340,9 @@
 - Country: GLOBAL (domain)
 - External program handle: emirates
 - External program ID: 4183
+- Offers rewards: no
 - Team ID: 7984
+- Thanks URL: https://www.emirates.com/english/information/cybersecurity/
 
 </details>
 
@@ -1246,6 +1353,7 @@
 - Country: GLOBAL (domain)
 - External program handle: emoji_keyboard
 - External program ID: 8015
+- Offers rewards: no
 - Team ID: 42462
 
 </details>
@@ -1258,6 +1366,7 @@
 - Country: GLOBAL (domain)
 - External program handle: emol_com
 - External program ID: 6152
+- Offers rewards: no
 - Team ID: 11316
 
 </details>
@@ -1270,6 +1379,7 @@
 - Country: CA (domain)
 - External program handle: empirecompanylimited
 - External program ID: 2684
+- Offers rewards: no
 - Team ID: 5586
 
 </details>
@@ -1282,6 +1392,7 @@
 - Country: GLOBAL (domain)
 - External program handle: empowr
 - External program ID: 6870
+- Offers rewards: no
 - Team ID: 12264
 
 </details>
@@ -1296,6 +1407,7 @@
 - Country: GLOBAL (domain)
 - External program handle: emptrust
 - External program ID: 4
+- Offers rewards: no
 - Team ID: 1824
 
 </details>
@@ -1308,6 +1420,7 @@
 - Country: GLOBAL (domain)
 - External program handle: emsgroup
 - External program ID: 2685
+- Offers rewards: no
 - Team ID: 5587
 
 </details>
@@ -1320,6 +1433,7 @@
 - Country: ES (domain)
 - External program handle: enagas
 - External program ID: 2686
+- Offers rewards: no
 - Team ID: 5588
 
 </details>
@@ -1332,6 +1446,7 @@
 - Country: GLOBAL (domain)
 - External program handle: enbridge
 - External program ID: 2687
+- Offers rewards: no
 - Team ID: 5589
 
 </details>
@@ -1344,6 +1459,7 @@
 - Country: GLOBAL (domain)
 - External program handle: enbw
 - External program ID: 2688
+- Offers rewards: no
 - Team ID: 5590
 
 </details>
@@ -1356,6 +1472,7 @@
 - Country: GLOBAL (domain)
 - External program handle: encana
 - External program ID: 2689
+- Offers rewards: no
 - Team ID: 5591
 
 </details>
@@ -1368,6 +1485,7 @@
 - Country: GLOBAL (domain)
 - External program handle: encoding-com
 - External program ID: 5215
+- Offers rewards: no
 - Team ID: 9665
 
 </details>
@@ -1380,6 +1498,7 @@
 - Country: GLOBAL (domain)
 - External program handle: enelgroup
 - External program ID: 2690
+- Offers rewards: no
 - Team ID: 5592
 
 </details>
@@ -1392,6 +1511,7 @@
 - Country: GLOBAL (domain)
 - External program handle: enfemenino
 - External program ID: 6363
+- Offers rewards: no
 - Team ID: 11537
 
 </details>
@@ -1404,6 +1524,7 @@
 - Country: GLOBAL (domain)
 - External program handle: engadget
 - External program ID: 5290
+- Offers rewards: no
 - Team ID: 9779
 
 </details>
@@ -1419,7 +1540,9 @@
 - Country: GLOBAL (domain)
 - External program handle: engineyard
 - External program ID: 216
+- Offers rewards: no
 - Team ID: 2020
+- Thanks URL: https://www.engineyard.com/policies/responsible-disclosure-policy
 
 </details>
 
@@ -1431,6 +1554,7 @@
 - Country: GLOBAL (domain)
 - External program handle: engineeringcom
 - External program ID: 6915
+- Offers rewards: no
 - Team ID: 12387
 
 </details>
@@ -1443,6 +1567,7 @@
 - Country: GLOBAL (domain)
 - External program handle: enjoy
 - External program ID: 2691
+- Offers rewards: no
 - Team ID: 5593
 
 </details>
@@ -1455,6 +1580,7 @@
 - Country: GLOBAL (domain)
 - External program handle: enka
 - External program ID: 2692
+- Offers rewards: no
 - Team ID: 5594
 
 </details>
@@ -1467,6 +1593,7 @@
 - Country: GLOBAL (domain)
 - External program handle: enom
 - External program ID: 6362
+- Offers rewards: no
 - Team ID: 11536
 
 </details>
@@ -1479,6 +1606,7 @@
 - Country: GLOBAL (domain)
 - External program handle: entelechargement
 - External program ID: 4737
+- Offers rewards: no
 - Team ID: 8826
 
 </details>
@@ -1491,6 +1619,7 @@
 - Country: RU (domain)
 - External program handle: enter_ru
 - External program ID: 6585
+- Offers rewards: no
 - Team ID: 11759
 
 </details>
@@ -1503,6 +1632,7 @@
 - Country: GLOBAL (domain)
 - External program handle: entergy
 - External program ID: 2693
+- Offers rewards: no
 - Team ID: 5595
 
 </details>
@@ -1515,6 +1645,7 @@
 - Country: GLOBAL (domain)
 - External program handle: enterpriserentacar
 - External program ID: 5244
+- Offers rewards: no
 - Team ID: 9703
 
 </details>
@@ -1527,6 +1658,7 @@
 - Country: GLOBAL (domain)
 - External program handle: entertainment_weekly
 - External program ID: 6090
+- Offers rewards: no
 - Team ID: 11254
 
 </details>
@@ -1539,6 +1671,7 @@
 - Country: GLOBAL (domain)
 - External program handle: entropay
 - External program ID: 6309
+- Offers rewards: no
 - Team ID: 11483
 
 </details>
@@ -1553,6 +1686,7 @@
 - Country: GLOBAL (domain)
 - External program handle: envato
 - External program ID: 4214
+- Offers rewards: no
 - Team ID: 8028
 
 </details>
@@ -1566,6 +1700,7 @@
 - Country: GLOBAL (domain)
 - External program handle: envestnet
 - External program ID: 8167
+- Offers rewards: no
 - Team ID: 52302
 
 </details>
@@ -1578,6 +1713,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eogresources
 - External program ID: 2694
+- Offers rewards: no
 - Team ID: 5596
 
 </details>
@@ -1590,6 +1726,7 @@
 - Country: JP (domain)
 - External program handle: eonet_jp
 - External program ID: 6432
+- Offers rewards: no
 - Team ID: 11606
 
 </details>
@@ -1602,6 +1739,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eota
 - External program ID: 6916
+- Offers rewards: no
 - Team ID: 12388
 
 </details>
@@ -1614,6 +1752,7 @@
 - Country: GLOBAL (domain)
 - External program handle: epic
 - External program ID: 5513
+- Offers rewards: no
 - Team ID: 10176
 
 </details>
@@ -1626,6 +1765,7 @@
 - Country: GLOBAL (domain)
 - External program handle: epic-machines
 - External program ID: 6754
+- Offers rewards: no
 - Team ID: 12080
 
 </details>
@@ -1638,6 +1778,7 @@
 - Country: GLOBAL (domain)
 - External program handle: epoch_systems_limited
 - External program ID: 7371
+- Offers rewards: no
 - Team ID: 13061
 
 </details>
@@ -1650,6 +1791,7 @@
 - Country: JP (domain)
 - External program handle: epsite
 - External program ID: 6587
+- Offers rewards: no
 - Team ID: 11761
 
 </details>
@@ -1662,6 +1804,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eqtcorporation
 - External program ID: 2695
+- Offers rewards: no
 - Team ID: 5597
 
 </details>
@@ -1674,6 +1817,7 @@
 - Country: GLOBAL (domain)
 - External program handle: equinix
 - External program ID: 6679
+- Offers rewards: no
 - Team ID: 11951
 
 </details>
@@ -1686,6 +1830,7 @@
 - Country: GLOBAL (domain)
 - External program handle: equityassur
 - External program ID: 2696
+- Offers rewards: no
 - Team ID: 5598
 
 </details>
@@ -1698,6 +1843,7 @@
 - Country: GLOBAL (domain)
 - External program handle: benevaplace
 - External program ID: 2697
+- Offers rewards: no
 - Team ID: 5599
 
 </details>
@@ -1711,6 +1857,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ericsson
 - External program ID: 2181
+- Offers rewards: no
 - Team ID: 5045
 
 </details>
@@ -1723,6 +1870,7 @@
 - Country: GLOBAL (domain)
 - External program handle: erieinsurance
 - External program ID: 2698
+- Offers rewards: no
 - Team ID: 5600
 
 </details>
@@ -1735,6 +1883,7 @@
 - Country: SE (domain)
 - External program handle: erik_penser_bankaktiebola
 - External program ID: 5308
+- Offers rewards: no
 - Team ID: 9813
 
 </details>
@@ -1747,6 +1896,7 @@
 - Country: HU (domain)
 - External program handle: erste_bank_hungary
 - External program ID: 5685
+- Offers rewards: no
 - Team ID: 10455
 
 </details>
@@ -1759,6 +1909,7 @@
 - Country: GLOBAL (domain)
 - External program handle: erstegroupir
 - External program ID: 2699
+- Offers rewards: no
 - Team ID: 5601
 
 </details>
@@ -1771,6 +1922,7 @@
 - Country: GLOBAL (domain)
 - External program handle: esconsultancysingapore
 - External program ID: 2700
+- Offers rewards: no
 - Team ID: 5602
 
 </details>
@@ -1783,6 +1935,7 @@
 - Country: GLOBAL (domain)
 - External program handle: escola_de_conducao_ribeir
 - External program ID: 6818
+- Offers rewards: no
 - Team ID: 12176
 
 </details>
@@ -1795,6 +1948,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eset_latinoam_rica
 - External program ID: 4819
+- Offers rewards: no
 - Team ID: 8934
 
 </details>
@@ -1807,6 +1961,7 @@
 - Country: NP (domain)
 - External program handle: esewa
 - External program ID: 7647
+- Offers rewards: no
 - Team ID: 13614
 
 </details>
@@ -1819,6 +1974,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eshares-com
 - External program ID: 7247
+- Offers rewards: no
 - Team ID: 12859
 
 </details>
@@ -1831,6 +1987,7 @@
 - Country: GLOBAL (domain)
 - External program handle: esl_podcast
 - External program ID: 7457
+- Offers rewards: no
 - Team ID: 13181
 
 </details>
@@ -1843,6 +2000,7 @@
 - Country: GB (domain)
 - External program handle: espn
 - External program ID: 6520
+- Offers rewards: no
 - Team ID: 11694
 
 </details>
@@ -1857,6 +2015,7 @@
 - Country: GLOBAL (domain)
 - External program handle: esri
 - External program ID: 5050
+- Offers rewards: no
 - Team ID: 9357
 
 </details>
@@ -1868,6 +2027,7 @@
 - Country: GLOBAL (domain)
 - External program handle: esri_da
 - External program ID: 8132
+- Offers rewards: no
 - Team ID: 50634
 
 </details>
@@ -1880,6 +2040,7 @@
 - Country: GLOBAL (domain)
 - External program handle: energyoverseaslimited
 - External program ID: 2701
+- Offers rewards: no
 - Team ID: 5603
 
 </details>
@@ -1892,6 +2053,7 @@
 - Country: GLOBAL (domain)
 - External program handle: essco
 - External program ID: 6855
+- Offers rewards: no
 - Team ID: 12242
 
 </details>
@@ -1904,6 +2066,7 @@
 - Country: GLOBAL (domain)
 - External program handle: essilor
 - External program ID: 2702
+- Offers rewards: no
 - Team ID: 5604
 
 </details>
@@ -1916,6 +2079,7 @@
 - Country: BR (domain)
 - External program handle: estadao
 - External program ID: 6242
+- Offers rewards: no
 - Team ID: 11407
 
 </details>
@@ -1928,6 +2092,7 @@
 - Country: GLOBAL (domain)
 - External program handle: estreamdesk
 - External program ID: 5555
+- Offers rewards: no
 - Team ID: 10248
 
 </details>
@@ -1940,6 +2105,7 @@
 - Country: GLOBAL (domain)
 - External program handle: estee_lauder
 - External program ID: 4868
+- Offers rewards: no
 - Team ID: 9025
 
 </details>
@@ -1951,6 +2117,7 @@
 - Country: GLOBAL (domain)
 - External program handle: etermax
 - External program ID: 8026
+- Offers rewards: no
 - Team ID: 42628
 
 </details>
@@ -1966,7 +2133,9 @@
 - Country: GLOBAL (domain)
 - External program handle: ethereum
 - External program ID: 181
+- Offers rewards: yes
 - Team ID: 1988
+- Thanks URL: https://bounty.ethereum.org/
 
 </details>
 
@@ -1978,6 +2147,7 @@
 - Country: AE (domain)
 - External program handle: etisalatuae
 - External program ID: 2703
+- Offers rewards: no
 - Team ID: 5605
 
 </details>
@@ -1990,6 +2160,7 @@
 - Country: TW (domain)
 - External program handle: etmall
 - External program ID: 6280
+- Offers rewards: no
 - Team ID: 11445
 
 </details>
@@ -2004,7 +2175,9 @@
 - Country: GLOBAL (domain)
 - External program handle: etsy
 - External program ID: 107
+- Offers rewards: yes
 - Team ID: 1918
+- Thanks URL: https://www.etsy.com/bounty/hall-of-fame
 
 </details>
 
@@ -2016,6 +2189,7 @@
 - Country: GLOBAL (domain)
 - External program handle: euge
 - External program ID: 5895
+- Offers rewards: no
 - Team ID: 10948
 
 </details>
@@ -2028,6 +2202,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eurazeo
 - External program ID: 2704
+- Offers rewards: no
 - Team ID: 5606
 
 </details>
@@ -2041,6 +2216,7 @@
 - Country: LV (domain)
 - External program handle: eureka_jp
 - External program ID: 8105
+- Offers rewards: yes
 - Team ID: 28355
 
 </details>
@@ -2053,6 +2229,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eurofins_basic
 - External program ID: 7560
+- Offers rewards: no
 - Team ID: 13372
 
 </details>
@@ -2065,6 +2242,7 @@
 - Country: NL (domain)
 - External program handle: euromaster_nederland
 - External program ID: 4221
+- Offers rewards: no
 - Team ID: 8045
 
 </details>
@@ -2077,6 +2255,7 @@
 - Country: GLOBAL (domain)
 - External program handle: euronews
 - External program ID: 6261
+- Offers rewards: no
 - Team ID: 11426
 
 </details>
@@ -2090,6 +2269,7 @@
 - Country: GLOBAL (domain)
 - External program handle: european_commission
 - External program ID: 6078
+- Offers rewards: no
 - Team ID: 11242
 
 </details>
@@ -2102,6 +2282,7 @@
 - Country: GLOBAL (domain)
 - External program handle: european_it_consultancy_g
 - External program ID: 4550
+- Offers rewards: no
 - Team ID: 8533
 
 </details>
@@ -2114,6 +2295,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eurotech
 - External program ID: 5961
+- Offers rewards: no
 - Team ID: 11073
 
 </details>
@@ -2126,6 +2308,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eutelsatsa
 - External program ID: 2705
+- Offers rewards: no
 - Team ID: 5607
 
 </details>
@@ -2139,6 +2322,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eutelsat-bbp
 - External program ID: 8207
+- Offers rewards: yes
 - Team ID: 56626
 
 </details>
@@ -2153,6 +2337,7 @@
 - Country: GLOBAL (domain)
 - External program handle: eventespresso
 - External program ID: 33
+- Offers rewards: no
 - Team ID: 1851
 
 </details>
@@ -2165,6 +2350,7 @@
 - Country: GLOBAL (domain)
 - External program handle: everestreinsurance
 - External program ID: 2706
+- Offers rewards: no
 - Team ID: 5608
 
 </details>
@@ -2177,6 +2363,7 @@
 - Country: GLOBAL (domain)
 - External program handle: 25e62581259225e525a4
 - External program ID: 2707
+- Offers rewards: no
 - Team ID: 5609
 
 </details>
@@ -2189,6 +2376,7 @@
 - Country: GLOBAL (domain)
 - External program handle: everychina
 - External program ID: 6382
+- Offers rewards: no
 - Team ID: 11556
 
 </details>
@@ -2201,6 +2389,7 @@
 - Country: GLOBAL (domain)
 - External program handle: evident-io
 - External program ID: 4655
+- Offers rewards: no
 - Team ID: 8695
 
 </details>
@@ -2213,6 +2402,7 @@
 - Country: GLOBAL (domain)
 - External program handle: evonik
 - External program ID: 2708
+- Offers rewards: no
 - Team ID: 5610
 
 </details>
@@ -2225,6 +2415,7 @@
 - Country: GLOBAL (domain)
 - External program handle: evony
 - External program ID: 5945
+- Offers rewards: no
 - Team ID: 11045
 
 </details>
@@ -2237,6 +2428,7 @@
 - Country: GLOBAL (domain)
 - External program handle: evrazplc
 - External program ID: 2709
+- Offers rewards: no
 - Team ID: 5611
 
 </details>
@@ -2249,6 +2441,7 @@
 - Country: RU (domain)
 - External program handle: exaline_ru
 - External program ID: 5432
+- Offers rewards: no
 - Team ID: 10021
 
 </details>
@@ -2261,6 +2454,7 @@
 - Country: GLOBAL (domain)
 - External program handle: example_com_
 - External program ID: 8084
+- Offers rewards: no
 - Team ID: 47472
 
 </details>
@@ -2272,6 +2466,7 @@
 - Country: GLOBAL (domain)
 - External program handle: h1_analyst_taken
 - External program ID: 8259
+- Offers rewards: no
 - Team ID: 104618
 
 </details>
@@ -2283,6 +2478,7 @@
 - Country: GLOBAL (domain)
 - External program handle: geej_playground_demo
 - External program ID: 8260
+- Offers rewards: no
 - Team ID: 104619
 
 </details>
@@ -2295,6 +2491,7 @@
 - Country: GLOBAL (domain)
 - External program handle: excite-home
 - External program ID: 6521
+- Offers rewards: no
 - Team ID: 11695
 
 </details>
@@ -2307,6 +2504,7 @@
 - Country: GLOBAL (domain)
 - External program handle: exelon
 - External program ID: 2710
+- Offers rewards: no
 - Team ID: 5612
 
 </details>
@@ -2319,6 +2517,7 @@
 - Country: FR (domain)
 - External program handle: exia_cesi
 - External program ID: 5896
+- Offers rewards: no
 - Team ID: 10950
 
 </details>
@@ -2331,6 +2530,7 @@
 - Country: RU (domain)
 - External program handle: exist_ru
 - External program ID: 4621
+- Offers rewards: no
 - Team ID: 8643
 
 </details>
@@ -2343,6 +2543,7 @@
 - Country: GLOBAL (domain)
 - External program handle: facebookcom
 - External program ID: 2711
+- Offers rewards: no
 - Team ID: 5613
 
 </details>
@@ -2358,7 +2559,9 @@
 - Country: GLOBAL (domain)
 - External program handle: expatistan
 - External program ID: 13
+- Offers rewards: no
 - Team ID: 1833
+- Thanks URL: http://www.expatistan.com/security
 
 </details>
 
@@ -2370,6 +2573,7 @@
 - Country: GLOBAL (domain)
 - External program handle: expdnewsflash
 - External program ID: 2712
+- Offers rewards: no
 - Team ID: 5614
 
 </details>
@@ -2382,6 +2586,7 @@
 - Country: RU (domain)
 - External program handle: expert_media_company
 - External program ID: 7528
+- Offers rewards: no
 - Team ID: 13315
 
 </details>
@@ -2394,6 +2599,7 @@
 - Country: IT (domain)
 - External program handle: expertise_srl
 - External program ID: 5654
+- Offers rewards: no
 - Team ID: 10403
 
 </details>
@@ -2406,6 +2612,7 @@
 - Country: GLOBAL (domain)
 - External program handle: expressscripts
 - External program ID: 2714
+- Offers rewards: no
 - Team ID: 5616
 
 </details>
@@ -2418,6 +2625,7 @@
 - Country: SE (domain)
 - External program handle: expressen
 - External program ID: 5305
+- Offers rewards: no
 - Team ID: 9809
 
 </details>
@@ -2430,6 +2638,7 @@
 - Country: GLOBAL (domain)
 - External program handle: extole
 - External program ID: 7594
+- Offers rewards: no
 - Team ID: 13443
 
 </details>
@@ -2442,6 +2651,7 @@
 - Country: GLOBAL (domain)
 - External program handle: extrahop_networks
 - External program ID: 7941
+- Offers rewards: no
 - Team ID: 32138
 
 </details>
@@ -2454,6 +2664,7 @@
 - Country: GLOBAL (domain)
 - External program handle: extramarks
 - External program ID: 5399
+- Offers rewards: no
 - Team ID: 9955
 
 </details>
@@ -2466,6 +2677,7 @@
 - Country: GLOBAL (domain)
 - External program handle: exxon
 - External program ID: 7612
+- Offers rewards: no
 - Team ID: 13525
 
 </details>
@@ -2478,6 +2690,7 @@
 - Country: GLOBAL (domain)
 - External program handle: exxonmobil
 - External program ID: 2715
+- Offers rewards: no
 - Team ID: 5617
 
 </details>
@@ -2490,6 +2703,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ey
 - External program ID: 4271
+- Offers rewards: no
 - Team ID: 8145
 
 </details>
@@ -2502,6 +2716,7 @@
 - Country: CZ (domain)
 - External program handle: skupinacez
 - External program ID: 2716
+- Offers rewards: no
 - Team ID: 5618
 
 </details>
@@ -2514,6 +2729,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ez_inspections
 - External program ID: 5288
+- Offers rewards: no
 - Team ID: 9775
 
 </details>
@@ -2526,6 +2742,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ezbob
 - External program ID: 5723
+- Offers rewards: no
 - Team ID: 10553
 
 </details>
@@ -2538,6 +2755,7 @@
 - Country: QA (domain)
 - External program handle: ezdanholding
 - External program ID: 2717
+- Offers rewards: no
 - Team ID: 5619
 
 </details>
@@ -2550,6 +2768,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ezinearticles
 - External program ID: 6182
+- Offers rewards: no
 - Team ID: 11346
 
 </details>
@@ -2562,6 +2781,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ezyqatar
 - External program ID: 5111
+- Offers rewards: no
 - Team ID: 9470
 
 </details>

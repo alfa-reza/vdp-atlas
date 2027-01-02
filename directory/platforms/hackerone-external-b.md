@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **336 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **336 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>B&amp;H Photo Video</strong> · unverified external ref</summary>
@@ -13,6 +13,7 @@
 - Country: GLOBAL (domain)
 - External program handle: b_h_photo_video
 - External program ID: 4451
+- Offers rewards: no
 - Team ID: 8398
 
 </details>
@@ -25,6 +26,7 @@
 - Country: GLOBAL (domain)
 - External program handle: b-cycle
 - External program ID: 5366
+- Offers rewards: no
 - Team ID: 9897
 
 </details>
@@ -37,6 +39,7 @@
 - Country: GLOBAL (domain)
 - External program handle: beaerospacejobs
 - External program ID: 2343
+- Offers rewards: no
 - Team ID: 5245
 
 </details>
@@ -49,6 +52,7 @@
 - Country: GLOBAL (domain)
 - External program handle: babcockinternationalgro
 - External program ID: 2344
+- Offers rewards: no
 - Team ID: 5246
 
 </details>
@@ -60,6 +64,7 @@
 - Country: GLOBAL (domain)
 - External program handle: babypenguin
 - External program ID: 8034
+- Offers rewards: no
 - Team ID: 42796
 
 </details>
@@ -72,6 +77,7 @@
 - Country: RU (domain)
 - External program handle: babyblog
 - External program ID: 6282
+- Offers rewards: no
 - Team ID: 11447
 
 </details>
@@ -85,6 +91,7 @@
 - Org type: government
 - External program handle: bac
 - External program ID: 6958
+- Offers rewards: no
 - Team ID: 12431
 
 </details>
@@ -97,6 +104,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bacardi
 - External program ID: 8076
+- Offers rewards: no
 - Team ID: 46551
 
 </details>
@@ -110,7 +118,9 @@
 - Country: GLOBAL (domain)
 - External program handle: backblaze
 - External program ID: 8126
+- Offers rewards: yes
 - Team ID: 31
+- Thanks URL: http://moonwalker@wearehackerone.com
 
 </details>
 
@@ -122,6 +132,7 @@
 - Country: GLOBAL (domain)
 - External program handle: backerkit
 - External program ID: 5125
+- Offers rewards: no
 - Team ID: 9489
 
 </details>
@@ -134,6 +145,7 @@
 - Country: DE (domain)
 - External program handle: backhaus_museum
 - External program ID: 7570
+- Offers rewards: no
 - Team ID: 13391
 
 </details>
@@ -146,6 +158,7 @@
 - Country: GLOBAL (domain)
 - External program handle: baesystemsinc
 - External program ID: 2345
+- Offers rewards: no
 - Team ID: 5247
 
 </details>
@@ -158,6 +171,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bae-systems-old
 - External program ID: 7535
+- Offers rewards: no
 - Team ID: 13324
 
 </details>
@@ -170,6 +184,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bagittoday
 - External program ID: 4257
+- Offers rewards: no
 - Team ID: 8110
 
 </details>
@@ -182,6 +197,7 @@
 - Country: GLOBAL (domain)
 - External program handle: baihe
 - External program ID: 6165
+- Offers rewards: no
 - Team ID: 11329
 
 </details>
@@ -194,6 +210,7 @@
 - Country: GLOBAL (domain)
 - External program handle: baike_com
 - External program ID: 6047
+- Offers rewards: no
 - Team ID: 11211
 
 </details>
@@ -206,6 +223,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bajaj_allianz_general_ins
 - External program ID: 7412
+- Offers rewards: no
 - Team ID: 13110
 
 </details>
@@ -218,6 +236,7 @@
 - Country: GLOBAL (domain)
 - External program handle: indiaktm
 - External program ID: 2347
+- Offers rewards: no
 - Team ID: 5249
 
 </details>
@@ -230,6 +249,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bhinc
 - External program ID: 2348
+- Offers rewards: no
 - Team ID: 5250
 
 </details>
@@ -242,6 +262,7 @@
 - Country: GLOBAL (domain)
 - External program handle: balfourbeatty
 - External program ID: 2349
+- Offers rewards: no
 - Team ID: 5251
 
 </details>
@@ -254,6 +275,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ballcorphq
 - External program ID: 2350
+- Offers rewards: no
 - Team ID: 5252
 
 </details>
@@ -266,6 +288,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ballistiq
 - External program ID: 4462
+- Offers rewards: no
 - Team ID: 8417
 
 </details>
@@ -278,6 +301,7 @@
 - Country: GLOBAL (domain)
 - External program handle: baloisejobs
 - External program ID: 2351
+- Offers rewards: no
 - Team ID: 5253
 
 </details>
@@ -290,6 +314,7 @@
 - Country: GLOBAL (domain)
 - External program handle: banamex
 - External program ID: 4374
+- Offers rewards: no
 - Team ID: 8269
 
 </details>
@@ -302,6 +327,7 @@
 - Country: IT (domain)
 - External program handle: bancacesarepontispa
 - External program ID: 2352
+- Offers rewards: no
 - Team ID: 5254
 
 </details>
@@ -314,6 +340,7 @@
 - Country: IT (domain)
 - External program handle: banca_lombarda
 - External program ID: 5515
+- Offers rewards: no
 - Team ID: 10180
 
 </details>
@@ -326,6 +353,7 @@
 - Country: IT (domain)
 - External program handle: bancamontedeipaschidi
 - External program ID: 2353
+- Offers rewards: no
 - Team ID: 5255
 
 </details>
@@ -338,6 +366,7 @@
 - Country: IT (domain)
 - External program handle: bancapopolaredisondrio
 - External program ID: 2354
+- Offers rewards: no
 - Team ID: 5256
 
 </details>
@@ -350,6 +379,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bbva
 - External program ID: 2355
+- Offers rewards: no
 - Team ID: 5257
 
 </details>
@@ -362,6 +392,7 @@
 - Country: GLOBAL (domain)
 - External program handle: davivienda
 - External program ID: 2356
+- Offers rewards: no
 - Team ID: 5258
 
 </details>
@@ -374,6 +405,7 @@
 - Country: GLOBAL (domain)
 - External program handle: banco_de_credito_del_peru
 - External program ID: 7740
+- Offers rewards: no
 - Team ID: 13766
 
 </details>
@@ -386,6 +418,7 @@
 - Country: BR (domain)
 - External program handle: bancodobrasil
 - External program ID: 2357
+- Offers rewards: no
 - Team ID: 5259
 
 </details>
@@ -398,6 +431,7 @@
 - Country: BR (domain)
 - External program handle: banrisul
 - External program ID: 3833
+- Offers rewards: no
 - Team ID: 7260
 
 </details>
@@ -410,6 +444,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bancomercantil
 - External program ID: 2358
+- Offers rewards: no
 - Team ID: 5260
 
 </details>
@@ -422,6 +457,7 @@
 - Country: IT (domain)
 - External program handle: bancopopolare
 - External program ID: 2359
+- Offers rewards: no
 - Team ID: 5261
 
 </details>
@@ -434,6 +470,7 @@
 - Country: ES (domain)
 - External program handle: grupobancopopular
 - External program ID: 2360
+- Offers rewards: no
 - Team ID: 5262
 
 </details>
@@ -446,6 +483,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bancosabadell
 - External program ID: 2361
+- Offers rewards: no
 - Team ID: 5263
 
 </details>
@@ -458,6 +496,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bancosantander
 - External program ID: 2362
+- Offers rewards: no
 - Team ID: 5264
 
 </details>
@@ -470,6 +509,7 @@
 - Country: GLOBAL (domain)
 - External program handle: grupobancolombia
 - External program ID: 2363
+- Offers rewards: no
 - Team ID: 5265
 
 </details>
@@ -482,6 +522,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bangkokbankpcl
 - External program ID: 2364
+- Offers rewards: no
 - Team ID: 5266
 
 </details>
@@ -495,6 +536,7 @@
 - Org type: government
 - External program handle: bteb
 - External program ID: 4526
+- Offers rewards: no
 - Team ID: 8497
 
 </details>
@@ -507,6 +549,7 @@
 - Country: GLOBAL (domain)
 - External program handle: banglalion
 - External program ID: 5169
+- Offers rewards: no
 - Team ID: 9558
 
 </details>
@@ -519,6 +562,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bankaudilebanon
 - External program ID: 2365
+- Offers rewards: no
 - Team ID: 5267
 
 </details>
@@ -531,6 +575,7 @@
 - Country: ID (domain)
 - External program handle: bankcentralasia
 - External program ID: 3834
+- Offers rewards: no
 - Team ID: 7261
 
 </details>
@@ -543,6 +588,7 @@
 - Country: ID (domain)
 - External program handle: bankdanamonindonesia
 - External program ID: 2366
+- Offers rewards: no
 - Team ID: 5268
 
 </details>
@@ -555,6 +601,7 @@
 - Country: IL (domain)
 - External program handle: leumidigital
 - External program ID: 2368
+- Offers rewards: no
 - Team ID: 5270
 
 </details>
@@ -567,6 +614,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bank_mendes_gans
 - External program ID: 4289
+- Offers rewards: no
 - Team ID: 8162
 
 </details>
@@ -579,6 +627,7 @@
 - Country: ID (domain)
 - External program handle: bni46
 - External program ID: 2370
+- Offers rewards: no
 - Team ID: 5272
 
 </details>
@@ -592,6 +641,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bofa
 - External program ID: 2169
+- Offers rewards: no
 - Team ID: 5033
 
 </details>
@@ -604,6 +654,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bankofbaroda
 - External program ID: 2371
+- Offers rewards: no
 - Team ID: 5273
 
 </details>
@@ -616,6 +667,7 @@
 - Country: CN (domain)
 - External program handle: bankofchina
 - External program ID: 2372
+- Offers rewards: no
 - Team ID: 5274
 
 </details>
@@ -628,6 +680,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cqcbank
 - External program ID: 3835
+- Offers rewards: no
 - Team ID: 7262
 
 </details>
@@ -640,6 +693,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bankofeastasia
 - External program ID: 2373
+- Offers rewards: no
 - Team ID: 5275
 
 </details>
@@ -652,6 +706,7 @@
 - Country: GR (domain)
 - External program handle: bankofgreece
 - External program ID: 2374
+- Offers rewards: no
 - Team ID: 5276
 
 </details>
@@ -664,6 +719,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bankofindia
 - External program ID: 2375
+- Offers rewards: no
 - Team ID: 5277
 
 </details>
@@ -676,6 +732,7 @@
 - Country: GLOBAL (domain)
 - External program handle: talktoboi
 - External program ID: 2376
+- Offers rewards: no
 - Team ID: 5278
 
 </details>
@@ -688,6 +745,7 @@
 - Country: JP (domain)
 - External program handle: iwatebank
 - External program ID: 3836
+- Offers rewards: no
 - Team ID: 7263
 
 </details>
@@ -700,6 +758,7 @@
 - Country: JP (domain)
 - External program handle: kyotobank
 - External program ID: 3837
+- Offers rewards: no
 - Team ID: 7264
 
 </details>
@@ -712,6 +771,7 @@
 - Country: GLOBAL (domain)
 - External program handle: nagoyabank
 - External program ID: 3838
+- Offers rewards: no
 - Team ID: 7265
 
 </details>
@@ -724,6 +784,7 @@
 - Country: CN (domain)
 - External program handle: bankofnanjing
 - External program ID: 2377
+- Offers rewards: no
 - Team ID: 5279
 
 </details>
@@ -736,6 +797,7 @@
 - Country: CN (domain)
 - External program handle: nbcb
 - External program ID: 3839
+- Offers rewards: no
 - Team ID: 7266
 
 </details>
@@ -748,6 +810,7 @@
 - Country: AU (domain)
 - External program handle: boq
 - External program ID: 2378
+- Offers rewards: no
 - Team ID: 5280
 
 </details>
@@ -760,6 +823,7 @@
 - Country: RU (domain)
 - External program handle: bank_ru
 - External program ID: 7698
+- Offers rewards: no
 - Team ID: 13702
 
 </details>
@@ -772,6 +836,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bankbazaar-com
 - External program ID: 6412
+- Offers rewards: no
 - Team ID: 11586
 
 </details>
@@ -784,6 +849,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bankia
 - External program ID: 2379
+- Offers rewards: no
 - Team ID: 5281
 
 </details>
@@ -796,6 +862,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bankmuscat
 - External program ID: 2380
+- Offers rewards: no
 - Team ID: 5282
 
 </details>
@@ -808,6 +875,7 @@
 - Country: GLOBAL (domain)
 - External program handle: banks_com
 - External program ID: 4887
+- Offers rewards: no
 - Team ID: 9066
 
 </details>
@@ -820,6 +888,7 @@
 - Country: CH (domain)
 - External program handle: bcv
 - External program ID: 2381
+- Offers rewards: no
 - Team ID: 5283
 
 </details>
@@ -832,6 +901,7 @@
 - Country: FR (domain)
 - External program handle: banque_de_france
 - External program ID: 4265
+- Offers rewards: no
 - Team ID: 8119
 
 </details>
@@ -844,6 +914,7 @@
 - Country: CA (domain)
 - External program handle: banque_nationale
 - External program ID: 5265
+- Offers rewards: no
 - Team ID: 9724
 
 </details>
@@ -856,6 +927,7 @@
 - Country: SA (domain)
 - External program handle: banquesaudifransi
 - External program ID: 2382
+- Offers rewards: no
 - Team ID: 5284
 
 </details>
@@ -868,6 +940,7 @@
 - Country: GLOBAL (domain)
 - External program handle: btsteel
 - External program ID: 3840
+- Offers rewards: no
 - Team ID: 7267
 
 </details>
@@ -881,6 +954,7 @@
 - Org type: education
 - External program handle: baqiyatallah_medical_scie
 - External program ID: 6955
+- Offers rewards: no
 - Team ID: 12428
 
 </details>
@@ -893,6 +967,7 @@
 - Country: BR (domain)
 - External program handle: bar_ilha
 - External program ID: 6060
+- Offers rewards: no
 - Team ID: 11224
 
 </details>
@@ -906,6 +981,7 @@
 - Org type: education
 - External program handle: barbados_community_colleg
 - External program ID: 6949
+- Offers rewards: no
 - Team ID: 12422
 
 </details>
@@ -918,6 +994,7 @@
 - Country: GLOBAL (domain)
 - External program handle: barbadosemployersfed
 - External program ID: 6954
+- Offers rewards: no
 - Team ID: 12427
 
 </details>
@@ -930,6 +1007,7 @@
 - Country: GLOBAL (domain)
 - External program handle: 134567684724
 - External program ID: 2383
+- Offers rewards: no
 - Team ID: 5285
 
 </details>
@@ -942,6 +1020,7 @@
 - Country: GLOBAL (domain)
 - External program handle: barclays
 - External program ID: 5201
+- Offers rewards: no
 - Team ID: 9620
 
 </details>
@@ -954,6 +1033,7 @@
 - Country: GLOBAL (domain)
 - External program handle: baremetrics
 - External program ID: 4396
+- Offers rewards: no
 - Team ID: 8310
 
 </details>
@@ -966,6 +1046,7 @@
 - Country: GB (domain)
 - External program handle: barnardo_s
 - External program ID: 7167
+- Offers rewards: no
 - Team ID: 12746
 
 </details>
@@ -978,6 +1059,7 @@
 - Country: GLOBAL (domain)
 - External program handle: barnes_noble
 - External program ID: 4843
+- Offers rewards: no
 - Team ID: 8976
 
 </details>
@@ -992,7 +1074,9 @@
 - Country: GLOBAL (domain)
 - External program handle: barracuda
 - External program ID: 163
+- Offers rewards: yes
 - Team ID: 1971
+- Thanks URL: https://bugcrowd.com/barracuda/hall-of-fame
 
 </details>
 
@@ -1004,6 +1088,7 @@
 - Country: GLOBAL (domain)
 - External program handle: barrickgold
 - External program ID: 2385
+- Offers rewards: no
 - Team ID: 5287
 
 </details>
@@ -1016,6 +1101,7 @@
 - Country: GLOBAL (domain)
 - External program handle: barron_s
 - External program ID: 6490
+- Offers rewards: no
 - Team ID: 11664
 
 </details>
@@ -1028,6 +1114,7 @@
 - Country: NL (domain)
 - External program handle: bartimeus
 - External program ID: 6894
+- Offers rewards: no
 - Team ID: 12331
 
 </details>
@@ -1040,6 +1127,7 @@
 - Country: GLOBAL (domain)
 - External program handle: baseball-reference
 - External program ID: 6485
+- Offers rewards: no
 - Team ID: 11659
 
 </details>
@@ -1052,6 +1140,7 @@
 - Country: GLOBAL (domain)
 - External program handle: basf
 - External program ID: 2386
+- Offers rewards: no
 - Team ID: 5288
 
 </details>
@@ -1064,6 +1153,7 @@
 - Country: GLOBAL (domain)
 - External program handle: baskin-robbins
 - External program ID: 5242
+- Offers rewards: no
 - Team ID: 9701
 
 </details>
@@ -1076,6 +1166,7 @@
 - Country: GLOBAL (domain)
 - External program handle: basler_electric_co
 - External program ID: 5083
+- Offers rewards: no
 - Team ID: 9413
 
 </details>
@@ -1088,6 +1179,7 @@
 - Country: CH (domain)
 - External program handle: baslerkb
 - External program ID: 2387
+- Offers rewards: no
 - Team ID: 5289
 
 </details>
@@ -1100,6 +1192,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bass_pro_shops
 - External program ID: 5906
+- Offers rewards: no
 - Team ID: 10967
 
 </details>
@@ -1112,6 +1205,7 @@
 - Country: IN (domain)
 - External program handle: bata_india
 - External program ID: 4197
+- Offers rewards: no
 - Team ID: 8006
 
 </details>
@@ -1124,6 +1218,7 @@
 - Country: GLOBAL (domain)
 - External program handle: battlefield
 - External program ID: 7248
+- Offers rewards: no
 - Team ID: 12861
 
 </details>
@@ -1136,6 +1231,7 @@
 - Country: GLOBAL (domain)
 - External program handle: baxalta
 - External program ID: 6588
+- Offers rewards: no
 - Team ID: 11762
 
 </details>
@@ -1148,6 +1244,7 @@
 - Country: GLOBAL (domain)
 - External program handle: baxterintl
 - External program ID: 2388
+- Offers rewards: no
 - Team ID: 5290
 
 </details>
@@ -1160,6 +1257,7 @@
 - Country: DE (domain)
 - External program handle: baywaag
 - External program ID: 2390
+- Offers rewards: no
 - Team ID: 5292
 
 </details>
@@ -1172,6 +1270,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bazaarvoice
 - External program ID: 4763
+- Offers rewards: no
 - Team ID: 8860
 
 </details>
@@ -1184,6 +1283,7 @@
 - Country: GLOBAL (domain)
 - External program handle: askbbt
 - External program ID: 2391
+- Offers rewards: no
 - Team ID: 5293
 
 </details>
@@ -1196,6 +1296,7 @@
 - Country: GB (domain)
 - External program handle: bbc_news
 - External program ID: 4460
+- Offers rewards: no
 - Team ID: 8414
 
 </details>
@@ -1208,6 +1309,7 @@
 - Country: CN (domain)
 - External program handle: bbmgcorporation
 - External program ID: 2392
+- Offers rewards: no
 - Team ID: 5294
 
 </details>
@@ -1222,6 +1324,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bbtest-1781879919
 - External program ID: 8268
+- Offers rewards: no
 - Team ID: 114095
 
 </details>
@@ -1234,6 +1337,7 @@
 - Country: ES (domain)
 - External program handle: bbva_espana
 - External program ID: 6219
+- Offers rewards: no
 - Team ID: 11383
 
 </details>
@@ -1246,6 +1350,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bc_hydro
 - External program ID: 4632
+- Offers rewards: no
 - Team ID: 8655
 
 </details>
@@ -1258,6 +1363,7 @@
 - Country: CL (domain)
 - External program handle: bci
 - External program ID: 2393
+- Offers rewards: no
 - Team ID: 5295
 
 </details>
@@ -1270,6 +1376,7 @@
 - Country: BO (domain)
 - External program handle: bcp_bolivia
 - External program ID: 7739
+- Offers rewards: no
 - Team ID: 13765
 
 </details>
@@ -1282,6 +1389,7 @@
 - Country: DE (domain)
 - External program handle: be_berlin
 - External program ID: 4237
+- Offers rewards: no
 - Team ID: 8070
 
 </details>
@@ -1294,6 +1402,7 @@
 - Country: GLOBAL (domain)
 - External program handle: beachbody
 - External program ID: 6540
+- Offers rewards: no
 - Team ID: 11714
 
 </details>
@@ -1306,6 +1415,7 @@
 - Country: GLOBAL (domain)
 - External program handle: beamsuntory
 - External program ID: 2394
+- Offers rewards: no
 - Team ID: 5296
 
 </details>
@@ -1318,6 +1428,7 @@
 - Country: GLOBAL (domain)
 - External program handle: beamerycom
 - External program ID: 7930
+- Offers rewards: no
 - Team ID: 31103
 
 </details>
@@ -1330,6 +1441,7 @@
 - Country: GLOBAL (domain)
 - External program handle: beatport
 - External program ID: 5709
+- Offers rewards: no
 - Team ID: 10512
 
 </details>
@@ -1342,6 +1454,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bd1
 - External program ID: 2395
+- Offers rewards: no
 - Team ID: 5297
 
 </details>
@@ -1354,6 +1467,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bedbathbeyond
 - External program ID: 2396
+- Offers rewards: no
 - Team ID: 5298
 
 </details>
@@ -1366,6 +1480,7 @@
 - Country: GLOBAL (domain)
 - External program handle: beeline
 - External program ID: 5143
+- Offers rewards: no
 - Team ID: 9516
 
 </details>
@@ -1378,6 +1493,7 @@
 - Country: RU (domain)
 - External program handle: beeline_russia
 - External program ID: 6662
+- Offers rewards: no
 - Team ID: 11912
 
 </details>
@@ -1390,6 +1506,7 @@
 - Country: GLOBAL (domain)
 - External program handle: beiersdorfsoutherneurop
 - External program ID: 2397
+- Offers rewards: no
 - Team ID: 5299
 
 </details>
@@ -1402,6 +1519,7 @@
 - Country: HK (domain)
 - External program handle: behlhk
 - External program ID: 3841
+- Offers rewards: no
 - Team ID: 7268
 
 </details>
@@ -1414,6 +1532,7 @@
 - Country: GLOBAL (domain)
 - External program handle: beinsports-usa
 - External program ID: 6655
+- Offers rewards: no
 - Team ID: 11901
 
 </details>
@@ -1428,6 +1547,7 @@
 - Country: NL (domain)
 - External program handle: belastingdienst
 - External program ID: 300
+- Offers rewards: yes
 - Team ID: 2414
 
 </details>
@@ -1440,6 +1560,7 @@
 - Country: GLOBAL (domain)
 - External program handle: beld
 - External program ID: 5623
+- Offers rewards: no
 - Team ID: 10354
 
 </details>
@@ -1452,6 +1573,7 @@
 - Country: BE (domain)
 - External program handle: belgium_mission_ny
 - External program ID: 5854
+- Offers rewards: no
 - Team ID: 10877
 
 </details>
@@ -1466,6 +1588,7 @@
 - Country: GLOBAL (domain)
 - External program handle: belkin
 - External program ID: 3800
+- Offers rewards: no
 - Team ID: 7066
 
 </details>
@@ -1478,6 +1601,7 @@
 - Country: CA (domain)
 - External program handle: bellcanada
 - External program ID: 2398
+- Offers rewards: no
 - Team ID: 5300
 
 </details>
@@ -1490,6 +1614,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bell-labs
 - External program ID: 6807
+- Offers rewards: no
 - Team ID: 12156
 
 </details>
@@ -1502,6 +1627,7 @@
 - Country: GLOBAL (domain)
 - External program handle: belleintl
 - External program ID: 3842
+- Offers rewards: no
 - Team ID: 7269
 
 </details>
@@ -1514,6 +1640,7 @@
 - Country: GLOBAL (domain)
 - External program handle: belvg
 - External program ID: 4458
+- Offers rewards: no
 - Team ID: 8408
 
 </details>
@@ -1526,6 +1653,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ben_sherman
 - External program ID: 5540
+- Offers rewards: no
 - Team ID: 10225
 
 </details>
@@ -1538,6 +1666,7 @@
 - Country: GLOBAL (domain)
 - External program handle: benchmark-capital
 - External program ID: 4120
+- Offers rewards: no
 - Team ID: 7861
 
 </details>
@@ -1550,6 +1679,7 @@
 - Country: AU (domain)
 - External program handle: bendigobank
 - External program ID: 2399
+- Offers rewards: no
 - Team ID: 5301
 
 </details>
@@ -1562,6 +1692,7 @@
 - Country: GLOBAL (domain)
 - External program handle: benefitfocus
 - External program ID: 5294
+- Offers rewards: no
 - Team ID: 9783
 
 </details>
@@ -1574,6 +1705,7 @@
 - Country: GLOBAL (domain)
 - External program handle: benefitsconnect
 - External program ID: 5765
+- Offers rewards: no
 - Team ID: 10662
 
 </details>
@@ -1586,6 +1718,7 @@
 - Country: GLOBAL (domain)
 - External program handle: beringer_vineyards
 - External program ID: 4576
+- Offers rewards: no
 - Team ID: 8575
 
 </details>
@@ -1598,6 +1731,7 @@
 - Country: ID (domain)
 - External program handle: beritagar_id
 - External program ID: 4904
+- Offers rewards: no
 - Team ID: 9099
 
 </details>
@@ -1610,6 +1744,7 @@
 - Country: GLOBAL (domain)
 - External program handle: berkshirehathaway
 - External program ID: 2171
+- Offers rewards: no
 - Team ID: 5035
 
 </details>
@@ -1622,6 +1757,7 @@
 - Country: GLOBAL (domain)
 - External program handle: best_gear_for_survivalist
 - External program ID: 5182
+- Offers rewards: no
 - Team ID: 9577
 
 </details>
@@ -1633,6 +1769,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bestringtonesapps
 - External program ID: 8012
+- Offers rewards: no
 - Team ID: 42456
 
 </details>
@@ -1645,6 +1782,7 @@
 - Country: GLOBAL (domain)
 - External program handle: best_water_filters_list
 - External program ID: 5183
+- Offers rewards: no
 - Team ID: 9578
 
 </details>
@@ -1657,6 +1795,7 @@
 - Country: RO (domain)
 - External program handle: bestjobs-ro
 - External program ID: 5416
+- Offers rewards: no
 - Team ID: 9994
 
 </details>
@@ -1669,6 +1808,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bet365
 - External program ID: 7278
+- Offers rewards: no
 - Team ID: 12906
 
 </details>
@@ -1681,6 +1821,7 @@
 - Country: IT (domain)
 - External program handle: beta_80_group
 - External program ID: 4844
+- Offers rewards: no
 - Team ID: 8978
 
 </details>
@@ -1693,6 +1834,7 @@
 - Country: GLOBAL (domain)
 - External program handle: betaworks
 - External program ID: 7163
+- Offers rewards: no
 - Team ID: 12741
 
 </details>
@@ -1705,6 +1847,7 @@
 - Country: GLOBAL (domain)
 - External program handle: betradar
 - External program ID: 6237
+- Offers rewards: no
 - Team ID: 11402
 
 </details>
@@ -1717,6 +1860,7 @@
 - Country: GLOBAL (domain)
 - External program handle: better_business_bureau
 - External program ID: 6696
+- Offers rewards: no
 - Team ID: 11987
 
 </details>
@@ -1729,6 +1873,7 @@
 - Country: GLOBAL (domain)
 - External program handle: betterdoc_gmbh
 - External program ID: 6699
+- Offers rewards: no
 - Team ID: 11993
 
 </details>
@@ -1741,6 +1886,7 @@
 - Country: US (domain)
 - External program handle: between
 - External program ID: 7688
+- Offers rewards: no
 - Team ID: 13686
 
 </details>
@@ -1753,6 +1899,7 @@
 - Country: GLOBAL (domain)
 - External program handle: beveiligingsadviezen_info
 - External program ID: 4743
+- Offers rewards: no
 - Team ID: 8833
 
 </details>
@@ -1766,6 +1913,7 @@
 - Org type: education
 - External program handle: bevill_state_community_co
 - External program ID: 6626
+- Offers rewards: no
 - Team ID: 11830
 
 </details>
@@ -1778,6 +1926,7 @@
 - Country: GLOBAL (domain)
 - External program handle: beyaz_net
 - External program ID: 5746
+- Offers rewards: no
 - Team ID: 10626
 
 </details>
@@ -1790,6 +1939,7 @@
 - Country: GLOBAL (domain)
 - External program handle: beyondmenu_com
 - External program ID: 5850
+- Offers rewards: no
 - Team ID: 10863
 
 </details>
@@ -1804,6 +1954,7 @@
 - Country: GLOBAL (domain)
 - External program handle: beyondtrust-old
 - External program ID: 5092
+- Offers rewards: no
 - Team ID: 9425
 
 </details>
@@ -1816,6 +1967,7 @@
 - Country: GLOBAL (domain)
 - External program handle: beyti_-_a_joint_venture_o
 - External program ID: 5911
+- Offers rewards: no
 - Team ID: 10979
 
 </details>
@@ -1828,6 +1980,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bfmtv
 - External program ID: 6194
+- Offers rewards: no
 - Team ID: 11358
 
 </details>
@@ -1840,6 +1993,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bggroup
 - External program ID: 2402
+- Offers rewards: no
 - Team ID: 5304
 
 </details>
@@ -1852,6 +2006,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bhel
 - External program ID: 2403
+- Offers rewards: no
 - Team ID: 5305
 
 </details>
@@ -1864,6 +2019,7 @@
 - Country: IN (domain)
 - External program handle: bpclimited
 - External program ID: 2404
+- Offers rewards: no
 - Team ID: 5306
 
 </details>
@@ -1876,6 +2032,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bharatstudent
 - External program ID: 5056
+- Offers rewards: no
 - Team ID: 9371
 
 </details>
@@ -1888,6 +2045,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bhpbilliton
 - External program ID: 2406
+- Offers rewards: no
 - Team ID: 5308
 
 </details>
@@ -1900,6 +2058,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bia2-com
 - External program ID: 4235
+- Offers rewards: no
 - Team ID: 8068
 
 </details>
@@ -1912,6 +2071,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bible_history_online
 - External program ID: 7720
+- Offers rewards: no
 - Team ID: 13736
 
 </details>
@@ -1924,6 +2084,7 @@
 - Country: VN (domain)
 - External program handle: bidv
 - External program ID: 6986
+- Offers rewards: no
 - Team ID: 12459
 
 </details>
@@ -1936,6 +2097,7 @@
 - Country: GLOBAL (domain)
 - External program handle: proudlybidvest
 - External program ID: 2407
+- Offers rewards: no
 - Team ID: 5309
 
 </details>
@@ -1948,6 +2110,7 @@
 - Country: GLOBAL (domain)
 - External program handle: big_bazaar
 - External program ID: 5080
+- Offers rewards: no
 - Team ID: 9404
 
 </details>
@@ -1960,6 +2123,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bigcartel
 - External program ID: 8033
+- Offers rewards: no
 - Team ID: 960
 
 </details>
@@ -1972,6 +2136,7 @@
 - Country: GLOBAL (domain)
 - External program handle: big_ugly_brewing
 - External program ID: 6896
+- Offers rewards: no
 - Team ID: 12333
 
 </details>
@@ -1986,7 +2151,9 @@
 - Country: GLOBAL (domain)
 - External program handle: bigbasket
 - External program ID: 5522
+- Offers rewards: yes
 - Team ID: 10191
+- Thanks URL: https://tech.bigbasket.com/security-at-bigbasket/
 
 </details>
 
@@ -1998,6 +2165,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bigcommerce
 - External program ID: 5821
+- Offers rewards: no
 - Team ID: 10799
 
 </details>
@@ -2010,6 +2178,7 @@
 - Country: JP (domain)
 - External program handle: biglobe
 - External program ID: 6076
+- Offers rewards: no
 - Team ID: 11240
 
 </details>
@@ -2021,6 +2190,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bigo-technology
 - External program ID: 7998
+- Offers rewards: no
 - Team ID: 42296
 
 </details>
@@ -2033,6 +2203,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bikroy_com
 - External program ID: 4853
+- Offers rewards: no
 - Team ID: 8993
 
 </details>
@@ -2045,6 +2216,7 @@
 - Country: DE (domain)
 - External program handle: bild
 - External program ID: 4584
+- Offers rewards: no
 - Team ID: 8584
 
 </details>
@@ -2057,6 +2229,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bilfinger
 - External program ID: 2408
+- Offers rewards: no
 - Team ID: 5310
 
 </details>
@@ -2069,6 +2242,7 @@
 - Country: GLOBAL (domain)
 - External program handle: billy_sprague
 - External program ID: 7279
+- Offers rewards: no
 - Team ID: 12907
 
 </details>
@@ -2081,6 +2255,7 @@
 - Country: GLOBAL (domain)
 - External program handle: binary-com
 - External program ID: 6792
+- Offers rewards: no
 - Team ID: 12129
 
 </details>
@@ -2095,6 +2270,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bing
 - External program ID: 106
+- Offers rewards: no
 - Team ID: 1917
 
 </details>
@@ -2107,6 +2283,7 @@
 - Country: GLOBAL (domain)
 - External program handle: biogen
 - External program ID: 2409
+- Offers rewards: no
 - Team ID: 5311
 
 </details>
@@ -2119,6 +2296,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bioteque_america
 - External program ID: 5809
+- Offers rewards: no
 - Team ID: 10782
 
 </details>
@@ -2131,6 +2309,7 @@
 - Country: GLOBAL (domain)
 - External program handle: biotronik_inc
 - External program ID: 4618
+- Offers rewards: no
 - Team ID: 8638
 
 </details>
@@ -2144,6 +2323,7 @@
 - Org type: education
 - External program handle: birzeit_university
 - External program ID: 5792
+- Offers rewards: no
 - Team ID: 10743
 
 </details>
@@ -2156,6 +2336,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bitalo
 - External program ID: 7139
+- Offers rewards: no
 - Team ID: 12704
 
 </details>
@@ -2168,6 +2349,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bitbucket-1
 - External program ID: 5049
+- Offers rewards: no
 - Team ID: 9356
 
 </details>
@@ -2183,7 +2365,9 @@
 - Country: GLOBAL (domain)
 - External program handle: bitcasa
 - External program ID: 189
+- Offers rewards: no
 - Team ID: 1996
+- Thanks URL: https://support.bitcasa.com/hc/en-us/articles/202210658-How-To-Responsibly-Report-Security-Concerns
 
 </details>
 
@@ -2195,6 +2379,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bitcoin-3
 - External program ID: 5075
+- Offers rewards: no
 - Team ID: 9399
 
 </details>
@@ -2207,6 +2392,7 @@
 - Country: ID (domain)
 - External program handle: bitcoin-co-id
 - External program ID: 5156
+- Offers rewards: no
 - Team ID: 9537
 
 </details>
@@ -2221,6 +2407,7 @@
 - Country: DE (domain)
 - External program handle: bitcoin_de
 - External program ID: 143
+- Offers rewards: yes
 - Team ID: 1952
 
 </details>
@@ -2235,6 +2422,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bitdefender
 - External program ID: 4100
+- Offers rewards: yes
 - Team ID: 7834
 
 </details>
@@ -2248,6 +2436,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bitgo
 - External program ID: 8124
+- Offers rewards: yes
 - Team ID: 50247
 
 </details>
@@ -2262,6 +2451,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bitium
 - External program ID: 4408
+- Offers rewards: no
 - Team ID: 6736
 
 </details>
@@ -2274,6 +2464,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bitly
 - External program ID: 7517
+- Offers rewards: no
 - Team ID: 13297
 
 </details>
@@ -2286,6 +2477,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bitmymoney
 - External program ID: 7229
+- Offers rewards: no
 - Team ID: 12831
 
 </details>
@@ -2300,6 +2492,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bitnet
 - External program ID: 295
+- Offers rewards: yes
 - Team ID: 645
 
 </details>
@@ -2312,6 +2505,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bitsight-technologies
 - External program ID: 5905
+- Offers rewards: no
 - Team ID: 10965
 
 </details>
@@ -2324,6 +2518,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bitt
 - External program ID: 7138
+- Offers rewards: no
 - Team ID: 12703
 
 </details>
@@ -2336,6 +2531,7 @@
 - Country: GLOBAL (domain)
 - External program handle: biz2credit
 - External program ID: 7244
+- Offers rewards: no
 - Team ID: 12855
 
 </details>
@@ -2348,6 +2544,7 @@
 - Country: PL (domain)
 - External program handle: biztok
 - External program ID: 6180
+- Offers rewards: no
 - Team ID: 11344
 
 </details>
@@ -2360,6 +2557,7 @@
 - Country: GLOBAL (domain)
 - External program handle: black-veatch
 - External program ID: 4188
+- Offers rewards: no
 - Team ID: 7994
 
 </details>
@@ -2372,6 +2570,7 @@
 - Country: GLOBAL (domain)
 - External program handle: black_decker
 - External program ID: 5439
+- Offers rewards: no
 - Team ID: 10030
 
 </details>
@@ -2386,6 +2585,7 @@
 - Country: GLOBAL (domain)
 - External program handle: blackberry
 - External program ID: 35
+- Offers rewards: no
 - Team ID: 1853
 
 </details>
@@ -2399,6 +2599,7 @@
 - Country: GLOBAL (domain)
 - External program handle: blackboard
 - External program ID: 4054
+- Offers rewards: no
 - Team ID: 7554
 
 </details>
@@ -2413,7 +2614,9 @@
 - Country: CH (domain)
 - External program handle: blackphone
 - External program ID: 196
+- Offers rewards: yes
 - Team ID: 2003
+- Thanks URL: https://bugcrowd.com/blackphone/hall-of-fame
 
 </details>
 
@@ -2425,6 +2628,7 @@
 - Country: GLOBAL (domain)
 - External program handle: blackrock-external
 - External program ID: 2410
+- Offers rewards: no
 - Team ID: 5312
 
 </details>
@@ -2437,6 +2641,7 @@
 - Country: GLOBAL (domain)
 - External program handle: blake_s_lotaburger
 - External program ID: 6304
+- Offers rewards: no
 - Team ID: 11471
 
 </details>
@@ -2449,6 +2654,7 @@
 - Country: GLOBAL (domain)
 - External program handle: blank_title
 - External program ID: 6006
+- Offers rewards: no
 - Team ID: 11158
 
 </details>
@@ -2462,6 +2668,7 @@
 - Country: GLOBAL (domain)
 - External program handle: blendle
 - External program ID: 7756
+- Offers rewards: no
 - Team ID: 7668
 
 </details>
@@ -2474,6 +2681,7 @@
 - Country: GLOBAL (domain)
 - External program handle: blesta
 - External program ID: 4771
+- Offers rewards: no
 - Team ID: 8871
 
 </details>
@@ -2488,7 +2696,9 @@
 - Country: GLOBAL (domain)
 - External program handle: blinksale
 - External program ID: 117
+- Offers rewards: no
 - Team ID: 1927
+- Thanks URL: https://bugcrowd.com/blinksale/hall-of-fame
 
 </details>
 
@@ -2500,6 +2710,7 @@
 - Country: GLOBAL (domain)
 - External program handle: blippar
 - External program ID: 7041
+- Offers rewards: no
 - Team ID: 12526
 
 </details>
@@ -2512,6 +2723,7 @@
 - Country: GLOBAL (domain)
 - External program handle: blockchain_info
 - External program ID: 5684
+- Offers rewards: no
 - Team ID: 10454
 
 </details>
@@ -2524,6 +2736,7 @@
 - Country: SE (domain)
 - External program handle: blocket
 - External program ID: 5669
+- Offers rewards: no
 - Team ID: 10433
 
 </details>
@@ -2536,6 +2749,7 @@
 - Country: GLOBAL (domain)
 - External program handle: blockr-io
 - External program ID: 6904
+- Offers rewards: no
 - Team ID: 12362
 
 </details>
@@ -2547,6 +2761,7 @@
 - Country: GLOBAL (domain)
 - External program handle: blockstack
 - External program ID: 8159
+- Offers rewards: no
 - Team ID: 52353
 
 </details>
@@ -2559,6 +2774,7 @@
 - Country: GLOBAL (domain)
 - External program handle: blockupy
 - External program ID: 4356
+- Offers rewards: no
 - Team ID: 8245
 
 </details>
@@ -2571,6 +2787,7 @@
 - Country: GLOBAL (domain)
 - External program handle: blogcu
 - External program ID: 6334
+- Offers rewards: no
 - Team ID: 11508
 
 </details>
@@ -2585,7 +2802,9 @@
 - Country: GLOBAL (domain)
 - External program handle: blogger
 - External program ID: 7
+- Offers rewards: yes
 - Team ID: 1827
+- Thanks URL: http://www.google.com/about/appsecurity/hall-of-fame/
 
 </details>
 
@@ -2597,6 +2816,7 @@
 - Country: GLOBAL (domain)
 - External program handle: blogging_egg
 - External program ID: 5875
+- Offers rewards: no
 - Team ID: 10926
 
 </details>
@@ -2609,6 +2829,7 @@
 - Country: GLOBAL (domain)
 - External program handle: blonk
 - External program ID: 5079
+- Offers rewards: no
 - Team ID: 9403
 
 </details>
@@ -2620,6 +2841,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bloomberg_lp
 - External program ID: 7981
+- Offers rewards: no
 - Team ID: 42068
 
 </details>
@@ -2632,6 +2854,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bloomingdale_s
 - External program ID: 6612
+- Offers rewards: no
 - Team ID: 11802
 
 </details>
@@ -2644,6 +2867,7 @@
 - Country: BR (domain)
 - External program handle: blucarros
 - External program ID: 5878
+- Offers rewards: no
 - Team ID: 10930
 
 </details>
@@ -2656,6 +2880,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bluebottlecoffee
 - External program ID: 7757
+- Offers rewards: no
 - Team ID: 14815
 
 </details>
@@ -2670,6 +2895,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bluecoat
 - External program ID: 293
+- Offers rewards: no
 - Team ID: 2211
 
 </details>
@@ -2683,6 +2909,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bluebox
 - External program ID: 292
+- Offers rewards: no
 - Team ID: 2191
 
 </details>
@@ -2695,6 +2922,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bluehost
 - External program ID: 5596
+- Offers rewards: no
 - Team ID: 10298
 
 </details>
@@ -2707,6 +2935,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bluejeans
 - External program ID: 4037
+- Offers rewards: no
 - Team ID: 7472
 
 </details>
@@ -2719,6 +2948,7 @@
 - Country: BR (domain)
 - External program handle: bmfbovespa
 - External program ID: 2411
+- Offers rewards: no
 - Team ID: 5313
 
 </details>
@@ -2731,6 +2961,7 @@
 - Country: MA (domain)
 - External program handle: bmcebank
 - External program ID: 2412
+- Offers rewards: no
 - Team ID: 5314
 
 </details>
@@ -2743,6 +2974,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bmo
 - External program ID: 3781
+- Offers rewards: no
 - Team ID: 6683
 
 </details>
@@ -2755,6 +2987,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bnpparibascom
 - External program ID: 2172
+- Offers rewards: no
 - Team ID: 5036
 
 </details>
@@ -2767,6 +3000,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bnp_paribas_fortis
 - External program ID: 6738
+- Offers rewards: no
 - Team ID: 12055
 
 </details>
@@ -2779,6 +3013,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bnymellon
 - External program ID: 2413
+- Offers rewards: no
 - Team ID: 5315
 
 </details>
@@ -2791,6 +3026,7 @@
 - Country: NZ (domain)
 - External program handle: bnz
 - External program ID: 5796
+- Offers rewards: no
 - Team ID: 10751
 
 </details>
@@ -2803,6 +3039,7 @@
 - Country: IE (domain)
 - External program handle: boards-ie
 - External program ID: 7355
+- Offers rewards: no
 - Team ID: 13033
 
 </details>
@@ -2815,6 +3052,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bodybuilding_com
 - External program ID: 7706
+- Offers rewards: no
 - Team ID: 13714
 
 </details>
@@ -2827,6 +3065,7 @@
 - Country: CN (domain)
 - External program handle: boetechnologygroup
 - External program ID: 2414
+- Offers rewards: no
 - Team ID: 5316
 
 </details>
@@ -2839,6 +3078,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bokfcorp
 - External program ID: 3843
+- Offers rewards: no
 - Team ID: 7270
 
 </details>
@@ -2851,6 +3091,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bol-com
 - External program ID: 4518
+- Offers rewards: no
 - Team ID: 8487
 
 </details>
@@ -2864,6 +3105,7 @@
 - Country: GLOBAL (domain)
 - External program handle: boldchat
 - External program ID: 7565
+- Offers rewards: no
 - Team ID: 13386
 
 </details>
@@ -2876,6 +3118,7 @@
 - Country: ES (domain)
 - External program handle: grupobme
 - External program ID: 2415
+- Offers rewards: no
 - Team ID: 5317
 
 </details>
@@ -2888,6 +3131,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bombardier
 - External program ID: 2416
+- Offers rewards: no
 - Team ID: 5318
 
 </details>
@@ -2900,6 +3144,7 @@
 - Country: GLOBAL (domain)
 - External program handle: boo-box
 - External program ID: 6539
+- Offers rewards: no
 - Team ID: 11713
 
 </details>
@@ -2912,6 +3157,7 @@
 - Country: GLOBAL (domain)
 - External program handle: boohoo_com
 - External program ID: 4400
+- Offers rewards: no
 - Team ID: 8315
 
 </details>
@@ -2924,6 +3170,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bookmyshow
 - External program ID: 5768
+- Offers rewards: no
 - Team ID: 10673
 
 </details>
@@ -2936,6 +3183,7 @@
 - Country: GLOBAL (domain)
 - External program handle: boots
 - External program ID: 6217
+- Offers rewards: no
 - Team ID: 11381
 
 </details>
@@ -2948,6 +3196,7 @@
 - Country: GLOBAL (domain)
 - External program handle: booz_allen_hamilton
 - External program ID: 5775
+- Offers rewards: no
 - Team ID: 10691
 
 </details>
@@ -2961,7 +3210,9 @@
 - Country: GLOBAL (domain)
 - External program handle: bosch
 - External program ID: 7666
+- Offers rewards: no
 - Team ID: 13648
+- Thanks URL: https://psirt.bosch.com/hall-of-fame/
 
 </details>
 
@@ -2973,6 +3224,7 @@
 - Country: GLOBAL (domain)
 - External program handle: boskalis
 - External program ID: 2417
+- Offers rewards: no
 - Team ID: 5319
 
 </details>
@@ -2985,6 +3237,7 @@
 - Country: GLOBAL (domain)
 - External program handle: boston_computer_forensics
 - External program ID: 7132
+- Offers rewards: no
 - Team ID: 12688
 
 </details>
@@ -2997,6 +3250,7 @@
 - Country: GLOBAL (domain)
 - External program handle: boston_herald
 - External program ID: 6476
+- Offers rewards: no
 - Team ID: 11650
 
 </details>
@@ -3009,6 +3263,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bostonproperties
 - External program ID: 2418
+- Offers rewards: no
 - Team ID: 5320
 
 </details>
@@ -3021,6 +3276,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bostonsci
 - External program ID: 2419
+- Offers rewards: no
 - Team ID: 5321
 
 </details>
@@ -3033,6 +3289,7 @@
 - Country: GLOBAL (domain)
 - External program handle: boston_com
 - External program ID: 5348
+- Offers rewards: no
 - Team ID: 9874
 
 </details>
@@ -3045,6 +3302,7 @@
 - Country: GLOBAL (domain)
 - External program handle: botb
 - External program ID: 7649
+- Offers rewards: no
 - Team ID: 13621
 
 </details>
@@ -3057,6 +3315,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bounce-exchange
 - External program ID: 4847
+- Offers rewards: no
 - Team ID: 8986
 
 </details>
@@ -3070,6 +3329,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bountyfactory
 - External program ID: 7885
+- Offers rewards: no
 - Team ID: 24769
 
 </details>
@@ -3082,6 +3342,7 @@
 - Country: GLOBAL (domain)
 - External program handle: groupebouygues
 - External program ID: 2420
+- Offers rewards: no
 - Team ID: 5322
 
 </details>
@@ -3094,6 +3355,7 @@
 - Country: FR (domain)
 - External program handle: bouygues_telecom
 - External program ID: 4530
+- Offers rewards: no
 - Team ID: 8503
 
 </details>
@@ -3106,6 +3368,7 @@
 - Country: GLOBAL (domain)
 - External program handle: boxbe
 - External program ID: 5219
+- Offers rewards: no
 - Team ID: 9669
 
 </details>
@@ -3118,6 +3381,7 @@
 - Country: GLOBAL (domain)
 - External program handle: boxcryptor
 - External program ID: 5329
+- Offers rewards: no
 - Team ID: 9847
 
 </details>
@@ -3130,6 +3394,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bppress
 - External program ID: 2421
+- Offers rewards: no
 - Team ID: 5323
 
 </details>
@@ -3142,6 +3407,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bpc_banking_tech
 - External program ID: 5110
+- Offers rewards: no
 - Team ID: 9467
 
 </details>
@@ -3154,6 +3420,7 @@
 - Country: IT (domain)
 - External program handle: bperbanca
 - External program ID: 2422
+- Offers rewards: no
 - Team ID: 5324
 
 </details>
@@ -3166,6 +3433,7 @@
 - Country: PT (domain)
 - External program handle: bpi2
 - External program ID: 2423
+- Offers rewards: no
 - Team ID: 5325
 
 </details>
@@ -3178,6 +3446,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brac_bank_limited
 - External program ID: 7588
+- Offers rewards: no
 - Team ID: 13431
 
 </details>
@@ -3190,6 +3459,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brambleslimited
 - External program ID: 2425
+- Offers rewards: no
 - Team ID: 5327
 
 </details>
@@ -3203,6 +3473,7 @@
 - Country: GLOBAL (domain)
 - External program handle: branch-metrics
 - External program ID: 7362
+- Offers rewards: no
 - Team ID: 13040
 
 </details>
@@ -3215,6 +3486,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brandix
 - External program ID: 4666
+- Offers rewards: no
 - Team ID: 8707
 
 </details>
@@ -3227,6 +3499,7 @@
 - Country: BR (domain)
 - External program handle: braskemsa
 - External program ID: 2426
+- Offers rewards: no
 - Team ID: 5328
 
 </details>
@@ -3239,6 +3512,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brazzers_old
 - External program ID: 7694
+- Offers rewards: no
 - Team ID: 13694
 
 </details>
@@ -3251,6 +3525,7 @@
 - Country: BR (domain)
 - External program handle: brb_banco_de_brasilia_s_a
 - External program ID: 7677
+- Offers rewards: no
 - Team ID: 13667
 
 </details>
@@ -3263,6 +3538,7 @@
 - Country: GLOBAL (domain)
 - External program handle: break-media
 - External program ID: 6730
+- Offers rewards: no
 - Team ID: 12045
 
 </details>
@@ -3275,6 +3551,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brecksville_high_school
 - External program ID: 5779
+- Offers rewards: no
 - Team ID: 10705
 
 </details>
@@ -3287,6 +3564,7 @@
 - Country: GLOBAL (domain)
 - External program handle: breezometer
 - External program ID: 7060
+- Offers rewards: no
 - Team ID: 12557
 
 </details>
@@ -3299,6 +3577,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brenntag
 - External program ID: 2427
+- Offers rewards: no
 - Team ID: 5329
 
 </details>
@@ -3311,6 +3590,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brfbrasil
 - External program ID: 2428
+- Offers rewards: no
 - Team ID: 5330
 
 </details>
@@ -3323,6 +3603,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brian_madden
 - External program ID: 5270
+- Offers rewards: no
 - Team ID: 9742
 
 </details>
@@ -3335,6 +3616,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brick_brothers
 - External program ID: 6753
+- Offers rewards: no
 - Team ID: 12079
 
 </details>
@@ -3347,6 +3629,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brides
 - External program ID: 4789
+- Offers rewards: no
 - Team ID: 8892
 
 </details>
@@ -3359,6 +3642,7 @@
 - Country: JP (domain)
 - External program handle: bridgestone
 - External program ID: 3844
+- Offers rewards: no
 - Team ID: 7271
 
 </details>
@@ -3372,6 +3656,7 @@
 - Org type: education
 - External program handle: brigham_young_university
 - External program ID: 6690
+- Offers rewards: no
 - Team ID: 11969
 
 </details>
@@ -3384,6 +3669,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bright_house_care
 - External program ID: 4201
+- Offers rewards: no
 - Team ID: 8010
 
 </details>
@@ -3398,6 +3684,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brightcove
 - External program ID: 6505
+- Offers rewards: no
 - Team ID: 11679
 
 </details>
@@ -3410,6 +3697,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brightroll
 - External program ID: 7558
+- Offers rewards: no
 - Team ID: 13367
 
 </details>
@@ -3423,6 +3711,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brightwheel
 - External program ID: 7983
+- Offers rewards: no
 - Team ID: 42095
 
 </details>
@@ -3435,6 +3724,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brillianceauto
 - External program ID: 3845
+- Offers rewards: no
 - Team ID: 7272
 
 </details>
@@ -3447,6 +3737,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bmsnews
 - External program ID: 2429
+- Offers rewards: no
 - Team ID: 5331
 
 </details>
@@ -3459,6 +3750,7 @@
 - Country: GLOBAL (domain)
 - External program handle: batpress
 - External program ID: 2430
+- Offers rewards: no
 - Team ID: 5332
 
 </details>
@@ -3471,6 +3763,7 @@
 - Country: GLOBAL (domain)
 - External program handle: britishlandplc
 - External program ID: 2431
+- Offers rewards: no
 - Team ID: 5333
 
 </details>
@@ -3483,6 +3776,7 @@
 - Country: GLOBAL (domain)
 - External program handle: broadberry_data_syst
 - External program ID: 6594
+- Offers rewards: no
 - Team ID: 11775
 
 </details>
@@ -3497,6 +3791,7 @@
 - Country: GLOBAL (domain)
 - External program handle: broadcom
 - External program ID: 2432
+- Offers rewards: no
 - Team ID: 5334
 
 </details>
@@ -3509,6 +3804,7 @@
 - Country: GLOBAL (domain)
 - External program handle: broadridge
 - External program ID: 5173
+- Offers rewards: no
 - Team ID: 9563
 
 </details>
@@ -3521,6 +3817,7 @@
 - Country: CA (domain)
 - External program handle: brock_university
 - External program ID: 5485
+- Offers rewards: no
 - Team ID: 10129
 
 </details>
@@ -3533,6 +3830,7 @@
 - Country: GLOBAL (domain)
 - External program handle: 121677597857698
 - External program ID: 2433
+- Offers rewards: no
 - Team ID: 5335
 
 </details>
@@ -3546,6 +3844,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bromium
 - External program ID: 7614
+- Offers rewards: no
 - Team ID: 13556
 
 </details>
@@ -3558,6 +3857,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brookfieldassetmanageme
 - External program ID: 2434
+- Offers rewards: no
 - Team ID: 5336
 
 </details>
@@ -3570,6 +3870,7 @@
 - Country: JP (domain)
 - External program handle: brother_industries
 - External program ID: 6543
+- Offers rewards: no
 - Team ID: 11717
 
 </details>
@@ -3582,6 +3883,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brother_int_l
 - External program ID: 6336
+- Offers rewards: no
 - Team ID: 11510
 
 </details>
@@ -3594,6 +3896,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brothersoft
 - External program ID: 6451
+- Offers rewards: no
 - Team ID: 11625
 
 </details>
@@ -3606,6 +3909,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brown-brothers-harriman
 - External program ID: 5317
+- Offers rewards: no
 - Team ID: 9826
 
 </details>
@@ -3618,6 +3922,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brownformanjobs
 - External program ID: 2435
+- Offers rewards: no
 - Team ID: 5337
 
 </details>
@@ -3630,6 +3935,7 @@
 - Country: GLOBAL (domain)
 - External program handle: browserstack-old
 - External program ID: 4443
+- Offers rewards: no
 - Team ID: 8387
 
 </details>
@@ -3642,6 +3948,7 @@
 - Country: GLOBAL (domain)
 - External program handle: brunswickcorporation
 - External program ID: 2436
+- Offers rewards: no
 - Team ID: 5338
 
 </details>
@@ -3654,6 +3961,7 @@
 - Country: FR (domain)
 - External program handle: bssi
 - External program ID: 4264
+- Offers rewards: no
 - Team ID: 8118
 
 </details>
@@ -3668,6 +3976,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bt
 - External program ID: 4061
+- Offers rewards: no
 - Team ID: 7605
 
 </details>
@@ -3680,6 +3989,7 @@
 - Country: GLOBAL (domain)
 - External program handle: btuk
 - External program ID: 2437
+- Offers rewards: no
 - Team ID: 5339
 
 </details>
@@ -3692,6 +4002,7 @@
 - Country: KZ (domain)
 - External program handle: btabank
 - External program ID: 2438
+- Offers rewards: no
 - Team ID: 5340
 
 </details>
@@ -3707,6 +4018,7 @@
 - Country: GLOBAL (domain)
 - External program handle: btxtrader
 - External program ID: 248
+- Offers rewards: no
 - Team ID: 2050
 
 </details>
@@ -3719,6 +4031,7 @@
 - Country: ES (domain)
 - External program handle: bubok
 - External program ID: 5679
+- Offers rewards: no
 - Team ID: 10446
 
 </details>
@@ -3731,6 +4044,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bubok_colombia
 - External program ID: 5678
+- Offers rewards: no
 - Team ID: 10445
 
 </details>
@@ -3743,6 +4057,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bucketlist
 - External program ID: 7121
+- Offers rewards: no
 - Team ID: 12665
 
 </details>
@@ -3755,6 +4070,7 @@
 - Country: GLOBAL (domain)
 - External program handle: buffalo_wild_wings
 - External program ID: 7665
+- Offers rewards: no
 - Team ID: 13647
 
 </details>
@@ -3770,7 +4086,9 @@
 - Country: GLOBAL (domain)
 - External program handle: buffer
 - External program ID: 224
+- Offers rewards: no
 - Team ID: 10504
+- Thanks URL: https://buffer.com/security
 
 </details>
 
@@ -3784,6 +4102,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bbtest13057
 - External program ID: 8269
+- Offers rewards: no
 - Team ID: 114096
 
 </details>
@@ -3798,7 +4117,9 @@
 - Country: GLOBAL (domain)
 - External program handle: bugcrowd
 - External program ID: 63
+- Offers rewards: yes
 - Team ID: 1879
+- Thanks URL: https://bugcrowd.com/bugcrowd/hall-of-fame
 
 </details>
 
@@ -3813,7 +4134,9 @@
 - Country: GLOBAL (domain)
 - External program handle: bugify
 - External program ID: 83
+- Offers rewards: yes
 - Team ID: 1898
+- Thanks URL: https://bugify.com/security
 
 </details>
 
@@ -3825,6 +4148,7 @@
 - Country: GLOBAL (domain)
 - External program handle: built-in-chicago
 - External program ID: 7262
+- Offers rewards: no
 - Team ID: 12882
 
 </details>
@@ -3837,6 +4161,7 @@
 - Country: GLOBAL (domain)
 - External program handle: built-io-by-raw-engineeri
 - External program ID: 7136
+- Offers rewards: no
 - Team ID: 12695
 
 </details>
@@ -3851,6 +4176,7 @@
 - Country: GB (domain)
 - External program handle: bulbuk
 - External program ID: 8154
+- Offers rewards: no
 - Team ID: 52108
 
 </details>
@@ -3863,6 +4189,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bunge
 - External program ID: 2439
+- Offers rewards: no
 - Team ID: 5341
 
 </details>
@@ -3875,6 +4202,7 @@
 - Country: AU (domain)
 - External program handle: bunnings
 - External program ID: 5632
+- Offers rewards: no
 - Team ID: 10372
 
 </details>
@@ -3889,6 +4217,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bunq_com_inactive
 - External program ID: 7864
+- Offers rewards: no
 - Team ID: 22964
 
 </details>
@@ -3901,6 +4230,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bunzl
 - External program ID: 2440
+- Offers rewards: no
 - Team ID: 5342
 
 </details>
@@ -3913,6 +4243,7 @@
 - Country: GLOBAL (domain)
 - External program handle: burberry
 - External program ID: 3846
+- Offers rewards: no
 - Team ID: 7273
 
 </details>
@@ -3926,6 +4257,7 @@
 - Org type: government
 - External program handle: bureau_of_labor_statistic
 - External program ID: 6473
+- Offers rewards: no
 - Team ID: 11647
 
 </details>
@@ -3938,6 +4270,7 @@
 - Country: GLOBAL (domain)
 - External program handle: burger_king
 - External program ID: 4936
+- Offers rewards: no
 - Team ID: 9148
 
 </details>
@@ -3950,6 +4283,7 @@
 - Country: GLOBAL (domain)
 - External program handle: busbud
 - External program ID: 5951
+- Offers rewards: no
 - Team ID: 11056
 
 </details>
@@ -3962,6 +4296,7 @@
 - Country: GLOBAL (domain)
 - External program handle: business-insider
 - External program ID: 5362
+- Offers rewards: no
 - Team ID: 9893
 
 </details>
@@ -3974,6 +4309,7 @@
 - Country: FR (domain)
 - External program handle: business_tech
 - External program ID: 4459
+- Offers rewards: no
 - Team ID: 8409
 
 </details>
@@ -3986,6 +4322,7 @@
 - Country: GLOBAL (domain)
 - External program handle: business_wire
 - External program ID: 5981
+- Offers rewards: no
 - Team ID: 11107
 
 </details>
@@ -3998,6 +4335,7 @@
 - Country: GLOBAL (domain)
 - External program handle: businessdictionary
 - External program ID: 6369
+- Offers rewards: no
 - Team ID: 11543
 
 </details>
@@ -4010,6 +4348,7 @@
 - Country: NO (domain)
 - External program handle: buskerudfylke
 - External program ID: 4432
+- Offers rewards: no
 - Team ID: 8360
 
 </details>
@@ -4022,6 +4361,7 @@
 - Country: GLOBAL (domain)
 - External program handle: buydomains_com
 - External program ID: 5543
+- Offers rewards: no
 - Team ID: 10229
 
 </details>
@@ -4034,6 +4374,7 @@
 - Country: GLOBAL (domain)
 - External program handle: buzzerbeater
 - External program ID: 5447
+- Offers rewards: no
 - Team ID: 10044
 
 </details>
@@ -4047,6 +4388,7 @@
 - Country: GLOBAL (domain)
 - External program handle: buzzfeed
 - External program ID: 4423
+- Offers rewards: yes
 - Team ID: 8347
 
 </details>
@@ -4059,6 +4401,7 @@
 - Country: GLOBAL (domain)
 - External program handle: buzzhand
 - External program ID: 6177
+- Offers rewards: no
 - Team ID: 11341
 
 </details>
@@ -4071,6 +4414,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bwanh
 - External program ID: 7524
+- Offers rewards: no
 - Team ID: 13307
 
 </details>
@@ -4083,6 +4427,7 @@
 - Country: CN (domain)
 - External program handle: bydcompany
 - External program ID: 2441
+- Offers rewards: no
 - Team ID: 5343
 
 </details>
@@ -4095,6 +4440,7 @@
 - Country: GLOBAL (domain)
 - External program handle: byfly
 - External program ID: 7093
+- Offers rewards: no
 - Team ID: 12616
 
 </details>
@@ -4108,6 +4454,7 @@
 - Country: GLOBAL (domain)
 - External program handle: bykea_vdp_old
 - External program ID: 8152
+- Offers rewards: no
 - Team ID: 50582
 
 </details>

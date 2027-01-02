@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **192 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **192 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>F-Secure</strong> · unverified external ref · contact</summary>
@@ -14,7 +14,9 @@
 - Country: GLOBAL (domain)
 - External program handle: fsecure
 - External program ID: 4063
+- Offers rewards: yes
 - Team ID: 7630
+- Thanks URL: https://www.f-secure.com/en/business/programs/vulnerability-reward-program/hall-of-fame
 
 </details>
 
@@ -27,6 +29,7 @@
 - Country: GLOBAL (domain)
 - External program handle: roche
 - External program ID: 3360
+- Offers rewards: yes
 - Team ID: 6262
 
 </details>
@@ -39,6 +42,7 @@
 - Country: GLOBAL (domain)
 - External program handle: f_n_b
 - External program ID: 5098
+- Offers rewards: no
 - Team ID: 9444
 
 </details>
@@ -51,6 +55,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fabric_com
 - External program ID: 7563
+- Offers rewards: no
 - Team ID: 13379
 
 </details>
@@ -63,6 +68,7 @@
 - Country: GLOBAL (domain)
 - External program handle: face_the_pain
 - External program ID: 4644
+- Offers rewards: no
 - Team ID: 8678
 
 </details>
@@ -75,6 +81,7 @@
 - Country: GLOBAL (domain)
 - External program handle: faceit-1
 - External program ID: 7059
+- Offers rewards: no
 - Team ID: 12556
 
 </details>
@@ -87,6 +94,7 @@
 - Country: GLOBAL (domain)
 - External program handle: factor-io
 - External program ID: 4777
+- Offers rewards: no
 - Team ID: 8879
 
 </details>
@@ -100,6 +108,7 @@
 - Country: GLOBAL (domain)
 - External program handle: factorial
 - External program ID: 8215
+- Offers rewards: no
 - Team ID: 58621
 
 </details>
@@ -112,6 +121,7 @@
 - Country: CA (domain)
 - External program handle: fairfaxfinancialholding
 - External program ID: 2718
+- Offers rewards: no
 - Team ID: 5620
 
 </details>
@@ -124,6 +134,7 @@
 - Country: AU (domain)
 - External program handle: fairfax_media
 - External program ID: 5454
+- Offers rewards: no
 - Team ID: 10055
 
 </details>
@@ -136,6 +147,7 @@
 - Country: GLOBAL (domain)
 - External program handle: falabella
 - External program ID: 2719
+- Offers rewards: no
 - Team ID: 5621
 
 </details>
@@ -148,6 +160,7 @@
 - Country: GLOBAL (domain)
 - External program handle: myfamilydollar
 - External program ID: 2720
+- Offers rewards: no
 - Team ID: 5622
 
 </details>
@@ -162,6 +175,7 @@
 - Country: GLOBAL (domain)
 - External program handle: familysearch
 - External program ID: 7755
+- Offers rewards: no
 - Team ID: 14701
 
 </details>
@@ -174,6 +188,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fanapo
 - External program ID: 5521
+- Offers rewards: no
 - Team ID: 10190
 
 </details>
@@ -186,6 +201,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fancy
 - External program ID: 6885
+- Offers rewards: no
 - Team ID: 12300
 
 </details>
@@ -198,6 +214,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fanduel_old
 - External program ID: 4342
+- Offers rewards: yes
 - Team ID: 8224
 
 </details>
@@ -210,6 +227,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fanniemae
 - External program ID: 2721
+- Offers rewards: no
 - Team ID: 5623
 
 </details>
@@ -222,6 +240,7 @@
 - Country: JP (domain)
 - External program handle: fanuccncdeutschlandgmb
 - External program ID: 2722
+- Offers rewards: no
 - Team ID: 5624
 
 </details>
@@ -234,6 +253,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fenc
 - External program ID: 3887
+- Offers rewards: no
 - Team ID: 7314
 
 </details>
@@ -246,6 +266,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fark
 - External program ID: 4208
+- Offers rewards: no
 - Team ID: 8020
 
 </details>
@@ -259,6 +280,7 @@
 - Org type: education
 - External program handle: farmingdale_state_college
 - External program ID: 5772
+- Offers rewards: no
 - Team ID: 10685
 
 </details>
@@ -271,6 +293,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fasapay
 - External program ID: 5213
+- Offers rewards: no
 - Team ID: 9655
 
 </details>
@@ -283,6 +306,7 @@
 - Country: PH (domain)
 - External program handle: fastcargo_logistic
 - External program ID: 6801
+- Offers rewards: no
 - Team ID: 12150
 
 </details>
@@ -295,6 +319,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fastcollab
 - External program ID: 7137
+- Offers rewards: no
 - Team ID: 12702
 
 </details>
@@ -307,6 +332,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fastenalcompany
 - External program ID: 2723
+- Offers rewards: no
 - Team ID: 5625
 
 </details>
@@ -322,7 +348,9 @@
 - Country: GLOBAL (domain)
 - External program handle: fastmail
 - External program ID: 93
+- Offers rewards: no
 - Team ID: 1904
+- Thanks URL: https://www.fastmail.com/about/bugbounty.html
 
 </details>
 
@@ -334,6 +362,7 @@
 - Country: IT (domain)
 - External program handle: fastweb
 - External program ID: 4463
+- Offers rewards: no
 - Team ID: 8418
 
 </details>
@@ -346,6 +375,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fatpipe_networks
 - External program ID: 4504
+- Offers rewards: no
 - Team ID: 8465
 
 </details>
@@ -358,6 +388,7 @@
 - Country: GLOBAL (domain)
 - External program handle: favim_com
 - External program ID: 7551
+- Offers rewards: no
 - Team ID: 13353
 
 </details>
@@ -371,6 +402,7 @@
 - Org type: government
 - External program handle: fbi
 - External program ID: 4566
+- Offers rewards: no
 - Team ID: 8558
 
 </details>
@@ -383,6 +415,7 @@
 - Country: GLOBAL (domain)
 - External program handle: firstbankofnigeria
 - External program ID: 2724
+- Offers rewards: no
 - Team ID: 5626
 
 </details>
@@ -395,6 +428,7 @@
 - Country: GLOBAL (domain)
 - External program handle: skanska
 - External program ID: 2725
+- Offers rewards: no
 - Team ID: 5627
 
 </details>
@@ -407,6 +441,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fc_barcelona
 - External program ID: 6816
+- Offers rewards: no
 - Team ID: 12173
 
 </details>
@@ -419,6 +454,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fc2
 - External program ID: 6020
+- Offers rewards: no
 - Team ID: 11184
 
 </details>
@@ -431,6 +467,7 @@
 - Country: ES (domain)
 - External program handle: fccgroup
 - External program ID: 2726
+- Offers rewards: no
 - Team ID: 5628
 
 </details>
@@ -443,6 +480,7 @@
 - Country: RO (domain)
 - External program handle: fcsteaua_ro
 - External program ID: 7615
+- Offers rewards: no
 - Team ID: 13557
 
 </details>
@@ -455,6 +493,7 @@
 - Country: GLOBAL (domain)
 - External program handle: featurepoints
 - External program ID: 7105
+- Offers rewards: no
 - Team ID: 12631
 
 </details>
@@ -467,6 +506,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fedbid
 - External program ID: 5185
+- Offers rewards: no
 - Team ID: 9584
 
 </details>
@@ -479,6 +519,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fedex
 - External program ID: 2727
+- Offers rewards: no
 - Team ID: 5629
 
 </details>
@@ -491,6 +532,7 @@
 - Country: GLOBAL (domain)
 - External program handle: freddiemac
 - External program ID: 2728
+- Offers rewards: no
 - Team ID: 5630
 
 </details>
@@ -503,6 +545,7 @@
 - Country: GLOBAL (domain)
 - External program handle: feissarimokat
 - External program ID: 5916
+- Offers rewards: no
 - Team ID: 10992
 
 </details>
@@ -515,6 +558,7 @@
 - Country: GLOBAL (domain)
 - External program handle: femsa
 - External program ID: 2729
+- Offers rewards: no
 - Team ID: 5631
 
 </details>
@@ -527,6 +571,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ferrovial
 - External program ID: 2730
+- Offers rewards: no
 - Team ID: 5632
 
 </details>
@@ -539,6 +584,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fetchrewards_vdp
 - External program ID: 8140
+- Offers rewards: no
 - Team ID: 50922
 
 </details>
@@ -551,6 +597,7 @@
 - Country: GLOBAL (domain)
 - External program handle: feverup
 - External program ID: 7856
+- Offers rewards: no
 - Team ID: 22001
 
 </details>
@@ -566,6 +613,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ffmpeg
 - External program ID: 76
+- Offers rewards: no
 - Team ID: 1891
 
 </details>
@@ -578,6 +626,7 @@
 - Country: AE (domain)
 - External program handle: fgbconnect
 - External program ID: 2731
+- Offers rewards: no
 - Team ID: 5633
 
 </details>
@@ -590,6 +639,7 @@
 - Country: DE (domain)
 - External program handle: fi-ts
 - External program ID: 7204
+- Offers rewards: no
 - Team ID: 12795
 
 </details>
@@ -602,6 +652,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fiat_usa
 - External program ID: 5010
+- Offers rewards: no
 - Team ID: 9255
 
 </details>
@@ -614,6 +665,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fidelitynationalfinanci
 - External program ID: 2732
+- Offers rewards: no
 - Team ID: 5634
 
 </details>
@@ -626,6 +678,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fiducial_us
 - External program ID: 7646
+- Offers rewards: no
 - Team ID: 13613
 
 </details>
@@ -638,6 +691,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fifththird
 - External program ID: 2733
+- Offers rewards: no
 - Team ID: 5635
 
 </details>
@@ -650,6 +704,7 @@
 - Country: GLOBAL (domain)
 - External program handle: filehippo_com
 - External program ID: 4827
+- Offers rewards: no
 - Team ID: 8947
 
 </details>
@@ -662,6 +717,7 @@
 - Country: GLOBAL (domain)
 - External program handle: filestack
 - External program ID: 7423
+- Offers rewards: no
 - Team ID: 13128
 
 </details>
@@ -674,6 +730,7 @@
 - Country: GLOBAL (domain)
 - External program handle: filfan
 - External program ID: 6580
+- Offers rewards: no
 - Team ID: 11754
 
 </details>
@@ -686,6 +743,7 @@
 - Country: GLOBAL (domain)
 - External program handle: filgoal
 - External program ID: 6220
+- Offers rewards: no
 - Team ID: 11384
 
 </details>
@@ -698,6 +756,7 @@
 - Country: CN (domain)
 - External program handle: jrjkg
 - External program ID: 3888
+- Offers rewards: no
 - Team ID: 7315
 
 </details>
@@ -710,6 +769,7 @@
 - Country: GLOBAL (domain)
 - External program handle: financiereodet
 - External program ID: 3889
+- Offers rewards: no
 - Team ID: 7316
 
 </details>
@@ -723,6 +783,7 @@
 - Country: GLOBAL (domain)
 - External program handle: finastra_vdp
 - External program ID: 8168
+- Offers rewards: no
 - Team ID: 52696
 
 </details>
@@ -735,6 +796,7 @@
 - Country: FR (domain)
 - External program handle: finatis
 - External program ID: 3890
+- Offers rewards: no
 - Team ID: 7317
 
 </details>
@@ -748,6 +810,7 @@
 - Org type: government
 - External program handle: fincen
 - External program ID: 7972
+- Offers rewards: no
 - Team ID: 41097
 
 </details>
@@ -760,6 +823,7 @@
 - Country: GLOBAL (domain)
 - External program handle: findthebest
 - External program ID: 4575
+- Offers rewards: no
 - Team ID: 8574
 
 </details>
@@ -772,6 +836,7 @@
 - Country: GLOBAL (domain)
 - External program handle: findyogi
 - External program ID: 4626
+- Offers rewards: no
 - Team ID: 8649
 
 </details>
@@ -784,6 +849,7 @@
 - Country: IT (domain)
 - External program handle: finmeccanica
 - External program ID: 2734
+- Offers rewards: no
 - Team ID: 5636
 
 </details>
@@ -796,6 +862,7 @@
 - Country: NO (domain)
 - External program handle: finn_no
 - External program ID: 6130
+- Offers rewards: no
 - Team ID: 11294
 
 </details>
@@ -808,6 +875,7 @@
 - Country: GLOBAL (domain)
 - External program handle: finoit_technologies
 - External program ID: 7265
+- Offers rewards: no
 - Team ID: 12888
 
 </details>
@@ -820,6 +888,7 @@
 - Country: GLOBAL (domain)
 - External program handle: finviz-com
 - External program ID: 6374
+- Offers rewards: no
 - Team ID: 11548
 
 </details>
@@ -833,6 +902,7 @@
 - Country: GLOBAL (domain)
 - External program handle: firebase
 - External program ID: 256
+- Offers rewards: no
 - Team ID: 2057
 
 </details>
@@ -848,6 +918,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fireeye
 - External program ID: 262
+- Offers rewards: no
 - Team ID: 2063
 
 </details>
@@ -860,6 +931,7 @@
 - Country: ZA (domain)
 - External program handle: first_distribution
 - External program ID: 6931
+- Offers rewards: no
 - Team ID: 12403
 
 </details>
@@ -872,6 +944,7 @@
 - Country: IL (domain)
 - External program handle: firstinternationalbank
 - External program ID: 2735
+- Offers rewards: no
 - Team ID: 5637
 
 </details>
@@ -884,6 +957,7 @@
 - Country: GLOBAL (domain)
 - External program handle: firstniagara
 - External program ID: 2736
+- Offers rewards: no
 - Team ID: 5638
 
 </details>
@@ -896,6 +970,7 @@
 - Country: GLOBAL (domain)
 - External program handle: firstpacificcompanylim
 - External program ID: 2737
+- Offers rewards: no
 - Team ID: 5639
 
 </details>
@@ -908,6 +983,7 @@
 - Country: GLOBAL (domain)
 - External program handle: firstquantummineralslt
 - External program ID: 2738
+- Offers rewards: no
 - Team ID: 5640
 
 </details>
@@ -920,6 +996,7 @@
 - Country: GLOBAL (domain)
 - External program handle: firstrepublic
 - External program ID: 2739
+- Offers rewards: no
 - Team ID: 5641
 
 </details>
@@ -932,6 +1009,7 @@
 - Country: GLOBAL (domain)
 - External program handle: first-round-capital
 - External program ID: 7408
+- Offers rewards: no
 - Team ID: 13101
 
 </details>
@@ -944,6 +1022,7 @@
 - Country: TW (domain)
 - External program handle: firstventurescapital
 - External program ID: 2740
+- Offers rewards: no
 - Team ID: 5642
 
 </details>
@@ -956,6 +1035,7 @@
 - Country: GLOBAL (domain)
 - External program handle: firstenergycorp
 - External program ID: 2741
+- Offers rewards: no
 - Team ID: 5643
 
 </details>
@@ -968,6 +1048,7 @@
 - Country: ZA (domain)
 - External program handle: firstrandbanklimited
 - External program ID: 2742
+- Offers rewards: no
 - Team ID: 5644
 
 </details>
@@ -980,6 +1061,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fisglobal
 - External program ID: 2743
+- Offers rewards: no
 - Team ID: 5645
 
 </details>
@@ -993,6 +1075,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fis
 - External program ID: 7658
+- Offers rewards: no
 - Team ID: 14303
 
 </details>
@@ -1005,6 +1088,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fisher-price
 - External program ID: 4639
+- Offers rewards: no
 - Team ID: 8665
 
 </details>
@@ -1019,7 +1103,9 @@
 - Country: GLOBAL (domain)
 - External program handle: fitbit
 - External program ID: 7806
+- Offers rewards: no
 - Team ID: 435
+- Thanks URL: https://bugcrowd.com/fitbit/hall-of-fame
 
 </details>
 
@@ -1031,6 +1117,7 @@
 - Country: RU (domain)
 - External program handle: fl_ru
 - External program ID: 5542
+- Offers rewards: no
 - Team ID: 10228
 
 </details>
@@ -1043,6 +1130,7 @@
 - Country: GLOBAL (domain)
 - External program handle: flagstar_bancorp
 - External program ID: 4365
+- Offers rewards: no
 - Team ID: 8260
 
 </details>
@@ -1055,6 +1143,7 @@
 - Country: GLOBAL (domain)
 - External program handle: flattr
 - External program ID: 5054
+- Offers rewards: no
 - Team ID: 9366
 
 </details>
@@ -1067,6 +1156,7 @@
 - Country: DE (domain)
 - External program handle: fleek
 - External program ID: 7509
+- Offers rewards: no
 - Team ID: 13278
 
 </details>
@@ -1079,6 +1169,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fleep-1
 - External program ID: 4379
+- Offers rewards: no
 - Team ID: 8280
 
 </details>
@@ -1091,6 +1182,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fleetmatics
 - External program ID: 7151
+- Offers rewards: no
 - Team ID: 12726
 
 </details>
@@ -1105,6 +1197,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fleetsmith
 - External program ID: 7809
+- Offers rewards: no
 - Team ID: 15936
 
 </details>
@@ -1119,6 +1212,7 @@
 - Country: GLOBAL (domain)
 - External program handle: flexispyltd
 - External program ID: 7849
+- Offers rewards: yes
 - Team ID: 20608
 
 </details>
@@ -1131,6 +1225,7 @@
 - Country: GLOBAL (domain)
 - External program handle: flextronics
 - External program ID: 2745
+- Offers rewards: no
 - Team ID: 5647
 
 </details>
@@ -1144,6 +1239,7 @@
 - Country: GLOBAL (domain)
 - External program handle: flickr_security
 - External program ID: 5759
+- Offers rewards: no
 - Team ID: 10652
 
 </details>
@@ -1156,6 +1252,7 @@
 - Country: GLOBAL (domain)
 - External program handle: flightradar24
 - External program ID: 5526
+- Offers rewards: no
 - Team ID: 10197
 
 </details>
@@ -1170,6 +1267,7 @@
 - Country: GLOBAL (domain)
 - External program handle: flipboard
 - External program ID: 5163
+- Offers rewards: no
 - Team ID: 9548
 
 </details>
@@ -1182,6 +1280,7 @@
 - Country: GLOBAL (domain)
 - External program handle: flipkey
 - External program ID: 5405
+- Offers rewards: no
 - Team ID: 9967
 
 </details>
@@ -1193,6 +1292,7 @@
 - Country: GLOBAL (domain)
 - External program handle: flipp
 - External program ID: 7991
+- Offers rewards: no
 - Team ID: 42195
 
 </details>
@@ -1205,6 +1305,7 @@
 - Country: GLOBAL (domain)
 - External program handle: flir_systems
 - External program ID: 7672
+- Offers rewards: no
 - Team ID: 13659
 
 </details>
@@ -1219,6 +1320,7 @@
 - Country: GLOBAL (domain)
 - External program handle: flock
 - External program ID: 7954
+- Offers rewards: no
 - Team ID: 34493
 
 </details>
@@ -1231,6 +1333,7 @@
 - Country: GLOBAL (domain)
 - External program handle: flocktory
 - External program ID: 6661
+- Offers rewards: no
 - Team ID: 11911
 
 </details>
@@ -1245,6 +1348,7 @@
 - Country: GLOBAL (domain)
 - External program handle: floobits
 - External program ID: 4043
+- Offers rewards: no
 - Team ID: 7492
 
 </details>
@@ -1260,7 +1364,9 @@
 - Country: GLOBAL (domain)
 - External program handle: flood-io
 - External program ID: 64
+- Offers rewards: no
 - Team ID: 1880
+- Thanks URL: https://flood.io/security#Contributors
 
 </details>
 
@@ -1273,6 +1379,7 @@
 - Country: GLOBAL (domain)
 - External program handle: flowdock
 - External program ID: 178
+- Offers rewards: no
 - Team ID: 1985
 
 </details>
@@ -1285,6 +1392,7 @@
 - Country: GLOBAL (domain)
 - External program handle: flowserve
 - External program ID: 2746
+- Offers rewards: no
 - Team ID: 5648
 
 </details>
@@ -1297,6 +1405,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fluger
 - External program ID: 5093
+- Offers rewards: no
 - Team ID: 9429
 
 </details>
@@ -1309,6 +1418,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fluidsurveys
 - External program ID: 5554
+- Offers rewards: no
 - Team ID: 10247
 
 </details>
@@ -1321,6 +1431,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fluorcorp
 - External program ID: 2747
+- Offers rewards: no
 - Team ID: 5649
 
 </details>
@@ -1336,7 +1447,9 @@
 - Country: GLOBAL (domain)
 - External program handle: fluxiom
 - External program ID: 30
+- Offers rewards: no
 - Team ID: 1848
+- Thanks URL: https://www.fluxiom.com/security
 
 </details>
 
@@ -1348,6 +1461,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fly_com
 - External program ID: 6592
+- Offers rewards: no
 - Team ID: 11768
 
 </details>
@@ -1360,6 +1474,7 @@
 - Country: GLOBAL (domain)
 - External program handle: flywheel-2
 - External program ID: 5912
+- Offers rewards: no
 - Team ID: 10981
 
 </details>
@@ -1372,6 +1487,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fmccorporation
 - External program ID: 2748
+- Offers rewards: no
 - Team ID: 5650
 
 </details>
@@ -1384,6 +1500,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fmctech
 - External program ID: 2749
+- Offers rewards: no
 - Team ID: 5651
 
 </details>
@@ -1396,6 +1513,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fmylife
 - External program ID: 5639
+- Offers rewards: no
 - Team ID: 10382
 
 </details>
@@ -1408,6 +1526,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fnac
 - External program ID: 6123
+- Offers rewards: no
 - Team ID: 11287
 
 </details>
@@ -1420,6 +1539,7 @@
 - Country: DK (domain)
 - External program handle: foa
 - External program ID: 5766
+- Offers rewards: no
 - Team ID: 10664
 
 </details>
@@ -1432,6 +1552,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fokker_services
 - External program ID: 6919
+- Offers rewards: no
 - Team ID: 12391
 
 </details>
@@ -1444,6 +1565,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fold3
 - External program ID: 4740
+- Offers rewards: no
 - Team ID: 8829
 
 </details>
@@ -1456,6 +1578,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fon
 - External program ID: 4593
+- Offers rewards: no
 - Team ID: 8599
 
 </details>
@@ -1468,6 +1591,7 @@
 - Country: FR (domain)
 - External program handle: fonciereregions
 - External program ID: 2750
+- Offers rewards: no
 - Team ID: 5652
 
 </details>
@@ -1480,6 +1604,7 @@
 - Country: GLOBAL (domain)
 - External program handle: food_network
 - External program ID: 4906
+- Offers rewards: no
 - Team ID: 9107
 
 </details>
@@ -1492,6 +1617,7 @@
 - Country: GLOBAL (domain)
 - External program handle: food-com
 - External program ID: 6091
+- Offers rewards: no
 - Team ID: 11255
 
 </details>
@@ -1504,6 +1630,7 @@
 - Country: GLOBAL (domain)
 - External program handle: footlocker
 - External program ID: 2751
+- Offers rewards: no
 - Team ID: 5653
 
 </details>
@@ -1516,6 +1643,7 @@
 - Country: CA (domain)
 - External program handle: foot_locker
 - External program ID: 7651
+- Offers rewards: no
 - Team ID: 13623
 
 </details>
@@ -1528,6 +1656,7 @@
 - Country: GLOBAL (domain)
 - External program handle: forbes
 - External program ID: 4354
+- Offers rewards: no
 - Team ID: 8242
 
 </details>
@@ -1540,6 +1669,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ford_foundation
 - External program ID: 5747
+- Offers rewards: no
 - Team ID: 10627
 
 </details>
@@ -1552,6 +1682,7 @@
 - Country: GLOBAL (domain)
 - External program handle: foreign_policy
 - External program ID: 6529
+- Offers rewards: no
 - Team ID: 11703
 
 </details>
@@ -1564,6 +1695,7 @@
 - Country: GLOBAL (domain)
 - External program handle: forestlaboratories
 - External program ID: 2753
+- Offers rewards: no
 - Team ID: 5655
 
 </details>
@@ -1576,6 +1708,7 @@
 - Country: RU (domain)
 - External program handle: forexpf_ru
 - External program ID: 6204
+- Offers rewards: no
 - Team ID: 11368
 
 </details>
@@ -1588,6 +1721,7 @@
 - Country: GLOBAL (domain)
 - External program handle: forgerock
 - External program ID: 7023
+- Offers rewards: no
 - Team ID: 12501
 
 </details>
@@ -1600,6 +1734,7 @@
 - Country: TW (domain)
 - External program handle: formosachemicalsfibre
 - External program ID: 2754
+- Offers rewards: no
 - Team ID: 5656
 
 </details>
@@ -1612,6 +1747,7 @@
 - Country: GLOBAL (domain)
 - External program handle: formula_1
 - External program ID: 5252
+- Offers rewards: no
 - Team ID: 9711
 
 </details>
@@ -1624,6 +1760,7 @@
 - Country: GLOBAL (domain)
 - External program handle: forneyisd
 - External program ID: 7281
+- Offers rewards: no
 - Team ID: 12910
 
 </details>
@@ -1636,6 +1773,7 @@
 - Country: GLOBAL (domain)
 - External program handle: forocoches
 - External program ID: 7426
+- Offers rewards: no
 - Team ID: 13133
 
 </details>
@@ -1648,6 +1786,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fortconsult_part_of_ncc_g
 - External program ID: 7176
+- Offers rewards: no
 - Team ID: 12756
 
 </details>
@@ -1660,6 +1799,7 @@
 - Country: GLOBAL (domain)
 - External program handle: forter-1
 - External program ID: 7183
+- Offers rewards: no
 - Team ID: 12766
 
 </details>
@@ -1672,6 +1812,7 @@
 - Country: AU (domain)
 - External program handle: fortescuemetalsgroup
 - External program ID: 2755
+- Offers rewards: no
 - Team ID: 5657
 
 </details>
@@ -1687,7 +1828,9 @@
 - Country: GLOBAL (domain)
 - External program handle: fortinet_ext
 - External program ID: 263
+- Offers rewards: no
 - Team ID: 2064
+- Thanks URL: http://www.fortiguard.com/psirt
 
 </details>
 
@@ -1699,6 +1842,7 @@
 - Country: GLOBAL (domain)
 - External program handle: thenewfortiscorporatio
 - External program ID: 2756
+- Offers rewards: no
 - Team ID: 5658
 
 </details>
@@ -1711,6 +1855,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fortum
 - External program ID: 2757
+- Offers rewards: no
 - Team ID: 5659
 
 </details>
@@ -1723,6 +1868,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fortune
 - External program ID: 4036
+- Offers rewards: no
 - Team ID: 7471
 
 </details>
@@ -1735,6 +1881,7 @@
 - Country: IT (domain)
 - External program handle: forumfree
 - External program ID: 5760
+- Offers rewards: no
 - Team ID: 10655
 
 </details>
@@ -1747,6 +1894,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fosungroup
 - External program ID: 2758
+- Offers rewards: no
 - Team ID: 5660
 
 </details>
@@ -1759,6 +1907,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fotografia_net
 - External program ID: 7160
+- Offers rewards: no
 - Team ID: 12737
 
 </details>
@@ -1771,6 +1920,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fouad_ben_sudrik
 - External program ID: 6878
+- Offers rewards: no
 - Team ID: 12278
 
 </details>
@@ -1786,7 +1936,9 @@
 - Country: GLOBAL (domain)
 - External program handle: foursquare
 - External program ID: 192
+- Offers rewards: no
 - Team ID: 1999
+- Thanks URL: https://foursquare.com/about/security
 
 </details>
 
@@ -1798,6 +1950,7 @@
 - Country: GLOBAL (domain)
 - External program handle: newroo
 - External program ID: 5637
+- Offers rewards: no
 - Team ID: 10380
 
 </details>
@@ -1810,6 +1963,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fox_news
 - External program ID: 4218
+- Offers rewards: no
 - Team ID: 8037
 
 </details>
@@ -1822,6 +1976,7 @@
 - Country: GLOBAL (domain)
 - External program handle: foxyproxy
 - External program ID: 7679
+- Offers rewards: no
 - Team ID: 13669
 
 </details>
@@ -1834,6 +1989,7 @@
 - Country: GLOBAL (domain)
 - External program handle: frame-io
 - External program ID: 5529
+- Offers rewards: no
 - Team ID: 10209
 
 </details>
@@ -1846,6 +2002,7 @@
 - Country: FR (domain)
 - External program handle: france_televisions_sa
 - External program ID: 6455
+- Offers rewards: no
 - Team ID: 11629
 
 </details>
@@ -1858,6 +2015,7 @@
 - Country: GLOBAL (domain)
 - External program handle: franchise_india
 - External program ID: 5568
+- Offers rewards: no
 - Team ID: 10264
 
 </details>
@@ -1870,6 +2028,7 @@
 - Country: GLOBAL (domain)
 - External program handle: frankfurter_allgemeine_ze
 - External program ID: 5291
+- Offers rewards: no
 - Team ID: 9780
 
 </details>
@@ -1882,6 +2041,7 @@
 - Country: GLOBAL (domain)
 - External program handle: franklintempletoninvest
 - External program ID: 2759
+- Offers rewards: no
 - Team ID: 5661
 
 </details>
@@ -1894,6 +2054,7 @@
 - Country: GLOBAL (domain)
 - External program handle: franshion
 - External program ID: 3891
+- Offers rewards: no
 - Team ID: 7318
 
 </details>
@@ -1906,6 +2067,7 @@
 - Country: GLOBAL (domain)
 - External program handle: airportfra
 - External program ID: 2760
+- Offers rewards: no
 - Team ID: 5662
 
 </details>
@@ -1918,6 +2080,7 @@
 - Country: GLOBAL (domain)
 - External program handle: free_software_foundation
 - External program ID: 4466
+- Offers rewards: no
 - Team ID: 8421
 
 </details>
@@ -1930,6 +2093,7 @@
 - Country: IN (domain)
 - External program handle: freebitco_in
 - External program ID: 5321
+- Offers rewards: no
 - Team ID: 9833
 
 </details>
@@ -1942,6 +2106,7 @@
 - Country: IN (domain)
 - External program handle: freecharge
 - External program ID: 4916
+- Offers rewards: no
 - Team ID: 9117
 
 </details>
@@ -1954,6 +2119,7 @@
 - Country: GLOBAL (domain)
 - External program handle: freedom_hacker
 - External program ID: 4500
+- Offers rewards: no
 - Team ID: 8457
 
 </details>
@@ -1966,6 +2132,7 @@
 - Country: GLOBAL (domain)
 - External program handle: freedompop
 - External program ID: 7256
+- Offers rewards: no
 - Team ID: 12874
 
 </details>
@@ -1978,6 +2145,7 @@
 - Country: GLOBAL (domain)
 - External program handle: freeforums_org
 - External program ID: 4923
+- Offers rewards: no
 - Team ID: 9129
 
 </details>
@@ -1990,6 +2158,7 @@
 - Country: GLOBAL (domain)
 - External program handle: freelance_com
 - External program ID: 6729
+- Offers rewards: no
 - Team ID: 12043
 
 </details>
@@ -2005,7 +2174,9 @@
 - Country: GLOBAL (domain)
 - External program handle: freelancer
 - External program ID: 212
+- Offers rewards: no
 - Team ID: 2017
+- Thanks URL: https://www.freelancer.com/info/security-hall-of-fame.php
 
 </details>
 
@@ -2017,6 +2188,7 @@
 - Country: ID (domain)
 - External program handle: freelancer_com
 - External program ID: 5429
+- Offers rewards: no
 - Team ID: 10016
 
 </details>
@@ -2029,6 +2201,7 @@
 - Country: DE (domain)
 - External program handle: freenet-de-ag
 - External program ID: 6227
+- Offers rewards: no
 - Team ID: 11392
 
 </details>
@@ -2041,6 +2214,7 @@
 - Country: GLOBAL (domain)
 - External program handle: freeportmcmoranoil26
 - External program ID: 2761
+- Offers rewards: no
 - Team ID: 5663
 
 </details>
@@ -2053,6 +2227,7 @@
 - Country: GLOBAL (domain)
 - External program handle: freseniusgroup
 - External program ID: 2762
+- Offers rewards: no
 - Team ID: 5664
 
 </details>
@@ -2067,7 +2242,9 @@
 - Country: GLOBAL (domain)
 - External program handle: freshbooks
 - External program ID: 4065
+- Offers rewards: no
 - Team ID: 7505
+- Thanks URL: https://www.freshbooks.com/policies/responsible-disclosure
 
 </details>
 
@@ -2079,6 +2256,7 @@
 - Country: GLOBAL (domain)
 - External program handle: freshservice
 - External program ID: 7266
+- Offers rewards: no
 - Team ID: 12891
 
 </details>
@@ -2091,6 +2269,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fried_frank
 - External program ID: 4295
+- Offers rewards: no
 - Team ID: 8174
 
 </details>
@@ -2103,6 +2282,7 @@
 - Country: GLOBAL (domain)
 - External program handle: friendslifetalk
 - External program ID: 2763
+- Offers rewards: no
 - Team ID: 5665
 
 </details>
@@ -2115,6 +2295,7 @@
 - Country: GLOBAL (domain)
 - External program handle: frisk_software_internatio
 - External program ID: 4335
+- Offers rewards: no
 - Team ID: 8218
 
 </details>
@@ -2127,6 +2308,7 @@
 - Country: GLOBAL (domain)
 - External program handle: frontiercorp
 - External program ID: 2764
+- Offers rewards: no
 - Team ID: 5666
 
 </details>
@@ -2139,6 +2321,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fti_consulting
 - External program ID: 4309
+- Offers rewards: no
 - Team ID: 8192
 
 </details>
@@ -2151,6 +2334,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ftse_russell
 - External program ID: 7738
+- Offers rewards: no
 - Team ID: 13764
 
 </details>
@@ -2163,6 +2347,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fubon
 - External program ID: 3892
+- Offers rewards: no
 - Team ID: 7319
 
 </details>
@@ -2174,6 +2359,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fugo_games
 - External program ID: 7982
+- Offers rewards: no
 - Team ID: 42078
 
 </details>
@@ -2186,6 +2372,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fujielectriccorpameric
 - External program ID: 2765
+- Offers rewards: no
 - Team ID: 5667
 
 </details>
@@ -2198,6 +2385,7 @@
 - Country: JP (domain)
 - External program handle: fujiheavyindustries
 - External program ID: 2766
+- Offers rewards: no
 - Team ID: 5668
 
 </details>
@@ -2210,6 +2398,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fujifilm
 - External program ID: 3893
+- Offers rewards: no
 - Team ID: 7320
 
 </details>
@@ -2224,6 +2413,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fujitsuglobal
 - External program ID: 2767
+- Offers rewards: no
 - Team ID: 5669
 
 </details>
@@ -2236,6 +2426,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fukuokafinancialgroupi
 - External program ID: 2768
+- Offers rewards: no
 - Team ID: 5670
 
 </details>
@@ -2249,6 +2440,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fullscreen
 - External program ID: 7372
+- Offers rewards: no
 - Team ID: 13062
 
 </details>
@@ -2261,6 +2453,7 @@
 - Country: GLOBAL (domain)
 - External program handle: funcaptcha
 - External program ID: 7444
+- Offers rewards: no
 - Team ID: 13161
 
 </details>
@@ -2272,6 +2465,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fundevs
 - External program ID: 8035
+- Offers rewards: no
 - Team ID: 42797
 
 </details>
@@ -2284,6 +2478,7 @@
 - Country: GLOBAL (domain)
 - External program handle: funding-wonder
 - External program ID: 4165
+- Offers rewards: no
 - Team ID: 7941
 
 </details>
@@ -2296,6 +2491,7 @@
 - Country: GLOBAL (domain)
 - External program handle: futbolred_com
 - External program ID: 5698
+- Offers rewards: no
 - Team ID: 10487
 
 </details>
@@ -2308,6 +2504,7 @@
 - Country: CA (domain)
 - External program handle: futurpreneur
 - External program ID: 6663
+- Offers rewards: no
 - Team ID: 11921
 
 </details>
@@ -2320,6 +2517,7 @@
 - Country: GLOBAL (domain)
 - External program handle: futwiz
 - External program ID: 7149
+- Offers rewards: no
 - Team ID: 12724
 
 </details>
@@ -2332,6 +2530,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fxstreet
 - External program ID: 6487
+- Offers rewards: no
 - Team ID: 11661
 
 </details>
@@ -2344,6 +2543,7 @@
 - Country: GLOBAL (domain)
 - External program handle: fyber
 - External program ID: 5448
+- Offers rewards: no
 - Team ID: 10048
 
 </details>
@@ -2356,6 +2556,7 @@
 - Country: SE (domain)
 - External program handle: forsvarsmakten
 - External program ID: 7286
+- Offers rewards: no
 - Team ID: 12917
 
 </details>

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "platform": "whitehub",
-  "synced_at": "2026-12-30",
+  "synced_at": "2027-01-02",
   "scopes": {
     "wh-cystack": {
       "in_scope": [
@@ -132,6 +132,18 @@
           "type": "source_code",
           "name": "https://git.cystack.org/endpoint/agent",
           "type_label": "Source Code"
+        },
+        {
+          "target": "https://git.cystack.org/whitehub/api",
+          "type": "web",
+          "name": "https://git.cystack.org/whitehub/api",
+          "type_label": "Website"
+        },
+        {
+          "target": "https://git.cystack.org/whitehub/web",
+          "type": "web",
+          "name": "https://git.cystack.org/whitehub/web",
+          "type_label": "Website"
         }
       ]
     },

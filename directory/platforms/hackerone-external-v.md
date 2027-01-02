@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **122 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **122 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>V&amp;D</strong> · unverified external ref · NL</summary>
@@ -13,6 +13,7 @@
 - Country: NL (domain)
 - External program handle: v_d
 - External program ID: 4130
+- Offers rewards: no
 - Team ID: 7875
 
 </details>
@@ -25,6 +26,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vacatia
 - External program ID: 7331
+- Offers rewards: no
 - Team ID: 12990
 
 </details>
@@ -37,6 +39,7 @@
 - Country: BR (domain)
 - External program handle: vagalume
 - External program ID: 6183
+- Offers rewards: no
 - Team ID: 11347
 
 </details>
@@ -49,6 +52,7 @@
 - Country: DK (domain)
 - External program handle: vaimo_sweden
 - External program ID: 5196
+- Offers rewards: no
 - Team ID: 9613
 
 </details>
@@ -61,6 +65,7 @@
 - Country: NL (domain)
 - External program handle: vakantieveilingen
 - External program ID: 4849
+- Offers rewards: no
 - Team ID: 8988
 
 </details>
@@ -73,6 +78,7 @@
 - Country: TR (domain)
 - External program handle: vakifbank
 - External program ID: 3667
+- Offers rewards: no
 - Team ID: 6569
 
 </details>
@@ -85,6 +91,7 @@
 - Country: GLOBAL (domain)
 - External program handle: valeglobal
 - External program ID: 3668
+- Offers rewards: no
 - Team ID: 6570
 
 </details>
@@ -97,6 +104,7 @@
 - Country: GLOBAL (domain)
 - External program handle: valeantpharmaceuticals
 - External program ID: 3669
+- Offers rewards: no
 - Team ID: 6571
 
 </details>
@@ -109,6 +117,7 @@
 - Country: GLOBAL (domain)
 - External program handle: valeogroup
 - External program ID: 3670
+- Offers rewards: no
 - Team ID: 6572
 
 </details>
@@ -121,6 +130,7 @@
 - Country: GLOBAL (domain)
 - External program handle: valeroenergy
 - External program ID: 3671
+- Offers rewards: no
 - Team ID: 6573
 
 </details>
@@ -133,6 +143,7 @@
 - Country: CH (domain)
 - External program handle: valiantbankag
 - External program ID: 3672
+- Offers rewards: no
 - Team ID: 6574
 
 </details>
@@ -145,6 +156,7 @@
 - Country: GLOBAL (domain)
 - External program handle: valley_church
 - External program ID: 7254
+- Offers rewards: no
 - Team ID: 12870
 
 </details>
@@ -157,6 +169,7 @@
 - Country: FR (domain)
 - External program handle: vallourec
 - External program ID: 4018
+- Offers rewards: no
 - Team ID: 7445
 
 </details>
@@ -169,6 +182,7 @@
 - Country: BR (domain)
 - External program handle: valor_economico
 - External program ID: 6375
+- Offers rewards: no
 - Team ID: 11549
 
 </details>
@@ -181,6 +195,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vanke
 - External program ID: 3673
+- Offers rewards: no
 - Team ID: 6575
 
 </details>
@@ -193,6 +208,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vans
 - External program ID: 5100
+- Offers rewards: no
 - Team ID: 9446
 
 </details>
@@ -205,6 +221,7 @@
 - Country: GLOBAL (domain)
 - External program handle: varianmedsys
 - External program ID: 3674
+- Offers rewards: no
 - Team ID: 6576
 
 </details>
@@ -217,6 +234,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vatan_computer
 - External program ID: 6288
+- Offers rewards: no
 - Team ID: 11453
 
 </details>
@@ -232,6 +250,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vce
 - External program ID: 257
+- Offers rewards: no
 - Team ID: 2058
 
 </details>
@@ -244,6 +263,7 @@
 - Country: GLOBAL (domain)
 - External program handle: hyundai-genesis
 - External program ID: 2894
+- Offers rewards: no
 - Team ID: 5796
 
 </details>
@@ -256,6 +276,7 @@
 - Country: GLOBAL (domain)
 - External program handle: anilagarwalved
 - External program ID: 3675
+- Offers rewards: no
 - Team ID: 6577
 
 </details>
@@ -268,6 +289,7 @@
 - Country: GLOBAL (domain)
 - External program handle: veeam-software
 - External program ID: 6653
+- Offers rewards: no
 - Team ID: 11899
 
 </details>
@@ -280,6 +302,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vemale_com
 - External program ID: 6360
+- Offers rewards: no
 - Team ID: 11534
 
 </details>
@@ -292,6 +315,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vend_legacy
 - External program ID: 6693
+- Offers rewards: no
 - Team ID: 11976
 
 </details>
@@ -304,6 +328,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vendorrisk
 - External program ID: 4479
+- Offers rewards: no
 - Team ID: 8435
 
 </details>
@@ -316,6 +341,7 @@
 - Country: GLOBAL (domain)
 - External program handle: venetian_las_vegas
 - External program ID: 5238
+- Offers rewards: no
 - Team ID: 9697
 
 </details>
@@ -328,6 +354,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ventasreit
 - External program ID: 3676
+- Offers rewards: no
 - Team ID: 6578
 
 </details>
@@ -340,6 +367,7 @@
 - Country: SE (domain)
 - External program handle: ventiro_ab
 - External program ID: 7054
+- Offers rewards: no
 - Team ID: 12547
 
 </details>
@@ -352,6 +380,7 @@
 - Country: GLOBAL (domain)
 - External program handle: veolia
 - External program ID: 3677
+- Offers rewards: no
 - Team ID: 6579
 
 </details>
@@ -363,6 +392,7 @@
 - Country: GLOBAL (domain)
 - External program handle: veracode_da
 - External program ID: 8247
+- Offers rewards: no
 - Team ID: 87185
 
 </details>
@@ -375,6 +405,7 @@
 - Country: AT (domain)
 - External program handle: verbund
 - External program ID: 4019
+- Offers rewards: no
 - Team ID: 7446
 
 </details>
@@ -390,6 +421,7 @@
 - Country: GLOBAL (domain)
 - External program handle: veridu
 - External program ID: 28
+- Offers rewards: yes
 - Team ID: 1846
 
 </details>
@@ -402,6 +434,7 @@
 - Country: GLOBAL (domain)
 - External program handle: veris_industries
 - External program ID: 6743
+- Offers rewards: no
 - Team ID: 12065
 
 </details>
@@ -414,6 +447,7 @@
 - Country: GLOBAL (domain)
 - External program handle: guardent
 - External program ID: 3678
+- Offers rewards: no
 - Team ID: 6580
 
 </details>
@@ -426,6 +460,7 @@
 - Country: GLOBAL (domain)
 - External program handle: verisk
 - External program ID: 3679
+- Offers rewards: no
 - Team ID: 6581
 
 </details>
@@ -438,6 +473,7 @@
 - Country: ID (domain)
 - External program handle: veritrans-1
 - External program ID: 4798
+- Offers rewards: no
 - Team ID: 8901
 
 </details>
@@ -450,6 +486,7 @@
 - Country: GLOBAL (domain)
 - External program handle: verizon-wireless
 - External program ID: 4976
+- Offers rewards: no
 - Team ID: 9211
 
 </details>
@@ -462,6 +499,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vermont_electric_power_co
 - External program ID: 7513
+- Offers rewards: no
 - Team ID: 13285
 
 </details>
@@ -474,6 +512,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vernier
 - External program ID: 4580
+- Offers rewards: no
 - Team ID: 8579
 
 </details>
@@ -486,6 +525,7 @@
 - Country: GLOBAL (domain)
 - External program handle: verside
 - External program ID: 4405
+- Offers rewards: no
 - Team ID: 8324
 
 </details>
@@ -498,6 +538,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vertexpharma
 - External program ID: 3681
+- Offers rewards: no
 - Team ID: 6583
 
 </details>
@@ -512,6 +553,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vertiv
 - External program ID: 8180
+- Offers rewards: no
 - Team ID: 54279
 
 </details>
@@ -524,6 +566,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vessel-4
 - External program ID: 4249
+- Offers rewards: no
 - Team ID: 8094
 
 </details>
@@ -536,6 +579,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vestas
 - External program ID: 3682
+- Offers rewards: no
 - Team ID: 6584
 
 </details>
@@ -549,6 +593,7 @@
 - Org type: government
 - External program handle: veterans_affairs
 - External program ID: 5782
+- Offers rewards: no
 - Team ID: 10716
 
 </details>
@@ -561,6 +606,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vh1
 - External program ID: 6394
+- Offers rewards: no
 - Team ID: 11568
 
 </details>
@@ -573,6 +619,7 @@
 - Country: GLOBAL (domain)
 - External program handle: via_com
 - External program ID: 6820
+- Offers rewards: no
 - Team ID: 12180
 
 </details>
@@ -585,6 +632,7 @@
 - Country: GLOBAL (domain)
 - External program handle: viacom
 - External program ID: 3684
+- Offers rewards: no
 - Team ID: 6586
 
 </details>
@@ -600,7 +648,9 @@
 - Country: GLOBAL (domain)
 - External program handle: viadeo
 - External program ID: 207
+- Offers rewards: no
 - Team ID: 137
+- Thanks URL: http://www.viadeo.com/aide/security/
 
 </details>
 
@@ -612,6 +662,7 @@
 - Country: GLOBAL (domain)
 - External program handle: viator
 - External program ID: 6294
+- Offers rewards: no
 - Team ID: 11459
 
 </details>
@@ -624,6 +675,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vibe
 - External program ID: 4253
+- Offers rewards: no
 - Team ID: 8099
 
 </details>
@@ -636,6 +688,7 @@
 - Country: GLOBAL (domain)
 - External program handle: victorops
 - External program ID: 4704
+- Offers rewards: no
 - Team ID: 8758
 
 </details>
@@ -648,6 +701,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vidangel-2
 - External program ID: 6716
+- Offers rewards: no
 - Team ID: 12021
 
 </details>
@@ -660,6 +714,7 @@
 - Country: GLOBAL (domain)
 - External program handle: video2brain
 - External program ID: 5640
+- Offers rewards: no
 - Team ID: 10383
 
 </details>
@@ -672,6 +727,7 @@
 - Country: GLOBAL (domain)
 - External program handle: videolan
 - External program ID: 4404
+- Offers rewards: no
 - Team ID: 8323
 
 </details>
@@ -683,6 +739,7 @@
 - Country: GLOBAL (domain)
 - External program handle: videoshow
 - External program ID: 8054
+- Offers rewards: no
 - Team ID: 43413
 
 </details>
@@ -695,6 +752,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vidspoke
 - External program ID: 7722
+- Offers rewards: no
 - Team ID: 13738
 
 </details>
@@ -707,6 +765,7 @@
 - Country: GLOBAL (domain)
 - External program handle: viennainsurancegroup
 - External program ID: 3685
+- Offers rewards: no
 - Team ID: 6587
 
 </details>
@@ -719,6 +778,7 @@
 - Country: VN (domain)
 - External program handle: vietinbank
 - External program ID: 3686
+- Offers rewards: no
 - Team ID: 6588
 
 </details>
@@ -731,6 +791,7 @@
 - Country: VN (domain)
 - External program handle: viettel_group
 - External program ID: 7488
+- Offers rewards: no
 - Team ID: 13237
 
 </details>
@@ -743,6 +804,7 @@
 - Country: VN (domain)
 - External program handle: viettel_idc
 - External program ID: 7112
+- Offers rewards: no
 - Team ID: 12641
 
 </details>
@@ -756,6 +818,7 @@
 - Org type: education
 - External program handle: villanova_university
 - External program ID: 8233
+- Offers rewards: no
 - Team ID: 81613
 
 </details>
@@ -768,6 +831,7 @@
 - Country: GLOBAL (domain)
 - External program handle: villascom
 - External program ID: 6634
+- Offers rewards: no
 - Team ID: 11852
 
 </details>
@@ -780,6 +844,7 @@
 - Country: GLOBAL (domain)
 - External program handle: 129897907125406
 - External program ID: 3687
+- Offers rewards: no
 - Team ID: 6589
 
 </details>
@@ -792,6 +857,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vinays-dairy
 - External program ID: 4283
+- Offers rewards: no
 - Team ID: 8157
 
 </details>
@@ -804,6 +870,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vinci
 - External program ID: 3688
+- Offers rewards: no
 - Team ID: 6590
 
 </details>
@@ -816,6 +883,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vinemarket_com
 - External program ID: 4436
+- Offers rewards: no
 - Team ID: 8375
 
 </details>
@@ -828,6 +896,7 @@
 - Country: NL (domain)
 - External program handle: vip_internet
 - External program ID: 4424
+- Offers rewards: no
 - Team ID: 8348
 
 </details>
@@ -840,6 +909,7 @@
 - Country: IT (domain)
 - External program handle: virgilio
 - External program ID: 6075
+- Offers rewards: no
 - Team ID: 11239
 
 </details>
@@ -852,6 +922,7 @@
 - Country: GLOBAL (domain)
 - External program handle: virgin-usa
 - External program ID: 5890
+- Offers rewards: no
 - Team ID: 10943
 
 </details>
@@ -864,6 +935,7 @@
 - Country: GLOBAL (domain)
 - External program handle: virgin-america
 - External program ID: 4315
+- Offers rewards: no
 - Team ID: 8198
 
 </details>
@@ -876,6 +948,7 @@
 - Country: GLOBAL (domain)
 - External program handle: virgin_australia
 - External program ID: 5864
+- Offers rewards: no
 - Team ID: 10897
 
 </details>
@@ -887,6 +960,7 @@
 - Country: GLOBAL (domain)
 - External program handle: virgin-mobile
 - External program ID: 8122
+- Offers rewards: no
 - Team ID: 50341
 
 </details>
@@ -899,6 +973,7 @@
 - Country: IT (domain)
 - External program handle: virman_cusenza
 - External program ID: 4454
+- Offers rewards: no
 - Team ID: 8402
 
 </details>
@@ -911,6 +986,7 @@
 - Country: GLOBAL (domain)
 - External program handle: virtualtourist_com
 - External program ID: 6367
+- Offers rewards: no
 - Team ID: 11541
 
 </details>
@@ -923,6 +999,7 @@
 - Country: GLOBAL (domain)
 - External program handle: visicom_media
 - External program ID: 4921
+- Offers rewards: no
 - Team ID: 9127
 
 </details>
@@ -935,6 +1012,7 @@
 - Country: GLOBAL (domain)
 - External program handle: visp_net
 - External program ID: 5070
+- Offers rewards: no
 - Team ID: 9393
 
 </details>
@@ -947,6 +1025,7 @@
 - Country: GLOBAL (domain)
 - External program handle: visteon
 - External program ID: 3690
+- Offers rewards: no
 - Team ID: 6592
 
 </details>
@@ -959,6 +1038,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vita-ly
 - External program ID: 6172
+- Offers rewards: no
 - Team ID: 11336
 
 </details>
@@ -971,6 +1051,7 @@
 - Country: NL (domain)
 - External program handle: vitens
 - External program ID: 4168
+- Offers rewards: no
 - Team ID: 7944
 
 </details>
@@ -983,6 +1064,7 @@
 - Country: BR (domain)
 - External program handle: viva_eventos
 - External program ID: 7074
+- Offers rewards: no
 - Team ID: 12577
 
 </details>
@@ -995,6 +1077,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vivaldi
 - External program ID: 4757
+- Offers rewards: no
 - Team ID: 8849
 
 </details>
@@ -1007,6 +1090,7 @@
 - Country: GLOBAL (domain)
 - External program handle: webradiovivoice
 - External program ID: 3691
+- Offers rewards: no
 - Team ID: 6593
 
 </details>
@@ -1019,6 +1103,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vivino
 - External program ID: 7606
+- Offers rewards: no
 - Team ID: 13463
 
 </details>
@@ -1031,6 +1116,7 @@
 - Country: GLOBAL (domain)
 - External program handle: viyet
 - External program ID: 7870
+- Offers rewards: no
 - Team ID: 23401
 
 </details>
@@ -1043,6 +1129,7 @@
 - Country: RU (domain)
 - External program handle: vk_confectionary
 - External program ID: 4561
+- Offers rewards: no
 - Team ID: 8553
 
 </details>
@@ -1054,6 +1141,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vmate
 - External program ID: 8036
+- Offers rewards: no
 - Team ID: 42798
 
 </details>
@@ -1066,6 +1154,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vmturbo
 - External program ID: 5345
+- Offers rewards: no
 - Team ID: 9870
 
 </details>
@@ -1080,6 +1169,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vmware
 - External program ID: 7966
+- Offers rewards: no
 - Team ID: 37854
 
 </details>
@@ -1092,6 +1182,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vnexpress
 - External program ID: 6604
+- Offers rewards: no
 - Team ID: 11792
 
 </details>
@@ -1104,6 +1195,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vocalink
 - External program ID: 6657
+- Offers rewards: no
 - Team ID: 11903
 
 </details>
@@ -1116,6 +1208,7 @@
 - Country: ZA (domain)
 - External program handle: vodacom-old
 - External program ID: 5680
+- Offers rewards: no
 - Team ID: 10448
 
 </details>
@@ -1130,6 +1223,7 @@
 - Country: NL (domain)
 - External program handle: vodafonenl
 - External program ID: 73
+- Offers rewards: no
 - Team ID: 1888
 
 </details>
@@ -1142,6 +1236,7 @@
 - Country: EG (domain)
 - External program handle: vodafone_egypt
 - External program ID: 6711
+- Offers rewards: no
 - Team ID: 12013
 
 </details>
@@ -1154,6 +1249,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vodafone_new_zealand
 - External program ID: 7680
+- Offers rewards: no
 - Team ID: 13674
 
 </details>
@@ -1166,6 +1262,7 @@
 - Country: GLOBAL (domain)
 - External program handle: voestalpineeng
 - External program ID: 3693
+- Offers rewards: no
 - Team ID: 6595
 
 </details>
@@ -1178,6 +1275,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vogue
 - External program ID: 6383
+- Offers rewards: no
 - Team ID: 11557
 
 </details>
@@ -1190,6 +1288,7 @@
 - Country: DE (domain)
 - External program handle: volkswagen_golf_gti
 - External program ID: 7220
+- Offers rewards: no
 - Team ID: 12819
 
 </details>
@@ -1202,6 +1301,7 @@
 - Country: IN (domain)
 - External program handle: volkswagen_india
 - External program ID: 4965
+- Offers rewards: no
 - Team ID: 9200
 
 </details>
@@ -1214,6 +1314,7 @@
 - Country: GLOBAL (domain)
 - External program handle: voltdb
 - External program ID: 7186
+- Offers rewards: no
 - Team ID: 12769
 
 </details>
@@ -1226,6 +1327,7 @@
 - Country: GLOBAL (domain)
 - External program handle: volunteers_for_outdoor_ar
 - External program ID: 6941
+- Offers rewards: no
 - Team ID: 12414
 
 </details>
@@ -1238,6 +1340,7 @@
 - Country: GLOBAL (domain)
 - External program handle: volunteerspot
 - External program ID: 4870
+- Offers rewards: no
 - Team ID: 9027
 
 </details>
@@ -1249,6 +1352,7 @@
 - Country: GLOBAL (domain)
 - External program handle: volvo
 - External program ID: 8074
+- Offers rewards: no
 - Team ID: 45687
 
 </details>
@@ -1261,6 +1365,7 @@
 - Country: GLOBAL (domain)
 - External program handle: volvovc
 - External program ID: 3695
+- Offers rewards: no
 - Team ID: 6597
 
 </details>
@@ -1273,6 +1378,7 @@
 - Country: GLOBAL (domain)
 - External program handle: voodoo_com
 - External program ID: 7676
+- Offers rewards: no
 - Team ID: 13665
 
 </details>
@@ -1284,6 +1390,7 @@
 - Country: GLOBAL (domain)
 - External program handle: voodoo_io
 - External program ID: 7996
+- Offers rewards: no
 - Team ID: 42272
 
 </details>
@@ -1296,6 +1403,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vopak
 - External program ID: 3696
+- Offers rewards: no
 - Team ID: 6598
 
 </details>
@@ -1308,6 +1416,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vornadorealtylp
 - External program ID: 3697
+- Offers rewards: no
 - Team ID: 6599
 
 </details>
@@ -1322,6 +1431,7 @@
 - Country: GLOBAL (domain)
 - External program handle: voxmedia
 - External program ID: 4066
+- Offers rewards: no
 - Team ID: 7632
 
 </details>
@@ -1334,6 +1444,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vox_teneo
 - External program ID: 7036
+- Offers rewards: no
 - Team ID: 12518
 
 </details>
@@ -1346,6 +1457,7 @@
 - Country: GLOBAL (domain)
 - External program handle: voxpop-1
 - External program ID: 7553
+- Offers rewards: no
 - Team ID: 13361
 
 </details>
@@ -1358,6 +1470,7 @@
 - Country: GLOBAL (domain)
 - External program handle: voya_financial
 - External program ID: 7583
+- Offers rewards: no
 - Team ID: 13419
 
 </details>
@@ -1371,6 +1484,7 @@
 - Country: GLOBAL (domain)
 - External program handle: voyager_digital
 - External program ID: 8102
+- Offers rewards: no
 - Team ID: 39015
 
 </details>
@@ -1385,6 +1499,7 @@
 - Country: NL (domain)
 - External program handle: voys
 - External program ID: 4094
+- Offers rewards: no
 - Team ID: 7826
 
 </details>
@@ -1397,6 +1512,7 @@
 - Country: VN (domain)
 - External program handle: vtc_academy_multimedia_cr
 - External program ID: 6620
+- Offers rewards: no
 - Team ID: 11818
 
 </details>
@@ -1409,6 +1525,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vtechphones
 - External program ID: 4073
+- Offers rewards: no
 - Team ID: 7695
 
 </details>
@@ -1421,6 +1538,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vtechtoys
 - External program ID: 4072
+- Offers rewards: no
 - Team ID: 7694
 
 </details>
@@ -1433,6 +1551,7 @@
 - Country: CH (domain)
 - External program handle: vtx
 - External program ID: 5034
+- Offers rewards: no
 - Team ID: 9327
 
 </details>
@@ -1445,6 +1564,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vudu
 - External program ID: 4231
+- Offers rewards: no
 - Team ID: 8062
 
 </details>
@@ -1457,6 +1577,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vuln_hub
 - External program ID: 6844
+- Offers rewards: no
 - Team ID: 12226
 
 </details>
@@ -1469,6 +1590,7 @@
 - Country: GLOBAL (domain)
 - External program handle: vultr
 - External program ID: 4971
+- Offers rewards: no
 - Team ID: 9206
 
 </details>
@@ -1481,6 +1603,7 @@
 - Country: RU (domain)
 - External program handle: mechelru
 - External program ID: 3698
+- Offers rewards: no
 - Team ID: 6600
 
 </details>

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "platform": "bugbountych",
-  "synced_at": "2026-12-30",
+  "synced_at": "2027-01-02",
   "programs": [
     {
       "id": "bbch-005dffd2-8516-48d7-bc3b-b01998033d95",
@@ -85,34 +85,6 @@
         "start_date_time": "2024-10-17T12:14:00Z",
         "end_date_time": null,
         "scopes_count": null
-      }
-    },
-    {
-      "id": "bbch-13237a73-75c3-49a9-ab0d-26655f0fcf31",
-      "platform": "bugbountych",
-      "name": "Nagra VDP",
-      "program_url": "https://app.signalfisher.com/public/engagement/list",
-      "website": null,
-      "country_code": "CH",
-      "country_basis": "platform",
-      "org_type": "unknown",
-      "offers_bounties": false,
-      "reward_min": null,
-      "reward_max": null,
-      "reward_currency": null,
-      "safe_harbor": "unknown",
-      "scope_in_count": null,
-      "scope_out_count": null,
-      "submission_state": "open",
-      "managed": true,
-      "platform_data": {
-        "native_id": "13237a73-75c3-49a9-ab0d-26655f0fcf31",
-        "organization_name": "Nagra",
-        "state": 1,
-        "type": 10,
-        "start_date_time": "2025-10-06T08:24:00Z",
-        "end_date_time": "2026-12-31T00:01:00Z",
-        "scopes_count": 0
       }
     },
     {

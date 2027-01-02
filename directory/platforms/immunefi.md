@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md)
 
 > [!NOTE]
-> **150 public programs** synced from Immunefi (last synced `2026-12-30`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Safe harbor is omitted when unknown. Hosted listings are not counted as hand-verified self-hosted programs.
+> **150 public programs** synced from Immunefi (last synced `2027-01-02`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Safe harbor is omitted when unknown. Hosted listings are not counted as hand-verified self-hosted programs.
 
 **Jump to letter:** [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [I](#letter-i) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [T](#letter-t) · [U](#letter-u) · [V](#letter-v) · [Y](#letter-y) · [Z](#letter-z) · [#](#letter-other)
 
@@ -4607,7 +4607,7 @@
 - Country: GLOBAL (domain)
 - Audits: auditor: CoinFabrik, date: 2024-11-30, id: 3UqU6Tv2LZShkGqlRhcaQ3, url: https://github.com/StackingDAO/contracts/blob/main/audits/CoinFabrik-2023-11.pdf; auditor: ClarityAlliance, date: 2024-11-06, id: 6HOru79i5NOM0InzD5DSUx, url: https://github.com/StackingDAO/contracts/blob/main/audits/ClarityAlliance-2024-11.pdf; auditor: Clarity Alliance, date: 2026-08-12, id: 1417, url: https://clarity-alliance.github.io/audits/Clarity%20Alliance%20-%20Stacking%20DAO%20PoX-5.pdf; auditor: Clarity Alliance, date: 2025-01-08, id: 1418, url: https://clarity-alliance.github.io/audits/Clarity%20Alliance%20-%20Stacking%20DAO%20BTC%20Yielding%20STX%20LST.pdf; auditor: Clarity Alliance, date: 2025-06-02, id: 1419, url: https://clarity-alliance.github.io/audits/Clarity%20Alliance%20-%20Stacking%20DAO%20(Upgrade).pdf
 - Ecosystem: Stacks
-- Features: Arbitration, Vault, Subscription Plan: Essential, Pay to Mediate, Pay to Submit
+- Features: Arbitration, Vault, Subscription Plan: Essential, Pay to Mediate, Pay to Submit, Payout Flow
 - Immunefi standard: yes
 - Language: Clarity
 - Launch date: 2024-02-04

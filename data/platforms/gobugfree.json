@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "platform": "gobugfree",
-  "synced_at": "2026-12-30",
+  "synced_at": "2027-01-02",
   "programs": [
     {
       "id": "gbf-abacus-abacus-research",
@@ -275,52 +275,6 @@
             "name": "In Scope",
             "is_in_scope": true,
             "asset_count": 6
-          }
-        ]
-      }
-    },
-    {
-      "id": "gbf-calenso-calenso-vdp",
-      "platform": "gobugfree",
-      "name": "Calenso (Vulnerability Disclosure Program)",
-      "program_url": "https://app.gobugfree.com/public/engagements/calenso/calenso-vdp",
-      "website": "https://calenso.com",
-      "country_code": "CH",
-      "country_basis": "platform",
-      "org_type": "unknown",
-      "offers_bounties": false,
-      "reward_min": null,
-      "reward_max": null,
-      "reward_currency": null,
-      "safe_harbor": "unknown",
-      "scope_in_count": 1,
-      "scope_out_count": 1,
-      "submission_state": "open",
-      "managed": true,
-      "platform_data": {
-        "engagement_path": "calenso/calenso-vdp",
-        "company_slug": "calenso",
-        "program_slug": "calenso-vdp",
-        "company_name": "Calenso AG",
-        "status": "Active",
-        "program_type": "VDP",
-        "visibility": "Public",
-        "verification_level": null,
-        "verification_label": null,
-        "assets_in_scope_stat": 1,
-        "max_bounty_label": null,
-        "bounty_currency": null,
-        "bounty_table": [],
-        "scope_groups": [
-          {
-            "name": "Not in scope",
-            "is_in_scope": false,
-            "asset_count": 1
-          },
-          {
-            "name": "In Scope",
-            "is_in_scope": true,
-            "asset_count": 1
           }
         ]
       }

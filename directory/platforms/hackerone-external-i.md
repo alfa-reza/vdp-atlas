@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **222 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **222 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>i-bank</strong> · unverified external ref · GR</summary>
@@ -13,6 +13,7 @@
 - Country: GR (domain)
 - External program handle: ibanknbg
 - External program ID: 2899
+- Offers rewards: no
 - Team ID: 5801
 
 </details>
@@ -25,6 +26,7 @@
 - Country: GLOBAL (domain)
 - External program handle: iana
 - External program ID: 4206
+- Offers rewards: no
 - Team ID: 8015
 
 </details>
@@ -37,6 +39,7 @@
 - Country: GLOBAL (domain)
 - External program handle: iant_india
 - External program ID: 5144
+- Offers rewards: no
 - Team ID: 9519
 
 </details>
@@ -49,6 +52,7 @@
 - Country: ES (domain)
 - External program handle: iberdrola
 - External program ID: 2900
+- Offers rewards: no
 - Team ID: 5802
 
 </details>
@@ -61,6 +65,7 @@
 - Country: KR (domain)
 - External program handle: industrialbankofkorea
 - External program ID: 2901
+- Offers rewards: no
 - Team ID: 5803
 
 </details>
@@ -72,6 +77,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ibotta
 - External program ID: 8010
+- Offers rewards: no
 - Team ID: 42430
 
 </details>
@@ -84,6 +90,7 @@
 - Country: IN (domain)
 - External program handle: ibps_mumbai
 - External program ID: 5028
+- Offers rewards: no
 - Team ID: 9300
 
 </details>
@@ -96,6 +103,7 @@
 - Country: SE (domain)
 - External program handle: ica
 - External program ID: 2902
+- Offers rewards: no
 - Team ID: 5804
 
 </details>
@@ -108,6 +116,7 @@
 - Country: FR (domain)
 - External program handle: icadeofficiel
 - External program ID: 2903
+- Offers rewards: no
 - Team ID: 5805
 
 </details>
@@ -121,6 +130,7 @@
 - Country: GLOBAL (domain)
 - External program handle: icann
 - External program ID: 4205
+- Offers rewards: yes
 - Team ID: 8014
 
 </details>
@@ -133,6 +143,7 @@
 - Country: GLOBAL (domain)
 - External program handle: icapplc
 - External program ID: 2904
+- Offers rewards: no
 - Team ID: 5806
 
 </details>
@@ -146,6 +157,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ice_vdp
 - External program ID: 8250
+- Offers rewards: no
 - Team ID: 88906
 
 </details>
@@ -160,7 +172,9 @@
 - Country: GLOBAL (domain)
 - External program handle: icecoder
 - External program ID: 125
+- Offers rewards: no
 - Team ID: 1935
+- Thanks URL: https://bugcrowd.com/icecoder/hall-of-fame
 
 </details>
 
@@ -172,6 +186,7 @@
 - Country: GLOBAL (domain)
 - External program handle: icewarp
 - External program ID: 6597
+- Offers rewards: no
 - Team ID: 11779
 
 </details>
@@ -185,6 +200,7 @@
 - Org type: government
 - External program handle: icfes
 - External program ID: 5626
+- Offers rewards: no
 - Team ID: 10359
 
 </details>
@@ -197,6 +213,7 @@
 - Country: GLOBAL (domain)
 - External program handle: icicibank
 - External program ID: 3815
+- Offers rewards: no
 - Team ID: 7241
 
 </details>
@@ -209,6 +226,7 @@
 - Country: GLOBAL (domain)
 - External program handle: icici-lombard-general-ins
 - External program ID: 7413
+- Offers rewards: no
 - Team ID: 13111
 
 </details>
@@ -221,6 +239,7 @@
 - Country: GLOBAL (domain)
 - External program handle: icims
 - External program ID: 7190
+- Offers rewards: no
 - Team ID: 12775
 
 </details>
@@ -236,7 +255,9 @@
 - Country: GLOBAL (domain)
 - External program handle: iconfinder
 - External program ID: 77
+- Offers rewards: no
 - Team ID: 1892
+- Thanks URL: http://support.iconfinder.com/customer/portal/articles/1217282-responsible-disclosure-of-security-vulnerabilities
 
 </details>
 
@@ -248,6 +269,7 @@
 - Country: GLOBAL (domain)
 - External program handle: iconosquare
 - External program ID: 4701
+- Offers rewards: no
 - Team ID: 8753
 
 </details>
@@ -260,6 +282,7 @@
 - Country: GLOBAL (domain)
 - External program handle: icontact
 - External program ID: 5715
+- Offers rewards: no
 - Team ID: 10530
 
 </details>
@@ -272,6 +295,7 @@
 - Country: GLOBAL (domain)
 - External program handle: idarex
 - External program ID: 4821
+- Offers rewards: no
 - Team ID: 8937
 
 </details>
@@ -284,6 +308,7 @@
 - Country: IL (domain)
 - External program handle: idbholdingcorporationl
 - External program ID: 2905
+- Offers rewards: no
 - Team ID: 5807
 
 </details>
@@ -296,6 +321,7 @@
 - Country: GLOBAL (domain)
 - External program handle: idbibank
 - External program ID: 2906
+- Offers rewards: no
 - Team ID: 5808
 
 </details>
@@ -308,6 +334,7 @@
 - Country: JP (domain)
 - External program handle: sharerphpuhttp3a2f2
 - External program ID: 2907
+- Offers rewards: no
 - Team ID: 5809
 
 </details>
@@ -320,6 +347,7 @@
 - Country: PT (domain)
 - External program handle: identity
 - External program ID: 7034
+- Offers rewards: no
 - Team ID: 12515
 
 </details>
@@ -332,6 +360,7 @@
 - Country: GLOBAL (domain)
 - External program handle: identytech_solutions
 - External program ID: 6952
+- Offers rewards: no
 - Team ID: 12425
 
 </details>
@@ -344,6 +373,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ideo-1
 - External program ID: 4735
+- Offers rewards: no
 - Team ID: 8824
 
 </details>
@@ -356,6 +386,7 @@
 - Country: GLOBAL (domain)
 - External program handle: idlebrain_com
 - External program ID: 6335
+- Offers rewards: no
 - Team ID: 11509
 
 </details>
@@ -368,6 +399,7 @@
 - Country: CZ (domain)
 - External program handle: idnes_cz
 - External program ID: 6100
+- Offers rewards: no
 - Team ID: 11264
 
 </details>
@@ -380,6 +412,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ieee
 - External program ID: 6627
+- Offers rewards: no
 - Team ID: 11831
 
 </details>
@@ -392,6 +425,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ietf
 - External program ID: 7974
+- Offers rewards: no
 - Team ID: 41458
 
 </details>
@@ -407,7 +441,9 @@
 - Country: GLOBAL (domain)
 - External program handle: ifixit
 - External program ID: 53
+- Offers rewards: no
 - Team ID: 1869
+- Thanks URL: http://www.ifixit.com/Info/Responsible_Disclosure
 
 </details>
 
@@ -419,6 +455,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ifoodprice
 - External program ID: 6747
+- Offers rewards: no
 - Team ID: 12071
 
 </details>
@@ -431,6 +468,7 @@
 - Country: MA (domain)
 - External program handle: iga_rabat
 - External program ID: 4709
+- Offers rewards: no
 - Team ID: 8765
 
 </details>
@@ -443,6 +481,7 @@
 - Country: GLOBAL (domain)
 - External program handle: iglass_networks
 - External program ID: 6969
+- Offers rewards: no
 - Team ID: 12442
 
 </details>
@@ -455,6 +494,7 @@
 - Country: GLOBAL (domain)
 - External program handle: iheartmedia
 - External program ID: 2908
+- Offers rewards: no
 - Team ID: 5810
 
 </details>
@@ -467,6 +507,7 @@
 - Country: GLOBAL (domain)
 - External program handle: iheartradio
 - External program ID: 6259
+- Offers rewards: no
 - Team ID: 11424
 
 </details>
@@ -479,6 +520,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ihg
 - External program ID: 2909
+- Offers rewards: no
 - Team ID: 5811
 
 </details>
@@ -491,6 +533,7 @@
 - Country: JP (domain)
 - External program handle: ihiaerospace
 - External program ID: 2910
+- Offers rewards: no
 - Team ID: 5812
 
 </details>
@@ -503,6 +546,7 @@
 - Country: DE (domain)
 - External program handle: ihk-gfi_mbh
 - External program ID: 5871
+- Offers rewards: no
 - Team ID: 10914
 
 </details>
@@ -515,6 +559,7 @@
 - Country: SE (domain)
 - External program handle: ihm_business_school
 - External program ID: 7452
+- Offers rewards: no
 - Team ID: 13173
 
 </details>
@@ -527,6 +572,7 @@
 - Country: AU (domain)
 - External program handle: iinet
 - External program ID: 5384
+- Offers rewards: no
 - Team ID: 9925
 
 </details>
@@ -540,6 +586,7 @@
 - Org type: education
 - External program handle: iit_kanpur
 - External program ID: 7456
+- Offers rewards: no
 - Team ID: 13180
 
 </details>
@@ -552,6 +599,7 @@
 - Country: DE (domain)
 - External program handle: ikbdeutscheindustrieban
 - External program ID: 2911
+- Offers rewards: no
 - Team ID: 5813
 
 </details>
@@ -564,6 +612,7 @@
 - Country: IT (domain)
 - External program handle: il_mattino
 - External program ID: 6469
+- Offers rewards: no
 - Team ID: 11643
 
 </details>
@@ -576,6 +625,7 @@
 - Country: IT (domain)
 - External program handle: il_secolo_xix
 - External program ID: 5670
+- Offers rewards: no
 - Team ID: 10435
 
 </details>
@@ -588,6 +638,7 @@
 - Country: FR (domain)
 - External program handle: iliadfree
 - External program ID: 2912
+- Offers rewards: no
 - Team ID: 5814
 
 </details>
@@ -600,6 +651,7 @@
 - Country: GLOBAL (domain)
 - External program handle: illini_media
 - External program ID: 7354
+- Offers rewards: no
 - Team ID: 13032
 
 </details>
@@ -613,6 +665,7 @@
 - Org type: education
 - External program handle: illinois_tech
 - External program ID: 5059
+- Offers rewards: no
 - Team ID: 9376
 
 </details>
@@ -625,6 +678,7 @@
 - Country: GLOBAL (domain)
 - External program handle: itw
 - External program ID: 2913
+- Offers rewards: no
 - Team ID: 5815
 
 </details>
@@ -637,6 +691,7 @@
 - Country: GLOBAL (domain)
 - External program handle: illumina
 - External program ID: 2914
+- Offers rewards: no
 - Team ID: 5816
 
 </details>
@@ -649,6 +704,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ilmkidunya
 - External program ID: 7662
+- Offers rewards: no
 - Team ID: 13641
 
 </details>
@@ -661,6 +717,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ilsole24ore
 - External program ID: 6188
+- Offers rewards: no
 - Team ID: 11352
 
 </details>
@@ -673,6 +730,7 @@
 - Country: FI (domain)
 - External program handle: iltalehti
 - External program ID: 7581
+- Offers rewards: no
 - Team ID: 13412
 
 </details>
@@ -685,6 +743,7 @@
 - Country: GLOBAL (domain)
 - External program handle: image_raider
 - External program ID: 5755
+- Offers rewards: no
 - Team ID: 10642
 
 </details>
@@ -697,6 +756,7 @@
 - Country: US (domain)
 - External program handle: imageshack
 - External program ID: 6251
+- Offers rewards: no
 - Team ID: 11416
 
 </details>
@@ -709,6 +769,7 @@
 - Country: GLOBAL (domain)
 - External program handle: imbc_news_mbc
 - External program ID: 6489
+- Offers rewards: no
 - Team ID: 11663
 
 </details>
@@ -721,6 +782,7 @@
 - Country: GLOBAL (domain)
 - External program handle: imdb-old
 - External program ID: 7667
+- Offers rewards: no
 - Team ID: 13649
 
 </details>
@@ -733,6 +795,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ime
 - External program ID: 4739
+- Offers rewards: no
 - Team ID: 8828
 
 </details>
@@ -745,6 +808,7 @@
 - Country: GLOBAL (domain)
 - External program handle: imember360
 - External program ID: 7641
+- Offers rewards: no
 - Team ID: 13605
 
 </details>
@@ -757,6 +821,7 @@
 - Country: RU (domain)
 - External program handle: imgsrc_ru_official
 - External program ID: 4772
+- Offers rewards: no
 - Team ID: 8873
 
 </details>
@@ -769,6 +834,7 @@
 - Country: DE (domain)
 - External program handle: immowelt_ag
 - External program ID: 6278
+- Offers rewards: no
 - Team ID: 11443
 
 </details>
@@ -783,6 +849,7 @@
 - Country: GLOBAL (domain)
 - External program handle: immunio
 - External program ID: 4056
+- Offers rewards: no
 - Team ID: 7556
 
 </details>
@@ -795,6 +862,7 @@
 - Country: ZA (domain)
 - External program handle: imperialgroup
 - External program ID: 2915
+- Offers rewards: no
 - Team ID: 5817
 
 </details>
@@ -807,6 +875,7 @@
 - Country: GLOBAL (domain)
 - External program handle: imperialtobacco
 - External program ID: 2916
+- Offers rewards: no
 - Team ID: 5818
 
 </details>
@@ -819,6 +888,7 @@
 - Country: GLOBAL (domain)
 - External program handle: imperva
 - External program ID: 7556
+- Offers rewards: no
 - Team ID: 13364
 
 </details>
@@ -831,6 +901,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ims_health
 - External program ID: 7526
+- Offers rewards: no
 - Team ID: 13309
 
 </details>
@@ -843,6 +914,7 @@
 - Country: GLOBAL (domain)
 - External program handle: imvu
 - External program ID: 5451
+- Offers rewards: no
 - Team ID: 10051
 
 </details>
@@ -855,6 +927,7 @@
 - Country: GLOBAL (domain)
 - External program handle: in_other_words_translatio
 - External program ID: 4681
+- Offers rewards: no
 - Team ID: 8725
 
 </details>
@@ -867,6 +940,7 @@
 - Country: GLOBAL (domain)
 - External program handle: in_com
 - External program ID: 7475
+- Offers rewards: no
 - Team ID: 13212
 
 </details>
@@ -879,6 +953,7 @@
 - Country: GR (domain)
 - External program handle: in_gr
 - External program ID: 5978
+- Offers rewards: no
 - Team ID: 11104
 
 </details>
@@ -891,6 +966,7 @@
 - Country: GLOBAL (domain)
 - External program handle: incapsula-1
 - External program ID: 7555
+- Offers rewards: no
 - Team ID: 13363
 
 </details>
@@ -903,6 +979,7 @@
 - Country: GLOBAL (domain)
 - External program handle: inchcape
 - External program ID: 2917
+- Offers rewards: no
 - Team ID: 5819
 
 </details>
@@ -915,6 +992,7 @@
 - Country: GLOBAL (domain)
 - External program handle: income_access
 - External program ID: 7276
+- Offers rewards: no
 - Team ID: 12904
 
 </details>
@@ -927,6 +1005,7 @@
 - Country: HU (domain)
 - External program handle: indavideo_hu
 - External program ID: 6551
+- Offers rewards: no
 - Team ID: 11725
 
 </details>
@@ -940,7 +1019,9 @@
 - Country: GLOBAL (domain)
 - External program handle: indeed
 - External program ID: 112
+- Offers rewards: yes
 - Team ID: 1922
+- Thanks URL: https://bugcrowd.com/indeed/hall-of-fame
 
 </details>
 
@@ -952,6 +1033,7 @@
 - Country: GLOBAL (domain)
 - External program handle: independent_institute
 - External program ID: 6650
+- Offers rewards: no
 - Team ID: 11896
 
 </details>
@@ -966,6 +1048,7 @@
 - Country: NL (domain)
 - External program handle: independer
 - External program ID: 281
+- Offers rewards: yes
 - Team ID: 2122
 
 </details>
@@ -978,6 +1061,7 @@
 - Country: HU (domain)
 - External program handle: index_hu
 - External program ID: 6167
+- Offers rewards: no
 - Team ID: 11331
 
 </details>
@@ -990,6 +1074,7 @@
 - Country: DE (domain)
 - External program handle: india_in_germany
 - External program ID: 4491
+- Offers rewards: no
 - Team ID: 8447
 
 </details>
@@ -1002,6 +1087,7 @@
 - Country: IN (domain)
 - External program handle: india_in_the_uk
 - External program ID: 4652
+- Offers rewards: no
 - Team ID: 8691
 
 </details>
@@ -1014,6 +1100,7 @@
 - Country: GLOBAL (domain)
 - External program handle: indiacom
 - External program ID: 5570
+- Offers rewards: no
 - Team ID: 10266
 
 </details>
@@ -1026,6 +1113,7 @@
 - Country: GLOBAL (domain)
 - External program handle: indiamart
 - External program ID: 5571
+- Offers rewards: no
 - Team ID: 10267
 
 </details>
@@ -1038,6 +1126,7 @@
 - Country: IN (domain)
 - External program handle: indianbank
 - External program ID: 2918
+- Offers rewards: no
 - Team ID: 5820
 
 </details>
@@ -1051,6 +1140,7 @@
 - Org type: education
 - External program handle: indian_institute_of_techn
 - External program ID: 5482
+- Offers rewards: no
 - Team ID: 10124
 
 </details>
@@ -1063,6 +1153,7 @@
 - Country: GLOBAL (domain)
 - External program handle: indianoilcl
 - External program ID: 2919
+- Offers rewards: no
 - Team ID: 5821
 
 </details>
@@ -1075,6 +1166,7 @@
 - Country: IN (domain)
 - External program handle: theofficialiob
 - External program ID: 2920
+- Offers rewards: no
 - Team ID: 5822
 
 </details>
@@ -1088,6 +1180,7 @@
 - Org type: government
 - External program handle: indiana_state_fair
 - External program ID: 6532
+- Offers rewards: no
 - Team ID: 11706
 
 </details>
@@ -1100,6 +1193,7 @@
 - Country: GLOBAL (domain)
 - External program handle: indiatimes_com
 - External program ID: 4938
+- Offers rewards: no
 - Team ID: 9150
 
 </details>
@@ -1112,6 +1206,7 @@
 - Country: IN (domain)
 - External program handle: indigo
 - External program ID: 7046
+- Offers rewards: no
 - Team ID: 12532
 
 </details>
@@ -1124,6 +1219,7 @@
 - Country: AU (domain)
 - External program handle: indue
 - External program ID: 5333
+- Offers rewards: no
 - Team ID: 9852
 
 </details>
@@ -1136,6 +1232,7 @@
 - Country: CN (domain)
 - External program handle: icbc2
 - External program ID: 2922
+- Offers rewards: no
 - Team ID: 5824
 
 </details>
@@ -1148,6 +1245,7 @@
 - Country: MX (domain)
 - External program handle: penoles
 - External program ID: 3915
+- Offers rewards: no
 - Team ID: 7342
 
 </details>
@@ -1160,6 +1258,7 @@
 - Country: CA (domain)
 - External program handle: indusalliance
 - External program ID: 2923
+- Offers rewards: no
 - Team ID: 5825
 
 </details>
@@ -1172,6 +1271,7 @@
 - Country: QA (domain)
 - External program handle: industriesqatarqsc
 - External program ID: 2924
+- Offers rewards: no
 - Team ID: 5826
 
 </details>
@@ -1184,6 +1284,7 @@
 - Country: SE (domain)
 - External program handle: industrivarden
 - External program ID: 3916
+- Offers rewards: no
 - Team ID: 7343
 
 </details>
@@ -1196,6 +1297,7 @@
 - Country: PL (domain)
 - External program handle: inelo
 - External program ID: 7436
+- Offers rewards: no
 - Team ID: 13149
 
 </details>
@@ -1208,6 +1310,7 @@
 - Country: GLOBAL (domain)
 - External program handle: infibeam-com
 - External program ID: 5474
+- Offers rewards: no
 - Team ID: 10102
 
 </details>
@@ -1220,6 +1323,7 @@
 - Country: GLOBAL (domain)
 - External program handle: infineon
 - External program ID: 2925
+- Offers rewards: no
 - Team ID: 5827
 
 </details>
@@ -1232,6 +1336,7 @@
 - Country: GLOBAL (domain)
 - External program handle: inflectra
 - External program ID: 4658
+- Offers rewards: no
 - Team ID: 8698
 
 </details>
@@ -1244,6 +1349,7 @@
 - Country: IT (domain)
 - External program handle: infn_comunicazione
 - External program ID: 7466
+- Offers rewards: no
 - Team ID: 13202
 
 </details>
@@ -1257,6 +1363,7 @@
 - Country: GLOBAL (domain)
 - External program handle: infoarmor
 - External program ID: 7999
+- Offers rewards: no
 - Team ID: 20473
 
 </details>
@@ -1269,6 +1376,7 @@
 - Country: RO (domain)
 - External program handle: infomunca_ro
 - External program ID: 5414
+- Offers rewards: no
 - Team ID: 9992
 
 </details>
@@ -1281,6 +1389,7 @@
 - Country: GLOBAL (domain)
 - External program handle: infor
 - External program ID: 7918
+- Offers rewards: no
 - Team ID: 29823
 
 </details>
@@ -1293,6 +1402,7 @@
 - Country: GLOBAL (domain)
 - External program handle: inform-technologies
 - External program ID: 5422
+- Offers rewards: no
 - Team ID: 10007
 
 </details>
@@ -1308,6 +1418,7 @@
 - Country: NL (domain)
 - External program handle: infobeveiliging
 - External program ID: 29
+- Offers rewards: no
 - Team ID: 1847
 
 </details>
@@ -1320,6 +1431,7 @@
 - Country: GLOBAL (domain)
 - External program handle: infospace
 - External program ID: 7728
+- Offers rewards: no
 - Team ID: 13750
 
 </details>
@@ -1332,6 +1444,7 @@
 - Country: GLOBAL (domain)
 - External program handle: infosys
 - External program ID: 2926
+- Offers rewards: no
 - Team ID: 5828
 
 </details>
@@ -1344,6 +1457,7 @@
 - Country: GLOBAL (domain)
 - External program handle: infovista
 - External program ID: 7514
+- Offers rewards: no
 - Team ID: 13286
 
 </details>
@@ -1356,6 +1470,7 @@
 - Country: GLOBAL (domain)
 - External program handle: infoworld
 - External program ID: 6496
+- Offers rewards: no
 - Team ID: 11670
 
 </details>
@@ -1367,6 +1482,7 @@
 - Country: GLOBAL (domain)
 - External program handle: infraware
 - External program ID: 7994
+- Offers rewards: no
 - Team ID: 42269
 
 </details>
@@ -1380,6 +1496,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ing
 - External program ID: 246
+- Offers rewards: yes
 - Team ID: 2048
 
 </details>
@@ -1392,6 +1509,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ingrammicroinc
 - External program ID: 2927
+- Offers rewards: no
 - Team ID: 5829
 
 </details>
@@ -1404,6 +1522,7 @@
 - Country: GLOBAL (domain)
 - External program handle: inline-manual
 - External program ID: 5131
+- Offers rewards: no
 - Team ID: 9496
 
 </details>
@@ -1416,6 +1535,7 @@
 - Country: GLOBAL (domain)
 - External program handle: inmar
 - External program ID: 5776
+- Offers rewards: no
 - Team ID: 10693
 
 </details>
@@ -1428,6 +1548,7 @@
 - Country: GLOBAL (domain)
 - External program handle: inmobi-old
 - External program ID: 6682
+- Offers rewards: no
 - Team ID: 11957
 
 </details>
@@ -1440,6 +1561,7 @@
 - Country: IN (domain)
 - External program handle: innobuzz
 - External program ID: 4386
+- Offers rewards: no
 - Team ID: 8291
 
 </details>
@@ -1452,6 +1574,7 @@
 - Country: GLOBAL (domain)
 - External program handle: innolux
 - External program ID: 3917
+- Offers rewards: no
 - Team ID: 7344
 
 </details>
@@ -1464,6 +1587,7 @@
 - Country: GLOBAL (domain)
 - External program handle: innova_systems
 - External program ID: 5530
+- Offers rewards: no
 - Team ID: 10210
 
 </details>
@@ -1476,6 +1600,7 @@
 - Country: GLOBAL (domain)
 - External program handle: innovative_interfaces
 - External program ID: 5831
+- Offers rewards: no
 - Team ID: 10829
 
 </details>
@@ -1488,6 +1613,7 @@
 - Country: GLOBAL (domain)
 - External program handle: inotera
 - External program ID: 2928
+- Offers rewards: no
 - Team ID: 5830
 
 </details>
@@ -1500,6 +1626,7 @@
 - Country: GLOBAL (domain)
 - External program handle: inovalon
 - External program ID: 5459
+- Offers rewards: no
 - Team ID: 10066
 
 </details>
@@ -1512,6 +1639,7 @@
 - Country: JP (domain)
 - External program handle: inpexcorporation
 - External program ID: 2929
+- Offers rewards: no
 - Team ID: 5831
 
 </details>
@@ -1524,6 +1652,7 @@
 - Country: FR (domain)
 - External program handle: inria
 - External program ID: 4431
+- Offers rewards: no
 - Team ID: 8358
 
 </details>
@@ -1535,6 +1664,7 @@
 - Country: GLOBAL (domain)
 - External program handle: inshot
 - External program ID: 8045
+- Offers rewards: no
 - Team ID: 43131
 
 </details>
@@ -1547,6 +1677,7 @@
 - Country: GLOBAL (domain)
 - External program handle: insider_pro
 - External program ID: 4695
+- Offers rewards: no
 - Team ID: 8742
 
 </details>
@@ -1559,6 +1690,7 @@
 - Country: GLOBAL (domain)
 - External program handle: insightly-1
 - External program ID: 5717
+- Offers rewards: no
 - Team ID: 10535
 
 </details>
@@ -1571,6 +1703,7 @@
 - Country: GLOBAL (domain)
 - External program handle: insly_com
 - External program ID: 7633
+- Offers rewards: no
 - Team ID: 13594
 
 </details>
@@ -1583,6 +1716,7 @@
 - Country: FI (domain)
 - External program handle: insta
 - External program ID: 5624
+- Offers rewards: no
 - Team ID: 10356
 
 </details>
@@ -1595,7 +1729,9 @@
 - Country: GLOBAL (domain)
 - External program handle: instagram
 - External program ID: 8
+- Offers rewards: yes
 - Team ID: 1828
+- Thanks URL: https://www.facebook.com/whitehat/thanks/
 
 </details>
 
@@ -1609,6 +1745,7 @@
 - Country: GLOBAL (domain)
 - External program handle: instamojo
 - External program ID: 6827
+- Offers rewards: yes
 - Team ID: 12201
 
 </details>
@@ -1621,6 +1758,7 @@
 - Country: GLOBAL (domain)
 - External program handle: instamour
 - External program ID: 5695
+- Offers rewards: no
 - Team ID: 10481
 
 </details>
@@ -1633,6 +1771,7 @@
 - Country: GLOBAL (domain)
 - External program handle: instapage
 - External program ID: 7750
+- Offers rewards: no
 - Team ID: 14332
 
 </details>
@@ -1645,6 +1784,7 @@
 - Country: IN (domain)
 - External program handle: institute_of_information_
 - External program ID: 5382
+- Offers rewards: no
 - Team ID: 9923
 
 </details>
@@ -1657,6 +1797,7 @@
 - Country: GLOBAL (domain)
 - External program handle: instructables
 - External program ID: 7091
+- Offers rewards: no
 - Team ID: 12614
 
 </details>
@@ -1672,7 +1813,9 @@
 - Country: GLOBAL (domain)
 - External program handle: instructure
 - External program ID: 193
+- Offers rewards: yes
 - Team ID: 2000
+- Thanks URL: https://bugcrowd.com/instructure/hall-of-fame
 
 </details>
 
@@ -1684,6 +1827,7 @@
 - Country: AU (domain)
 - External program handle: iag
 - External program ID: 2930
+- Offers rewards: no
 - Team ID: 5832
 
 </details>
@@ -1696,6 +1840,7 @@
 - Country: IN (domain)
 - External program handle: insync-1
 - External program ID: 7293
+- Offers rewards: no
 - Team ID: 12938
 
 </details>
@@ -1708,6 +1853,7 @@
 - Country: GLOBAL (domain)
 - External program handle: intact
 - External program ID: 3784
+- Offers rewards: no
 - Team ID: 6686
 
 </details>
@@ -1720,6 +1866,7 @@
 - Country: GLOBAL (domain)
 - External program handle: intechopen
 - External program ID: 4710
+- Offers rewards: no
 - Team ID: 8766
 
 </details>
@@ -1732,6 +1879,7 @@
 - Country: GLOBAL (domain)
 - External program handle: integra
 - External program ID: 8081
+- Offers rewards: no
 - Team ID: 47285
 
 </details>
@@ -1744,6 +1892,7 @@
 - Country: GLOBAL (domain)
 - External program handle: integrated_company_page
 - External program ID: 7474
+- Offers rewards: no
 - Team ID: 13211
 
 </details>
@@ -1756,6 +1905,7 @@
 - Country: GLOBAL (domain)
 - External program handle: integrated_dental_marketi
 - External program ID: 6646
+- Offers rewards: no
 - Team ID: 11877
 
 </details>
@@ -1768,6 +1918,7 @@
 - Country: GLOBAL (domain)
 - External program handle: integrated_dna_technologi
 - External program ID: 4445
+- Offers rewards: no
 - Team ID: 8389
 
 </details>
@@ -1780,6 +1931,7 @@
 - Country: AU (domain)
 - External program handle: integrative_medical_clini
 - External program ID: 7523
+- Offers rewards: no
 - Team ID: 13306
 
 </details>
@@ -1792,6 +1944,7 @@
 - Country: GLOBAL (domain)
 - External program handle: teginvestors
 - External program ID: 2931
+- Offers rewards: no
 - Team ID: 5833
 
 </details>
@@ -1804,6 +1957,7 @@
 - Country: GLOBAL (domain)
 - External program handle: intellor_group
 - External program ID: 4824
+- Offers rewards: no
 - Team ID: 8940
 
 </details>
@@ -1816,6 +1970,7 @@
 - Country: RU (domain)
 - External program handle: interrao
 - External program ID: 2932
+- Offers rewards: no
 - Team ID: 5834
 
 </details>
@@ -1828,6 +1983,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ibkr
 - External program ID: 2933
+- Offers rewards: no
 - Team ID: 5835
 
 </details>
@@ -1840,6 +1996,7 @@
 - Country: NL (domain)
 - External program handle: intercept
 - External program ID: 7212
+- Offers rewards: no
 - Team ID: 12805
 
 </details>
@@ -1854,6 +2011,7 @@
 - Country: GLOBAL (domain)
 - External program handle: intercom
 - External program ID: 4074
+- Offers rewards: no
 - Team ID: 7698
 
 </details>
@@ -1866,6 +2024,7 @@
 - Country: GLOBAL (domain)
 - External program handle: interest_com
 - External program ID: 5358
+- Offers rewards: no
 - Team ID: 9889
 
 </details>
@@ -1878,6 +2037,7 @@
 - Country: RU (domain)
 - External program handle: interfax_ru
 - External program ID: 6240
+- Offers rewards: no
 - Team ID: 11405
 
 </details>
@@ -1890,6 +2050,7 @@
 - Country: PL (domain)
 - External program handle: interia_pl
 - External program ID: 6067
+- Offers rewards: no
 - Team ID: 11231
 
 </details>
@@ -1902,6 +2063,7 @@
 - Country: GLOBAL (domain)
 - External program handle: intermaps_ag
 - External program ID: 4793
+- Offers rewards: no
 - Team ID: 8896
 
 </details>
@@ -1916,6 +2078,7 @@
 - Country: GLOBAL (domain)
 - External program handle: intermedia
 - External program ID: 8125
+- Offers rewards: no
 - Team ID: 49257
 
 </details>
@@ -1929,6 +2092,7 @@
 - Org type: government
 - External program handle: internal_revenue_service
 - External program ID: 7309
+- Offers rewards: no
 - Team ID: 12966
 
 </details>
@@ -1941,6 +2105,7 @@
 - Country: GLOBAL (domain)
 - External program handle: internap
 - External program ID: 5066
+- Offers rewards: no
 - Team ID: 9387
 
 </details>
@@ -1953,6 +2118,7 @@
 - Country: GLOBAL (domain)
 - External program handle: internationalairlinesgr
 - External program ID: 2935
+- Offers rewards: no
 - Team ID: 5837
 
 </details>
@@ -1965,6 +2131,7 @@
 - Country: GLOBAL (domain)
 - External program handle: international_bureau_of_w
 - External program ID: 5999
+- Offers rewards: no
 - Team ID: 11147
 
 </details>
@@ -1977,6 +2144,7 @@
 - Country: GLOBAL (domain)
 - External program handle: international_cricket_cou
 - External program ID: 6437
+- Offers rewards: no
 - Team ID: 11611
 
 </details>
@@ -1989,6 +2157,7 @@
 - Country: GLOBAL (domain)
 - External program handle: international_information
 - External program ID: 6640
+- Offers rewards: no
 - Team ID: 11862
 
 </details>
@@ -2001,6 +2170,7 @@
 - Country: GLOBAL (domain)
 - External program handle: internationalpaper
 - External program ID: 2936
+- Offers rewards: no
 - Team ID: 5838
 
 </details>
@@ -2013,6 +2183,7 @@
 - Country: GLOBAL (domain)
 - External program handle: internations
 - External program ID: 7723
+- Offers rewards: no
 - Team ID: 13743
 
 </details>
@@ -2025,6 +2196,7 @@
 - Country: GLOBAL (domain)
 - External program handle: internet_archive
 - External program ID: 6033
+- Offers rewards: no
 - Team ID: 11197
 
 </details>
@@ -2037,6 +2209,7 @@
 - Country: GLOBAL (domain)
 - External program handle: internet_org
 - External program ID: 6740
+- Offers rewards: no
 - Team ID: 12061
 
 </details>
@@ -2049,6 +2222,7 @@
 - Country: GLOBAL (domain)
 - External program handle: interpublicipg
 - External program ID: 2937
+- Offers rewards: no
 - Team ID: 5839
 
 </details>
@@ -2061,6 +2235,7 @@
 - Country: GLOBAL (domain)
 - External program handle: interreg_nwe
 - External program ID: 7245
+- Offers rewards: no
 - Team ID: 12856
 
 </details>
@@ -2073,6 +2248,7 @@
 - Country: GLOBAL (domain)
 - External program handle: intersystems
 - External program ID: 6893
+- Offers rewards: no
 - Team ID: 12329
 
 </details>
@@ -2085,6 +2261,7 @@
 - Country: GLOBAL (domain)
 - External program handle: intesasphelp
 - External program ID: 2938
+- Offers rewards: no
 - Team ID: 5840
 
 </details>
@@ -2097,6 +2274,7 @@
 - Country: GLOBAL (domain)
 - External program handle: intouchco
 - External program ID: 3918
+- Offers rewards: no
 - Team ID: 7345
 
 </details>
@@ -2108,6 +2286,7 @@
 - Country: GLOBAL (domain)
 - External program handle: intsig_android
 - External program ID: 8061
+- Offers rewards: no
 - Team ID: 43578
 
 </details>
@@ -2120,6 +2299,7 @@
 - Country: GB (domain)
 - External program handle: 2947445
 - External program ID: 2939
+- Offers rewards: no
 - Team ID: 5841
 
 </details>
@@ -2132,6 +2312,7 @@
 - Country: GLOBAL (domain)
 - External program handle: davincisurgery
 - External program ID: 2941
+- Offers rewards: no
 - Team ID: 5843
 
 </details>
@@ -2144,6 +2325,7 @@
 - Country: GLOBAL (domain)
 - External program handle: inventec
 - External program ID: 2942
+- Offers rewards: no
 - Team ID: 5844
 
 </details>
@@ -2156,6 +2338,7 @@
 - Country: GLOBAL (domain)
 - External program handle: invescocanada
 - External program ID: 2943
+- Offers rewards: no
 - Team ID: 5845
 
 </details>
@@ -2168,6 +2351,7 @@
 - Country: GB (domain)
 - External program handle: investectreasury
 - External program ID: 2944
+- Offers rewards: no
 - Team ID: 5846
 
 </details>
@@ -2179,6 +2363,7 @@
 - Country: GLOBAL (domain)
 - External program handle: investingdotcom
 - External program ID: 7905
+- Offers rewards: no
 - Team ID: 28805
 
 </details>
@@ -2191,6 +2376,7 @@
 - Country: SE (domain)
 - External program handle: investmentabkinnevik
 - External program ID: 2945
+- Offers rewards: no
 - Team ID: 5847
 
 </details>
@@ -2203,6 +2389,7 @@
 - Country: GLOBAL (domain)
 - External program handle: investorab
 - External program ID: 2946
+- Offers rewards: no
 - Team ID: 5848
 
 </details>
@@ -2215,6 +2402,7 @@
 - Country: GLOBAL (domain)
 - External program handle: invision-4
 - External program ID: 4371
+- Offers rewards: no
 - Team ID: 8266
 
 </details>
@@ -2227,6 +2415,7 @@
 - Country: GLOBAL (domain)
 - External program handle: invision_power_services
 - External program ID: 5031
+- Offers rewards: no
 - Team ID: 9323
 
 </details>
@@ -2239,6 +2428,7 @@
 - Country: GLOBAL (domain)
 - External program handle: invision-com
 - External program ID: 4370
+- Offers rewards: no
 - Team ID: 8265
 
 </details>
@@ -2251,6 +2441,7 @@
 - Country: GLOBAL (domain)
 - External program handle: invoca
 - External program ID: 5948
+- Offers rewards: no
 - Team ID: 11051
 
 </details>
@@ -2263,6 +2454,7 @@
 - Country: MA (domain)
 - External program handle: inwi
 - External program ID: 4132
+- Offers rewards: no
 - Team ID: 7881
 
 </details>
@@ -2277,6 +2469,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ioactivesecurity
 - External program ID: 5458
+- Offers rewards: no
 - Team ID: 10065
 
 </details>
@@ -2289,6 +2482,7 @@
 - Country: GLOBAL (domain)
 - External program handle: pancenturyedibleoilss
 - External program ID: 2947
+- Offers rewards: no
 - Team ID: 5849
 
 </details>
@@ -2301,6 +2495,7 @@
 - Country: PT (domain)
 - External program handle: iol_noticias
 - External program ID: 4749
+- Offers rewards: no
 - Team ID: 8841
 
 </details>
@@ -2312,6 +2507,7 @@
 - Country: GLOBAL (domain)
 - External program handle: iovlabs
 - External program ID: 8234
+- Offers rewards: no
 - Team ID: 82244
 
 </details>
@@ -2324,6 +2520,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ipage
 - External program ID: 7270
+- Offers rewards: no
 - Team ID: 12898
 
 </details>
@@ -2336,6 +2533,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ipass
 - External program ID: 5349
+- Offers rewards: no
 - Team ID: 9875
 
 </details>
@@ -2348,6 +2546,7 @@
 - Country: PT (domain)
 - External program handle: ipb
 - External program ID: 7715
+- Offers rewards: no
 - Team ID: 13727
 
 </details>
@@ -2360,6 +2559,7 @@
 - Country: TW (domain)
 - External program handle: ipeen
 - External program ID: 6211
+- Offers rewards: no
 - Team ID: 11375
 
 </details>
@@ -2372,6 +2572,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ipower
 - External program ID: 7273
+- Offers rewards: no
 - Team ID: 12901
 
 </details>
@@ -2384,6 +2585,7 @@
 - Country: GLOBAL (domain)
 - External program handle: iqiyi
 - External program ID: 7123
+- Offers rewards: no
 - Team ID: 12670
 
 </details>
@@ -2396,6 +2598,7 @@
 - Country: GLOBAL (domain)
 - External program handle: irisbg
 - External program ID: 5411
+- Offers rewards: no
 - Team ID: 9982
 
 </details>
@@ -2408,6 +2611,7 @@
 - Country: JP (domain)
 - External program handle: imhds
 - External program ID: 3919
+- Offers rewards: no
 - Team ID: 7346
 
 </details>
@@ -2420,6 +2624,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ispsystem
 - External program ID: 4817
+- Offers rewards: no
 - Team ID: 8932
 
 </details>
@@ -2432,6 +2637,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cheryquantumautocol
 - External program ID: 2948
+- Offers rewards: no
 - Team ID: 5850
 
 </details>
@@ -2444,6 +2650,7 @@
 - Country: GLOBAL (domain)
 - External program handle: issworld
 - External program ID: 2949
+- Offers rewards: no
 - Team ID: 5851
 
 </details>
@@ -2458,7 +2665,9 @@
 - Country: GLOBAL (domain)
 - External program handle: issuu
 - External program ID: 6618
+- Offers rewards: no
 - Team ID: 11815
+- Thanks URL: https://issuu.com/responsible-disclosure#HallOfFame
 
 </details>
 
@@ -2470,6 +2679,7 @@
 - Country: GLOBAL (domain)
 - External program handle: istockphoto
 - External program ID: 4140
+- Offers rewards: no
 - Team ID: 7895
 
 </details>
@@ -2482,6 +2692,7 @@
 - Country: GLOBAL (domain)
 - External program handle: istyle
 - External program ID: 4245
+- Offers rewards: no
 - Team ID: 8084
 
 </details>
@@ -2494,6 +2705,7 @@
 - Country: JP (domain)
 - External program handle: isuzumotorsltd
 - External program ID: 2950
+- Offers rewards: no
 - Team ID: 5852
 
 </details>
@@ -2506,6 +2718,7 @@
 - Country: IT (domain)
 - External program handle: italiaonline
 - External program ID: 8187
+- Offers rewards: no
 - Team ID: 54786
 
 </details>
@@ -2518,6 +2731,7 @@
 - Country: BR (domain)
 - External program handle: itasa
 - External program ID: 2951
+- Offers rewards: no
 - Team ID: 5853
 
 </details>
@@ -2530,6 +2744,7 @@
 - Country: GLOBAL (domain)
 - External program handle: itccorpcom
 - External program ID: 2953
+- Offers rewards: no
 - Team ID: 5855
 
 </details>
@@ -2542,6 +2757,7 @@
 - Country: JP (domain)
 - External program handle: itochucorp
 - External program ID: 2954
+- Offers rewards: no
 - Team ID: 5856
 
 </details>
@@ -2554,6 +2770,7 @@
 - Country: RU (domain)
 - External program handle: itprotect
 - External program ID: 4791
+- Offers rewards: no
 - Team ID: 8894
 
 </details>
@@ -2568,6 +2785,7 @@
 - Country: AU (domain)
 - External program handle: itrp
 - External program ID: 37
+- Offers rewards: no
 - Team ID: 1855
 
 </details>
@@ -2580,6 +2798,7 @@
 - Country: GLOBAL (domain)
 - External program handle: itu
 - External program ID: 7328
+- Offers rewards: no
 - Team ID: 12986
 
 </details>
@@ -2592,6 +2811,7 @@
 - Country: GLOBAL (domain)
 - External program handle: itv
 - External program ID: 2955
+- Offers rewards: no
 - Team ID: 5857
 
 </details>
@@ -2605,6 +2825,7 @@
 - Org type: education
 - External program handle: iupui
 - External program ID: 4591
+- Offers rewards: no
 - Team ID: 8592
 
 </details>
@@ -2617,6 +2838,7 @@
 - Country: GLOBAL (domain)
 - External program handle: iurd
 - External program ID: 4911
+- Offers rewards: no
 - Team ID: 9112
 
 </details>
@@ -2630,6 +2852,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ivanti
 - External program ID: 8174
+- Offers rewards: yes
 - Team ID: 49412
 
 </details>
@@ -2642,6 +2865,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ivao
 - External program ID: 5165
+- Offers rewards: no
 - Team ID: 9551
 
 </details>
@@ -2656,7 +2880,9 @@
 - Country: GLOBAL (domain)
 - External program handle: iwantmyname
 - External program ID: 60
+- Offers rewards: no
 - Team ID: 1876
+- Thanks URL: https://bugcrowd.com/iwantmyname/hall-of-fame
 
 </details>
 
@@ -2668,6 +2894,7 @@
 - Country: GLOBAL (domain)
 - External program handle: iweb-technologies
 - External program ID: 5605
+- Offers rewards: no
 - Team ID: 10321
 
 </details>
@@ -2680,6 +2907,7 @@
 - Country: JP (domain)
 - External program handle: iyobank
 - External program ID: 3920
+- Offers rewards: no
 - Team ID: 7347
 
 </details>
@@ -2692,6 +2920,7 @@
 - Country: IN (domain)
 - External program handle: iyogi
 - External program ID: 5086
+- Offers rewards: no
 - Team ID: 9418
 
 </details>
@@ -2704,6 +2933,7 @@
 - Country: GLOBAL (domain)
 - External program handle: izettle
 - External program ID: 7056
+- Offers rewards: no
 - Team ID: 12549
 
 </details>

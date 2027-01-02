@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **26 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **26 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>X-Ways Software</strong> · unverified external ref</summary>
@@ -13,6 +13,7 @@
 - Country: GLOBAL (domain)
 - External program handle: x-ways_software
 - External program ID: 5062
+- Offers rewards: no
 - Team ID: 9380
 
 </details>
@@ -25,6 +26,7 @@
 - Country: RU (domain)
 - External program handle: x5retailservice
 - External program ID: 3740
+- Offers rewards: no
 - Team ID: 6642
 
 </details>
@@ -37,6 +39,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xapo-old
 - External program ID: 4324
+- Offers rewards: no
 - Team ID: 8207
 
 </details>
@@ -49,6 +52,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xbox
 - External program ID: 4622
+- Offers rewards: no
 - Team ID: 8644
 
 </details>
@@ -61,6 +65,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xcelenergymn
 - External program ID: 3741
+- Offers rewards: no
 - Team ID: 6643
 
 </details>
@@ -76,6 +81,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xen
 - External program ID: 40
+- Offers rewards: no
 - Team ID: 1858
 
 </details>
@@ -87,6 +93,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xender
 - External program ID: 8032
+- Offers rewards: no
 - Team ID: 42712
 
 </details>
@@ -100,6 +107,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xeroxcorp
 - External program ID: 3742
+- Offers rewards: no
 - Team ID: 6644
 
 </details>
@@ -112,6 +120,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xfinity_store
 - External program ID: 7075
+- Offers rewards: no
 - Team ID: 12580
 
 </details>
@@ -124,6 +133,7 @@
 - Country: MX (domain)
 - External program handle: xhtot-fm
 - External program ID: 6557
+- Offers rewards: no
 - Team ID: 11731
 
 </details>
@@ -136,6 +146,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xiamenc26dmetalscolt
 - External program ID: 3744
+- Offers rewards: no
 - Team ID: 6646
 
 </details>
@@ -148,6 +159,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xilinxinc
 - External program ID: 3745
+- Offers rewards: no
 - Team ID: 6647
 
 </details>
@@ -160,6 +172,7 @@
 - Country: CN (domain)
 - External program handle: xinhua_news_agency
 - External program ID: 6672
+- Offers rewards: no
 - Team ID: 11936
 
 </details>
@@ -172,6 +185,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xinhuanet
 - External program ID: 6030
+- Offers rewards: no
 - Team ID: 11194
 
 </details>
@@ -184,6 +198,7 @@
 - Country: IN (domain)
 - External program handle: xiphias
 - External program ID: 5404
+- Offers rewards: no
 - Team ID: 9963
 
 </details>
@@ -197,6 +212,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xively_by_logmein
 - External program ID: 7564
+- Offers rewards: no
 - Team ID: 13385
 
 </details>
@@ -209,6 +225,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xkcd_comic
 - External program ID: 6749
+- Offers rewards: no
 - Team ID: 12075
 
 </details>
@@ -221,6 +238,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xlcapitalassuranceinc
 - External program ID: 3746
+- Offers rewards: no
 - Team ID: 6648
 
 </details>
@@ -233,6 +251,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xlhost
 - External program ID: 4990
+- Offers rewards: no
 - Team ID: 9228
 
 </details>
@@ -247,6 +266,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xmarks
 - External program ID: 142
+- Offers rewards: no
 - Team ID: 1951
 
 </details>
@@ -259,6 +279,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xmovo_group
 - External program ID: 5520
+- Offers rewards: no
 - Team ID: 10189
 
 </details>
@@ -271,6 +292,7 @@
 - Country: IN (domain)
 - External program handle: xolo-1
 - External program ID: 4144
+- Offers rewards: no
 - Team ID: 7901
 
 </details>
@@ -283,6 +305,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xoom-1
 - External program ID: 5285
+- Offers rewards: no
 - Team ID: 9770
 
 </details>
@@ -295,6 +318,7 @@
 - Country: NL (domain)
 - External program handle: xs4all
 - External program ID: 4683
+- Offers rewards: no
 - Team ID: 8727
 
 </details>
@@ -307,6 +331,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xsplit
 - External program ID: 4627
+- Offers rewards: no
 - Team ID: 8650
 
 </details>
@@ -319,6 +344,7 @@
 - Country: GLOBAL (domain)
 - External program handle: xssposed
 - External program ID: 5851
+- Offers rewards: no
 - Team ID: 10864
 
 </details>

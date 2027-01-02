@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **49 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **49 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>Z8Games</strong> · unverified external ref</summary>
@@ -13,6 +13,7 @@
 - Country: GLOBAL (domain)
 - External program handle: z8games
 - External program ID: 7469
+- Offers rewards: no
 - Team ID: 13206
 
 </details>
@@ -25,6 +26,7 @@
 - Country: RU (domain)
 - External program handle: za_rulem
 - External program ID: 4620
+- Offers rewards: no
 - Team ID: 8642
 
 </details>
@@ -37,6 +39,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zain
 - External program ID: 3755
+- Offers rewards: no
 - Team ID: 6657
 
 </details>
@@ -48,6 +51,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zakeh
 - External program ID: 8041
+- Offers rewards: no
 - Team ID: 42931
 
 </details>
@@ -62,7 +66,9 @@
 - Country: GLOBAL (domain)
 - External program handle: zalogroup
 - External program ID: 8160
+- Offers rewards: no
 - Team ID: 52389
+- Thanks URL: https://zalo.me/security.html
 
 </details>
 
@@ -74,6 +80,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zamzar
 - External program ID: 6721
+- Offers rewards: no
 - Team ID: 12031
 
 </details>
@@ -88,7 +95,9 @@
 - Country: GLOBAL (domain)
 - External program handle: zapier-old
 - External program ID: 5824
+- Offers rewards: yes
 - Team ID: 10806
+- Thanks URL: https://zapier.com/engineering/bug-bounty-program/
 
 </details>
 
@@ -100,6 +109,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zarig
 - External program ID: 5966
+- Offers rewards: no
 - Team ID: 11084
 
 </details>
@@ -112,6 +122,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zebpay
 - External program ID: 7140
+- Offers rewards: no
 - Team ID: 12705
 
 </details>
@@ -124,6 +135,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zedge
 - External program ID: 6439
+- Offers rewards: no
 - Team ID: 11613
 
 </details>
@@ -136,6 +148,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zedo
 - External program ID: 6105
+- Offers rewards: no
 - Team ID: 11269
 
 </details>
@@ -148,6 +161,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zello
 - External program ID: 7671
+- Offers rewards: no
 - Team ID: 13658
 
 </details>
@@ -160,6 +174,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zenedge-2
 - External program ID: 7557
+- Offers rewards: no
 - Team ID: 13365
 
 </details>
@@ -172,6 +187,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zengine
 - External program ID: 7605
+- Offers rewards: no
 - Team ID: 13459
 
 </details>
@@ -184,6 +200,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zenler
 - External program ID: 7459
+- Offers rewards: no
 - Team ID: 13183
 
 </details>
@@ -196,6 +213,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zenmate
 - External program ID: 6004
+- Offers rewards: no
 - Team ID: 11153
 
 </details>
@@ -208,6 +226,7 @@
 - Country: IN (domain)
 - External program handle: zepo
 - External program ID: 5907
+- Offers rewards: no
 - Team ID: 10968
 
 </details>
@@ -220,6 +239,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zero_motorcycles
 - External program ID: 7955
+- Offers rewards: no
 - Team ID: 35272
 
 </details>
@@ -234,6 +254,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zerocopter
 - External program ID: 5994
+- Offers rewards: no
 - Team ID: 11137
 
 </details>
@@ -246,6 +267,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zespol_szkol_ogolnoksztal
 - External program ID: 7533
+- Offers rewards: no
 - Team ID: 13320
 
 </details>
@@ -258,6 +280,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zetaboards
 - External program ID: 6481
+- Offers rewards: no
 - Team ID: 11655
 
 </details>
@@ -273,6 +296,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zetetic
 - External program ID: 244
+- Offers rewards: no
 - Team ID: 2046
 
 </details>
@@ -285,6 +309,7 @@
 - Country: CN (domain)
 - External program handle: zhejiangzhenengelectric
 - External program ID: 3756
+- Offers rewards: no
 - Team ID: 6658
 
 </details>
@@ -297,6 +322,7 @@
 - Country: CN (domain)
 - External program handle: zijinmininggroup
 - External program ID: 3757
+- Offers rewards: no
 - Team ID: 6659
 
 </details>
@@ -309,6 +335,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zillion-io
 - External program ID: 7065
+- Offers rewards: no
 - Team ID: 12564
 
 </details>
@@ -324,7 +351,9 @@
 - Country: GLOBAL (domain)
 - External program handle: zimbra
 - External program ID: 111
+- Offers rewards: no
 - Team ID: 1921
+- Thanks URL: http://www.zimbra.com/security/
 
 </details>
 
@@ -336,6 +365,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zimmer
 - External program ID: 3758
+- Offers rewards: no
 - Team ID: 6660
 
 </details>
@@ -348,6 +378,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zbcrecruiting
 - External program ID: 3759
+- Offers rewards: no
 - Team ID: 6661
 
 </details>
@@ -360,6 +391,7 @@
 - Country: GB (domain)
 - External program handle: zipcar_uk
 - External program ID: 5894
+- Offers rewards: no
 - Team ID: 10947
 
 </details>
@@ -372,6 +404,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zirmed
 - External program ID: 5848
+- Offers rewards: no
 - Team ID: 10860
 
 </details>
@@ -384,6 +417,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zocdoc
 - External program ID: 4762
+- Offers rewards: no
 - Team ID: 8859
 
 </details>
@@ -396,6 +430,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zodiacaero
 - External program ID: 3760
+- Offers rewards: no
 - Team ID: 6662
 
 </details>
@@ -408,6 +443,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zoetis
 - External program ID: 3761
+- Offers rewards: no
 - Team ID: 6663
 
 </details>
@@ -419,6 +455,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zoetop
 - External program ID: 8006
+- Offers rewards: no
 - Team ID: 42349
 
 </details>
@@ -433,6 +470,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zoho
 - External program ID: 5021
+- Offers rewards: no
 - Team ID: 9278
 
 </details>
@@ -445,6 +483,7 @@
 - Country: AR (domain)
 - External program handle: zonajobs
 - External program ID: 7144
+- Offers rewards: no
 - Team ID: 12711
 
 </details>
@@ -457,6 +496,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zone-h
 - External program ID: 5090
+- Offers rewards: no
 - Team ID: 9423
 
 </details>
@@ -469,6 +509,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zonesty
 - External program ID: 4419
+- Offers rewards: no
 - Team ID: 8339
 
 </details>
@@ -481,6 +522,7 @@
 - Country: NL (domain)
 - External program handle: zonnehuisgroep_ijssel-vec
 - External program ID: 7213
+- Offers rewards: no
 - Team ID: 12806
 
 </details>
@@ -493,6 +535,7 @@
 - Country: IL (domain)
 - External program handle: zoological_center_tel_avi
 - External program ID: 6849
+- Offers rewards: no
 - Team ID: 12231
 
 </details>
@@ -507,6 +550,7 @@
 - Country: US (domain)
 - External program handle: zoom-private
 - External program ID: 8039
+- Offers rewards: yes
 - Team ID: 41287
 
 </details>
@@ -520,6 +564,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zoominfo
 - External program ID: 5582
+- Offers rewards: yes
 - Team ID: 10278
 
 </details>
@@ -532,6 +577,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zoomlionspecialtyvehicl
 - External program ID: 3762
+- Offers rewards: no
 - Team ID: 6664
 
 </details>
@@ -544,6 +590,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zopdy
 - External program ID: 5574
+- Offers rewards: no
 - Team ID: 10270
 
 </details>
@@ -557,7 +604,9 @@
 - Country: CN (domain)
 - External program handle: zte
 - External program ID: 3763
+- Offers rewards: yes
 - Team ID: 6665
+- Thanks URL: https://www.zte.com.cn/global/about/citizenship/Product-Security/ZTE-PSIRT/bounty-bulletins
 
 </details>
 
@@ -569,6 +618,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zulily
 - External program ID: 5184
+- Offers rewards: no
 - Team ID: 9579
 
 </details>
@@ -581,6 +631,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zunior
 - External program ID: 4897
+- Offers rewards: no
 - Team ID: 9088
 
 </details>
@@ -593,6 +644,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zuora
 - External program ID: 4560
+- Offers rewards: no
 - Team ID: 8551
 
 </details>
@@ -606,6 +658,7 @@
 - Country: GLOBAL (domain)
 - External program handle: zyxel
 - External program ID: 3797
+- Offers rewards: no
 - Team ID: 7006
 
 </details>

@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **49 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **49 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>Y Combinator</strong> · unverified external ref</summary>
@@ -13,6 +13,7 @@
 - Country: GLOBAL (domain)
 - External program handle: y-combinator
 - External program ID: 4733
+- Offers rewards: no
 - Team ID: 8821
 
 </details>
@@ -25,6 +26,7 @@
 - Country: RU (domain)
 - External program handle: ya62_ru
 - External program ID: 4155
+- Offers rewards: no
 - Team ID: 7921
 
 </details>
@@ -39,6 +41,7 @@
 - Country: JP (domain)
 - External program handle: yahoo-japan
 - External program ID: 4665
+- Offers rewards: no
 - Team ID: 8706
 
 </details>
@@ -51,6 +54,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yallakora
 - External program ID: 7314
+- Offers rewards: no
 - Team ID: 12971
 
 </details>
@@ -63,6 +67,7 @@
 - Country: JP (domain)
 - External program handle: yamadadenki
 - External program ID: 4024
+- Offers rewards: no
 - Team ID: 7451
 
 </details>
@@ -75,6 +80,7 @@
 - Country: JP (domain)
 - External program handle: ymfg
 - External program ID: 4025
+- Offers rewards: no
 - Team ID: 7452
 
 </details>
@@ -87,6 +93,7 @@
 - Country: JP (domain)
 - External program handle: yamahamotor
 - External program ID: 4026
+- Offers rewards: no
 - Team ID: 7453
 
 </details>
@@ -99,6 +106,7 @@
 - Country: JP (domain)
 - External program handle: yamanashibank
 - External program ID: 4027
+- Offers rewards: no
 - Team ID: 7454
 
 </details>
@@ -111,6 +119,7 @@
 - Country: JP (domain)
 - External program handle: chukongshippingdevelop
 - External program ID: 3747
+- Offers rewards: no
 - Team ID: 6649
 
 </details>
@@ -126,6 +135,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yammer
 - External program ID: 186
+- Offers rewards: yes
 - Team ID: 1993
 
 </details>
@@ -138,6 +148,7 @@
 - Country: CN (domain)
 - External program handle: yanzhoucoalminingcolt
 - External program ID: 3748
+- Offers rewards: no
 - Team ID: 6650
 
 </details>
@@ -152,7 +163,9 @@
 - Country: RU (domain)
 - External program handle: yandex
 - External program ID: 312
+- Offers rewards: yes
 - Team ID: 3146
+- Thanks URL: https://yandex.ru/bugbounty/hall-of-fame/
 
 </details>
 
@@ -164,6 +177,7 @@
 - Country: CN (domain)
 - External program handle: ymjt
 - External program ID: 4028
+- Offers rewards: no
 - Team ID: 7455
 
 </details>
@@ -176,6 +190,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yaolan_com
 - External program ID: 6072
+- Offers rewards: no
 - Team ID: 11236
 
 </details>
@@ -188,6 +203,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yaplakal_com
 - External program ID: 6114
+- Offers rewards: no
 - Team ID: 11278
 
 </details>
@@ -200,6 +216,7 @@
 - Country: TR (domain)
 - External program handle: yap_kredi
 - External program ID: 4810
+- Offers rewards: no
 - Team ID: 8921
 
 </details>
@@ -212,6 +229,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yara
 - External program ID: 3749
+- Offers rewards: no
 - Team ID: 6651
 
 </details>
@@ -224,6 +242,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yarooms
 - External program ID: 7025
+- Offers rewards: no
 - Team ID: 12504
 
 </details>
@@ -238,7 +257,9 @@
 - Country: GLOBAL (domain)
 - External program handle: yatra_com
 - External program ID: 6169
+- Offers rewards: yes
 - Team ID: 11333
+- Thanks URL: https://www.yatra.com/online/bug-wall-of-fame
 
 </details>
 
@@ -250,6 +271,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yellow_circle
 - External program ID: 4966
+- Offers rewards: no
 - Team ID: 9201
 
 </details>
@@ -262,6 +284,7 @@
 - Country: NL (domain)
 - External program handle: yellowbrick
 - External program ID: 7424
+- Offers rewards: no
 - Team ID: 13130
 
 </details>
@@ -274,6 +297,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yenibiris_com
 - External program ID: 6350
+- Offers rewards: no
 - Team ID: 11524
 
 </details>
@@ -288,7 +312,9 @@
 - Country: GLOBAL (domain)
 - External program handle: yesware
 - External program ID: 7335
+- Offers rewards: no
 - Team ID: 13007
+- Thanks URL: http://www.yesware.com/security/
 
 </details>
 
@@ -300,6 +326,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yieldbot
 - External program ID: 4171
+- Offers rewards: no
 - Team ID: 7948
 
 </details>
@@ -312,6 +339,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yiligroup
 - External program ID: 3750
+- Offers rewards: no
 - Team ID: 6652
 
 </details>
@@ -324,6 +352,7 @@
 - Country: IL (domain)
 - External program handle: ynet
 - External program ID: 7455
+- Offers rewards: no
 - Team ID: 13179
 
 </details>
@@ -336,6 +365,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yo-com
 - External program ID: 4717
+- Offers rewards: no
 - Team ID: 8775
 
 </details>
@@ -348,6 +378,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yogaglo
 - External program ID: 5109
+- Offers rewards: no
 - Team ID: 9466
 
 </details>
@@ -360,6 +391,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yoka_com
 - External program ID: 6062
+- Offers rewards: no
 - Team ID: 11226
 
 </details>
@@ -372,6 +404,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yokogawa
 - External program ID: 5204
+- Offers rewards: no
 - Team ID: 9624
 
 </details>
@@ -384,6 +417,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yonder
 - External program ID: 5415
+- Offers rewards: no
 - Team ID: 9993
 
 </details>
@@ -396,6 +430,7 @@
 - Country: GLOBAL (domain)
 - External program handle: youcaring
 - External program ID: 6980
+- Offers rewards: no
 - Team ID: 12453
 
 </details>
@@ -408,6 +443,7 @@
 - Country: GLOBAL (domain)
 - External program handle: youjizz_com
 - External program ID: 4787
+- Offers rewards: no
 - Team ID: 8890
 
 </details>
@@ -420,6 +456,7 @@
 - Country: GLOBAL (domain)
 - External program handle: youku_tudou
 - External program ID: 6023
+- Offers rewards: no
 - Team ID: 11187
 
 </details>
@@ -432,6 +469,7 @@
 - Country: GLOBAL (domain)
 - External program handle: youm7
 - External program ID: 6860
+- Offers rewards: no
 - Team ID: 12248
 
 </details>
@@ -444,6 +482,7 @@
 - Country: GLOBAL (domain)
 - External program handle: young_skilled
 - External program ID: 5763
+- Offers rewards: no
 - Team ID: 10659
 
 </details>
@@ -456,6 +495,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yourstory
 - External program ID: 5583
+- Offers rewards: no
 - Team ID: 10279
 
 </details>
@@ -470,7 +510,9 @@
 - Country: GLOBAL (domain)
 - External program handle: youtube
 - External program ID: 220
+- Offers rewards: yes
 - Team ID: 2024
+- Thanks URL: http://www.google.com/about/appsecurity/hall-of-fame/
 
 </details>
 
@@ -482,6 +524,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yoxtel
 - External program ID: 4901
+- Offers rewards: no
 - Team ID: 9095
 
 </details>
@@ -494,6 +537,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yrc_freight
 - External program ID: 7325
+- Offers rewards: no
 - Team ID: 12983
 
 </details>
@@ -506,6 +550,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yuantasecurities
 - External program ID: 3751
+- Offers rewards: no
 - Team ID: 6653
 
 </details>
@@ -518,6 +563,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yudu_media
 - External program ID: 6499
+- Offers rewards: no
 - Team ID: 11673
 
 </details>
@@ -530,6 +576,7 @@
 - Country: JP (domain)
 - External program handle: yuehecha
 - External program ID: 6235
+- Offers rewards: no
 - Team ID: 11400
 
 </details>
@@ -542,6 +589,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yuexiuproperty
 - External program ID: 4029
+- Offers rewards: no
 - Team ID: 7456
 
 </details>
@@ -554,6 +602,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yulplay
 - External program ID: 4273
+- Offers rewards: no
 - Team ID: 8147
 
 </details>
@@ -566,6 +615,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yumbrands
 - External program ID: 3752
+- Offers rewards: no
 - Team ID: 6654
 
 </details>
@@ -578,6 +628,7 @@
 - Country: CN (domain)
 - External program handle: yunnanbaiyaogroupcolt
 - External program ID: 3753
+- Offers rewards: no
 - Team ID: 6655
 
 </details>
@@ -590,6 +641,7 @@
 - Country: CN (domain)
 - External program handle: yunnanyuntianhuacoltd
 - External program ID: 3754
+- Offers rewards: no
 - Team ID: 6656
 
 </details>
@@ -602,6 +654,7 @@
 - Country: GLOBAL (domain)
 - External program handle: yurtici_lojistik
 - External program ID: 6884
+- Offers rewards: no
 - Team ID: 12297
 
 </details>

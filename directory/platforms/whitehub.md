@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md)
 
 > [!NOTE]
-> **10 public programs** synced from WhiteHub (last synced `2026-12-30`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Safe harbor is omitted when unknown. Hosted listings are not counted as hand-verified self-hosted programs.
+> **10 public programs** synced from WhiteHub (last synced `2027-01-02`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Safe harbor is omitted when unknown. Hosted listings are not counted as hand-verified self-hosted programs.
 
 <details>
 <summary><strong>Android-ZBLibrary</strong> · open · no bounty · scope 1 in / 0 out</summary>
@@ -36,13 +36,13 @@
 </details>
 
 <details>
-<summary><strong>CyStack</strong> · open · bounty 50-100 USD · scope 7 in / 14 out</summary>
+<summary><strong>CyStack</strong> · open · bounty 50-100 USD · scope 7 in / 16 out</summary>
 
 - Program: https://whitehub.net/programs/cystack
 
 **Scope & rewards**
 
-- Scope: 7 in (android: 1, desktop: 1, domain: 4, ios: 1) / 14 out (source code: 14), key `scopes["wh-cystack"]` in [platform-wide JSON snapshot](../../data/platforms/scopes/whitehub.json)
+- Scope: 7 in (android: 1, desktop: 1, domain: 4, ios: 1) / 16 out (source code: 14, web: 2), key `scopes["wh-cystack"]` in [platform-wide JSON snapshot](../../data/platforms/scopes/whitehub.json)
 - Reward: bounty 50-100 USD
 - Reward range label: Points - 100 USD
 - Reward tiers: currency: USD, points: 4, reward_max: 100, reward_min: 50, severity: Critical; currency: USD, points: 3, reward_max: 50, reward_min: 50, severity: High; points: 2, severity: Medium; points: 1, severity: Low

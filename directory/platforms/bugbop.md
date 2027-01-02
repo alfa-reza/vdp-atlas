@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md)
 
 > [!NOTE]
-> **12 public programs** synced from Bugbop (last synced `2026-12-30`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Safe harbor is omitted when unknown. Hosted listings are not counted as hand-verified self-hosted programs.
+> **12 public programs** synced from Bugbop (last synced `2027-01-02`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Safe harbor is omitted when unknown. Hosted listings are not counted as hand-verified self-hosted programs.
 
 <details>
 <summary><strong>Acquire Bug Bounty</strong> · open · no bounty · scope 2 in / 4 out</summary>
@@ -320,10 +320,10 @@
 
 - Country: GLOBAL (domain)
 - Access label: Restricted
-- Bounties paid avg: 230
-- Bounties paid count: 5
+- Bounties paid avg: 235
+- Bounties paid count: 7
 - Bounties paid currency: USD
-- Bounties paid label: 5 (avg: $230)
+- Bounties paid label: 7 (avg: $235)
 - Bounty label: $50 - $25000
 - Bounty status: cash
 - Native ID: d0caf5ea-eead-4794-9d3c-f161c4793212

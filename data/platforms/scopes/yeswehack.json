@@ -1,75 +1,107 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "platform": "yeswehack",
-  "synced_at": "2026-12-30",
+  "synced_at": "2027-01-02",
   "scopes": {
     "ywh-atg-public-bug-bounty-program": {
       "in_scope": [
         {
           "target": "*.atg.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "LOW"
         },
         {
           "target": "api.atg.se",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://apps.apple.com/se/app/atg-live/id1608156355",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "LOW"
         },
         {
           "target": "https://apps.apple.com/se/app/atg/id1434660322",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "LOW"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=se.atg.live&hl=en&gl=SE",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "LOW"
         },
         {
           "target": "iam.atg.se",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "www.atg.se",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         }
       ],
       "out_of_scope": [
         {
           "target": "fraga.atg.se (external supplier)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "hittabutik.atg.se (external supplier)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "kundo.atg.se (external supplier)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "r121.news.atg.se (external supplier)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "r122.news.atg.se (external supplier)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "r123.news.atg.se (external supplier)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "r124.news.atg.se (external supplier)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "shop.atg.se (external supplier)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "webbshop.atg.se (external supplier)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -77,67 +109,47 @@
       "in_scope": [
         {
           "target": "edge.bookbeat.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://api.bookbeat.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://apps.apple.com/se/app/bookbeat-audiobooks-e-books/id1056652614?l=en-GB",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.bookbeat.android&hl=en&pli=1",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://search-api.bookbeat.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.bookbeat.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'",
-          "type": "other"
-        }
-      ]
-    },
-    "ywh-boursobank-bug-bounty-program": {
-      "in_scope": [
-        {
-          "target": "api.boursobank.com",
-          "type": "api"
-        },
-        {
-          "target": "clients.boursobank.com",
-          "type": "web-application"
-        },
-        {
-          "target": "https://apps.apple.com/fr/app/boursobank/id425368900",
-          "type": "mobile-application-ios"
-        },
-        {
-          "target": "https://play.google.com/store/apps/details?id=com.boursorama.android.clients",
-          "type": "mobile-application-android"
-        },
-        {
-          "target": "tradingboard.boursobank.com",
-          "type": "web-application"
-        },
-        {
-          "target": "www.boursobank.com",
-          "type": "web-application"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "target": "All domains or subdomains not listed in the above list of 'Scopes'",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -145,41 +157,59 @@
       "in_scope": [
         {
           "target": "https://auth.blablacar.(fr|de|co.uk|in|es|mx|be|hr|hu|it|nl|pl|com.br|pt|ro|ru|com|tr|com.ua)",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "LOW"
         },
         {
           "target": "https://edge.blablacar.(fr|de|co.uk|in|es|mx|be|hr|hu|it|nl|pl|com.br|pt|ro|ru|com|tr|com.ua))",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "LOW"
         },
         {
           "target": "https://itunes.apple.com/fr/app/blablacar-trusted-carpooling/id341329033?l=en&mt=8",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "LOW"
         },
         {
           "target": "https://m.blablacar.(fr|de|co.uk|in|es|mx|be|hr|hu|it|nl|pl|com.br|pt|ro|ru|com|tr|com.ua)",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.comuto&hl=en",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "LOW"
         },
         {
           "target": "https://www.blablacar.(fr|de|co.uk|in|es|mx|be|hr|hu|it|nl|pl|com.br|pt|ro|ru|com|tr|com.ua)",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         }
       ],
       "out_of_scope": [
         {
           "target": "Any website that is not listed explicitly in the scope.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Finally, fraud related reports are out-of-scope if they do not exploit a security vulnerability. Therefore, fraud activity enabled by bug or incomplete business rules enforcement are out-of-scope.  However, a fraud activity enabled by a CSRF exploit for example is valid.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "However, though listed in the out-of-scope list, if you really feel that a bug will leave an impact on our platform, please come up with a convincing and working POC. If that convinces us to change our code, we will reward you with a bounty.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -187,75 +217,83 @@
       "in_scope": [
         {
           "target": "*.cyberghost.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "*.cyberghostvpn.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "Applications/Extensions under https://www.cyberghostvpn.com/download",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "HIGH"
         },
         {
           "target": "CyberGhost VPN servers",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "HIGH"
         },
         {
           "target": "cyberghost.app",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "cyberghost.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://api.cyberghostvpn.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://apps.apple.com/us/app/id583009522",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=de.mobileconcepts.cyberghost",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.cyberghostvpn.com/en_US/apps/linux-vpn",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.cyberghostvpn.com/en_US/apps/macos-vpn",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.cyberghostvpn.com/en_US/apps/windows-vpn",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'",
-          "type": "other"
-        }
-      ]
-    },
-    "ywh-cybermalveillance-gouv-fr-sensibilization-prevention-and-support-in-terms-of-cybersecurity": {
-      "in_scope": [
-        {
-          "target": "https://pprd.cybermalveillance.gouv.fr",
-          "type": "web-application"
-        }
-      ],
-      "out_of_scope": [
-        {
-          "target": "Anything that is not explicitely listed in scope section",
-          "type": "other"
-        },
-        {
-          "target": "https://www.cybermalveillance.gouv.fr",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -263,57 +301,83 @@
       "in_scope": [
         {
           "target": "https://apps.apple.com/id/app/dana/id1437123008",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=id.dana&hl=en",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "HIGH"
         },
         {
           "target": "m.dana.id",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "mgs-gw.m.dana.id",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "*.dana.id",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Dev, Test, SIT, Staging, Sandbox, Demo, and other non-production environments",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "cmsdev.dana.id",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "dm.dana.id",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "encrypt.dana.id",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "fiat.dana.id",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "techops.dana.id",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "webdev.dana.id",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "wp.dana.id",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -321,45 +385,65 @@
       "in_scope": [
         {
           "target": "*.captcha-delivery.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "api-js.datadome.co",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://bounty-fastly.datashield.co",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://bounty-nginx.datashield.co",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://bounty-nodejs.datashield.co",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "js.datadome.co",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "Client-side web vulnerabilities",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Denial of service attacks or any technique whose goal is to degrade infrastructure availability. This falls outside the scope of bot protection bypass and will not be rewarded.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Distributed attacks (scraping must be performed from a single IP at a time)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Social engineering of DataDome employees or contractors",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -367,45 +451,65 @@
       "in_scope": [
         {
           "target": "https://*.captcha-delivery.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://api-app.datadome.co/",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://api-js.datadome.co",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://api.datadome.co",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://app.datadome.co",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://auth.datadome.co",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://customer-api.datadome.co",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://datadome.co",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains not listed In-Scope",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Third-party widgets on www.datadome.co and app.datadome.co",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -413,25 +517,35 @@
       "in_scope": [
         {
           "target": "https://(navigate|engage|checkout|internal|cached-api|api).shoppingapp.decathlon.com/*",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://apps.apple.com/fr/app/decathlon-shopping/id1168607403",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.decathlon.app",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca|at|cl|co|ie|sk|mx|hu|ro|com.tr)/",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains, subdomains, apps not listed in-scope",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -439,145 +553,215 @@
       "in_scope": [
         {
           "target": "*.doctolib.(fr|de|it|com|net)",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "*.siilo.com",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "Special scenarios (see description)",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "http://play.google.com/store/apps/details?id=fr.doctolib.www",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "LOW"
         },
         {
           "target": "https://apps.apple.com/fr/app/doctolib/id925339063",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "LOW"
         },
         {
           "target": "https://apps.apple.com/ie/app/doctolib-siilo/id1083002150",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.siilo.android&hl=en",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "pro.doctolib.(fr|de|it) (see \"Free features for healthcare professionals\"))",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "www.doctolib.(fr|de|it)",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         }
       ],
       "out_of_scope": [
         {
           "target": "Any *.sslip.io, *.nip.io, AWS ELB / load-balancer hostname, or raw IPv4 / IPv6 address",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Craft CMS on www.siilo.com, plus siilo.com marketing / staging sub-domains (l.siilo.com, l-dev.siilo.com, web.siilo.com, web-dev.siilo.com, www-admin.siilo.com, mjt-dev.siilo.com, att-dev-nl.siilo.com, sandbox-nl.siilo.com, connect.siilo.com, prod-nl-web.siilo.com, connect.doctolib.com)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Look-alike, typo-squatting or expired domains not owned by Doctolib (e.g. www.dioctolib.de, doctolib.fr.evil.com, doctodketest.tk, doctolib-poc.partner-experience.com)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Note: should you discover a critical issue within an asset that falls outside the program's scope, we would appreciate it and may choose to offer a reward at our discretion.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Public GitHub repositories we do not own (such as student projects doing)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "There is no IDOR on /api/security/tanker_groups via subject_id",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Third-party assets linked from our products (e.g. login.decathlon.net, wallet.esw.esante.gouv.fr, preprod.alaxione.fr, hooks.zapier.com, cron.signitic.app, job-boards.greenhouse.io, docto.digitalstack.it, and any hospital-specific or customer-specific host)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "api.tanker.io (Accessing the tanker private key is normal functioning of the Tanker protocol)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "billing-client-logs.billing.doctolib.fr | api-external.datascience.doctolibdata.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "community.doctolib.com | .fr | .de | .it",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "developers.doctolib.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "dmp.doctolib.fr | dmp-prd-aws-*.doctolib.fr",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "doctocommit.doctolib.fr",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "doctolib-ps-ehr-downloads.s3.amazonaws.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "doctolib.atlassian.net and any *.atlassian.net path",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "doctolib.zendesk.com | siilo.zendesk.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "exceptions.doctolib.fr | .de",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "fb.doctolib.com | fb-dev.doctolib.fr",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "fm.doctolib.fr | fm.doctolib.it | voip.doctolib.de and other decommissioned / dangling Doctolib sub-domains",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "info.doctolib.com | .fr | .de | .it",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "media.doctolib.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "pro-app.doctolib.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "share.doctolib.net",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "status.doctolib.com | .fr | .it",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "store.doctolib.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "vettore.it and any related Vettore assets",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -585,13 +769,17 @@
       "in_scope": [
         {
           "target": "https://dojo-yeswehack.com/challenge-of-the-month/dojo-57",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         }
       ],
       "out_of_scope": [
         {
           "target": "Everything that's out of the scope root URL",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -599,49 +787,71 @@
       "in_scope": [
         {
           "target": "api.dmp.gouv.fr",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "auth.dmp.gouv.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://sip2.dmp.gouv.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.dmp.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.dmp.gouv.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "lps.dmp.gouv.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "lps2.dmp.gouv.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "web-mh.dmp.gouv.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "wps-cps.cv.dmp.gouv.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "wps-cps.dmp.gouv.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "All assets that are not listed in the scope section are to be considered as out of scope",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -649,133 +859,197 @@
       "in_scope": [
         {
           "target": "*.expressvpn.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "*.polymoon.it",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "*.xvservice.net",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "*.xvtest.net",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "1pw-scim.prd.iat.it.xvservice.net",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "Any Applications under https://www.expressvpn.com/latest",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "HIGH"
         },
         {
           "target": "ExpressVPN APIs",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "ExpressVPN Router",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "HIGH"
         },
         {
           "target": "ExpressVPN VPN servers",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "HIGH"
         },
         {
           "target": "TrustedServer 100,000 Bonus Award (See Program Policy for Info)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "HIGH"
         },
         {
           "target": "app.expressmailguard.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "corp.polymoon.it",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "expressvpn.jobs",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "gatekeeper.prd.iat.it.xvservice.net",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "gh-mail.expressvpn.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://api.blts.kape.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://api.dbs.kape.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://api.dts.kape.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://api.enc.kape.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://api.expressvpn.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://api.jwks.kape.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://api.pcrs.kape.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://cp.expressapisv2.net",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://github.com/expressvpn/lightway",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://github.com/expressvpn/wolfssl-rs",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://xv-cp.apis-staging.xvtest.net/",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "iat.it.xvservice.net",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "it.xvservice.net",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "networkguard.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "prd.iat.it.xvservice.net",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "vector.prd.iat.it.xvservice.net",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -783,101 +1057,149 @@
       "in_scope": [
         {
           "target": "*.eziot.com",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "*.ezviz.com",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "*.ezviz7.com",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "*.ezvizlife.com",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "*.ezvizru.com",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "*.hicloudcam.com",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "*.hikops.com",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "*.ys7.com",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "api.ezvizlife.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.ezviz.com/product/dl056068/358645",
-          "type": "hardware"
+          "type": "hardware",
+          "scope_type_name": "Hardware",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://www.ezviz.com/product/dl10/421264",
-          "type": "hardware"
+          "type": "hardware",
+          "scope_type_name": "Hardware",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://www.ezviz.com/product/dl50fvs-plus5085/77729",
-          "type": "hardware"
+          "type": "hardware",
+          "scope_type_name": "Hardware",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://www.ezviz.com/product/ep4/70199",
-          "type": "hardware"
+          "type": "hardware",
+          "scope_type_name": "Hardware",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://www.ezviz.com/product/ep8-ultra/174442",
-          "type": "hardware"
+          "type": "hardware",
+          "scope_type_name": "Hardware",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://www.ezviz.com/product/h6c-g1-4k/70921",
-          "type": "hardware"
+          "type": "hardware",
+          "scope_type_name": "Hardware",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://www.ezviz.com/product/h9c+dual+3kr105/191727",
-          "type": "hardware"
+          "type": "hardware",
+          "scope_type_name": "Hardware",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://www.ezviz.com/product/hb90-dual-kit/62742",
-          "type": "hardware"
+          "type": "hardware",
+          "scope_type_name": "Hardware",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://www.ezviz.com/product/hg2-600-pro/67950",
-          "type": "hardware"
+          "type": "hardware",
+          "scope_type_name": "Hardware",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://www.ezviz.com/product/hp7-pro/64795",
-          "type": "hardware"
+          "type": "hardware",
+          "scope_type_name": "Hardware",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "open.ys7.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "www.ezviz.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "Demo environment (for example: ezcpcloudiot.eziot.com)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Pre-release environment(for example: pb.ys7.com)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Test environment(for example: test.ys7.com)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -885,141 +1207,209 @@
       "in_scope": [
         {
           "target": "(se|fi|uk).bingo.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "/blog/ (or translated equivalent) endpoints on our sites",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "en.casinohuone.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "en.kolikkopelit.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "en.ottokasino.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "fi.mariacasino.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "fi.unibet.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://cdn.unicdn.net/apk/UnibetCasino.apk",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://itunes.apple.com/gb/app/unibet-casino-slots-games/id905382680",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://itunes.apple.com/gb/app/unibet-live-sports-betting/id463335337",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://pci.kindredgroup.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://www.32red.com/",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "int.32red.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "payment.bingo.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "payment.casinohuone.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "payment.kolikkopelit.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "payment.mariacasino.(com|se|ee|dk)",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "payment.ottocasino.se",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "payment.ottokasino.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "payment.storspelare.se",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "payment.storspiller.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "payment.unibet.(com­|it|se|co.uk|be|nl|dk|ro|ee|ie|com.au|mt)",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "payment.vladcazino.ro",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "www.bingo.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "www.casinohuone.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "www.kolikkopelit.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "www.mariacasino.(com|se|ee|dk)",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "www.ottocasino.se",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "www.ottokasino.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "www.storspelare.se",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "www.storspiller.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "www.unibet.(com­|it|se|co.uk|be|nl|dk|ro|ee|ie|com.au|mt)",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "www.vladcazino.ro",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes' should be considered to be out of scope",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -1027,17 +1417,23 @@
       "in_scope": [
         {
           "target": "*.gov.sg",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "Domains where GovTech is the registrar",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "CRITICAL"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -1045,17 +1441,23 @@
       "in_scope": [
         {
           "target": "*.dropxl.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "*.grwtrading.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -1063,113 +1465,167 @@
       "in_scope": [
         {
           "target": "Device: JBL Authentics 200",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "Device: JBL Authentics 300",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "Device: JBL Authentics 500",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "Device: JBL Bar 1000MK2",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "HIGH"
         },
         {
           "target": "Device: JBL Bar 1300MK2",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "Device: JBL Bar 300MK2",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "HIGH"
         },
         {
           "target": "Device: JBL Bar 500MK2",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "HIGH"
         },
         {
           "target": "Device: JBL Bar 700MK2",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "HIGH"
         },
         {
           "target": "Device: JBL Bar 800MK2",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "HIGH"
         },
         {
           "target": "Device: JBL Boombox 3 Wi-Fi",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "Device: JBL Charge 5",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "Device: JBL Charge 5 Wi-Fi",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "Device: JBL Flip 7",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "Device: JBL Live Beam 3",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "Device: JBL PartyBox Encore 2",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "Device: JBL Tour One M3",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://apis.onecloud.harman.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://apps.apple.com/fr/app/jbl-one/id1610239857",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://bluetooth-events.onecloud.harman.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://edgeapis.onecloud.harman.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://events.onecloud.harman.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://ota.onecloud.harman.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.jbl.oneapp&hl=fr&gl=US",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://quantum-events.onecloud.harman.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://tms.onecloud.harman.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Mobile app versions that are not currently in app stores.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -1177,301 +1633,449 @@
       "in_scope": [
         {
           "target": "https://be.harmanaudio.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://be.jbl.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://ch.harmanaudio.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://ch.jbl.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://de.harmanaudio.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://de.jbl.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://dk.harmanaudio.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://dk.jbl.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://es.harmankardon.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://fi.harmanaudio.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://fi.harmankardon.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://fi.jbl.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://fr.jbl.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://hu.harmanaudio.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://in.harmankardon.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://in.jbl.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://jp.harmanaudio.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://jp.jbl.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://no.harmanaudio.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://no.harmankardon.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://no.jbl.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://pl.jbl.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://ro.harmanaudio.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://se.harmanaudio.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://uk.harmanaudio.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://uk.jbl.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://us.marklevinson.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://uy.jbl.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.akg.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.harmanaudio.at",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmanaudio.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.harmanaudio.com.au",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmanaudio.com.br",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmanaudio.com.mx",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmanaudio.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmanaudio.in",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmanaudio.nl",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmankardon.at",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmankardon.be",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmankardon.ch",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmankardon.co.nz",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmankardon.co.uk",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmankardon.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.harmankardon.com.au",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmankardon.com.br",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmankardon.com.mx",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmankardon.de",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmankardon.dk",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmankardon.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmankardon.nl",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.harmankardon.se",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.jbl.at",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.jbl.cl",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.jbl.co.nz",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.jbl.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.jbl.com.ar",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.jbl.com.au",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.jbl.com.br",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.jbl.com.co",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.jbl.com.gt",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.jbl.com.mx",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.jbl.com.pe",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.jbl.es",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.jbl.nl",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.jbl.pr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.jbl.se",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.lexicon.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "cloud.cloud1.harmanaudio.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "cloud.cloud2.harmanaudio.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "cloud.cloud3.harmanaudio.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://devicedb.roonlabs.net/1/devicedb-*.zip",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://secondchance.jbl.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://secondchance.jbl.com/module/stripe_official/createIntent",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -1479,33 +2083,47 @@
       "in_scope": [
         {
           "target": "https://app-*.easy4ipcloud.com",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://app.easy4ipcloud.com",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://glow.imoulife.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://hg.easy4ipcloud.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://partnerapi.imoulife.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.imou.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -1513,309 +2131,461 @@
       "in_scope": [
         {
           "target": "*.infomaniak.com",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "*.kchat.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "*.kdrive.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "*.vod2.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "5k8vrbdyje.infomaniak.site",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "api.infomaniak.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "api.pub1.infomaniak.cloud",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "api.pub2.infomaniak.cloud",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "calendar.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "chk.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "contacts.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "etickets.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "euria.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "fv3lfbdyjh.infomaniak.site",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "hosting-ik.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://apps.apple.com/app/infomaniak-kdrive/id1482778676",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://apps.apple.com/fr/app/infomaniak-authenticator/id1478424817",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://apps.apple.com/fr/app/infomaniak-euria/id6754152858",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://apps.apple.com/fr/app/infomaniak-kchat/id6443845553",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://apps.apple.com/fr/app/infomaniak-mail/id1622596573",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://apps.apple.com/fr/app/infomaniak-swisstransfer/id6737686335",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://github.com/Infomaniak/android-infomaniak-meet",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://github.com/Infomaniak/desktop-kChat",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://github.com/Infomaniak/desktop-kDrive",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://github.com/Infomaniak/desktop-kMeet",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://github.com/Infomaniak/ios-infomaniak-meet",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.infomaniak.auth",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.infomaniak.chat",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.infomaniak.drive",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.infomaniak.euria",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.infomaniak.mail",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.infomaniak.swisstransfer",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.infomaniak.sync",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "infomaniak.events",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "ix2smbdyjt.infomaniak.site",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "kdrive.infomaniak.com/app/*/preview/*",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "kdrive.infomaniak.com/app/office*/*",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "kmeet.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "kpaste.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "ksuite.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "ksuite.infomaniak.com/*/kdrive/*/preview/*",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "l75pvbdyjo.infomaniak.site",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "login.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "mail.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "manager.infomaniak.com/*proxy*",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "manager.infomaniak.com/v3/*",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "player-radio.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "s3.gva1.infomaniak.cloud",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "s3.gva2.infomaniak.cloud",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "shop.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "storage*.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "swiss-backup*.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "swisstransfer.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "sync.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "vod.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "welcome.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "www.infomaniak.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "www.swisstransfer.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "Assets not listed in the in scope section are to be considered as out of the scope of this program and won't be eligible for reward",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Database service instances from customers, like *.dbaas.infomaniak.cloud",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "FTP credentials from our customers, like *.ftp.infomaniak.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Information returned by /get-tickets-infos (including organizer, event_name, event_date, command_date, and masked email) is out of scope",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Jelastic subdomains : *.jcloud.ik-server.com, *.jpc.infomaniak.com, *.jpe.infomaniak.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Moving or copying calendar events / contacts between containers by read-write collaborators (intended behavior)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "MySQL credentials from our customers, like *.myd.infomaniak.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Partner program: pages about finding partner and sending offer, and reports about data already public on the partner directory are not eligible. Missing authorization on partner-program routes exposing private data remains in scope.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "S3 credentials from our customers, like s3.pub*.infomaniak.cloud",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "This domain https://drive.infomaniak.com/app/office/:folder:/:file: is out of scope. This is only office application, an external app to open MS office documents.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "User email verification",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "VPS instances from our customers, like *.vps.infomaniak.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "We do not manage Open Stack dashboard which is therefore out of scope",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Websocket IPS-public credentials (MQTT, info-mq, IPS_RABBIT, ips-public). Public identifiers that do not allow access to information outside the scope of the user's profile.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "acronis.infomaniak.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "ov-XX.infomaniak.ch and od-XX.infomaniak.ch sub domains",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "projeqtor.infomaniak.com is outside the production infrastructure, not part of the active attack surface",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "storage*.infomaniak.com/newsletter/thumbnails/*",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -1823,57 +2593,83 @@
       "in_scope": [
         {
           "target": "API Playground",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "Crown Jewel Heist",
-          "type": "challenge"
+          "type": "challenge",
+          "scope_type_name": "Challenge",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "Email Protection Gateway (EPG)",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "Kiteworks Android App",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "VERY_LOW"
         },
         {
           "target": "Kiteworks Core",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "Kiteworks Desktop Client 2.0",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "VERY_LOW"
         },
         {
           "target": "Kiteworks for Desktop",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "VERY_LOW"
         },
         {
           "target": "Kiteworks for Office Desktop",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "VERY_LOW"
         },
         {
           "target": "Kiteworks for Outlook Desktop",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "VERY_LOW"
         },
         {
           "target": "Kiteworks iOS App",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "VERY_LOW"
         },
         {
           "target": "Managed File Transfer (MFT)",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "Secure Data Forms (SDF, aka Advanced Forms)",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         }
       ],
       "out_of_scope": [
         {
           "target": "Testing is only authorized on the targets listed as in scope. Any domain/property of Kiteworks not listed in the targets section is out of scope. This includes any/all subdomains not listed above. If you happen to identify a security vulnerability on a target that is not in scope, but it demonstrably belongs to Kiteworks, you can report it here. However, be aware that it is ineligible for rewards or points-based compensation.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -1881,53 +2677,77 @@
       "in_scope": [
         {
           "target": "https://api.paymaya.com/",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://appgallery.huawei.com/app/C101186357",
-          "type": "mobile-application"
+          "type": "mobile-application",
+          "scope_type_name": "Mobile application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://apps.apple.com/am/app/maya-your-all-in-one-money-app/id991673877",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://connect.paymaya.com/",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://op.paymaya.com/",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://paymayabiller-prod.paymaya.com/",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://payoutapi.maya.ph/",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://pg.paymaya.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.paymaya",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Non-Production environments (test, dev, staging, or sandbox)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Other subdomain of paymaya.com that has no direct integration/part of the mobile application",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -1935,133 +2755,197 @@
       "in_scope": [
         {
           "target": "https://apps.apple.com/at/app/mediamarkt-%C3%B6sterreich/id583300669",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://apps.apple.com/be/app/mediamarkt-belgi%C3%AB/id958993034",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://apps.apple.com/ch/app/media-markt-schweiz/id1169043480",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://apps.apple.com/de/app/mediamarkt-deutschland/id386304604",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://apps.apple.com/de/app/saturn-deutschland/id557562682",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://apps.apple.com/es/app/mediamarkt-comprar-online/id1438532508",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://apps.apple.com/it/app/mediaworld-app/id1076895831",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://apps.apple.com/nl/app/mediamarkt-nederland/id573907448",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://apps.apple.com/pl/app/mediamarkt-polska/id6470200706",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://apps.apple.com/tr/app/mediamarkt-t%C3%BCrkiye/id908956795",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=at.com.media.markt",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=be.com.media.markt",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=ch.mediamarkt",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.media.markt",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.media.saturn",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=es.mediamarkt.app",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=it.mediamarket.mediaworld",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=nl.com.media.markt",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=pl.mediamarkt",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=tr.com.media.markt",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.mediamarkt.at",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.mediamarkt.be",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.mediamarkt.ch",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.mediamarkt.com.tr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.mediamarkt.de",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.mediamarkt.es",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.mediamarkt.hu",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.mediamarkt.nl",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.mediamarkt.pl",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.mediaworld.it",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.saturn.de",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains, subdomains or assets not listed in the above list of 'Scopes' must be considered as out of the scope of this program.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -2069,181 +2953,269 @@
       "in_scope": [
         {
           "target": "admincms.developer.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "VERY_LOW"
         },
         {
           "target": "admincms.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "adminstore.developer.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "VERY_LOW"
         },
         {
           "target": "adminstore.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "am.developer.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "VERY_LOW"
         },
         {
           "target": "am.editeur.preprod.monespacesante.fr",
-          "type": "mobile-application"
+          "type": "mobile-application",
+          "scope_type_name": "Mobile application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "am.monespacesante.fr",
-          "type": "mobile-application"
+          "type": "mobile-application",
+          "scope_type_name": "Mobile application",
+          "asset_value": "HIGH"
         },
         {
           "target": "am.preprod.monespacesante.fr",
-          "type": "mobile-application"
+          "type": "mobile-application",
+          "scope_type_name": "Mobile application",
+          "asset_value": "HIGH"
         },
         {
           "target": "api.developer.monespacesante.fr",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "VERY_LOW"
         },
         {
           "target": "api.editeur.preprod.monespacesante.fr",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "LOW"
         },
         {
           "target": "api.monespacesante.fr",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "api.preprod.monespacesante.fr",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "LOW"
         },
         {
           "target": "apps.apple.com/fr/app/mon-espace-sant%C3%A9/id1589255019 (iOS)",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "auth.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "auth.preprod.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "cms.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "editeur.am.monespacesante.fr",
-          "type": "mobile-application"
+          "type": "mobile-application",
+          "scope_type_name": "Mobile application",
+          "asset_value": "HIGH"
         },
         {
           "target": "editeur.api.monespacesante.fr",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "editeurs.developer.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "VERY_LOW"
         },
         {
           "target": "editeurs.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "fhir.developer.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "VERY_LOW"
         },
         {
           "target": "fhir.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "VERY_LOW"
         },
         {
           "target": "knowage.developer.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "VERY_LOW"
         },
         {
           "target": "knowage.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "play.google.com/store/apps/details?id=fr.assurancemaladie.monespacesante&showAllReviews=true (Android)",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "preprod.am.monespacesante.fr",
-          "type": "mobile-application"
+          "type": "mobile-application",
+          "scope_type_name": "Mobile application",
+          "asset_value": "HIGH"
         },
         {
           "target": "preprod.api.monespacesante.fr",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "LOW"
         },
         {
           "target": "preprod.auth.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "preprod.editeur.am.monespacesante.fr",
-          "type": "mobile-application"
+          "type": "mobile-application",
+          "scope_type_name": "Mobile application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "preprod.editeur.api.monespacesante.fr",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "LOW"
         },
         {
           "target": "preprod.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "preprod1.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "preprod2.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "securite.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "support.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "wps-cps.dmp.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "VERY_LOW"
         },
         {
           "target": "www.am.monespacesante.fr",
-          "type": "mobile-application"
+          "type": "mobile-application",
+          "scope_type_name": "Mobile application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "www.editeur.am.monespacesante.fr",
-          "type": "mobile-application"
+          "type": "mobile-application",
+          "scope_type_name": "Mobile application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "www.editeur.api.monespacesante.fr",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "LOW"
         },
         {
           "target": "www.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "www.preprod.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "www.preprod1.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "www.preprod2.monespacesante.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         }
       ],
       "out_of_scope": [
         {
           "target": "Anything that is not explicitely listed as part of the Scope",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -2251,37 +3223,53 @@
       "in_scope": [
         {
           "target": "https://admin-roundups.moneyboxapp.org",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://admin.moneyboxapp.org",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://api.moneyboxapp.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://apps.apple.com/gb/app/moneybox-save-and-invest/id1049797239",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.moneyboxapp",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://sycamore.moneyboxapp.org",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         }
       ],
       "out_of_scope": [
         {
           "target": "- Any reports relating to improper authorization / information disclosure on api.moneyboxapp.com through /investment/payments/GetGiftUser/{code} and PII leak or sensitive data exposure is out of scope as this was intended by design.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -2289,25 +3277,35 @@
       "in_scope": [
         {
           "target": "https://api.onedoc.ch",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://pro.onedoc.ch",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://telehealth.onedoc.ch",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.onedoc.ch",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -2315,29 +3313,41 @@
       "in_scope": [
         {
           "target": "https://apps.apple.com/qa/app/ooredoo-qatar/id619828745",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "LOW"
         },
         {
           "target": "https://mobile.ooredoo.qa",
-          "type": "mobile-application"
+          "type": "mobile-application",
+          "scope_type_name": "Mobile application",
+          "asset_value": "LOW"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=qa.ooredoo.android&hl=en&gl=US",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "LOW"
         },
         {
           "target": "https://selfcare.ooredoo.qa",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "https://www.ooredoo.qa",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -2345,77 +3355,113 @@
       "in_scope": [
         {
           "target": "Any resource created or accessed with the Outscale Cloud on eu-west-2 region -  created by the Hunter",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "LOW"
         },
         {
           "target": "https://cockpit-eu-west-2.outscale.com/",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "https://directlink.eu-west-2.outscale.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "LOW"
         },
         {
           "target": "https://eim.eu-west-2.outscale.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "LOW"
         },
         {
           "target": "https://fcu.eu-west-2.outscale.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "LOW"
         },
         {
           "target": "https://lbu.eu-west-2.outscale.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "LOW"
         },
         {
           "target": "https://oos.eu-west-2.outscale.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "LOW"
         }
       ],
       "out_of_scope": [
         {
           "target": "Any resource created or accessed with the Outscale Cloud, on all regions - except the ones created by the Hunter",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Attack against Outscale offices (malware, backdoor, DoS, etc.)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Dataleaks or 3DS OUTSCALE-related vulnerabilities outside the scope of the IaaS Cloud Service.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Denial of service attacks",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "E-mail server configuration (DKIM/SPF/DMARC)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Issues in our DNS and NTP",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Issues not leading to confidentiality, traceability or integrity problems. You can report it to support@outscale.com.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Other subdomains on outscale.com (wiki.outscale.net, fr.outscale.com, en.outscale.com... )",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Same behavior as Amazon Web Services",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Social engineering of Outscale employees and contractors",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Vulnerabilities on products or services other than Cockpit or APIs",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -2423,29 +3469,41 @@
       "in_scope": [
         {
           "target": "*.soyoustart.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "api.ovh.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "www.ovh.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "*.osp.ovh.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "All domains, subdomains or applications not listed in the above list of 'Scopes'",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Vulnerabilities reported on client services",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -2453,65 +3511,95 @@
       "in_scope": [
         {
           "target": "https://api.paddle.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://customer-portal.paddle.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://developer.paddle.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://login.paddle.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://paddle.net",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://sandbox-api.paddle.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://sandbox-buy.paddle.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://sandbox-checkout-service.paddle.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://sandbox-login.paddle.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://sandbox-vendors.paddle.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://vendors.paddle.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.paddle.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains, subdomains or assets not listed in the above list of 'Scopes' must be considered as out of the scope of this program",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://buy.paddle.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://checkout-service.paddle.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -2519,97 +3607,143 @@
       "in_scope": [
         {
           "target": "analytics.pinelabs.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "dashboard.pluralonline.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://api.pluralonline.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://api.pluralpay.in",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://billingserver.pinelabs.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://board.pinelabs.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://credit.pinelabs.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://emistores.pinelabs.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "https://lounge.pinelabs.com/loungeui/login",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://myplutus.pinelabs.my",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://nbs.pinelabs.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://pinepg.in",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://pinepgconsole.in:9099",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.pinelabs.emicatalogue.pinelabs&hl=uz",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "LOW"
         },
         {
           "target": "https://pluralcheckout.pinepg.in",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://trm.pinelabs.ae",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.letspaylater.ph",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://www.pinelabs.ae",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "https://www.pinelabs.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "https://www.pinelabs.my",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "https://www.pinelabs.us",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "trm.pinepaymentsolutions.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         }
       ],
       "out_of_scope": [
         {
           "target": "All other Pine Labs assets that are not listed above are to be treated as out of scope",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -2617,57 +3751,83 @@
       "in_scope": [
         {
           "target": "*.piaservers.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "*.piaservers.net",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "*.privateinternetaccess.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "Applications/Extensions under https://www.privateinternetaccess.com/download",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "HIGH"
         },
         {
           "target": "PIA VPN servers",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "HIGH"
         },
         {
           "target": "api.privateinternetaccess.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://apps.apple.com/us/app/private-internet-access-anonymous/id955626407",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.privateinternetaccess.android&hl=en",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://privateinternetaccess.com/api/client/v5",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.privateinternetaccess.com/download/linux-vpn",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.privateinternetaccess.com/download/mac-vpn",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://www.privateinternetaccess.com/download/windows-vpn",
-          "type": "application"
+          "type": "application",
+          "scope_type_name": "Application",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -2675,29 +3835,41 @@
       "in_scope": [
         {
           "target": "*.cyber.gouv.qc.ca",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://auth-ywh.it.authentification.si.gouv.qc.ca/",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains not listed In-Scope.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "The following asset is not in scope but allows creation of an account without verification:",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://poc-op-ywh.it.authentification.si.gouv.qc.ca/",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://www.cyber.gouv.qc.ca/signalements/signalement-vulnerabilites/formulaire",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -2705,41 +3877,59 @@
       "in_scope": [
         {
           "target": "mangerbouger.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "professionnels.vaccination-info-service.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "sso.mangerbouger.fr",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "LOW"
         },
         {
           "target": "vaccination-info-service.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "www.1000-premiers-jours.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "www.onsexprime.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "www.tabac-info-service.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "www.vivre-avec-la-chaleur.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         }
       ],
       "out_of_scope": [
         {
           "target": "Domains not listed in scope are by default all out of scope",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -2747,101 +3937,149 @@
       "in_scope": [
         {
           "target": "api.swapcard.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "app.swapcard.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "chat-api.swapcard.com/graphql",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "developer.swapcard.com/event-admin/graphql",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://apps.apple.com/fr/app/swapcard/id879488719",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.swapcard.apps.android&hl=fr",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "img.swapcard.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "login.swapcard.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "studio-api.swapcard.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "studio.swapcard.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "t.swapcard.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "team.swapcard.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         }
       ],
       "out_of_scope": [
         {
           "target": "*dev.swapcard.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "By default all the endpoints that are not listed in the allowed scopes are out of scope of the program.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "aide.swapcard.com (Zoho)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "blog.swapcard.com (Hubspot)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "books.swapcard.com (Zoho)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "c.swapcard.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "help.swapcard.com (Zoho)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "l.swapcard.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "page.swapcard.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "sentry.swapcard.com (Except if you notice a miss-configuration)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "survey.swapcard.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "www.swapcard.com (static corporate website)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -2849,65 +4087,95 @@
       "in_scope": [
         {
           "target": "(*.post.ch:80|*.post.ch:443) AND 194.41.128.0/17",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://account.post.ch",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://apps.apple.com/ch/app/die-post/id378676700",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://billingonline.post.ch/OnlinePayment/Web/v1/BOI",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.nth.swisspost&hl=de_CH&gl=US",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "HIGH"
         },
         {
           "target": "https://service.post.ch/ekp-web/",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://service.post.ch/ele-klp/ele/",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://service.post.ch/zopa/app/",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://shop.post.ch/shop",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         }
       ],
       "out_of_scope": [
         {
           "target": "Any services related to Incamail (for example https://incamail-dev.post.ch (194.41.248.224) and https://incamail-test.post.ch (194.41.248.58))",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Any services related to PostCardCreator (for example https://service.post.ch/pccweb, mobile apps and https://pccweb.api.post.ch)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Anything that has not been described as in scope in the previous section is automatically out of scope.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Attacks on administrative and surrounding systems that are not used for the in-scope services are not permitted (this includes DNS, NTP, routers, systems of the ISP, etc.).",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Please note that some of the applications may contain links or redirect you away from the URIs described in the scope section. This means you are leaving the scope if you follow these links / redirects.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "The alternative login (https://login.swissid.ch) is out of scope. It also leads to the in-scope service, (https://account.post.ch) but we have designated it as out of scope.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -2915,29 +4183,41 @@
       "in_scope": [
         {
           "target": "Protocol of the Swiss Post Voting System",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "HIGH"
         },
         {
           "target": "Protocol of the Swiss Post Voting System 2.0 (Whitepaper)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "Scenarios with Special Bounties",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "Source Code",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "HIGH"
         },
         {
           "target": "System Specification",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "Anything that is not explicitely listed in the ‘Scope’ section.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -2945,197 +4225,293 @@
       "in_scope": [
         {
           "target": "*.api.vimla.se",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "*.bredbandsbolaget.se",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "LOW"
         },
         {
           "target": "*.europolitan.se",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "LOW"
         },
         {
           "target": "*.foretagsportalen.telenor.se",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "*.inpli.se",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "LOW"
         },
         {
           "target": "*.mitt.vimla.se",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "*.mittforetag.telenor.se",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "*.ownit.se",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "LOW"
         },
         {
           "target": "*.profile.telenor.se",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "*.signin.telenor.se",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "*.telenor.se",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "LOW"
         },
         {
           "target": "*.telenorinpli.se",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "*.vimla.io",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "LOW"
         },
         {
           "target": "*.vimla.se",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "LOW"
         },
         {
           "target": "*.vimla.work",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "LOW"
         },
         {
           "target": "https://apps.apple.com/se/app/vimla/id1233271881  https://play.google.com/store/apps/details?id=com.vimlaapp&hl=en",
-          "type": "mobile-application-ios"
+          "type": "mobile-application-ios",
+          "scope_type_name": "Mobile application IOS",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "https://play.google.com/store/apps/details?id=com.vimlaapp&hl=en",
-          "type": "mobile-application-android"
+          "type": "mobile-application-android",
+          "scope_type_name": "Mobile application Android",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "ownit.se",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "telenor.se",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "vimla.se",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "*.bbcust.telenor.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "*.cust.bredbandsbolaget.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "*.cust.ownit.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "*.cust.telenor.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "*.customers.ownit.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "*.ownit.nu / Ownit Webmail",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "*.play.ownit.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "*.sme.telenor.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "*.stream.telenor.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "*.tv.telenor.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Any domain that looks like it's owned by a third party or customer due to customer's privacy",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Mobile services and devices provided by Telenor Sweden and subsidiaries not reachable from Internet",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Other business units of the Telenor Group - including *.telenor.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "admin-stage.tv.telenor.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "butik.vimla.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "careers.telenor.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "faq.vimla.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "mediearkivet.telenor.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "merchportal.telenor.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "on.vimla.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "play-stb.ownit.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "stage-vimla-se.vimla.io",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "status.vimla.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "tc.ownit.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "tseconnect.telenor.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "tseflowscape.telenor.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "vdp.telenor.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "villafiber.telenor.se",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -3143,37 +4519,53 @@
       "in_scope": [
         {
           "target": "Core Assets In-Scope Products (for the full list please visit https://en.security.tencent.com/index.php/policy)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "Non Core Assets In-Scope Products (for the full list please visit https://en.security.tencent.com/index.php/policy)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": "Other",
+          "asset_value": "MEDIUM"
         }
       ],
       "out_of_scope": [
         {
           "target": "*. myqcloud.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "*.qzoneapp.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "*Notes about Tencent Cloud (cloud.tencent.com as included in *.tencent.com)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Only vulnerabilities affecting the platform itself and IP owned by Tencent will be accepted. If an IP belongs to Tencent Cloud external customer, it is not considered in scope.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Please note that the vulnerabilities reported for the following assets will not be eligible for bounties.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Third-party applications and websites",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -3181,17 +4573,23 @@
       "in_scope": [
         {
           "target": "https://api.toom.de",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "LOW"
         },
         {
           "target": "https://toom.de",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -3199,189 +4597,281 @@
       "in_scope": [
         {
           "target": "*. vfsevisa.id",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "*.directverify.in",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "*.docswallet.com",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "*.onevasco.com",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "*.vfsai.com",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "*.vfsevisa.com",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "*.vfsglobal.(com|co.uk|ca)",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "*.vfsglobal.by",
-          "type": "wildcard"
+          "type": "wildcard",
+          "scope_type_name": "Wildcard",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "agents.tasheer.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "biometservices.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "evisa.gov.mz",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "expocitydubaivfs.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://cicforms.mioot.com/",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://connect.tasheer.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://equatorialguinea-evisa.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://indonesiavoa.vfsevisa.id/",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://mohesr.vfsglobal.com/forms/CVUAE/admin/",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://online.srilankaevisa.lk/lka/en/login",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://uketa.vfsglobal.com/forms/UKETA/",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://vfs.mioot.com/",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://vfseu.mioot.com/",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://vfsforms.mioot.com/",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://www.qatarvisacenter.com/",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://www.vfsglobalcustomerexperience.com/CustomerFeedback/GeneralFeedback/Index",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://www.visaforkorea-sl.com/",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "phlonline.vfsevisa.cn",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "phlportal.vfsevisa.cn",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "www.vfsvisaonline.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         }
       ],
       "out_of_scope": [
         {
           "target": "All other VFS assets that are not listed above as in scope are automatically out of scope",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://egonline.vfsevisa.com/main-es2015.c7bb991442356b23f23e.js?v=3.1.3",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://india-usa.vfsglobal.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://liftassets.vfsglobal.com/_nuxt/46217fc777819548fddb.js",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://online.vfsevisa.com/main-es2015.521ef2e1d9f68fd1bb90.js",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://online.vfsevisa.com/main-es2015.6d514e86ec7c6492aafc.js?v=3.1.2",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://online.vfsevisa.com/main-es5.521ef2e1d9f68fd1bb90.js?v=3.1.6",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://portal.vfsevisa.com/main-es2015.7857657af609ca5e4bc5.js?v=3.1.4",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://portal.vfsevisa.com/main-es2015.987b1b526aa8041bfdee.js",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://portal.vfsevisa.com/main-es5.987b1b526aa8041bfdee.js?v=3.1.6",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://uat-lift.vfsglobal.com/_angular/main.8dbd1aa97c38b188.js?v=6.0.29",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://uat-lift.vfsglobal.com/_angular/main.c05c54e8703c3a9f.js?v=6.0.36",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://ukvitest.vfsglobal.com/_angular/main.3ca04c44a2718f71.js?v=1.0.22",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://vdp.vfsglobal.com/",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "https://vire.vfsglobal.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "myeasydocs.co.il",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "nssr-7.vfsglobal.com",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "vfsglobal.com.ru",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -3389,25 +4879,35 @@
       "in_scope": [
         {
           "target": "*.vidaxl.io",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "*.vidaxl.net",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "*.vidaxl.org",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "HIGH"
         },
         {
           "target": "www.vidaxl.(at|be|bg|ch|co.uk.com|com.au|com.ua|com|cz|de|dk|ee|es|fi|fr|gr|ie|is|it|hr|hu|lt|lv|no|nl|pl|pt|ro|se|si|sk|uk|ae|ca|jp)",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -3415,109 +4915,161 @@
       "in_scope": [
         {
           "target": "actionnaires.vinci.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "boost.vinci.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "castor.vinci.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "emag.vinci.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "essentials.vinci.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "essentiel.vinci.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "jobs.vinci.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "leonard.vinci.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "solutions-environnement.vinci.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "stats.vinci.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "survey.vinci.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "vœux.vinci.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "www.chaire-arpenter.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "www.fondation-vinci.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "www.habileoh.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "www.lab-recherche-environnement.org",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "www.trajeoh.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "www.vinci-vie.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "www.vinci.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "!! Links pointing to other FQDNs are always out of scope !!",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "All PDF documents published or served on castor.vinci.com are public, thank you for not reporting any bug linked to the accessibility of these documents.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Anything that is not explicitely listed in scope section",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "On www.vinci.com, Cross Site Scripting (XSS) vulnerabilities are considered out of scope temporarily as part of an exhaustive remediation project for such code injections.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Please note that www.lafabriquedelacite.com is out of scope from today 10/12/25 as the web site is going to be redeveloped.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Update 16/10/26: please note that vinci-groupe.profils.org is excluded from our program until further notice",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "only exception: wishes.vinci.com (english version of voeux.vinci.com) is included in the scope",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -3525,29 +5077,41 @@
       "in_scope": [
         {
           "target": "https://api.yeswehack.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://apps.yeswehack.com",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "https://www.yeswehack.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "https://yeswehack.com",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         }
       ],
       "out_of_scope": [
         {
           "target": "Any issues with Wallet or KYC features (There are third party services)",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         },
         {
           "target": "Vulnerabilities reported on other services or applications are not allowed.",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     },
@@ -3555,89 +5119,131 @@
       "in_scope": [
         {
           "target": "cam.notebleue.pro",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "git.notebleue.pro",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "odoo.zecible.pro",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "registre.notebleue.pro",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         },
         {
           "target": "svn.notebleue.pro",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "todo.notebleue.pro",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "webtoolbox.notebleue.pro",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "ywh.admin.zecible.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "ywh.api.zecible.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "ywh.comptage.zecible.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "ywh.crons.zecible.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "ywh.dev.zecible.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "MEDIUM"
         },
         {
           "target": "ywh.fichiers.zecible.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "ywh.mydata.zecible.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "ywh.routage.zecible.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "ywh.static.zcb.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "ywh.static.zecible.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "LOW"
         },
         {
           "target": "ywh.update.zecible.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "ywh.verify.zecible.fr",
-          "type": "api"
+          "type": "api",
+          "scope_type_name": "API",
+          "asset_value": "CRITICAL"
         },
         {
           "target": "ywh.zcb.fr",
-          "type": "web-application"
+          "type": "web-application",
+          "scope_type_name": "Web application",
+          "asset_value": "HIGH"
         }
       ],
       "out_of_scope": [
         {
           "target": "All domains or subdomains not listed in the above list of 'Scopes'",
-          "type": "other"
+          "type": "other",
+          "scope_type_name": null,
+          "asset_value": null
         }
       ]
     }

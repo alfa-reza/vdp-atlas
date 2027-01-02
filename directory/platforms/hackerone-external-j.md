@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **104 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **104 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>J Front Retailing</strong> · unverified external ref</summary>
@@ -13,6 +13,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jfront
 - External program ID: 3921
+- Offers rewards: no
 - Team ID: 7348
 
 </details>
@@ -26,6 +27,7 @@
 - Org type: education
 - External program handle: j_paul_getty_trust
 - External program ID: 5116
+- Offers rewards: no
 - Team ID: 9476
 
 </details>
@@ -38,6 +40,7 @@
 - Country: GLOBAL (domain)
 - External program handle: j-crew-1
 - External program ID: 6124
+- Offers rewards: no
 - Team ID: 11288
 
 </details>
@@ -50,6 +53,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jabil
 - External program ID: 2956
+- Offers rewards: no
 - Team ID: 5858
 
 </details>
@@ -62,6 +66,7 @@
 - Country: JP (domain)
 - External program handle: jaccs
 - External program ID: 3922
+- Offers rewards: no
 - Team ID: 7349
 
 </details>
@@ -74,6 +79,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jacobs
 - External program ID: 2957
+- Offers rewards: no
 - Team ID: 5859
 
 </details>
@@ -86,6 +92,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jagonews24_com
 - External program ID: 6910
+- Offers rewards: no
 - Team ID: 12380
 
 </details>
@@ -98,6 +105,7 @@
 - Country: QA (domain)
 - External program handle: jaidah_group
 - External program ID: 6852
+- Offers rewards: no
 - Team ID: 12234
 
 </details>
@@ -110,6 +118,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jamaican_jerk_hut
 - External program ID: 7217
+- Offers rewards: no
 - Team ID: 12813
 
 </details>
@@ -122,6 +131,7 @@
 - Country: IN (domain)
 - External program handle: jammu_and_kashmir_state_b
 - External program ID: 5427
+- Offers rewards: no
 - Team ID: 10014
 
 </details>
@@ -134,6 +144,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jampp
 - External program ID: 7182
+- Offers rewards: no
 - Team ID: 12765
 
 </details>
@@ -146,6 +157,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jan_japan
 - External program ID: 6850
+- Offers rewards: no
 - Team ID: 12232
 
 </details>
@@ -158,6 +170,7 @@
 - Country: GLOBAL (domain)
 - External program handle: japanairlines
 - External program ID: 2958
+- Offers rewards: no
 - Team ID: 5860
 
 </details>
@@ -170,6 +183,7 @@
 - Country: JP (domain)
 - External program handle: tokyostockexchangeglobal
 - External program ID: 2959
+- Offers rewards: no
 - Team ID: 5861
 
 </details>
@@ -182,6 +196,7 @@
 - Country: JP (domain)
 - External program handle: jpsecurities
 - External program ID: 3923
+- Offers rewards: no
 - Team ID: 7350
 
 </details>
@@ -194,6 +209,7 @@
 - Country: JP (domain)
 - External program handle: jptobacco
 - External program ID: 3924
+- Offers rewards: no
 - Team ID: 7351
 
 </details>
@@ -206,6 +222,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jardencorporation
 - External program ID: 2960
+- Offers rewards: no
 - Team ID: 5862
 
 </details>
@@ -218,6 +235,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jardinepacificfinancei
 - External program ID: 2961
+- Offers rewards: no
 - Team ID: 5863
 
 </details>
@@ -229,6 +247,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jaumo_
 - External program ID: 8000
+- Offers rewards: no
 - Team ID: 42332
 
 </details>
@@ -241,6 +260,7 @@
 - Country: GLOBAL (domain)
 - External program handle: java-tpoint
 - External program ID: 7097
+- Offers rewards: no
 - Team ID: 12621
 
 </details>
@@ -253,6 +273,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jawbone
 - External program ID: 5702
+- Offers rewards: no
 - Team ID: 10494
 
 </details>
@@ -265,6 +286,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jay_freeman
 - External program ID: 5286
+- Offers rewards: no
 - Team ID: 9771
 
 </details>
@@ -278,6 +300,7 @@
 - Org type: education
 - External program handle: jaypee_institute_of_inorm
 - External program ID: 5047
+- Offers rewards: no
 - Team ID: 9353
 
 </details>
@@ -290,6 +313,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jazz
 - External program ID: 4782
+- Offers rewards: no
 - Team ID: 8885
 
 </details>
@@ -302,6 +326,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jazz_net_team
 - External program ID: 5868
+- Offers rewards: no
 - Team ID: 10902
 
 </details>
@@ -314,6 +339,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jbhunt360
 - External program ID: 2962
+- Offers rewards: no
 - Team ID: 5864
 
 </details>
@@ -326,6 +352,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jboss_developer
 - External program ID: 7128
+- Offers rewards: no
 - Team ID: 12682
 
 </details>
@@ -338,6 +365,7 @@
 - Country: BR (domain)
 - External program handle: jbsoficial
 - External program ID: 2963
+- Offers rewards: no
 - Team ID: 5865
 
 </details>
@@ -350,6 +378,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jcpenney
 - External program ID: 2964
+- Offers rewards: no
 - Team ID: 5866
 
 </details>
@@ -362,6 +391,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jd_wetherspoon
 - External program ID: 5312
+- Offers rewards: no
 - Team ID: 9817
 
 </details>
@@ -374,6 +404,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jd_com
 - External program ID: 5462
+- Offers rewards: no
 - Team ID: 10071
 
 </details>
@@ -386,6 +417,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jeevansathi_com
 - External program ID: 6277
+- Offers rewards: no
 - Team ID: 11442
 
 </details>
@@ -398,6 +430,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jeff_atwood
 - External program ID: 5320
+- Offers rewards: no
 - Team ID: 9832
 
 </details>
@@ -410,6 +443,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jefferies-group
 - External program ID: 6741
+- Offers rewards: no
 - Team ID: 12062
 
 </details>
@@ -422,6 +456,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jenbacher_limited
 - External program ID: 5751
+- Offers rewards: no
 - Team ID: 10637
 
 </details>
@@ -436,6 +471,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jenkins
 - External program ID: 4115
+- Offers rewards: no
 - Team ID: 7851
 
 </details>
@@ -448,6 +484,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jenkins_motor_parts
 - External program ID: 4113
+- Offers rewards: no
 - Team ID: 7849
 
 </details>
@@ -461,6 +498,7 @@
 - Org type: education
 - External program handle: jerash_university
 - External program ID: 5318
+- Offers rewards: no
 - Team ID: 9828
 
 </details>
@@ -473,6 +511,7 @@
 - Country: PT (domain)
 - External program handle: jeronimomartins
 - External program ID: 2965
+- Offers rewards: no
 - Team ID: 5867
 
 </details>
@@ -485,6 +524,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jessops
 - External program ID: 6613
+- Offers rewards: no
 - Team ID: 11803
 
 </details>
@@ -497,6 +537,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jet_airways
 - External program ID: 7047
+- Offers rewards: no
 - Team ID: 12533
 
 </details>
@@ -509,6 +550,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jet
 - External program ID: 4131
+- Offers rewards: no
 - Team ID: 7880
 
 </details>
@@ -521,6 +563,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jetblue-airways
 - External program ID: 4933
+- Offers rewards: no
 - Team ID: 9144
 
 </details>
@@ -535,6 +578,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jetbrains_old
 - External program ID: 7368
+- Offers rewards: no
 - Team ID: 13049
 
 </details>
@@ -547,6 +591,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jetsmarter
 - External program ID: 5748
+- Offers rewards: no
 - Team ID: 10630
 
 </details>
@@ -559,6 +604,7 @@
 - Country: JP (domain)
 - External program handle: jfeholdings
 - External program ID: 3925
+- Offers rewards: no
 - Team ID: 7352
 
 </details>
@@ -571,6 +617,7 @@
 - Country: JP (domain)
 - External program handle: jgcoceaniaptyltd
 - External program ID: 2966
+- Offers rewards: no
 - Team ID: 5868
 
 </details>
@@ -583,6 +630,7 @@
 - Country: CN (domain)
 - External program handle: jiangsu
 - External program ID: 6066
+- Offers rewards: no
 - Team ID: 11230
 
 </details>
@@ -595,6 +643,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jiangsu_broadcasting
 - External program ID: 6283
+- Offers rewards: no
 - Team ID: 11448
 
 </details>
@@ -607,6 +656,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jiangsuyanghebreweryjo
 - External program ID: 2967
+- Offers rewards: no
 - Team ID: 5869
 
 </details>
@@ -619,6 +669,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jiangxicoppercoltd
 - External program ID: 2968
+- Offers rewards: no
 - Team ID: 5870
 
 </details>
@@ -631,6 +682,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jiayuan_com_international
 - External program ID: 6249
+- Offers rewards: no
 - Team ID: 11414
 
 </details>
@@ -643,6 +695,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jibe
 - External program ID: 7184
+- Offers rewards: no
 - Team ID: 12767
 
 </details>
@@ -655,6 +708,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jsplcorporate
 - External program ID: 2969
+- Offers rewards: no
 - Team ID: 5871
 
 </details>
@@ -667,6 +721,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jive-software
 - External program ID: 4375
+- Offers rewards: no
 - Team ID: 8276
 
 </details>
@@ -679,6 +734,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jk_tyre
 - External program ID: 6746
+- Offers rewards: no
 - Team ID: 12069
 
 </details>
@@ -690,6 +746,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jkalsdfjlksajklfdsa
 - External program ID: 7839
+- Offers rewards: no
 - Team ID: 19711
 
 </details>
@@ -702,6 +759,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jmsmucker
 - External program ID: 2970
+- Offers rewards: no
 - Team ID: 5872
 
 </details>
@@ -713,6 +771,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jnj-mobile
 - External program ID: 7995
+- Offers rewards: no
 - Team ID: 42270
 
 </details>
@@ -726,6 +785,7 @@
 - Org type: education
 - External program handle: jnu
 - External program ID: 5728
+- Offers rewards: no
 - Team ID: 10563
 
 </details>
@@ -738,6 +798,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jo-ann_stores
 - External program ID: 6258
+- Offers rewards: no
 - Team ID: 11423
 
 </details>
@@ -751,6 +812,7 @@
 - Org type: government
 - External program handle: job_bank
 - External program ID: 6560
+- Offers rewards: no
 - Team ID: 11734
 
 </details>
@@ -763,6 +825,7 @@
 - Country: IN (domain)
 - External program handle: job_switch
 - External program ID: 5572
+- Offers rewards: no
 - Team ID: 10268
 
 </details>
@@ -775,6 +838,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jobscore
 - External program ID: 6577
+- Offers rewards: no
 - Team ID: 11751
 
 </details>
@@ -787,6 +851,7 @@
 - Country: ID (domain)
 - External program handle: jobstreetid
 - External program ID: 6447
+- Offers rewards: no
 - Team ID: 11621
 
 </details>
@@ -799,6 +864,7 @@
 - Country: GLOBAL (domain)
 - External program handle: joe_escobar_diamonds
 - External program ID: 6966
+- Offers rewards: no
 - Team ID: 12439
 
 </details>
@@ -811,6 +877,7 @@
 - Country: GLOBAL (domain)
 - External program handle: joe_monster_org
 - External program ID: 4779
+- Offers rewards: no
 - Team ID: 8881
 
 </details>
@@ -823,6 +890,7 @@
 - Country: GB (domain)
 - External program handle: john_grenfell_son
 - External program ID: 6710
+- Offers rewards: no
 - Team ID: 12011
 
 </details>
@@ -836,6 +904,7 @@
 - Country: GLOBAL (domain)
 - External program handle: johnhancock
 - External program ID: 8158
+- Offers rewards: no
 - Team ID: 52313
 
 </details>
@@ -849,6 +918,7 @@
 - Country: GLOBAL (domain)
 - External program handle: john_lewis
 - External program ID: 6608
+- Offers rewards: no
 - Team ID: 11798
 
 </details>
@@ -861,6 +931,7 @@
 - Country: GLOBAL (domain)
 - External program handle: johnny_dang_co
 - External program ID: 4118
+- Offers rewards: no
 - Team ID: 7855
 
 </details>
@@ -875,6 +946,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jnj
 - External program ID: 2971
+- Offers rewards: no
 - Team ID: 5873
 
 </details>
@@ -887,6 +959,7 @@
 - Country: GLOBAL (domain)
 - External program handle: johnsoncontrols
 - External program ID: 2972
+- Offers rewards: no
 - Team ID: 5874
 
 </details>
@@ -899,6 +972,7 @@
 - Country: GLOBAL (domain)
 - External program handle: johnsonmatthey
 - External program ID: 2973
+- Offers rewards: no
 - Team ID: 5875
 
 </details>
@@ -912,6 +986,7 @@
 - Country: GLOBAL (domain)
 - External program handle: joinme
 - External program ID: 5534
+- Offers rewards: no
 - Team ID: 10215
 
 </details>
@@ -926,7 +1001,9 @@
 - Country: GLOBAL (domain)
 - External program handle: joomla
 - External program ID: 191
+- Offers rewards: no
 - Team ID: 1998
+- Thanks URL: https://developer.joomla.org/security-centre.html
 
 </details>
 
@@ -938,6 +1015,7 @@
 - Country: BR (domain)
 - External program handle: jornal_de_brasilia
 - External program ID: 7678
+- Offers rewards: no
 - Team ID: 13668
 
 </details>
@@ -950,6 +1028,7 @@
 - Country: PT (domain)
 - External program handle: jornal_de_not_cias
 - External program ID: 4696
+- Offers rewards: no
 - Team ID: 8743
 
 </details>
@@ -962,6 +1041,7 @@
 - Country: GLOBAL (domain)
 - External program handle: joyglobalinc
 - External program ID: 2974
+- Offers rewards: no
 - Team ID: 5876
 
 </details>
@@ -974,6 +1054,7 @@
 - Country: GLOBAL (domain)
 - External program handle: joyalukkas
 - External program ID: 5523
+- Offers rewards: no
 - Team ID: 10193
 
 </details>
@@ -986,6 +1067,7 @@
 - Country: GLOBAL (domain)
 - External program handle: joyelry
 - External program ID: 5592
+- Offers rewards: no
 - Team ID: 10293
 
 </details>
@@ -998,6 +1080,7 @@
 - Country: JP (domain)
 - External program handle: joyobank
 - External program ID: 3926
+- Offers rewards: no
 - Team ID: 7353
 
 </details>
@@ -1013,6 +1096,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jruby
 - External program ID: 17
+- Offers rewards: no
 - Team ID: 1837
 
 </details>
@@ -1025,6 +1109,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jsfiddle
 - External program ID: 4781
+- Offers rewards: no
 - Team ID: 8884
 
 </details>
@@ -1037,6 +1122,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jstor
 - External program ID: 5937
+- Offers rewards: no
 - Team ID: 11028
 
 </details>
@@ -1049,6 +1135,7 @@
 - Country: IN (domain)
 - External program handle: thejswgroup
 - External program ID: 2975
+- Offers rewards: no
 - Team ID: 5877
 
 </details>
@@ -1061,6 +1148,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jt_group_limited
 - External program ID: 5230
+- Offers rewards: no
 - Team ID: 9688
 
 </details>
@@ -1073,6 +1161,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jtax_accounting_taxation
 - External program ID: 4202
+- Offers rewards: no
 - Team ID: 8011
 
 </details>
@@ -1085,6 +1174,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jtb_limited
 - External program ID: 4298
+- Offers rewards: no
 - Team ID: 8178
 
 </details>
@@ -1097,6 +1187,7 @@
 - Country: JP (domain)
 - External program handle: jtektcorporation
 - External program ID: 2976
+- Offers rewards: no
 - Team ID: 5878
 
 </details>
@@ -1109,6 +1200,7 @@
 - Country: JP (domain)
 - External program handle: jugem
 - External program ID: 6156
+- Offers rewards: no
 - Team ID: 11320
 
 </details>
@@ -1121,6 +1213,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jumbo
 - External program ID: 4403
+- Offers rewards: no
 - Team ID: 8320
 
 </details>
@@ -1132,6 +1225,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jumia
 - External program ID: 4752
+- Offers rewards: no
 - Team ID: 8844
 
 </details>
@@ -1144,6 +1238,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jumpshare
 - External program ID: 5996
+- Offers rewards: no
 - Team ID: 11142
 
 </details>
@@ -1159,6 +1254,7 @@
 - Country: GLOBAL (domain)
 - External program handle: junipernetworks
 - External program ID: 198
+- Offers rewards: no
 - Team ID: 2004
 
 </details>
@@ -1171,6 +1267,7 @@
 - Country: GLOBAL (domain)
 - External program handle: junirullah
 - External program ID: 5202
+- Offers rewards: no
 - Team ID: 9622
 
 </details>
@@ -1183,6 +1280,7 @@
 - Country: ES (domain)
 - External program handle: junta_de_andalucia
 - External program ID: 7337
+- Offers rewards: no
 - Team ID: 13009
 
 </details>
@@ -1195,6 +1293,7 @@
 - Country: JP (domain)
 - External program handle: jurokubank
 - External program ID: 3927
+- Offers rewards: no
 - Team ID: 7354
 
 </details>
@@ -1207,6 +1306,7 @@
 - Country: GLOBAL (domain)
 - External program handle: just_jared
 - External program ID: 6254
+- Offers rewards: no
 - Team ID: 11419
 
 </details>
@@ -1219,6 +1319,7 @@
 - Country: GLOBAL (domain)
 - External program handle: justcloud
 - External program ID: 4972
+- Offers rewards: no
 - Team ID: 9207
 
 </details>
@@ -1231,6 +1332,7 @@
 - Country: GLOBAL (domain)
 - External program handle: juvlon_email_mktg
 - External program ID: 5820
+- Offers rewards: no
 - Team ID: 10798
 
 </details>
@@ -1243,6 +1345,7 @@
 - Country: GLOBAL (domain)
 - External program handle: jvzoo_com
 - External program ID: 5918
+- Offers rewards: no
 - Team ID: 10997
 
 </details>
@@ -1255,6 +1358,7 @@
 - Country: JP (domain)
 - External program handle: jxholdingsincjhj
 - External program ID: 2977
+- Offers rewards: no
 - Team ID: 5879
 
 </details>
@@ -1267,6 +1371,7 @@
 - Country: DK (domain)
 - External program handle: jyskebank
 - External program ID: 2978
+- Offers rewards: no
 - Team ID: 5880
 
 </details>

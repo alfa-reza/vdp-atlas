@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "platform": "immunefi",
-  "synced_at": "2026-12-30",
+  "synced_at": "2027-01-02",
   "programs": [
     {
       "id": "immunefi-0x",
@@ -6018,7 +6018,7 @@
         "slug": "dexeprotocol",
         "launch_date": "2024-01-23T20:00:00Z",
         "end_date": null,
-        "updated_date": "2026-12-11T06:07:36Z",
+        "updated_date": "2026-12-31T07:05:09Z",
         "paused_at": null,
         "evaluation_end_date": null,
         "kyc": true,
@@ -11160,7 +11160,7 @@
         "slug": "katana",
         "launch_date": "2026-02-11T14:57:23Z",
         "end_date": null,
-        "updated_date": "2026-12-20T09:35:39Z",
+        "updated_date": "2026-12-31T07:04:10Z",
         "paused_at": null,
         "evaluation_end_date": null,
         "kyc": true,
@@ -13751,7 +13751,7 @@
         "slug": "nexusmutual",
         "launch_date": "2021-02-23T07:00:00Z",
         "end_date": null,
-        "updated_date": "2026-11-20T11:33:57Z",
+        "updated_date": "2026-12-31T07:05:33Z",
         "paused_at": null,
         "evaluation_end_date": null,
         "kyc": false,
@@ -17712,7 +17712,7 @@
         "slug": "rootstocklabs",
         "launch_date": "2026-02-10T01:55:00Z",
         "end_date": null,
-        "updated_date": "2026-11-26T17:52:34Z",
+        "updated_date": "2026-12-31T07:04:55Z",
         "paused_at": null,
         "evaluation_end_date": null,
         "kyc": true,
@@ -20138,7 +20138,7 @@
         "slug": "stackingdao",
         "launch_date": "2024-02-04T20:00:00Z",
         "end_date": null,
-        "updated_date": "2026-09-02T17:45:09Z",
+        "updated_date": "2026-12-31T07:06:06Z",
         "paused_at": null,
         "evaluation_end_date": null,
         "kyc": false,
@@ -20169,7 +20169,8 @@
           "Vault",
           "Subscription Plan: Essential",
           "Pay to Mediate",
-          "Pay to Submit"
+          "Pay to Submit",
+          "Payout Flow"
         ],
         "immunefi_standard": true,
         "responsible_publication_category": "category_3",

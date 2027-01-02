@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **32 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **32 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>Q-Tech</strong> · unverified external ref</summary>
@@ -13,6 +13,7 @@
 - Country: GLOBAL (domain)
 - External program handle: q-tech
 - External program ID: 7159
+- Offers rewards: no
 - Team ID: 12736
 
 </details>
@@ -25,6 +26,7 @@
 - Country: AU (domain)
 - External program handle: qantas
 - External program ID: 3325
+- Offers rewards: no
 - Team ID: 6227
 
 </details>
@@ -37,6 +39,7 @@
 - Country: QA (domain)
 - External program handle: qib
 - External program ID: 3326
+- Offers rewards: no
 - Team ID: 6228
 
 </details>
@@ -49,6 +52,7 @@
 - Country: QA (domain)
 - External program handle: qnbgroup
 - External program ID: 3327
+- Offers rewards: no
 - Team ID: 6229
 
 </details>
@@ -61,6 +65,7 @@
 - Country: GLOBAL (domain)
 - External program handle: qbe
 - External program ID: 3328
+- Offers rewards: no
 - Team ID: 6230
 
 </details>
@@ -73,6 +78,7 @@
 - Country: GLOBAL (domain)
 - External program handle: qikwell-1
 - External program ID: 5874
+- Offers rewards: no
 - Team ID: 10924
 
 </details>
@@ -85,6 +91,7 @@
 - Country: GLOBAL (domain)
 - External program handle: qinetics_solutions_sdn_bh
 - External program ID: 5866
+- Offers rewards: no
 - Team ID: 10900
 
 </details>
@@ -97,6 +104,7 @@
 - Country: RU (domain)
 - External program handle: qip
 - External program ID: 5558
+- Offers rewards: no
 - Team ID: 10252
 
 </details>
@@ -109,6 +117,7 @@
 - Country: GLOBAL (domain)
 - External program handle: qiran_com
 - External program ID: 7659
+- Offers rewards: no
 - Team ID: 13633
 
 </details>
@@ -121,6 +130,7 @@
 - Country: GLOBAL (domain)
 - External program handle: qlik
 - External program ID: 6847
+- Offers rewards: no
 - Team ID: 12229
 
 </details>
@@ -133,6 +143,7 @@
 - Country: GLOBAL (domain)
 - External program handle: qmags
 - External program ID: 4364
+- Offers rewards: no
 - Team ID: 8259
 
 </details>
@@ -147,6 +158,7 @@
 - Country: GLOBAL (domain)
 - External program handle: qmail
 - External program ID: 236
+- Offers rewards: no
 - Team ID: 2039
 
 </details>
@@ -159,6 +171,7 @@
 - Country: GLOBAL (domain)
 - External program handle: qnap_systems
 - External program ID: 5181
+- Offers rewards: no
 - Team ID: 9576
 
 </details>
@@ -171,6 +184,7 @@
 - Country: GLOBAL (domain)
 - External program handle: quadrant_group
 - External program ID: 7063
+- Offers rewards: no
 - Team ID: 12560
 
 </details>
@@ -185,6 +199,7 @@
 - Country: GLOBAL (domain)
 - External program handle: qualcomm
 - External program ID: 128
+- Offers rewards: yes
 - Team ID: 6841
 
 </details>
@@ -197,6 +212,7 @@
 - Country: GLOBAL (domain)
 - External program handle: qualtrics
 - External program ID: 7038
+- Offers rewards: no
 - Team ID: 12523
 
 </details>
@@ -209,6 +225,7 @@
 - Country: GLOBAL (domain)
 - External program handle: qualys
 - External program ID: 4323
+- Offers rewards: no
 - Team ID: 8206
 
 </details>
@@ -221,6 +238,7 @@
 - Country: GLOBAL (domain)
 - External program handle: quantacomputer
 - External program ID: 3329
+- Offers rewards: no
 - Team ID: 6231
 
 </details>
@@ -233,6 +251,7 @@
 - Country: GLOBAL (domain)
 - External program handle: quantaservices
 - External program ID: 3330
+- Offers rewards: no
 - Team ID: 6232
 
 </details>
@@ -245,6 +264,7 @@
 - Country: BD (domain)
 - External program handle: qubee
 - External program ID: 5170
+- Offers rewards: no
 - Team ID: 9559
 
 </details>
@@ -258,6 +278,7 @@
 - Country: GLOBAL (domain)
 - External program handle: questdotcom
 - External program ID: 7928
+- Offers rewards: no
 - Team ID: 31040
 
 </details>
@@ -270,6 +291,7 @@
 - Country: GLOBAL (domain)
 - External program handle: questdx
 - External program ID: 3331
+- Offers rewards: no
 - Team ID: 6233
 
 </details>
@@ -282,6 +304,7 @@
 - Country: GLOBAL (domain)
 - External program handle: quick_heal_technologies_l
 - External program ID: 5486
+- Offers rewards: no
 - Team ID: 10130
 
 </details>
@@ -294,6 +317,7 @@
 - Country: CL (domain)
 - External program handle: luksicgroup
 - External program ID: 3332
+- Offers rewards: no
 - Team ID: 6234
 
 </details>
@@ -306,6 +330,7 @@
 - Country: GLOBAL (domain)
 - External program handle: quikr-india
 - External program ID: 6889
+- Offers rewards: no
 - Team ID: 12315
 
 </details>
@@ -317,6 +342,7 @@
 - Country: GLOBAL (domain)
 - External program handle: quikr
 - External program ID: 7848
+- Offers rewards: no
 - Team ID: 20606
 
 </details>
@@ -331,6 +357,7 @@
 - Country: GLOBAL (domain)
 - External program handle: quiver
 - External program ID: 4087
+- Offers rewards: yes
 - Team ID: 6991
 
 </details>
@@ -343,6 +370,7 @@
 - Country: GLOBAL (domain)
 - External program handle: quixey
 - External program ID: 7104
+- Offers rewards: no
 - Team ID: 12630
 
 </details>
@@ -355,6 +383,7 @@
 - Country: GB (domain)
 - External program handle: qulit
 - External program ID: 5807
+- Offers rewards: no
 - Team ID: 10779
 
 </details>
@@ -367,6 +396,7 @@
 - Country: GLOBAL (domain)
 - External program handle: qunar-com
 - External program ID: 6122
+- Offers rewards: no
 - Team ID: 11286
 
 </details>
@@ -379,6 +409,7 @@
 - Country: GLOBAL (domain)
 - External program handle: qvc
 - External program ID: 4753
+- Offers rewards: no
 - Team ID: 8845
 
 </details>
@@ -393,6 +424,7 @@
 - Country: GLOBAL (domain)
 - External program handle: qwant
 - External program ID: 4776
+- Offers rewards: yes
 - Team ID: 8877
 
 </details>

@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "platform": "bugbop",
-  "synced_at": "2026-12-30",
+  "synced_at": "2027-01-02",
   "programs": [
     {
       "id": "bugbop-1a81a23b-23b2-4112-b37e-741ba53d5424",
@@ -327,9 +327,9 @@
         "submission_cta": "request_access",
         "bounty_label": "$50 - $25000",
         "bounty_status": "cash",
-        "bounties_paid_label": "5 (avg: $230)",
-        "bounties_paid_count": 5,
-        "bounties_paid_avg": 230,
+        "bounties_paid_label": "7 (avg: $235)",
+        "bounties_paid_count": 7,
+        "bounties_paid_avg": 235,
         "bounties_paid_currency": "USD"
       }
     },

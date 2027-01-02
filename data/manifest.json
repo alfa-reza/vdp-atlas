@@ -15,7 +15,7 @@
       "source_kind": "hosted",
       "id_prefix": "bugbop-",
       "count": 12,
-      "synced_at": "2026-12-30",
+      "synced_at": "2027-01-02",
       "path": "data/platforms/bugbop.json",
       "scope_path": "data/platforms/scopes/bugbop.json"
     },
@@ -23,8 +23,8 @@
       "id": "bugbountych",
       "source_kind": "hosted",
       "id_prefix": "bbch-",
-      "count": 45,
-      "synced_at": "2026-12-30",
+      "count": 44,
+      "synced_at": "2027-01-02",
       "path": "data/platforms/bugbountych.json",
       "scope_path": "data/platforms/scopes/bugbountych.json"
     },
@@ -33,7 +33,7 @@
       "source_kind": "hosted",
       "id_prefix": "bc-",
       "count": 515,
-      "synced_at": "2026-12-30",
+      "synced_at": "2027-01-02",
       "path": "data/platforms/bugcrowd.json",
       "scope_path": "data/platforms/scopes/bugcrowd.json"
     },
@@ -41,8 +41,8 @@
       "id": "gobugfree",
       "source_kind": "hosted",
       "id_prefix": "gbf-",
-      "count": 29,
-      "synced_at": "2026-12-30",
+      "count": 28,
+      "synced_at": "2027-01-02",
       "path": "data/platforms/gobugfree.json",
       "scope_path": "data/platforms/scopes/gobugfree.json"
     },
@@ -60,7 +60,7 @@
       "source_kind": "external",
       "id_prefix": "h1-ext-",
       "count": 5583,
-      "synced_at": "2026-12-29",
+      "synced_at": "2027-01-02",
       "path": "data/platforms/hackerone-external.json",
       "scope_path": null
     },
@@ -69,7 +69,7 @@
       "source_kind": "hosted",
       "id_prefix": "h1-hosted-",
       "count": 590,
-      "synced_at": "2026-12-30",
+      "synced_at": "2027-01-02",
       "path": "data/platforms/hackerone-hosted.json",
       "scope_path": "data/platforms/scopes/hackerone-hosted.json"
     },
@@ -78,7 +78,7 @@
       "source_kind": "hosted",
       "id_prefix": "immunefi-",
       "count": 150,
-      "synced_at": "2026-12-30",
+      "synced_at": "2027-01-02",
       "path": "data/platforms/immunefi.json",
       "scope_path": "data/platforms/scopes/immunefi.json"
     },
@@ -86,8 +86,8 @@
       "id": "intigriti",
       "source_kind": "hosted",
       "id_prefix": "ig-",
-      "count": 124,
-      "synced_at": "2026-12-30",
+      "count": 117,
+      "synced_at": "2027-01-02",
       "path": "data/platforms/intigriti.json",
       "scope_path": "data/platforms/scopes/intigriti.json"
     },
@@ -105,7 +105,7 @@
       "source_kind": "hosted",
       "id_prefix": "redstorm-",
       "count": 1,
-      "synced_at": "2026-12-30",
+      "synced_at": "2027-01-02",
       "path": "data/platforms/redstorm.json",
       "scope_path": "data/platforms/scopes/redstorm.json"
     },
@@ -123,7 +123,7 @@
       "source_kind": "hosted",
       "id_prefix": "standoff365-",
       "count": 75,
-      "synced_at": "2026-12-30",
+      "synced_at": "2027-01-02",
       "path": "data/platforms/standoff365.json",
       "scope_path": "data/platforms/scopes/standoff365.json"
     },
@@ -132,7 +132,7 @@
       "source_kind": "hosted",
       "id_prefix": "wh-",
       "count": 10,
-      "synced_at": "2026-12-30",
+      "synced_at": "2027-01-02",
       "path": "data/platforms/whitehub.json",
       "scope_path": "data/platforms/scopes/whitehub.json"
     },
@@ -140,8 +140,8 @@
       "id": "yeswehack",
       "source_kind": "hosted",
       "id_prefix": "ywh-",
-      "count": 47,
-      "synced_at": "2026-12-30",
+      "count": 45,
+      "synced_at": "2027-01-02",
       "path": "data/platforms/yeswehack.json",
       "scope_path": "data/platforms/scopes/yeswehack.json"
     }
@@ -1374,30 +1374,30 @@
     }
   ],
   "stats": {
-    "total_programs": 13152,
+    "total_programs": 13141,
     "do_not_test_total": 79,
     "by_source_kind": {
       "external": 5583,
-      "hosted": 1840,
+      "hosted": 1829,
       "self_hosted": 5729
     },
     "by_platform": {
       "bugbase": 20,
       "bugbop": 12,
-      "bugbountych": 45,
+      "bugbountych": 44,
       "bugcrowd": 515,
-      "gobugfree": 29,
+      "gobugfree": 28,
       "hackenproof": 192,
       "hackerone-external": 5583,
       "hackerone-hosted": 590,
       "immunefi": 150,
-      "intigriti": 124,
+      "intigriti": 117,
       "issuehunt": 26,
       "redstorm": 1,
       "secuna": 4,
       "standoff365": 75,
       "whitehub": 10,
-      "yeswehack": 47
+      "yeswehack": 45
     },
     "by_country": {
       "AD": 2,
@@ -1412,7 +1412,7 @@
       "BA": 1,
       "BB": 8,
       "BD": 29,
-      "BE": 128,
+      "BE": 125,
       "BF": 1,
       "BG": 3,
       "BH": 3,
@@ -1428,7 +1428,7 @@
       "CA": 75,
       "CD": 4,
       "CG": 3,
-      "CH": 341,
+      "CH": 339,
       "CI": 5,
       "CK": 1,
       "CL": 16,
@@ -1451,14 +1451,14 @@
       "EG": 15,
       "ES": 75,
       "ET": 3,
-      "FI": 92,
+      "FI": 91,
       "FJ": 1,
-      "FR": 185,
+      "FR": 183,
       "GB": 220,
       "GD": 1,
       "GE": 8,
       "GH": 5,
-      "GLOBAL": 6722,
+      "GLOBAL": 6718,
       "GM": 1,
       "GN": 2,
       "GR": 37,
@@ -1516,7 +1516,7 @@
       "NA": 3,
       "NG": 17,
       "NI": 1,
-      "NL": 588,
+      "NL": 589,
       "NO": 166,
       "NP": 16,
       "NZ": 35,
@@ -1579,23 +1579,23 @@
     "by_category": {
       "company": 3606,
       "education": 129,
-      "government": 108,
+      "government": 107,
       "national_government": 724,
       "open_source": 139,
       "subnational_government": 823,
       "university": 437,
-      "unknown": 7186
+      "unknown": 7176
     },
     "by_program_type": {
       "active": 2472,
       "external": 5583,
-      "hosted": 1840,
+      "hosted": 1829,
       "passive": 3257
     },
     "by_reward": {
-      "bounty": 1135,
+      "bounty": 1126,
       "discretionary": 98,
-      "none": 3435,
+      "none": 3433,
       "paid": 410,
       "token": 143,
       "unknown": 7931
@@ -1604,9 +1604,9 @@
       "explicit": 821,
       "none": 1788,
       "partial": 287,
-      "stated": 486,
-      "unknown": 9770
+      "stated": 480,
+      "unknown": 9765
     }
   },
-  "generated_at": "2027-01-01T17:32:36Z"
+  "generated_at": "2027-01-02T05:44:23Z"
 }

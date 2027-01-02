@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "platform": "gobugfree",
-  "synced_at": "2026-12-30",
+  "synced_at": "2027-01-02",
   "scopes": {
     "gbf-abacus-abacus-research": {
       "in_scope": [
@@ -50,7 +50,7 @@
           "target": "https://advact.ch/",
           "type": "web",
           "label": "Web",
-          "description": "advact AG website, including all subdomains (*.advact.ch). Hosted on Microsoft Azure. Testing is allowed without prior notification, but only in compliance with the Microsoft Security Testing Rules of Engagement: https://www.microsoft.com/en-us/msrc/pentest-rules-of-engagement Out of scope: the Microsoft Azure platform itself (underlying infrastructure, shared services, management interfaces) and resources of other Azure customers."
+          "description": "advact AG website. Hosted on Microsoft Azure. Testing is allowed without prior notification, but only in compliance with the Microsoft Security Testing Rules of Engagement: https://www.microsoft.com/en-us/msrc/pentest-rules-of-engagement Out of scope: the Microsoft Azure platform itself (underlying infrastructure, shared services, management interfaces) and resources of other Azure customers."
         }
       ],
       "out_of_scope": []
@@ -142,24 +142,6 @@
         }
       ],
       "out_of_scope": []
-    },
-    "gbf-calenso-calenso-vdp": {
-      "in_scope": [
-        {
-          "target": "*.calenso.com",
-          "type": "web",
-          "label": "Web",
-          "description": null
-        }
-      ],
-      "out_of_scope": [
-        {
-          "target": ": All (sub) domains and services that are not explicitly listed, are not in scope",
-          "type": "other",
-          "label": null,
-          "description": null
-        }
-      ]
     },
     "gbf-cyberunity-ag-cyberunity-vdp": {
       "in_scope": [

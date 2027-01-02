@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **179 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **179 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>r-tec IT Systeme GmbH</strong> · unverified external ref</summary>
@@ -12,6 +12,7 @@
 - Country: GLOBAL (domain)
 - External program handle: r-tec_it_systeme_gmbh
 - External program ID: 5826
+- Offers rewards: no
 - Team ID: 10816
 
 </details>
@@ -24,6 +25,7 @@
 - Country: GLOBAL (domain)
 - External program handle: r7_com
 - External program ID: 6148
+- Offers rewards: no
 - Team ID: 11312
 
 </details>
@@ -38,6 +40,7 @@
 - Country: NL (domain)
 - External program handle: rabobank
 - External program ID: 279
+- Offers rewards: yes
 - Team ID: 2119
 
 </details>
@@ -50,6 +53,7 @@
 - Country: GLOBAL (domain)
 - External program handle: race_it_com
 - External program ID: 6637
+- Offers rewards: no
 - Team ID: 11858
 
 </details>
@@ -65,7 +69,9 @@
 - Country: GLOBAL (domain)
 - External program handle: rackspace
 - External program ID: 32
+- Offers rewards: no
 - Team ID: 1850
+- Thanks URL: http://www.rackspace.com/information/legal/rsdp
 
 </details>
 
@@ -77,6 +83,7 @@
 - Country: GLOBAL (domain)
 - External program handle: radar_online
 - External program ID: 7727
+- Offers rewards: no
 - Team ID: 13749
 
 </details>
@@ -89,6 +96,7 @@
 - Country: TR (domain)
 - External program handle: radikal
 - External program ID: 6131
+- Offers rewards: no
 - Team ID: 11295
 
 </details>
@@ -101,6 +109,7 @@
 - Country: GLOBAL (domain)
 - External program handle: radware
 - External program ID: 4450
+- Offers rewards: no
 - Team ID: 8397
 
 </details>
@@ -113,6 +122,7 @@
 - Country: NL (domain)
 - External program handle: raet
 - External program ID: 4258
+- Offers rewards: no
 - Team ID: 8111
 
 </details>
@@ -125,6 +135,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ragnarocsec
 - External program ID: 8238
+- Offers rewards: yes
 - Team ID: 84430
 
 </details>
@@ -137,6 +148,7 @@
 - Country: IT (domain)
 - External program handle: rai
 - External program ID: 6318
+- Offers rewards: no
 - Team ID: 11492
 
 </details>
@@ -149,6 +161,7 @@
 - Country: GLOBAL (domain)
 - External program handle: raiffeisenbankinternati
 - External program ID: 3333
+- Offers rewards: no
 - Team ID: 6235
 
 </details>
@@ -161,6 +174,7 @@
 - Country: GLOBAL (domain)
 - External program handle: raindrop-io
 - External program ID: 4177
+- Offers rewards: no
 - Team ID: 7966
 
 </details>
@@ -173,6 +187,7 @@
 - Country: IT (domain)
 - External program handle: raitv
 - External program ID: 6326
+- Offers rewards: no
 - Team ID: 11500
 
 </details>
@@ -185,6 +200,7 @@
 - Country: IN (domain)
 - External program handle: rajesh_hacker
 - External program ID: 5815
+- Offers rewards: no
 - Team ID: 10790
 
 </details>
@@ -197,6 +213,7 @@
 - Country: AE (domain)
 - External program handle: rak_e-government
 - External program ID: 7486
+- Offers rewards: no
 - Team ID: 13235
 
 </details>
@@ -211,6 +228,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rakutenglobal
 - External program ID: 3334
+- Offers rewards: no
 - Team ID: 6236
 
 </details>
@@ -223,6 +241,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ralphlauren
 - External program ID: 3335
+- Offers rewards: no
 - Team ID: 6237
 
 </details>
@@ -235,6 +254,7 @@
 - Country: GLOBAL (domain)
 - External program handle: randstadusa
 - External program ID: 3336
+- Offers rewards: no
 - Team ID: 6238
 
 </details>
@@ -247,6 +267,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rangeresources
 - External program ID: 3337
+- Offers rewards: no
 - Team ID: 6239
 
 </details>
@@ -259,6 +280,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ranker
 - External program ID: 7277
+- Offers rewards: no
 - Team ID: 12905
 
 </details>
@@ -271,6 +293,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rashed_hasan
 - External program ID: 7434
+- Offers rewards: no
 - Team ID: 13147
 
 </details>
@@ -283,6 +306,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rasikh_morani
 - External program ID: 7447
+- Offers rewards: no
 - Team ID: 13166
 
 </details>
@@ -295,6 +319,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rational_recovery
 - External program ID: 7479
+- Offers rewards: no
 - Team ID: 13223
 
 </details>
@@ -307,6 +332,7 @@
 - Country: DE (domain)
 - External program handle: ratz_-_fatz_edv-service
 - External program ID: 7203
+- Offers rewards: no
 - Team ID: 12794
 
 </details>
@@ -319,6 +345,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rayacom
 - External program ID: 7498
+- Offers rewards: no
 - Team ID: 13259
 
 </details>
@@ -331,6 +358,7 @@
 - Country: GLOBAL (domain)
 - External program handle: raymondjames
 - External program ID: 3338
+- Offers rewards: no
 - Team ID: 6240
 
 </details>
@@ -343,6 +371,7 @@
 - Country: GLOBAL (domain)
 - External program handle: raymour_flanigan_furnitur
 - External program ID: 5777
+- Offers rewards: no
 - Team ID: 10700
 
 </details>
@@ -355,6 +384,7 @@
 - Country: GLOBAL (domain)
 - External program handle: razer_ep
 - External program ID: 5940
+- Offers rewards: no
 - Team ID: 11034
 
 </details>
@@ -368,6 +398,7 @@
 - Country: GB (domain)
 - External program handle: rbs_help
 - External program ID: 6658
+- Offers rewards: no
 - Team ID: 11904
 
 </details>
@@ -380,6 +411,7 @@
 - Country: BR (domain)
 - External program handle: rbstv_tvcom
 - External program ID: 6216
+- Offers rewards: no
 - Team ID: 11380
 
 </details>
@@ -392,6 +424,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rdeca_group
 - External program ID: 7236
+- Offers rewards: no
 - Team ID: 12840
 
 </details>
@@ -404,6 +437,7 @@
 - Country: GLOBAL (domain)
 - External program handle: readspeaker
 - External program ID: 7051
+- Offers rewards: no
 - Team ID: 12543
 
 </details>
@@ -415,6 +449,7 @@
 - Country: GLOBAL (domain)
 - External program handle: real_check_stubs
 - External program ID: 8184
+- Offers rewards: no
 - Team ID: 54436
 
 </details>
@@ -427,6 +462,7 @@
 - Country: GLOBAL (domain)
 - External program handle: real_simple
 - External program ID: 6145
+- Offers rewards: no
 - Team ID: 11309
 
 </details>
@@ -439,6 +475,7 @@
 - Country: GLOBAL (domain)
 - External program handle: realclearpolitics
 - External program ID: 6416
+- Offers rewards: no
 - Team ID: 11590
 
 </details>
@@ -451,6 +488,7 @@
 - Country: GLOBAL (domain)
 - External program handle: realestate_com
 - External program ID: 5644
+- Offers rewards: no
 - Team ID: 10387
 
 </details>
@@ -462,6 +500,7 @@
 - Country: GLOBAL (domain)
 - External program handle: realtor_com
 - External program ID: 7992
+- Offers rewards: no
 - Team ID: 42219
 
 </details>
@@ -474,6 +513,7 @@
 - Country: GLOBAL (domain)
 - External program handle: realvnc
 - External program ID: 5500
+- Offers rewards: no
 - Team ID: 10157
 
 </details>
@@ -486,6 +526,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rebny
 - External program ID: 5237
+- Offers rewards: no
 - Team ID: 9696
 
 </details>
@@ -498,6 +539,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rebtel
 - External program ID: 5148
+- Offers rewards: no
 - Team ID: 9527
 
 </details>
@@ -510,6 +552,7 @@
 - Country: GLOBAL (domain)
 - External program handle: discoverrb
 - External program ID: 3340
+- Offers rewards: no
 - Team ID: 6242
 
 </details>
@@ -522,6 +565,7 @@
 - Country: GLOBAL (domain)
 - External program handle: recon_com
 - External program ID: 5383
+- Offers rewards: no
 - Team ID: 9924
 
 </details>
@@ -534,6 +578,7 @@
 - Country: NL (domain)
 - External program handle: recras_b_v
 - External program ID: 7021
+- Offers rewards: no
 - Team ID: 12498
 
 </details>
@@ -546,6 +591,7 @@
 - Country: GLOBAL (domain)
 - External program handle: recruiterbox
 - External program ID: 6566
+- Offers rewards: no
 - Team ID: 11740
 
 </details>
@@ -557,6 +603,7 @@
 - Country: GLOBAL (domain)
 - External program handle: red-bull
 - External program ID: 4351
+- Offers rewards: no
 - Team ID: 8237
 
 </details>
@@ -569,6 +616,7 @@
 - Country: ES (domain)
 - External program handle: redelectricaree
 - External program ID: 3341
+- Offers rewards: no
 - Team ID: 6243
 
 </details>
@@ -584,7 +632,9 @@
 - Country: GLOBAL (domain)
 - External program handle: redhat
 - External program ID: 126
+- Offers rewards: no
 - Team ID: 1936
+- Thanks URL: https://access.redhat.com/articles/66234
 
 </details>
 
@@ -596,6 +646,7 @@
 - Country: IN (domain)
 - External program handle: redbus-in
 - External program ID: 7122
+- Offers rewards: no
 - Team ID: 12668
 
 </details>
@@ -608,6 +659,7 @@
 - Country: GLOBAL (domain)
 - External program handle: redfin
 - External program ID: 5281
+- Offers rewards: no
 - Team ID: 9764
 
 </details>
@@ -620,6 +672,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rediff_com
 - External program ID: 4756
+- Offers rewards: no
 - Team ID: 8848
 
 </details>
@@ -632,6 +685,7 @@
 - Country: GLOBAL (domain)
 - External program handle: redis-labs-old
 - External program ID: 4521
+- Offers rewards: no
 - Team ID: 8490
 
 </details>
@@ -644,6 +698,7 @@
 - Country: GLOBAL (domain)
 - External program handle: redmond_pie
 - External program ID: 6373
+- Offers rewards: no
 - Team ID: 11547
 
 </details>
@@ -656,6 +711,7 @@
 - Country: GLOBAL (domain)
 - External program handle: reedelsevierhq
 - External program ID: 3342
+- Offers rewards: no
 - Team ID: 6244
 
 </details>
@@ -668,6 +724,7 @@
 - Country: GLOBAL (domain)
 - External program handle: reference_com
 - External program ID: 4630
+- Offers rewards: no
 - Team ID: 8653
 
 </details>
@@ -680,6 +737,7 @@
 - Country: GLOBAL (domain)
 - External program handle: refinery29
 - External program ID: 6129
+- Offers rewards: no
 - Team ID: 11293
 
 </details>
@@ -692,6 +750,7 @@
 - Country: GLOBAL (domain)
 - External program handle: reflective_apparel_factor
 - External program ID: 6976
+- Offers rewards: no
 - Team ID: 12449
 
 </details>
@@ -704,6 +763,7 @@
 - Country: RU (domain)
 - External program handle: reg_ru
 - External program ID: 5228
+- Offers rewards: no
 - Team ID: 9686
 
 </details>
@@ -716,6 +776,7 @@
 - Country: GLOBAL (domain)
 - External program handle: regeneron
 - External program ID: 3343
+- Offers rewards: no
 - Team ID: 6245
 
 </details>
@@ -731,6 +792,7 @@
 - Country: NL (domain)
 - External program handle: regiobank
 - External program ID: 137
+- Offers rewards: no
 - Team ID: 1947
 
 </details>
@@ -743,6 +805,7 @@
 - Country: GLOBAL (domain)
 - External program handle: regionsjobs
 - External program ID: 3344
+- Offers rewards: no
 - Team ID: 6246
 
 </details>
@@ -755,6 +818,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rgareinsurancegroupof
 - External program ID: 3345
+- Offers rewards: no
 - Team ID: 6247
 
 </details>
@@ -770,6 +834,7 @@
 - Country: GLOBAL (domain)
 - External program handle: relaso
 - External program ID: 162
+- Offers rewards: no
 - Team ID: 1970
 
 </details>
@@ -782,6 +847,7 @@
 - Country: GLOBAL (domain)
 - External program handle: relayfoods
 - External program ID: 7194
+- Offers rewards: no
 - Team ID: 12780
 
 </details>
@@ -796,6 +862,7 @@
 - Country: GLOBAL (domain)
 - External program handle: releasewire
 - External program ID: 150
+- Offers rewards: yes
 - Team ID: 1959
 
 </details>
@@ -808,6 +875,7 @@
 - Country: IN (domain)
 - External program handle: reliance-communications
 - External program ID: 5360
+- Offers rewards: no
 - Team ID: 9891
 
 </details>
@@ -820,6 +888,7 @@
 - Country: GLOBAL (domain)
 - External program handle: reliance_electric_service
 - External program ID: 5134
+- Offers rewards: no
 - Team ID: 9502
 
 </details>
@@ -832,6 +901,7 @@
 - Country: GLOBAL (domain)
 - External program handle: relianceindltd
 - External program ID: 3346
+- Offers rewards: no
 - Team ID: 6248
 
 </details>
@@ -844,6 +914,7 @@
 - Country: GLOBAL (domain)
 - External program handle: reliancesteelaluminum
 - External program ID: 3347
+- Offers rewards: no
 - Team ID: 6249
 
 </details>
@@ -856,6 +927,7 @@
 - Country: GLOBAL (domain)
 - External program handle: remember-the-milk
 - External program ID: 5800
+- Offers rewards: no
 - Team ID: 10760
 
 </details>
@@ -868,6 +940,7 @@
 - Country: GLOBAL (domain)
 - External program handle: remgrolimited
 - External program ID: 3348
+- Offers rewards: no
 - Team ID: 6250
 
 </details>
@@ -880,6 +953,7 @@
 - Country: FR (domain)
 - External program handle: renault
 - External program ID: 7275
+- Offers rewards: no
 - Team ID: 12903
 
 </details>
@@ -892,6 +966,7 @@
 - Country: GLOBAL (domain)
 - External program handle: renaultindia
 - External program ID: 3349
+- Offers rewards: no
 - Team ID: 6251
 
 </details>
@@ -904,6 +979,7 @@
 - Country: GB (domain)
 - External program handle: renaultuk
 - External program ID: 5641
+- Offers rewards: no
 - Team ID: 10384
 
 </details>
@@ -918,6 +994,7 @@
 - Country: GLOBAL (domain)
 - External program handle: renesasamerica
 - External program ID: 3350
+- Offers rewards: no
 - Team ID: 6252
 
 </details>
@@ -930,6 +1007,7 @@
 - Country: GLOBAL (domain)
 - External program handle: renfe
 - External program ID: 4583
+- Offers rewards: no
 - Team ID: 8583
 
 </details>
@@ -943,6 +1021,7 @@
 - Org type: education
 - External program handle: rensselaer_polytechnic_in
 - External program ID: 4536
+- Offers rewards: no
 - Team ID: 8516
 
 </details>
@@ -955,6 +1034,7 @@
 - Country: GLOBAL (domain)
 - External program handle: replicon
 - External program ID: 7707
+- Offers rewards: no
 - Team ID: 13717
 
 </details>
@@ -967,6 +1047,7 @@
 - Country: IT (domain)
 - External program handle: reply
 - External program ID: 4476
+- Offers rewards: no
 - Team ID: 8431
 
 </details>
@@ -979,6 +1060,7 @@
 - Country: GLOBAL (domain)
 - External program handle: guiarepsol
 - External program ID: 3351
+- Offers rewards: no
 - Team ID: 6253
 
 </details>
@@ -991,6 +1073,7 @@
 - Country: GLOBAL (domain)
 - External program handle: republicservice
 - External program ID: 3352
+- Offers rewards: no
 - Team ID: 6254
 
 </details>
@@ -1003,6 +1086,7 @@
 - Country: GLOBAL (domain)
 - External program handle: research_beam
 - External program ID: 5545
+- Offers rewards: no
 - Team ID: 10234
 
 </details>
@@ -1015,6 +1099,7 @@
 - Country: GLOBAL (domain)
 - External program handle: resellerclub
 - External program ID: 4983
+- Offers rewards: no
 - Team ID: 9221
 
 </details>
@@ -1027,6 +1112,7 @@
 - Country: GLOBAL (domain)
 - External program handle: resin-io
 - External program ID: 4224
+- Offers rewards: no
 - Team ID: 8049
 
 </details>
@@ -1039,6 +1125,7 @@
 - Country: JP (domain)
 - External program handle: resonacapital
 - External program ID: 3353
+- Offers rewards: no
 - Team ID: 6255
 
 </details>
@@ -1053,7 +1140,9 @@
 - Country: GLOBAL (domain)
 - External program handle: resourcespace
 - External program ID: 5985
+- Offers rewards: yes
 - Team ID: 11111
+- Thanks URL: https://www.resourcespace.com/credits
 
 </details>
 
@@ -1065,6 +1154,7 @@
 - Country: IN (domain)
 - External program handle: restaurant_india
 - External program ID: 5580
+- Offers rewards: no
 - Team ID: 10276
 
 </details>
@@ -1077,6 +1167,7 @@
 - Country: GLOBAL (domain)
 - External program handle: restaurant_vaclav
 - External program ID: 7699
+- Offers rewards: no
 - Team ID: 13703
 
 </details>
@@ -1089,6 +1180,7 @@
 - Country: GLOBAL (domain)
 - External program handle: restaurant-com
 - External program ID: 7491
+- Offers rewards: no
 - Team ID: 13243
 
 </details>
@@ -1102,6 +1194,7 @@
 - Country: GLOBAL (domain)
 - External program handle: retailcisc
 - External program ID: 5176
+- Offers rewards: no
 - Team ID: 9566
 
 </details>
@@ -1114,6 +1207,7 @@
 - Country: GLOBAL (domain)
 - External program handle: return-path
 - External program ID: 5370
+- Offers rewards: no
 - Team ID: 9905
 
 </details>
@@ -1126,6 +1220,7 @@
 - Country: GLOBAL (domain)
 - External program handle: reuters
 - External program ID: 4954
+- Offers rewards: no
 - Team ID: 9182
 
 </details>
@@ -1138,6 +1233,7 @@
 - Country: GLOBAL (domain)
 - External program handle: reverb-com
 - External program ID: 5484
+- Offers rewards: no
 - Team ID: 10128
 
 </details>
@@ -1150,6 +1246,7 @@
 - Country: GLOBAL (domain)
 - External program handle: revive_our_hearts
 - External program ID: 5956
+- Offers rewards: no
 - Team ID: 11064
 
 </details>
@@ -1163,6 +1260,7 @@
 - Country: GLOBAL (domain)
 - External program handle: revolut-old
 - External program ID: 4634
+- Offers rewards: no
 - Team ID: 8658
 
 </details>
@@ -1175,6 +1273,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rexelgroup
 - External program ID: 3354
+- Offers rewards: no
 - Team ID: 6256
 
 </details>
@@ -1187,6 +1286,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rjreynolds
 - External program ID: 3355
+- Offers rewards: no
 - Team ID: 6257
 
 </details>
@@ -1199,6 +1299,7 @@
 - Country: GLOBAL (domain)
 - External program handle: reynolds_catering_supplie
 - External program ID: 5310
+- Offers rewards: no
 - Team ID: 9815
 
 </details>
@@ -1211,6 +1312,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rhapsody
 - External program ID: 5376
+- Offers rewards: no
 - Team ID: 9913
 
 </details>
@@ -1223,6 +1325,7 @@
 - Country: MY (domain)
 - External program handle: rhbbankberhad
 - External program ID: 3356
+- Offers rewards: no
 - Team ID: 6258
 
 </details>
@@ -1235,6 +1338,7 @@
 - Country: GB (domain)
 - External program handle: ria_thomas
 - External program ID: 7501
+- Offers rewards: no
 - Team ID: 13263
 
 </details>
@@ -1249,7 +1353,9 @@
 - Country: GLOBAL (domain)
 - External program handle: ribose
 - External program ID: 27
+- Offers rewards: no
 - Team ID: 1845
+- Thanks URL: https://www.ribose.com/security/hall_of_fame
 
 </details>
 
@@ -1261,6 +1367,7 @@
 - Country: CH (domain)
 - External program handle: ricardo_ch
 - External program ID: 6256
+- Offers rewards: no
 - Team ID: 11421
 
 </details>
@@ -1273,6 +1380,7 @@
 - Country: GB (domain)
 - External program handle: rickshaw_travel
 - External program ID: 7546
+- Offers rewards: no
 - Team ID: 13348
 
 </details>
@@ -1287,6 +1395,7 @@
 - Country: NL (domain)
 - External program handle: rijksoverheid
 - External program ID: 301
+- Offers rewards: yes
 - Team ID: 2415
 
 </details>
@@ -1299,6 +1408,7 @@
 - Country: NL (domain)
 - External program handle: riksja_travel
 - External program ID: 7545
+- Offers rewards: no
 - Team ID: 13347
 
 </details>
@@ -1311,6 +1421,7 @@
 - Country: GLOBAL (domain)
 - External program handle: riotinto
 - External program ID: 3357
+- Offers rewards: no
 - Team ID: 6259
 
 </details>
@@ -1325,6 +1436,7 @@
 - Country: GLOBAL (domain)
 - External program handle: riot
 - External program ID: 4071
+- Offers rewards: yes
 - Team ID: 53
 
 </details>
@@ -1336,6 +1448,7 @@
 - Country: GLOBAL (domain)
 - External program handle: riot0
 - External program ID: 7962
+- Offers rewards: no
 - Team ID: 36783
 
 </details>
@@ -1351,6 +1464,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ripple-old
 - External program ID: 45
+- Offers rewards: yes
 - Team ID: 1863
 
 </details>
@@ -1365,7 +1479,9 @@
 - Country: GLOBAL (domain)
 - External program handle: riskio
 - External program ID: 84
+- Offers rewards: yes
 - Team ID: 1899
+- Thanks URL: https://bugcrowd.com/riskio/hall-of-fame
 
 </details>
 
@@ -1380,7 +1496,9 @@
 - Country: GLOBAL (domain)
 - External program handle: riskalyze
 - External program ID: 14
+- Offers rewards: no
 - Team ID: 1834
+- Thanks URL: https://www.riskalyze.com/security-response
 
 </details>
 
@@ -1392,6 +1510,7 @@
 - Country: GLOBAL (domain)
 - External program handle: riteaid
 - External program ID: 3358
+- Offers rewards: no
 - Team ID: 6260
 
 </details>
@@ -1404,6 +1523,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rivals-com
 - External program ID: 6193
+- Offers rewards: no
 - Team ID: 11357
 
 </details>
@@ -1416,6 +1536,7 @@
 - Country: GLOBAL (domain)
 - External program handle: riverbed-technology
 - External program ID: 6305
+- Offers rewards: no
 - Team ID: 11472
 
 </details>
@@ -1428,6 +1549,7 @@
 - Country: GLOBAL (domain)
 - External program handle: riyadbank
 - External program ID: 3359
+- Offers rewards: no
 - Team ID: 6261
 
 </details>
@@ -1441,6 +1563,7 @@
 - Org type: education
 - External program handle: rizal_technological_unive
 - External program ID: 7114
+- Offers rewards: no
 - Team ID: 12644
 
 </details>
@@ -1453,6 +1576,7 @@
 - Country: ZA (domain)
 - External program handle: rmbh
 - External program ID: 3971
+- Offers rewards: no
 - Team ID: 7398
 
 </details>
@@ -1466,6 +1590,7 @@
 - Org type: education
 - External program handle: rmit_university_vietnam
 - External program ID: 6985
+- Offers rewards: no
 - Team ID: 12458
 
 </details>
@@ -1478,6 +1603,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rmp
 - External program ID: 4831
+- Offers rewards: no
 - Team ID: 8954
 
 </details>
@@ -1490,6 +1616,7 @@
 - Country: GLOBAL (domain)
 - External program handle: robert_hurlbut
 - External program ID: 5324
+- Offers rewards: no
 - Team ID: 9839
 
 </details>
@@ -1502,6 +1629,7 @@
 - Country: GLOBAL (domain)
 - External program handle: dydacomp
 - External program ID: 4891
+- Offers rewards: no
 - Team ID: 9074
 
 </details>
@@ -1514,6 +1642,7 @@
 - Country: BD (domain)
 - External program handle: robi_axiata_limited
 - External program ID: 4513
+- Offers rewards: no
 - Team ID: 8481
 
 </details>
@@ -1526,6 +1655,7 @@
 - Country: GLOBAL (domain)
 - External program handle: robly
 - External program ID: 4996
+- Offers rewards: no
 - Team ID: 9234
 
 </details>
@@ -1538,6 +1668,7 @@
 - Country: GLOBAL (domain)
 - External program handle: roboform
 - External program ID: 7283
+- Offers rewards: no
 - Team ID: 12912
 
 </details>
@@ -1550,6 +1681,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rocket-internet
 - External program ID: 7668
+- Offers rewards: no
 - Team ID: 2684
 - Team name: Rocket Internet
 
@@ -1563,6 +1695,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rocktenncompany
 - External program ID: 3361
+- Offers rewards: no
 - Team ID: 6263
 
 </details>
@@ -1575,6 +1708,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rokautomation
 - External program ID: 3362
+- Offers rewards: no
 - Team ID: 6264
 
 </details>
@@ -1587,6 +1721,7 @@
 - Country: GLOBAL (domain)
 - External program handle: roperindustries
 - External program ID: 3364
+- Offers rewards: no
 - Team ID: 6266
 
 </details>
@@ -1599,6 +1734,7 @@
 - Country: GLOBAL (domain)
 - External program handle: roland-and-associates-3
 - External program ID: 7572
+- Offers rewards: no
 - Team ID: 13395
 
 </details>
@@ -1611,6 +1747,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rollsroyce
 - External program ID: 3366
+- Offers rewards: no
 - Team ID: 6268
 
 </details>
@@ -1623,6 +1760,7 @@
 - Country: GLOBAL (domain)
 - External program handle: roomlinx
 - External program ID: 3810
+- Offers rewards: no
 - Team ID: 7231
 
 </details>
@@ -1635,6 +1773,7 @@
 - Country: GLOBAL (domain)
 - External program handle: roomlr
 - External program ID: 5828
+- Offers rewards: no
 - Team ID: 10820
 
 </details>
@@ -1647,6 +1786,7 @@
 - Country: GLOBAL (domain)
 - External program handle: root-me
 - External program ID: 5377
+- Offers rewards: no
 - Team ID: 9915
 
 </details>
@@ -1659,6 +1799,7 @@
 - Country: RU (domain)
 - External program handle: rosgosstrakh
 - External program ID: 6722
+- Offers rewards: no
 - Team ID: 12035
 
 </details>
@@ -1671,6 +1812,7 @@
 - Country: RU (domain)
 - External program handle: rnexploration
 - External program ID: 3367
+- Offers rewards: no
 - Team ID: 6269
 
 </details>
@@ -1683,6 +1825,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rossdressforless
 - External program ID: 3368
+- Offers rewards: no
 - Team ID: 6270
 
 </details>
@@ -1695,6 +1838,7 @@
 - Country: RU (domain)
 - External program handle: rostelecomnews
 - External program ID: 3369
+- Offers rewards: no
 - Team ID: 6271
 
 </details>
@@ -1707,6 +1851,7 @@
 - Country: RU (domain)
 - External program handle: rostelecom
 - External program ID: 5060
+- Offers rewards: no
 - Team ID: 9377
 
 </details>
@@ -1718,6 +1863,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rotr
 - External program ID: 7761
+- Offers rewards: no
 - Team ID: 14875
 
 </details>
@@ -1730,6 +1876,7 @@
 - Country: NL (domain)
 - External program handle: rotterdam
 - External program ID: 4687
+- Offers rewards: no
 - Team ID: 8731
 
 </details>
@@ -1742,6 +1889,7 @@
 - Country: DZ (domain)
 - External program handle: rouiba_jus
 - External program ID: 7446
+- Offers rewards: no
 - Team ID: 13165
 
 </details>
@@ -1757,6 +1905,7 @@
 - Org type: education
 - External program handle: rowan_university
 - External program ID: 7958
+- Offers rewards: no
 - Team ID: 36328
 
 </details>
@@ -1769,6 +1918,7 @@
 - Country: GLOBAL (domain)
 - External program handle: royal_applications
 - External program ID: 7226
+- Offers rewards: no
 - Team ID: 12827
 
 </details>
@@ -1781,6 +1931,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rbc
 - External program ID: 3370
+- Offers rewards: no
 - Team ID: 6272
 
 </details>
@@ -1793,6 +1944,7 @@
 - Country: GLOBAL (domain)
 - External program handle: royalcaribbean
 - External program ID: 3972
+- Offers rewards: no
 - Team ID: 7399
 
 </details>
@@ -1806,6 +1958,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rbsgroup
 - External program ID: 3371
+- Offers rewards: no
 - Team ID: 6273
 
 </details>
@@ -1817,6 +1970,7 @@
 - Country: GLOBAL (domain)
 - External program handle: teramind2
 - External program ID: 8235
+- Offers rewards: no
 - Team ID: 82989
 
 </details>
@@ -1829,6 +1983,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rsagroup
 - External program ID: 3372
+- Offers rewards: no
 - Team ID: 6274
 
 </details>
@@ -1841,6 +1996,7 @@
 - Country: AU (domain)
 - External program handle: rsvp
 - External program ID: 5453
+- Offers rewards: no
 - Team ID: 10054
 
 </details>
@@ -1853,6 +2009,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rt
 - External program ID: 6046
+- Offers rewards: no
 - Team ID: 11210
 
 </details>
@@ -1865,6 +2022,7 @@
 - Country: FR (domain)
 - External program handle: rtl
 - External program ID: 6298
+- Offers rewards: no
 - Team ID: 11463
 
 </details>
@@ -1877,6 +2035,7 @@
 - Country: PT (domain)
 - External program handle: rtp
 - External program ID: 4750
+- Offers rewards: no
 - Team ID: 8842
 
 </details>
@@ -1889,6 +2048,7 @@
 - Country: NL (domain)
 - External program handle: rtv_noord
 - External program ID: 4099
+- Offers rewards: no
 - Team ID: 7831
 
 </details>
@@ -1903,6 +2063,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rtx
 - External program ID: 3339
+- Offers rewards: no
 - Team ID: 6241
 
 </details>
@@ -1915,6 +2076,7 @@
 - Country: IE (domain)
 - External program handle: rte
 - External program ID: 5331
+- Offers rewards: no
 - Team ID: 9849
 
 </details>
@@ -1927,6 +2089,7 @@
 - Country: RU (domain)
 - External program handle: ru-center
 - External program ID: 5367
+- Offers rewards: no
 - Team ID: 9900
 
 </details>
@@ -1939,6 +2102,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ru_tv
 - External program ID: 4677
+- Offers rewards: no
 - Team ID: 8720
 
 </details>
@@ -1951,6 +2115,7 @@
 - Country: GLOBAL (domain)
 - External program handle: the-rubicon-project
 - External program ID: 5287
+- Offers rewards: no
 - Team ID: 9774
 
 </details>
@@ -1965,6 +2130,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rubinius
 - External program ID: 4090
+- Offers rewards: no
 - Team ID: 7793
 
 </details>
@@ -1977,6 +2143,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ruckus-wireless
 - External program ID: 5516
+- Offers rewards: no
 - Team ID: 10182
 
 </details>
@@ -1989,6 +2156,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rudaw_media_network
 - External program ID: 5859
+- Offers rewards: no
 - Team ID: 10890
 
 </details>
@@ -2001,6 +2169,7 @@
 - Country: FR (domain)
 - External program handle: rue_du_commerce
 - External program ID: 6245
+- Offers rewards: no
 - Team ID: 11410
 
 </details>
@@ -2013,6 +2182,7 @@
 - Country: TW (domain)
 - External program handle: ruentex
 - External program ID: 3973
+- Offers rewards: no
 - Team ID: 7400
 
 </details>
@@ -2026,6 +2196,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rumble_network_discovery
 - External program ID: 8043
+- Offers rewards: no
 - Team ID: 42988
 
 </details>
@@ -2038,6 +2209,7 @@
 - Country: GLOBAL (domain)
 - External program handle: run_the_day
 - External program ID: 6638
+- Offers rewards: no
 - Team ID: 11859
 
 </details>
@@ -2050,6 +2222,7 @@
 - Country: GLOBAL (domain)
 - External program handle: runescape
 - External program ID: 5789
+- Offers rewards: no
 - Team ID: 10724
 
 </details>
@@ -2062,6 +2235,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ruplee-i-pay-solutions
 - External program ID: 6875
+- Offers rewards: no
 - Team ID: 12272
 
 </details>
@@ -2074,6 +2248,7 @@
 - Country: IN (domain)
 - External program handle: ruralelectrificationcor
 - External program ID: 3373
+- Offers rewards: no
 - Team ID: 6275
 
 </details>
@@ -2086,6 +2261,7 @@
 - Country: RU (domain)
 - External program handle: rushydro
 - External program ID: 3974
+- Offers rewards: no
 - Team ID: 7401
 
 </details>
@@ -2098,6 +2274,7 @@
 - Country: NL (domain)
 - External program handle: russchen_media
 - External program ID: 4093
+- Offers rewards: no
 - Team ID: 7825
 
 </details>
@@ -2110,6 +2287,7 @@
 - Country: RU (domain)
 - External program handle: russian_railways
 - External program ID: 7441
+- Offers rewards: no
 - Team ID: 13156
 
 </details>
@@ -2122,6 +2300,7 @@
 - Country: RU (domain)
 - External program handle: russian
 - External program ID: 6231
+- Offers rewards: no
 - Team ID: 11396
 
 </details>
@@ -2136,6 +2315,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rust
 - External program ID: 276
+- Offers rewards: no
 - Team ID: 1724
 
 </details>
@@ -2148,6 +2328,7 @@
 - Country: RU (domain)
 - External program handle: rutube
 - External program ID: 5508
+- Offers rewards: no
 - Team ID: 10166
 
 </details>
@@ -2160,6 +2341,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rvision
 - External program ID: 7598
+- Offers rewards: no
 - Team ID: 13449
 
 </details>
@@ -2172,6 +2354,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rweag
 - External program ID: 3374
+- Offers rewards: no
 - Team ID: 6276
 
 </details>
@@ -2184,6 +2367,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rxlist_com
 - External program ID: 6479
+- Offers rewards: no
 - Team ID: 11653
 
 </details>
@@ -2196,6 +2380,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ryanair
 - External program ID: 3375
+- Offers rewards: no
 - Team ID: 6277
 
 </details>

@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md) · [All letters](hackerone-external.md)
 
 > [!NOTE]
-> **205 external directory references** collected automatically from HackerOne (last synced `2026-12-29`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
+> **205 external directory references** collected automatically from HackerOne (last synced `2027-01-02`). These entries are **not hosted by HackerOne** and have **not been verified by VDP Atlas**. They are **not counted as active VDPs**, and entries may duplicate records in the self-hosted directory or other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.
 
 <details>
 <summary><strong>G-Research</strong> · unverified external ref · GB</summary>
@@ -13,6 +13,7 @@
 - Country: GB (domain)
 - External program handle: g-research
 - External program ID: 6797
+- Offers rewards: no
 - Team ID: 12144
 
 </details>
@@ -25,6 +26,7 @@
 - Country: GLOBAL (domain)
 - External program handle: g2case
 - External program ID: 7663
+- Offers rewards: no
 - Team ID: 13643
 
 </details>
@@ -37,6 +39,7 @@
 - Country: GLOBAL (domain)
 - External program handle: g4splc
 - External program ID: 2769
+- Offers rewards: no
 - Team ID: 5671
 
 </details>
@@ -49,6 +52,7 @@
 - Country: GLOBAL (domain)
 - External program handle: g5_entertainment_ab
 - External program ID: 4579
+- Offers rewards: no
 - Team ID: 8578
 
 </details>
@@ -61,6 +65,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gaana_com
 - External program ID: 5361
+- Offers rewards: no
 - Team ID: 9892
 
 </details>
@@ -73,6 +78,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gaia_online
 - External program ID: 6314
+- Offers rewards: no
 - Team ID: 11488
 
 </details>
@@ -85,6 +91,7 @@
 - Country: GLOBAL (domain)
 - External program handle: sony-computer-entertainme
 - External program ID: 5933
+- Offers rewards: no
 - Team ID: 11023
 
 </details>
@@ -97,6 +104,7 @@
 - Country: GLOBAL (domain)
 - External program handle: galaxyentertainment
 - External program ID: 2770
+- Offers rewards: no
 - Team ID: 5672
 
 </details>
@@ -109,6 +117,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gallery_project
 - External program ID: 6649
+- Offers rewards: no
 - Team ID: 11887
 
 </details>
@@ -121,6 +130,7 @@
 - Country: GLOBAL (domain)
 - External program handle: galpenergia
 - External program ID: 2771
+- Offers rewards: no
 - Team ID: 5673
 
 </details>
@@ -133,6 +143,7 @@
 - Country: GLOBAL (domain)
 - External program handle: galvmed
 - External program ID: 5494
+- Offers rewards: no
 - Team ID: 10144
 
 </details>
@@ -145,6 +156,7 @@
 - Country: GLOBAL (domain)
 - External program handle: game_informer
 - External program ID: 5146
+- Offers rewards: no
 - Team ID: 9524
 
 </details>
@@ -157,6 +169,7 @@
 - Country: GLOBAL (domain)
 - External program handle: game321
 - External program ID: 6139
+- Offers rewards: no
 - Team ID: 11303
 
 </details>
@@ -171,6 +184,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gameforge
 - External program ID: 4502
+- Offers rewards: no
 - Team ID: 8461
 
 </details>
@@ -183,6 +197,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gamekult
 - External program ID: 6567
+- Offers rewards: no
 - Team ID: 11741
 
 </details>
@@ -195,6 +210,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gameloft
 - External program ID: 4209
+- Offers rewards: no
 - Team ID: 8021
 
 </details>
@@ -207,6 +223,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gameloft_south-east_asia
 - External program ID: 6988
+- Offers rewards: no
 - Team ID: 12461
 
 </details>
@@ -219,6 +236,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gamestop-old
 - External program ID: 2772
+- Offers rewards: no
 - Team ID: 5674
 
 </details>
@@ -230,6 +248,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gamma_gaana
 - External program ID: 8051
+- Offers rewards: no
 - Team ID: 43378
 
 </details>
@@ -242,6 +261,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gandi-net
 - External program ID: 4481
+- Offers rewards: no
 - Team ID: 8437
 
 </details>
@@ -254,6 +274,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ganeshaspeaks
 - External program ID: 6409
+- Offers rewards: no
 - Team ID: 11583
 
 </details>
@@ -266,6 +287,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gannett
 - External program ID: 2773
+- Offers rewards: no
 - Team ID: 5675
 
 </details>
@@ -279,6 +301,7 @@
 - Org type: education
 - External program handle: ganpat_university
 - External program ID: 6750
+- Offers rewards: no
 - Team ID: 12076
 
 </details>
@@ -291,6 +314,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gap
 - External program ID: 2774
+- Offers rewards: no
 - Team ID: 5676
 
 </details>
@@ -303,6 +327,7 @@
 - Country: TR (domain)
 - External program handle: garanti
 - External program ID: 2775
+- Offers rewards: no
 - Team ID: 5677
 
 </details>
@@ -317,7 +342,9 @@
 - Country: GLOBAL (domain)
 - External program handle: garmin
 - External program ID: 2776
+- Offers rewards: no
 - Team ID: 5678
+- Thanks URL: https://www.garmin.com/en-US/whitehat-thanks
 
 </details>
 
@@ -329,6 +356,7 @@
 - Country: GLOBAL (domain)
 - External program handle: garrett_s_flower_gift_sho
 - External program ID: 7673
+- Offers rewards: no
 - Team ID: 13660
 
 </details>
@@ -341,6 +369,7 @@
 - Country: NO (domain)
 - External program handle: gassco_as
 - External program ID: 4360
+- Offers rewards: no
 - Team ID: 8253
 
 </details>
@@ -353,6 +382,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gatca
 - External program ID: 5970
+- Offers rewards: no
 - Team ID: 11088
 
 </details>
@@ -365,6 +395,7 @@
 - Country: IT (domain)
 - External program handle: gazzettino
 - External program ID: 4453
+- Offers rewards: no
 - Team ID: 8401
 
 </details>
@@ -377,6 +408,7 @@
 - Country: GB (domain)
 - External program handle: gb_energy_supply
 - External program ID: 7296
+- Offers rewards: no
 - Team ID: 12944
 
 </details>
@@ -389,6 +421,7 @@
 - Country: CN (domain)
 - External program handle: gdpowerdevelopmentcol
 - External program ID: 2777
+- Offers rewards: no
 - Team ID: 5679
 
 </details>
@@ -401,6 +434,7 @@
 - Country: GLOBAL (domain)
 - External program handle: cofelygdfsuez
 - External program ID: 2778
+- Offers rewards: no
 - Team ID: 5680
 
 </details>
@@ -413,6 +447,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ge_power
 - External program ID: 5750
+- Offers rewards: no
 - Team ID: 10636
 
 </details>
@@ -425,6 +460,7 @@
 - Country: TT (domain)
 - External program handle: ge_tt
 - External program ID: 6622
+- Offers rewards: no
 - Team ID: 11823
 
 </details>
@@ -437,6 +473,7 @@
 - Country: GLOBAL (domain)
 - External program handle: geapharma
 - External program ID: 2779
+- Offers rewards: no
 - Team ID: 5681
 
 </details>
@@ -451,6 +488,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gearbest
 - External program ID: 4807
+- Offers rewards: yes
 - Team ID: 8916
 
 </details>
@@ -463,6 +501,7 @@
 - Country: GLOBAL (domain)
 - External program handle: geberit
 - External program ID: 2780
+- Offers rewards: no
 - Team ID: 5682
 
 </details>
@@ -475,6 +514,7 @@
 - Country: FR (domain)
 - External program handle: gecina
 - External program ID: 2781
+- Offers rewards: no
 - Team ID: 5683
 
 </details>
@@ -489,6 +529,7 @@
 - Country: GLOBAL (domain)
 - External program handle: geckoboard
 - External program ID: 7815
+- Offers rewards: no
 - Team ID: 16383
 
 </details>
@@ -501,6 +542,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gecu
 - External program ID: 5694
+- Offers rewards: no
 - Team ID: 10480
 
 </details>
@@ -513,6 +555,7 @@
 - Country: GLOBAL (domain)
 - External program handle: geek_flare
 - External program ID: 7111
+- Offers rewards: no
 - Team ID: 12639
 
 </details>
@@ -525,6 +568,7 @@
 - Country: GLOBAL (domain)
 - External program handle: geek_com
 - External program ID: 7109
+- Offers rewards: no
 - Team ID: 12637
 
 </details>
@@ -537,6 +581,7 @@
 - Country: RU (domain)
 - External program handle: geekbrains
 - External program ID: 7250
+- Offers rewards: no
 - Team ID: 12866
 
 </details>
@@ -549,6 +594,7 @@
 - Country: NL (domain)
 - External program handle: geenstijl
 - External program ID: 5631
+- Offers rewards: no
 - Team ID: 10371
 
 </details>
@@ -561,6 +607,7 @@
 - Country: DE (domain)
 - External program handle: gelbe_seiten
 - External program ID: 6508
+- Offers rewards: no
 - Team ID: 11682
 
 </details>
@@ -573,6 +620,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gemalto
 - External program ID: 2782
+- Offers rewards: no
 - Team ID: 5684
 
 </details>
@@ -585,6 +633,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gemdalecorporation
 - External program ID: 2783
+- Offers rewards: no
 - Team ID: 5685
 
 </details>
@@ -597,6 +646,7 @@
 - Country: NL (domain)
 - External program handle: gemeente_amsterdam
 - External program ID: 4686
+- Offers rewards: no
 - Team ID: 8730
 
 </details>
@@ -609,6 +659,7 @@
 - Country: NL (domain)
 - External program handle: gemeente_den_haag
 - External program ID: 4682
+- Offers rewards: no
 - Team ID: 8726
 
 </details>
@@ -621,6 +672,7 @@
 - Country: NL (domain)
 - External program handle: gemeente_ede
 - External program ID: 7753
+- Offers rewards: no
 - Team ID: 14656
 
 </details>
@@ -633,6 +685,7 @@
 - Country: NL (domain)
 - External program handle: gemeente_leeuwarden
 - External program ID: 5330
+- Offers rewards: no
 - Team ID: 9848
 
 </details>
@@ -647,6 +700,7 @@
 - Country: NL (domain)
 - External program handle: gem_wageningen
 - External program ID: 253
+- Offers rewards: no
 - Team ID: 2054
 
 </details>
@@ -662,6 +716,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gemfury
 - External program ID: 9
+- Offers rewards: no
 - Team ID: 1829
 
 </details>
@@ -674,6 +729,7 @@
 - Country: GLOBAL (domain)
 - External program handle: generaldynamicssharedr
 - External program ID: 2784
+- Offers rewards: no
 - Team ID: 5686
 
 </details>
@@ -688,6 +744,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ge
 - External program ID: 2785
+- Offers rewards: no
 - Team ID: 5687
 
 </details>
@@ -700,6 +757,7 @@
 - Country: GLOBAL (domain)
 - External program handle: generalgrowth
 - External program ID: 2786
+- Offers rewards: no
 - Team ID: 5688
 
 </details>
@@ -712,6 +770,7 @@
 - Country: GLOBAL (domain)
 - External program handle: generalmills
 - External program ID: 2787
+- Offers rewards: no
 - Team ID: 5689
 
 </details>
@@ -724,6 +783,7 @@
 - Country: GLOBAL (domain)
 - External program handle: generalmobile
 - External program ID: 7881
+- Offers rewards: no
 - Team ID: 24277
 
 </details>
@@ -736,6 +796,7 @@
 - Country: GLOBAL (domain)
 - External program handle: generali
 - External program ID: 2789
+- Offers rewards: no
 - Team ID: 5691
 
 </details>
@@ -748,6 +809,7 @@
 - Country: FR (domain)
 - External program handle: generation_kid
 - External program ID: 7609
+- Offers rewards: no
 - Team ID: 13500
 
 </details>
@@ -760,6 +822,7 @@
 - Country: GLOBAL (domain)
 - External program handle: generation_xyz
 - External program ID: 5946
+- Offers rewards: no
 - Team ID: 11047
 
 </details>
@@ -772,6 +835,7 @@
 - Country: GLOBAL (domain)
 - External program handle: genesis_mining
 - External program ID: 4529
+- Offers rewards: no
 - Team ID: 8502
 
 </details>
@@ -784,6 +848,7 @@
 - Country: GLOBAL (domain)
 - External program handle: echopass
 - External program ID: 7461
+- Offers rewards: no
 - Team ID: 13186
 
 </details>
@@ -796,6 +861,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gentingenergy
 - External program ID: 2790
+- Offers rewards: no
 - Team ID: 5692
 
 </details>
@@ -808,6 +874,7 @@
 - Country: GLOBAL (domain)
 - External program handle: napaknowhow
 - External program ID: 2791
+- Offers rewards: no
 - Team ID: 5693
 
 </details>
@@ -820,6 +887,7 @@
 - Country: GLOBAL (domain)
 - External program handle: genworth
 - External program ID: 2792
+- Offers rewards: no
 - Team ID: 5694
 
 </details>
@@ -832,6 +900,7 @@
 - Country: GLOBAL (domain)
 - External program handle: genymotion
 - External program ID: 5990
+- Offers rewards: no
 - Team ID: 11123
 
 </details>
@@ -844,6 +913,7 @@
 - Country: GLOBAL (domain)
 - External program handle: groundspeak
 - External program ID: 6586
+- Offers rewards: no
 - Team ID: 11760
 
 </details>
@@ -856,6 +926,7 @@
 - Country: CA (domain)
 - External program handle: georgewestonlimited
 - External program ID: 2793
+- Offers rewards: no
 - Team ID: 5695
 
 </details>
@@ -869,6 +940,7 @@
 - Org type: education
 - External program handle: georgia_institute_of_tech
 - External program ID: 5472
+- Offers rewards: no
 - Team ID: 10098
 
 </details>
@@ -881,6 +953,7 @@
 - Country: GLOBAL (domain)
 - External program handle: georgia_lottery
 - External program ID: 5243
+- Offers rewards: no
 - Team ID: 9702
 
 </details>
@@ -893,6 +966,7 @@
 - Country: BR (domain)
 - External program handle: gerdau
 - External program ID: 2794
+- Offers rewards: no
 - Team ID: 5696
 
 </details>
@@ -905,6 +979,7 @@
 - Country: GLOBAL (domain)
 - External program handle: getty-images
 - External program ID: 5292
+- Offers rewards: no
 - Team ID: 9781
 
 </details>
@@ -917,6 +992,7 @@
 - Country: GLOBAL (domain)
 - External program handle: getwhitehats
 - External program ID: 5016
+- Offers rewards: no
 - Team ID: 9268
 
 </details>
@@ -929,6 +1005,7 @@
 - Country: CN (domain)
 - External program handle: gfsecurities
 - External program ID: 2795
+- Offers rewards: no
 - Team ID: 5697
 
 </details>
@@ -942,6 +1019,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ghost_org
 - External program ID: 7889
+- Offers rewards: no
 - Team ID: 25383
 
 </details>
@@ -954,6 +1032,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ghostmail
 - External program ID: 4233
+- Offers rewards: no
 - Team ID: 8064
 
 </details>
@@ -968,6 +1047,7 @@
 - Country: GLOBAL (domain)
 - External program handle: ghostscript
 - External program ID: 261
+- Offers rewards: yes
 - Team ID: 2062
 
 </details>
@@ -981,6 +1061,7 @@
 - Country: GLOBAL (domain)
 - External program handle: giesecke_devrient
 - External program ID: 4313
+- Offers rewards: yes
 - Team ID: 42740
 
 </details>
@@ -993,6 +1074,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gieves_hawkes
 - External program ID: 6609
+- Offers rewards: no
 - Team ID: 11799
 
 </details>
@@ -1005,6 +1087,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gigabyte_technology
 - External program ID: 4548
+- Offers rewards: no
 - Team ID: 8531
 
 </details>
@@ -1017,6 +1100,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gileadsciences
 - External program ID: 2796
+- Offers rewards: no
 - Team ID: 5698
 
 </details>
@@ -1029,6 +1113,7 @@
 - Country: RU (domain)
 - External program handle: gilmon
 - External program ID: 7246
+- Offers rewards: no
 - Team ID: 12858
 
 </details>
@@ -1041,6 +1126,7 @@
 - Country: NL (domain)
 - External program handle: gino
 - External program ID: 5487
+- Offers rewards: no
 - Team ID: 10134
 
 </details>
@@ -1052,6 +1138,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gionee
 - External program ID: 7880
+- Offers rewards: no
 - Team ID: 24276
 
 </details>
@@ -1064,6 +1151,7 @@
 - Country: GLOBAL (domain)
 - External program handle: giphy_ep
 - External program ID: 5767
+- Offers rewards: no
 - Team ID: 10672
 
 </details>
@@ -1078,6 +1166,7 @@
 - Country: GLOBAL (domain)
 - External program handle: git
 - External program ID: 5005
+- Offers rewards: no
 - Team ID: 9250
 
 </details>
@@ -1090,6 +1179,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gittigidiyor-com
 - External program ID: 6093
+- Offers rewards: no
 - Team ID: 11257
 
 </details>
@@ -1102,6 +1192,7 @@
 - Country: GLOBAL (domain)
 - External program handle: givaudan
 - External program ID: 2797
+- Offers rewards: no
 - Team ID: 5699
 
 </details>
@@ -1114,6 +1205,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gizlitarif_com
 - External program ID: 6886
+- Offers rewards: no
 - Team ID: 12302
 
 </details>
@@ -1126,6 +1218,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gizmag
 - External program ID: 5980
+- Offers rewards: no
 - Team ID: 11106
 
 </details>
@@ -1138,6 +1231,7 @@
 - Country: NO (domain)
 - External program handle: gjensidige
 - External program ID: 2798
+- Offers rewards: no
 - Team ID: 5700
 
 </details>
@@ -1150,6 +1244,7 @@
 - Country: PL (domain)
 - External program handle: gkpge
 - External program ID: 2799
+- Offers rewards: no
 - Team ID: 5701
 
 </details>
@@ -1162,6 +1257,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gknplc
 - External program ID: 2800
+- Offers rewards: no
 - Team ID: 5702
 
 </details>
@@ -1175,6 +1271,7 @@
 - Org type: education
 - External program handle: gla_university
 - External program ID: 5569
+- Offers rewards: no
 - Team ID: 10265
 
 </details>
@@ -1187,6 +1284,7 @@
 - Country: GLOBAL (domain)
 - External program handle: glaad
 - External program ID: 4472
+- Offers rewards: no
 - Team ID: 8427
 
 </details>
@@ -1199,6 +1297,7 @@
 - Country: GLOBAL (domain)
 - External program handle: glamour
 - External program ID: 4801
+- Offers rewards: no
 - Team ID: 8909
 
 </details>
@@ -1211,6 +1310,7 @@
 - Country: GLOBAL (domain)
 - External program handle: glamsham_com
 - External program ID: 6434
+- Offers rewards: no
 - Team ID: 11608
 
 </details>
@@ -1223,6 +1323,7 @@
 - Country: GLOBAL (domain)
 - External program handle: glencorexstrata
 - External program ID: 2801
+- Offers rewards: no
 - Team ID: 5703
 
 </details>
@@ -1235,6 +1336,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gliffy
 - External program ID: 4898
+- Offers rewards: no
 - Team ID: 9090
 
 </details>
@@ -1250,7 +1352,9 @@
 - Country: PH (domain)
 - External program handle: gli_ph
 - External program ID: 179
+- Offers rewards: no
 - Team ID: 1986
+- Thanks URL: https://gli.ph/security.html
 
 </details>
 
@@ -1262,6 +1366,7 @@
 - Country: BE (domain)
 - External program handle: global
 - External program ID: 5138
+- Offers rewards: no
 - Team ID: 9508
 
 </details>
@@ -1274,6 +1379,7 @@
 - Country: GLOBAL (domain)
 - External program handle: global_digital_forensics
 - External program ID: 7130
+- Offers rewards: no
 - Team ID: 12686
 
 </details>
@@ -1286,6 +1392,7 @@
 - Country: GLOBAL (domain)
 - External program handle: globallogisticpropertie
 - External program ID: 2802
+- Offers rewards: no
 - Team ID: 5704
 
 </details>
@@ -1298,6 +1405,7 @@
 - Country: CA (domain)
 - External program handle: global_news
 - External program ID: 6366
+- Offers rewards: no
 - Team ID: 11540
 
 </details>
@@ -1310,6 +1418,7 @@
 - Country: GLOBAL (domain)
 - External program handle: global_relay
 - External program ID: 5344
+- Offers rewards: no
 - Team ID: 9869
 
 </details>
@@ -1322,6 +1431,7 @@
 - Country: CN (domain)
 - External program handle: global_times
 - External program ID: 6037
+- Offers rewards: no
 - Team ID: 11201
 
 </details>
@@ -1334,6 +1444,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gmo_
 - External program ID: 4574
+- Offers rewards: no
 - Team ID: 8573
 
 </details>
@@ -1347,6 +1458,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gmx_gmbh
 - External program ID: 7577
+- Offers rewards: yes
 - Team ID: 13407
 
 </details>
@@ -1359,6 +1471,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gnc
 - External program ID: 7148
+- Offers rewards: no
 - Team ID: 12723
 
 </details>
@@ -1371,6 +1484,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gnfprensaes
 - External program ID: 2803
+- Offers rewards: no
 - Team ID: 5705
 
 </details>
@@ -1383,6 +1497,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gnu_project
 - External program ID: 4470
+- Offers rewards: no
 - Team ID: 8425
 
 </details>
@@ -1395,6 +1510,7 @@
 - Country: GLOBAL (domain)
 - External program handle: go
 - External program ID: 4940
+- Offers rewards: no
 - Team ID: 9152
 
 </details>
@@ -1407,6 +1523,7 @@
 - Country: GLOBAL (domain)
 - External program handle: go-wild-malta-1
 - External program ID: 6873
+- Offers rewards: no
 - Team ID: 12268
 
 </details>
@@ -1419,6 +1536,7 @@
 - Country: GLOBAL (domain)
 - External program handle: goal-com
 - External program ID: 5979
+- Offers rewards: no
 - Team ID: 11105
 
 </details>
@@ -1431,6 +1549,7 @@
 - Country: GLOBAL (domain)
 - External program handle: goaloop
 - External program ID: 5649
+- Offers rewards: no
 - Team ID: 10393
 
 </details>
@@ -1443,6 +1562,7 @@
 - Country: GLOBAL (domain)
 - External program handle: goalunited
 - External program ID: 6456
+- Offers rewards: no
 - Team ID: 11630
 
 </details>
@@ -1455,6 +1575,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gocardless
 - External program ID: 8204
+- Offers rewards: no
 - Team ID: 39605
 
 </details>
@@ -1467,6 +1588,7 @@
 - Country: GLOBAL (domain)
 - External program handle: god_productions
 - External program ID: 6011
+- Offers rewards: no
 - Team ID: 11167
 
 </details>
@@ -1479,6 +1601,7 @@
 - Country: DE (domain)
 - External program handle: gofeminin_de
 - External program ID: 6396
+- Offers rewards: no
 - Team ID: 11570
 
 </details>
@@ -1491,6 +1614,7 @@
 - Country: GLOBAL (domain)
 - External program handle: drones-uavs-butterfly-pro
 - External program ID: 5221
+- Offers rewards: no
 - Team ID: 9672
 
 </details>
@@ -1503,6 +1627,7 @@
 - Country: HK (domain)
 - External program handle: gogovan-1
 - External program ID: 4746
+- Offers rewards: no
 - Team ID: 8836
 
 </details>
@@ -1515,6 +1640,7 @@
 - Country: RU (domain)
 - External program handle: goha_ru
 - External program ID: 7464
+- Offers rewards: no
 - Team ID: 13190
 
 </details>
@@ -1527,6 +1653,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gojavas
 - External program ID: 4650
+- Offers rewards: no
 - Team ID: 8689
 
 </details>
@@ -1539,6 +1666,7 @@
 - Country: GLOBAL (domain)
 - External program handle: goji
 - External program ID: 5958
+- Offers rewards: no
 - Team ID: 11067
 
 </details>
@@ -1551,6 +1679,7 @@
 - Country: GLOBAL (domain)
 - External program handle: goldcorpinc
 - External program ID: 2804
+- Offers rewards: no
 - Team ID: 5706
 
 </details>
@@ -1563,6 +1692,7 @@
 - Country: SG (domain)
 - External program handle: goldenagriresourcesltd
 - External program ID: 2805
+- Offers rewards: no
 - Team ID: 5707
 
 </details>
@@ -1575,6 +1705,7 @@
 - Country: DE (domain)
 - External program handle: golem_de
 - External program ID: 5659
+- Offers rewards: no
 - Team ID: 10417
 
 </details>
@@ -1586,6 +1717,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gomo_keyboard
 - External program ID: 8028
+- Offers rewards: no
 - Team ID: 42632
 
 </details>
@@ -1597,6 +1729,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gomo
 - External program ID: 8023
+- Offers rewards: no
 - Team ID: 42580
 
 </details>
@@ -1609,6 +1742,7 @@
 - Country: IN (domain)
 - External program handle: gonga_s_blog
 - External program ID: 5476
+- Offers rewards: no
 - Team ID: 10105
 
 </details>
@@ -1620,6 +1754,7 @@
 - Country: GLOBAL (domain)
 - External program handle: goodjobgames
 - External program ID: 8003
+- Offers rewards: no
 - Team ID: 42336
 
 </details>
@@ -1632,6 +1767,7 @@
 - Country: GLOBAL (domain)
 - External program handle: good-technology
 - External program ID: 5387
+- Offers rewards: no
 - Team ID: 9935
 
 </details>
@@ -1644,6 +1780,7 @@
 - Country: GLOBAL (domain)
 - External program handle: goodix
 - External program ID: 7874
+- Offers rewards: no
 - Team ID: 24255
 
 </details>
@@ -1656,6 +1793,7 @@
 - Country: GLOBAL (domain)
 - External program handle: goodreads
 - External program ID: 7428
+- Offers rewards: no
 - Team ID: 13138
 
 </details>
@@ -1668,6 +1806,7 @@
 - Country: GLOBAL (domain)
 - External program handle: goodsearch
 - External program ID: 6248
+- Offers rewards: no
 - Team ID: 11413
 
 </details>
@@ -1680,6 +1819,7 @@
 - Country: GLOBAL (domain)
 - External program handle: goodview_digital
 - External program ID: 6932
+- Offers rewards: no
 - Team ID: 12405
 
 </details>
@@ -1692,6 +1832,7 @@
 - Country: GLOBAL (domain)
 - External program handle: goodyaara
 - External program ID: 5947
+- Offers rewards: no
 - Team ID: 11049
 
 </details>
@@ -1706,7 +1847,9 @@
 - Country: GLOBAL (domain)
 - External program handle: google
 - External program ID: 251
+- Offers rewards: yes
 - Team ID: 2052
+- Thanks URL: https://bughunter.withgoogle.com
 
 </details>
 
@@ -1720,6 +1863,7 @@
 - Country: GLOBAL (domain)
 - External program handle: googleplay
 - External program ID: 7857
+- Offers rewards: yes
 - Team ID: 22060
 
 </details>
@@ -1732,6 +1876,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gookilers_reborn
 - External program ID: 5186
+- Offers rewards: no
 - Team ID: 9586
 
 </details>
@@ -1746,6 +1891,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gopro
 - External program ID: 7908
+- Offers rewards: no
 - Team ID: 29131
 
 </details>
@@ -1758,6 +1904,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gotoinc
 - External program ID: 5533
+- Offers rewards: no
 - Team ID: 10214
 
 </details>
@@ -1770,6 +1917,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gotomeeting
 - External program ID: 6164
+- Offers rewards: no
 - Team ID: 11328
 
 </details>
@@ -1782,6 +1930,7 @@
 - Country: CA (domain)
 - External program handle: gouvernement_du_quebec-_c
 - External program ID: 7721
+- Offers rewards: no
 - Team ID: 13737
 
 </details>
@@ -1794,6 +1943,7 @@
 - Country: CA (domain)
 - External program handle: gouvernement_ouvert
 - External program ID: 6295
+- Offers rewards: no
 - Team ID: 11460
 
 </details>
@@ -1806,6 +1956,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gov_com
 - External program ID: 5729
+- Offers rewards: no
 - Team ID: 10567
 
 </details>
@@ -1818,6 +1969,7 @@
 - Country: GLOBAL (domain)
 - External program handle: government_fleet
 - External program ID: 6946
+- Offers rewards: no
 - Team ID: 12419
 
 </details>
@@ -1830,6 +1982,7 @@
 - Country: GLOBAL (domain)
 - External program handle: government_jobs
 - External program ID: 4554
+- Offers rewards: no
 - Team ID: 8537
 
 </details>
@@ -1842,6 +1995,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gowesty
 - External program ID: 5957
+- Offers rewards: no
 - Team ID: 11066
 
 </details>
@@ -1854,6 +2008,7 @@
 - Country: GLOBAL (domain)
 - External program handle: graalonline_classic
 - External program ID: 6635
+- Offers rewards: no
 - Team ID: 11856
 
 </details>
@@ -1867,6 +2022,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gradle
 - External program ID: 8262
+- Offers rewards: no
 - Team ID: 106608
 
 </details>
@@ -1879,6 +2035,7 @@
 - Country: GLOBAL (domain)
 - External program handle: grameenphone
 - External program ID: 4516
+- Offers rewards: no
 - Team ID: 8484
 
 </details>
@@ -1891,6 +2048,7 @@
 - Country: GLOBAL (domain)
 - External program handle: msp_27
 - External program ID: 8265
+- Offers rewards: no
 - Team ID: 108510
 
 </details>
@@ -1903,6 +2061,7 @@
 - Country: GLOBAL (domain)
 - External program handle: grasim
 - External program ID: 3894
+- Offers rewards: no
 - Team ID: 7321
 
 </details>
@@ -1915,6 +2074,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gravoc_associates
 - External program ID: 5989
+- Offers rewards: no
 - Team ID: 11122
 
 </details>
@@ -1927,6 +2087,7 @@
 - Country: CN (domain)
 - External program handle: greatwallmotorcoltd
 - External program ID: 2807
+- Offers rewards: no
 - Team ID: 5709
 
 </details>
@@ -1939,6 +2100,7 @@
 - Country: GLOBAL (domain)
 - External program handle: greatwalltechnologyco
 - External program ID: 2808
+- Offers rewards: no
 - Team ID: 5710
 
 </details>
@@ -1951,6 +2113,7 @@
 - Country: GLOBAL (domain)
 - External program handle: greater_good_network
 - External program ID: 6181
+- Offers rewards: no
 - Team ID: 11345
 
 </details>
@@ -1963,6 +2126,7 @@
 - Country: GLOBAL (domain)
 - External program handle: greater_kashmir
 - External program ID: 5426
+- Offers rewards: no
 - Team ID: 10013
 
 </details>
@@ -1975,6 +2139,7 @@
 - Country: CN (domain)
 - External program handle: greeelectric
 - External program ID: 3895
+- Offers rewards: no
 - Team ID: 7322
 
 </details>
@@ -1987,6 +2152,7 @@
 - Country: GLOBAL (domain)
 - External program handle: green_hat_world
 - External program ID: 7287
+- Offers rewards: no
 - Team ID: 12920
 
 </details>
@@ -1999,6 +2165,7 @@
 - Country: GLOBAL (domain)
 - External program handle: greentownhotelassetman
 - External program ID: 2809
+- Offers rewards: no
 - Team ID: 5711
 
 </details>
@@ -2011,6 +2178,7 @@
 - Country: GLOBAL (domain)
 - External program handle: greentube_internet_entert
 - External program ID: 7575
+- Offers rewards: no
 - Team ID: 13400
 
 </details>
@@ -2023,6 +2191,7 @@
 - Country: GLOBAL (domain)
 - External program handle: greg_s_japanese_auto
 - External program ID: 7120
+- Offers rewards: no
 - Team ID: 12658
 
 </details>
@@ -2035,6 +2204,7 @@
 - Country: GLOBAL (domain)
 - External program handle: grifols
 - External program ID: 2810
+- Offers rewards: no
 - Team ID: 5712
 
 </details>
@@ -2050,7 +2220,9 @@
 - Country: GLOBAL (domain)
 - External program handle: groklearning
 - External program ID: 41
+- Offers rewards: no
 - Team ID: 1859
+- Thanks URL: https://groklearning.com/security
 
 </details>
 
@@ -2062,6 +2234,7 @@
 - Country: GLOBAL (domain)
 - External program handle: groove_singapore_pte
 - External program ID: 5102
+- Offers rewards: no
 - Team ID: 9454
 
 </details>
@@ -2074,6 +2247,7 @@
 - Country: GLOBAL (domain)
 - External program handle: grooveshark
 - External program ID: 5636
+- Offers rewards: no
 - Team ID: 10379
 
 </details>
@@ -2086,6 +2260,7 @@
 - Country: GLOBAL (domain)
 - External program handle: group_health
 - External program ID: 4308
+- Offers rewards: no
 - Team ID: 8191
 
 </details>
@@ -2098,6 +2273,7 @@
 - Country: RU (domain)
 - External program handle: group-ib
 - External program ID: 5089
+- Offers rewards: no
 - Team ID: 9421
 
 </details>
@@ -2110,6 +2286,7 @@
 - Country: GLOBAL (domain)
 - External program handle: groupm
 - External program ID: 4248
+- Offers rewards: no
 - Team ID: 8093
 
 </details>
@@ -2122,6 +2299,7 @@
 - Country: GLOBAL (domain)
 - External program handle: groupon
 - External program ID: 294
+- Offers rewards: no
 - Team ID: 2320
 
 </details>
@@ -2135,7 +2313,9 @@
 - Country: GLOBAL (domain)
 - External program handle: grubhub-2
 - External program ID: 7106
+- Offers rewards: no
 - Team ID: 12634
+- Thanks URL: https://hackerone.com/grubhub-2/thanks
 
 </details>
 
@@ -2147,6 +2327,7 @@
 - Country: GLOBAL (domain)
 - External program handle: grupoaval
 - External program ID: 2811
+- Offers rewards: no
 - Team ID: 5713
 
 </details>
@@ -2159,6 +2340,7 @@
 - Country: GLOBAL (domain)
 - External program handle: grupobimbo
 - External program ID: 2812
+- Offers rewards: no
 - Team ID: 5714
 
 </details>
@@ -2171,6 +2353,7 @@
 - Country: MX (domain)
 - External program handle: grupoelektra
 - External program ID: 2813
+- Offers rewards: no
 - Team ID: 5715
 
 </details>
@@ -2183,6 +2366,7 @@
 - Country: GLOBAL (domain)
 - External program handle: banorte
 - External program ID: 2814
+- Offers rewards: no
 - Team ID: 5716
 
 </details>
@@ -2195,6 +2379,7 @@
 - Country: MX (domain)
 - External program handle: inbursa
 - External program ID: 3896
+- Offers rewards: no
 - Team ID: 7323
 
 </details>
@@ -2207,6 +2392,7 @@
 - Country: GLOBAL (domain)
 - External program handle: grupomexico
 - External program ID: 2815
+- Offers rewards: no
 - Team ID: 5717
 
 </details>
@@ -2219,6 +2405,7 @@
 - Country: MX (domain)
 - External program handle: grupomodelosadecv
 - External program ID: 2816
+- Offers rewards: no
 - Team ID: 5718
 
 </details>
@@ -2231,6 +2418,7 @@
 - Country: GLOBAL (domain)
 - External program handle: grupo_scanda
 - External program ID: 5837
+- Offers rewards: no
 - Team ID: 10841
 
 </details>
@@ -2243,6 +2431,7 @@
 - Country: IT (domain)
 - External program handle: bancapopolaredimilano
 - External program ID: 2817
+- Offers rewards: no
 - Team ID: 5719
 
 </details>
@@ -2255,6 +2444,7 @@
 - Country: KR (domain)
 - External program handle: gsengineering26constr
 - External program ID: 2818
+- Offers rewards: no
 - Team ID: 5720
 
 </details>
@@ -2267,6 +2457,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gsk
 - External program ID: 2819
+- Offers rewards: no
 - Team ID: 5721
 
 </details>
@@ -2279,6 +2470,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gtbank
 - External program ID: 2820
+- Offers rewards: no
 - Team ID: 5722
 
 </details>
@@ -2291,6 +2483,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gte_screen
 - External program ID: 4759
+- Offers rewards: no
 - Team ID: 8851
 
 </details>
@@ -2303,6 +2496,7 @@
 - Country: CN (domain)
 - External program handle: guangdongelectricpower
 - External program ID: 2821
+- Offers rewards: no
 - Team ID: 5723
 
 </details>
@@ -2315,6 +2509,7 @@
 - Country: HK (domain)
 - External program handle: guandong
 - External program ID: 3897
+- Offers rewards: no
 - Team ID: 7324
 
 </details>
@@ -2327,6 +2522,7 @@
 - Country: CN (domain)
 - External program handle: guangming_daily
 - External program ID: 6021
+- Offers rewards: no
 - Team ID: 11185
 
 </details>
@@ -2339,6 +2535,7 @@
 - Country: CN (domain)
 - External program handle: guangzhouautomobilegrou
 - External program ID: 2822
+- Offers rewards: no
 - Team ID: 5724
 
 </details>
@@ -2351,6 +2548,7 @@
 - Country: GLOBAL (domain)
 - External program handle: guangzhou_baiyun_internat
 - External program ID: 5740
+- Offers rewards: no
 - Team ID: 10587
 
 </details>
@@ -2363,6 +2561,7 @@
 - Country: GLOBAL (domain)
 - External program handle: rfchina
 - External program ID: 3898
+- Offers rewards: no
 - Team ID: 7325
 
 </details>
@@ -2375,6 +2574,7 @@
 - Country: ES (domain)
 - External program handle: guardia_civil
 - External program ID: 7490
+- Offers rewards: no
 - Team ID: 13241
 
 </details>
@@ -2387,6 +2587,7 @@
 - Country: IN (domain)
 - External program handle: guardian_pharmacy
 - External program ID: 7147
+- Offers rewards: no
 - Team ID: 12722
 
 </details>
@@ -2400,6 +2601,7 @@
 - Org type: education
 - External program handle: guc
 - External program ID: 5942
+- Offers rewards: no
 - Team ID: 11039
 
 </details>
@@ -2412,6 +2614,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gudangaram
 - External program ID: 3899
+- Offers rewards: no
 - Team ID: 7326
 
 </details>
@@ -2424,6 +2627,7 @@
 - Country: BR (domain)
 - External program handle: guiamais
 - External program ID: 6378
+- Offers rewards: no
 - Team ID: 11552
 
 </details>
@@ -2436,6 +2640,7 @@
 - Country: GLOBAL (domain)
 - External program handle: guild_wars_2
 - External program ID: 6459
+- Offers rewards: no
 - Team ID: 11633
 
 </details>
@@ -2448,6 +2653,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gumroad
 - External program ID: 5693
+- Offers rewards: no
 - Team ID: 10479
 
 </details>
@@ -2460,6 +2666,7 @@
 - Country: AU (domain)
 - External program handle: gumtree_australia
 - External program ID: 6095
+- Offers rewards: no
 - Team ID: 11259
 
 </details>
@@ -2472,6 +2679,7 @@
 - Country: JP (domain)
 - External program handle: gunghoonlineentertainme
 - External program ID: 2823
+- Offers rewards: no
 - Team ID: 5725
 
 </details>
@@ -2484,6 +2692,7 @@
 - Country: JP (domain)
 - External program handle: gunmabank
 - External program ID: 3900
+- Offers rewards: no
 - Team ID: 7327
 
 </details>
@@ -2496,6 +2705,7 @@
 - Country: GLOBAL (domain)
 - External program handle: gusto
 - External program ID: 7805
+- Offers rewards: no
 - Team ID: 2887
 
 </details>
