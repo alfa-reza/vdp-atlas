@@ -17,7 +17,7 @@ if _SCRIPTS_DIR not in sys.path:
 
 from platforms import PLATFORM_DOMAINS, host_of_url, is_platform_host  # noqa: E402
 
-_SCHEMA_PATH = pathlib.Path(__file__).resolve().parent.parent / "schema" / "self-hosted.schema.json"
+_SCHEMA_PATH = pathlib.Path(__file__).resolve().parent.parent / "schema" / "independent.schema.json"
 
 
 def _load_schema_enums(schema_path: pathlib.Path = _SCHEMA_PATH) -> dict[str, tuple[str, ...]]:
@@ -88,9 +88,9 @@ def validate_all(data_dir: pathlib.Path) -> list[str]:
     data_dir = pathlib.Path(data_dir)
     errors: list[str] = []
     programs = []
-    for pfile in sorted((data_dir / "self-hosted").glob("*.json")):
+    for pfile in sorted((data_dir / "independent").glob("*.json")):
         if pfile.stem != pfile.stem.lower():
-            errors.append(f"{pfile.name}: self-hosted shard filename must be lowercase")
+            errors.append(f"{pfile.name}: independent shard filename must be lowercase")
         items = json.loads(pfile.read_text(encoding="utf-8"))
         for item in items:
             if item.get("country_code") != pfile.stem.upper():
@@ -307,7 +307,7 @@ if __name__ == "__main__":
             print(" -", e)
         sys.exit(1)
     progs = []
-    for pfile in sorted((data_dir / "self-hosted").glob("*.json")):
+    for pfile in sorted((data_dir / "independent").glob("*.json")):
         progs.extend(json.loads(pfile.read_text(encoding="utf-8")))
     dnt = json.loads((data_dir / "do-not-test.json").read_text(encoding="utf-8"))
     print("OK! Zero validation errors.")

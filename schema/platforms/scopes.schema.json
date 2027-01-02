@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/scopes.schema.json",
   "title": "VDP Atlas Platform Scope Sidecar",
-  "description": "Per-platform scope asset sidecar stored at data/platforms/scopes/<platform>.json, keyed by program id. Required for hosted platforms using a per-platform schema (schema_version: 2 or 3). Per-asset extra fields are restricted by platform.",
+  "description": "Per-platform scope asset sidecar stored at data/platforms/scopes/<platform>.json, keyed by program id. Required for platform programs using a per-platform schema (schema_version: 2 or 3). Per-asset extra fields are restricted by platform.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "platform", "synced_at", "scopes"],
@@ -11,7 +11,7 @@
     "platform": {
       "type": "string",
       "enum": [
-        "hackerone-hosted", "bugcrowd", "intigriti", "yeswehack",
+        "hackerone-platform", "bugcrowd", "intigriti", "yeswehack",
         "immunefi", "hackenproof", "standoff365", "issuehunt",
         "bugbase", "bugbountych", "gobugfree", "bugbop",
         "whitehub", "redstorm", "secuna"
@@ -22,10 +22,10 @@
   },
   "allOf": [
     {
-      "if": {"properties": {"platform": {"const": "hackerone-hosted"}}},
+      "if": {"properties": {"platform": {"const": "hackerone-platform"}}},
       "then": {
         "properties": {
-          "scopes": {"$ref": "#/$defs/scopes_map_hackerone_hosted"}
+          "scopes": {"$ref": "#/$defs/scopes_map_hackerone_platform"}
         }
       }
     },
@@ -115,7 +115,7 @@
           "platform": {
             "not": {
               "enum": [
-                "hackerone-hosted", "bugcrowd", "intigriti", "yeswehack",
+                "hackerone-platform", "bugcrowd", "intigriti", "yeswehack",
                 "immunefi", "hackenproof", "standoff365", "issuehunt",
                 "bugbase", "gobugfree", "whitehub"
               ]
@@ -140,7 +140,7 @@
         "type": {"type": "string", "minLength": 1}
       }
     },
-    "asset_hackerone_hosted": {
+    "asset_hackerone_platform": {
       "type": "object",
       "additionalProperties": false,
       "required": [
@@ -348,7 +348,7 @@
         }
       }
     },
-    "scopes_map_hackerone_hosted": {
+    "scopes_map_hackerone_platform": {
       "type": "object",
       "additionalProperties": false,
       "patternProperties": {
@@ -357,8 +357,8 @@
           "additionalProperties": false,
           "required": ["in_scope", "out_of_scope"],
           "properties": {
-            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_hackerone_hosted"}},
-            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_hackerone_hosted"}}
+            "in_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_hackerone_platform"}},
+            "out_of_scope": {"type": "array", "items": {"$ref": "#/$defs/asset_hackerone_platform"}}
           }
         }
       }

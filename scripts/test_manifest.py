@@ -42,6 +42,17 @@ class ManifestTests(unittest.TestCase):
         for p in self.data['platforms']:
             self.assertEqual(p['scope_path'] is not None, (ROOT / 'data/platforms/scopes' / (p['id'] + '.json')).is_file())
 
+    def test_classification_naming(self):
+        self.assertEqual(self.data['schema_version'], 2)
+        self.assertEqual(set(self.data['stats']['by_source_kind']), {'independent', 'platform', 'external'})
+        self.assertEqual(set(self.data['stats']['by_program_type']) - {'active', 'passive'}, {'platform', 'external'})
+        hackerone = next(p for p in self.data['platforms'] if p['id'] == 'hackerone-platform')
+        self.assertEqual(hackerone['source_kind'], 'platform')
+        self.assertEqual(hackerone['id_prefix'], 'h1-platform-')
+        self.assertEqual(hackerone['path'], 'data/platforms/hackerone-platform.json')
+        self.assertEqual(hackerone['scope_path'], 'data/platforms/scopes/hackerone-platform.json')
+        self.assertTrue(all(c['path'].startswith('data/independent/') for c in self.data['countries'] if c['path']))
+
     def test_unchanged_manifest_preserves_timestamp(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = pathlib.Path(tmp)

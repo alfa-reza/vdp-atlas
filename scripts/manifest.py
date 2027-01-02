@@ -13,7 +13,7 @@ from dataset import load_countries, load_do_not_test, load_platform_docs
 PLATFORM_PREFIXES = {
     'bugbase': 'bugbase-', 'bugbop': 'bugbop-', 'bugbountych': 'bbch-',
     'bugcrowd': 'bc-', 'gobugfree': 'gbf-', 'hackenproof': 'hp-',
-    'hackerone-external': 'h1-ext-', 'hackerone-hosted': 'h1-hosted-',
+    'hackerone-external': 'h1-ext-', 'hackerone-platform': 'h1-platform-',
     'immunefi': 'immunefi-', 'intigriti': 'ig-', 'issuehunt': 'issuehunt-',
     'redstorm': 'redstorm-', 'secuna': 'sec-', 'standoff365': 'standoff365-',
     'whitehub': 'wh-', 'yeswehack': 'ywh-',
@@ -31,7 +31,7 @@ def create_manifest(root: Path) -> dict:
     if set(d['stem'] for d in docs) != set(PLATFORM_PREFIXES):
         raise ValueError('Platform list differs from routing prefix map')
     known = {c['country_code'].lower() for c in countries}
-    extra = {p.stem for p in (root / 'data' / 'self-hosted').glob('*.json')} - known
+    extra = {p.stem for p in (root / 'data' / 'independent').glob('*.json')} - known
     if extra:
         raise ValueError(f'Unknown country shards: {sorted(extra)}')
     ids = set()
@@ -39,14 +39,14 @@ def create_manifest(root: Path) -> dict:
     country_rows = []
     for country in countries:
         code = country['country_code']
-        path = f'data/self-hosted/{code.lower()}.json'
+        path = f'data/independent/{code.lower()}.json'
         file = root / path
         entries = json.loads(file.read_text(encoding='utf-8')) if file.exists() else []
         for record in entries:
             if record['country_code'] != code or not record['id'].startswith(code.lower() + '-') or record['id'] in ids:
                 raise ValueError(f'Invalid or duplicate ID in {path}: {record["id"]}')
             ids.add(record['id'])
-            records.append(('self_hosted', record))
+            records.append(('independent', record))
         country_rows.append({**country, 'count': len(entries), 'path': path if file.is_file() else None})
     platform_rows = []
     for doc in docs:
@@ -66,7 +66,7 @@ def create_manifest(root: Path) -> dict:
     def value(record, key):
         return str(record.get(key) or 'unknown')
     return {
-        'schema_version': 1,
+        'schema_version': 2,
         'platforms': platform_rows,
         'countries': country_rows,
         'stats': {
@@ -75,9 +75,9 @@ def create_manifest(root: Path) -> dict:
             'by_source_kind': counts(kind for kind, _ in records),
             'by_platform': {d['stem']: len(d['entries']) for d in docs},
             'by_country': counts(value(p, 'country_code') for _, p in records),
-            'by_category': counts(value(p, 'category') if k == 'self_hosted' else value(p, 'org_type') for k, p in records),
-            'by_program_type': counts(value(p, 'program_type') if k == 'self_hosted' else k for k, p in records),
-            'by_reward': counts(value(p, 'reward') if k == 'self_hosted' else ('bounty' if p.get('offers_bounties') is True else 'none' if p.get('offers_bounties') is False else 'unknown') for k, p in records),
+            'by_category': counts(value(p, 'category') if k == 'independent' else value(p, 'org_type') for k, p in records),
+            'by_program_type': counts(value(p, 'program_type') if k == 'independent' else k for k, p in records),
+            'by_reward': counts(value(p, 'reward') if k == 'independent' else ('bounty' if p.get('offers_bounties') is True else 'none' if p.get('offers_bounties') is False else 'unknown') for k, p in records),
             'by_safe_harbor': counts(value(p, 'safe_harbor') for _, p in records),
         },
     }

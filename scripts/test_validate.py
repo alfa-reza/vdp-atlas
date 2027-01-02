@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests for self-hosted URL field semantics and primary-link rendering."""
+"""Tests for independent URL field semantics and primary-link rendering."""
 from __future__ import annotations
 
 import json
@@ -11,7 +11,7 @@ import unittest
 REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
-from render import primary_self_link  # noqa: E402
+from render import primary_independent_link  # noqa: E402
 from validate import normalize_url_for_equality, validate_all  # noqa: E402
 
 
@@ -51,12 +51,12 @@ def _validate(programs, dnt=None):
         programs = [programs]
     with tempfile.TemporaryDirectory() as tmp:
         data = pathlib.Path(tmp) / "data"
-        (data / "self-hosted").mkdir(parents=True)
+        (data / "independent").mkdir(parents=True)
         (data / "countries.json").write_text(json.dumps([
             {"country_code": "GLOBAL", "slug": "global", "name": "Global"}
         ]), encoding="utf-8")
         (data / "do-not-test.json").write_text(json.dumps(dnt or []), encoding="utf-8")
-        (data / "self-hosted" / "global.json").write_text(
+        (data / "independent" / "global.json").write_text(
             json.dumps(programs), encoding="utf-8")
         return validate_all(data)
 
@@ -168,40 +168,40 @@ class DoNotTestDomainsTest(unittest.TestCase):
                 self.assertTrue(any("domains must be an explicit array" in e for e in errors), errors)
 
 
-class PrimarySelfLinkTest(unittest.TestCase):
+class PrimaryIndependentLinkTest(unittest.TestCase):
     def test_policy_is_preferred(self):
         program = _program(
             program_url="https://example.com/security",
             contact_url="https://example.com/contact")
         self.assertEqual(
-            primary_self_link(program), "https://example.com/security/policy")
+            primary_independent_link(program), "https://example.com/security/policy")
 
     def test_program_then_contact_then_securitytxt(self):
         self.assertEqual(
-            primary_self_link(_program(
+            primary_independent_link(_program(
                 policy_url=None,
                 program_url="https://example.com/security",
                 contact_url="https://example.com/contact")),
             "https://example.com/security")
         self.assertEqual(
-            primary_self_link(_program(
+            primary_independent_link(_program(
                 policy_url=None,
                 contact_url="https://example.com/contact",
                 securitytxt_url="https://example.com/.well-known/security.txt")),
             "https://example.com/contact")
         self.assertEqual(
-            primary_self_link(_program(
+            primary_independent_link(_program(
                 policy_url=None,
                 securitytxt_url="https://example.com/.well-known/security.txt")),
             "https://example.com/.well-known/security.txt")
 
     def test_email_only_and_organization_fallback(self):
         self.assertEqual(
-            primary_self_link(_program(
+            primary_independent_link(_program(
                 policy_url=None, contact_email="security@example.com")),
             "mailto:security@example.com")
         self.assertEqual(
-            primary_self_link(_program(policy_url=None)),
+            primary_independent_link(_program(policy_url=None)),
             "https://example.com/")
 
 

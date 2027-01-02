@@ -25,7 +25,7 @@ def smoke_exports(root: pathlib.Path, out: pathlib.Path) -> None:
         check=True, cwd=root,
     )
     payload = json.loads((out / "vdp-atlas.json").read_text(encoding="utf-8"))
-    assert payload["meta"]["schema_version"] == "5" and "lang" not in payload["meta"]
+    assert payload["meta"]["schema_version"] == "6" and "lang" not in payload["meta"]
     assert payload["programs"] == programs
     assert payload["countries"] == countries
     assert payload["do_not_test"] == dnt
@@ -42,7 +42,7 @@ def smoke_exports(root: pathlib.Path, out: pathlib.Path) -> None:
         for table, expected in (("programs", total), ("v_active_programs", active), ("v_passive_programs", passive)):
             assert conn.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0] == expected, table
         meta = dict(conn.execute("SELECT key, value FROM export_meta"))
-        assert meta["schema_version"] == "5" and "lang" not in meta
+        assert meta["schema_version"] == "6" and "lang" not in meta
         assert dict(conn.execute("SELECT country_code, name FROM countries")) == country_names
         assert {i: (s, json.loads(ds)) for i, s, ds in conn.execute(
             "SELECT id, summary, domains_json FROM do_not_test"

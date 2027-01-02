@@ -1,0 +1,31 @@
+# Fiji
+
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
+
+**0 active VDPs/bounties** · **1 passive reporting channels**
+
+[National government (1)](#national-government-1)
+
+## National government (1)
+
+### Passive reporting channels (1)
+
+> [!WARNING]
+> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
+
+<details>
+<summary><strong>Fiji CERT</strong> · independent · passive</summary>
+
+- Policy: https://www.cyber.gov.fj/
+
+- Type: passive
+- Category: National government
+- Domains: cyber.gov.fj
+- Languages: EN
+- Notes: no recognition promised; active alerts/advisories (2026); public report contact not visible on the homepage; confirm live; passive-findings channel
+- Source: vdp-atlas
+
+</details>
+
+---
+*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/independent/fj.json`](../../../data/independent/fj.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

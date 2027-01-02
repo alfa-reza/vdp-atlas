@@ -10,7 +10,7 @@
     "platform": {
       "type": "string",
       "enum": [
-        "hackerone-hosted", "hackerone-external", "bugcrowd", "intigriti",
+        "hackerone-platform", "hackerone-external", "bugcrowd", "intigriti",
         "yeswehack", "immunefi", "bugbountych", "gobugfree", "whitehub",
         "bugbase", "hackenproof", "bugbop", "standoff365", "issuehunt",
         "redstorm", "secuna"
@@ -34,7 +34,7 @@
           "platform": {
             "type": "string",
             "enum": [
-              "hackerone-hosted", "hackerone-external", "bugcrowd", "intigriti",
+              "hackerone-platform", "hackerone-external", "bugcrowd", "intigriti",
               "yeswehack", "immunefi", "bugbountych", "gobugfree", "whitehub",
               "bugbase", "hackenproof", "bugbop", "standoff365", "issuehunt",
               "redstorm", "secuna"

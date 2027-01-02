@@ -5,12 +5,12 @@
 Supports all active schema versions during migration:
 - Compact schema (schema_version omitted or 1): single compact record shape
   for platforms that have not moved to a per-platform schema yet.
-- Per-platform schema (schema_version: 2): shared hosted or minimal external
+- Per-platform schema (schema_version: 2): shared platform-program or minimal external-reference
   core plus strict per-platform `platform_data` extensions
   (schema/platforms/<platform>.schema.json) and required scope asset sidecars
-  (data/platforms/scopes/<platform>.json) for hosted platforms.
+  (data/platforms/scopes/<platform>.json) for platform programs.
 - Reconciled per-platform schema (schema_version: 3): expanded schemas for
-  the initial five platforms (`hackerone-hosted`, `hackerone-external`,
+  the initial five platforms (`hackerone-platform`, `hackerone-external`,
   `bugcrowd`, `intigriti`, `yeswehack`) after reconciling deferred structured
   fields from the raw-data audit; schema_version 2 remains accepted for
   those five datasets until production sync writes their updated payloads
@@ -46,8 +46,8 @@ if __package__:
         EXTERNAL_ALLOWED,
         EXTERNAL_PLATFORMS,
         EXTERNAL_REQUIRED,
-        HOSTED_ALLOWED,
-        HOSTED_REQUIRED,
+        PLATFORM_ALLOWED,
+        PLATFORM_REQUIRED,
         ID_RE,
         ISO_UTC_RE,
         ORG_TYPES,
@@ -92,8 +92,8 @@ else:
         EXTERNAL_ALLOWED,
         EXTERNAL_PLATFORMS,
         EXTERNAL_REQUIRED,
-        HOSTED_ALLOWED,
-        HOSTED_REQUIRED,
+        PLATFORM_ALLOWED,
+        PLATFORM_REQUIRED,
         ID_RE,
         ISO_UTC_RE,
         ORG_TYPES,
@@ -130,8 +130,8 @@ else:
 
 __all__ = [
     "BRIEF_URL_RE", "COMPACT_ALLOWED", "COMPACT_REQUIRED", "COUNTRY_BASIS", "DATE_RE",
-    "EXTERNAL_ALLOWED", "EXTERNAL_PLATFORMS", "EXTERNAL_REQUIRED", "HOSTED_ALLOWED",
-    "HOSTED_REQUIRED", "ID_RE", "ISO_UTC_RE", "ORG_TYPES", "PER_PLATFORM_PLATFORMS",
+    "EXTERNAL_ALLOWED", "EXTERNAL_PLATFORMS", "EXTERNAL_REQUIRED", "PLATFORM_ALLOWED",
+    "PLATFORM_REQUIRED", "ID_RE", "ISO_UTC_RE", "ORG_TYPES", "PER_PLATFORM_PLATFORMS",
     "PLATFORMS", "PLATFORM_DATA_RECONCILED_REQUIRED", "PLATFORM_DATA_REQUIRED",
     "RECONCILED_PLATFORMS", "SAFE_HARBOR", "SCOPE_ASSET_EXTRA_FIELDS",
     "SCOPE_ASSET_RECONCILED_EXTRA_FIELDS", "SCOPE_ASSET_RECONCILED_REQUIRED_EXTRA_FIELDS",

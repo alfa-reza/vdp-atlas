@@ -1,44 +1,62 @@
 #!/usr/bin/env python3
-"""Allow only the one-time, content-preserving platform ID migration in PRs."""
+"""Allow only the one-time, content-preserving HackerOne naming migration in PRs.
+
+Platform datasets are managed by Atlas CircleCI. The single exception is the
+rename of ``hackerone-hosted`` to ``hackerone-platform`` (including the
+``h1-hosted-*`` to ``h1-platform-*`` record IDs and scope keys), verified here
+as a one-to-one, content-preserving transform of the primary dataset and its
+scope sidecar. Any other platform JSON change is rejected.
+"""
 import json
 import subprocess
 import sys
 
-RENAMES = {'bugbase': ('bb-', 'bugbase-'), 'immunefi': ('im-', 'immunefi-'), 'redstorm': ('rs-', 'redstorm-')}
+PAIRS = {
+    'data/platforms/hackerone-hosted.json': 'data/platforms/hackerone-platform.json',
+    'data/platforms/scopes/hackerone-hosted.json': 'data/platforms/scopes/hackerone-platform.json',
+}
 
 
 def git(*args):
     return subprocess.check_output(['git', *args], text=True)
 
 
-def check(path):
-    parts = path.split('/')
-    name = parts[-1].removesuffix('.json')
-    sidecar = len(parts) == 4 and parts[:3] == ['data', 'platforms', 'scopes']
-    primary = len(parts) == 3 and parts[:2] == ['data', 'platforms']
-    if not path.endswith('.json') or name not in RENAMES or not (primary or sidecar):
-        return False
+def load(rev, path):
+    return json.loads(git('show', f'{rev}:{path}'))
+
+
+def check_pair(old_path, new_path):
     try:
-        old = json.loads(git('show', 'HEAD^1:' + path))
-        new = json.loads(git('show', 'HEAD:' + path))
+        old = load('HEAD^1', old_path)
+        new = load('HEAD', new_path)
     except (subprocess.CalledProcessError, json.JSONDecodeError):
         return False
-    before, after = RENAMES[name]
-    if sidecar:
-        original = old['scopes']
-        if not all(k.startswith(before) for k in original):
-            return False
-        old['scopes'] = {after + k[len(before):]: v for k, v in original.items()}
-    else:
+    if old.get('platform') != 'hackerone-hosted':
+        return False
+    old['platform'] = 'hackerone-platform'
+    if 'programs' in old:
         for record in old['programs']:
-            if not record['id'].startswith(before):
+            if record.get('platform') != 'hackerone-hosted' or not record.get('id', '').startswith('h1-hosted-'):
                 return False
-            record['id'] = after + record['id'][len(before):]
+            record['platform'] = 'hackerone-platform'
+            record['id'] = 'h1-platform-' + record['id'][len('h1-hosted-'):]
+    if 'scopes' in old:
+        scopes = {}
+        for key, value in old['scopes'].items():
+            if not key.startswith('h1-hosted-'):
+                return False
+            scopes['h1-platform-' + key[len('h1-hosted-'):]] = value
+        if len(scopes) != len(old['scopes']):
+            return False
+        old['scopes'] = scopes
     return old == new
 
 
 paths = git('diff', '--no-renames', '--name-only', 'HEAD^1', 'HEAD', '--', 'data/platforms/').splitlines()
 for path in paths:
-    if path != 'data/platforms/README.md' and not check(path):
-        print('Platform datasets are managed by Atlas CircleCI; only the ID migration is permitted:', path, file=sys.stderr)
+    if path == 'data/platforms/README.md':
+        continue
+    pair = next(((old, new) for old, new in PAIRS.items() if path in (old, new)), None)
+    if pair is None or not set(pair).issubset(paths) or not check_pair(*pair):
+        print('Platform datasets are managed by Atlas CircleCI; only the HackerOne naming migration is permitted:', path, file=sys.stderr)
         sys.exit(1)

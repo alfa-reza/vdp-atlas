@@ -2,12 +2,12 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/alfa-reza/vdp-atlas/main/schema/platforms/core.schema.json",
   "title": "VDP Atlas Platform Common Core Definitions",
-  "description": "Shared JSON Schema definitions for per-platform hosted and external directory datasets synced from vdp-atlas-scraper.",
+  "description": "Shared JSON Schema definitions for platform-program and external-reference datasets synced from vdp-atlas-scraper.",
   "$defs": {
     "platform_enum": {
       "type": "string",
       "enum": [
-        "hackerone-hosted", "hackerone-external", "bugcrowd", "intigriti",
+        "hackerone-platform", "hackerone-external", "bugcrowd", "intigriti",
         "yeswehack", "immunefi", "bugbountych", "gobugfree", "whitehub",
         "bugbase", "hackenproof", "bugbop", "standoff365", "issuehunt",
         "redstorm", "secuna"
@@ -27,7 +27,7 @@
         {"$ref": "#/$defs/url"}
       ]
     },
-    "hosted_core": {
+    "platform_core": {
       "type": "object",
       "required": [
         "id", "platform", "name", "program_url", "website",
@@ -59,7 +59,7 @@
     },
     "external_core": {
       "type": "object",
-      "description": "Minimal external directory reference record without hosted-only fields that are always null or constant (rewards, scopes, submission_state, managed, safe_harbor).",
+      "description": "Minimal external directory reference record without platform-only fields that are always null or constant (rewards, scopes, submission_state, managed, safe_harbor).",
       "required": [
         "id", "platform", "name", "program_url", "website",
         "country_code", "country_basis", "org_type", "platform_data"

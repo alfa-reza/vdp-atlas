@@ -2,7 +2,7 @@
 """Deterministic builder for VDP Atlas: directory listings and the README.
 
 Shared loading (dataset.py), counting (stats.py) and rendering (render.py)
-keep self-hosted, platform-hosted and external pages visually consistent.
+keep independent, platform and external pages visually consistent.
 """
 from __future__ import annotations
 
@@ -22,18 +22,18 @@ from dataset import (  # noqa: E402,F401  (re-exported for backwards compat)
     load_do_not_test,
     load_dataset,
     load_platform_docs,
-    load_self_hosted,
+    load_independent,
 )
 from render import (  # noqa: E402,F401
     CATEGORY_LABELS,
     bucket_label,
     esc_text,
     render_alpha_index,
-    render_self_entry,
+    render_independent_entry,
 )
 from stats import compute_stats, fmt_num  # noqa: E402
 
-SELF_SPLIT_THRESHOLD = 1000
+INDEPENDENT_SPLIT_THRESHOLD = 1000
 
 CATEGORIES = tuple(CATEGORY_LABELS.items())
 DNT_GROUPS = (
@@ -64,18 +64,18 @@ COUNTRY_COPY = {
     'empty_message': 'No programs or reporting channels currently listed.',
     'auto_notice': '*Auto-generated from [`data/`](../../../data/) and validated against primary '
         'sources. Full metadata: '
-        '[`data/self-hosted/{cc}.json`](../../../data/self-hosted/{cc}.json). See '
+        '[`data/independent/{cc}.json`](../../../data/independent/{cc}.json). See '
         '[CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*',
     'all_letters': 'All letters',
     'split_headers': {'bucket': 'Bucket', 'total': 'Total', 'active': 'Active', 'passive': 'Passive'},
-    'split_note': '**{total} self-hosted programs** ({active} {active_label} · {passive} '
+    'split_note': '**{total} independent programs** ({active} {active_label} · {passive} '
         '{passive_label}), split alphabetically to keep each page readable. Passive '
         'channels do not grant active testing authorization; always read the official '
         'policy.',
 }
 
 INDEX_COPY = {
-    'title': 'Self-hosted programs by country',
+    'title': 'Independent programs by country',
     'global_link': 'Global & Multi-Country Programs',
     'active_heading': 'Countries with active programs',
     'passive_heading': 'Passive-only countries ({count}): reporting contacts only',
@@ -91,14 +91,14 @@ README_COPY = {
     'directory_heading': 'Directory',
     'table_dataset_col': 'Dataset',
     'table_records_col': 'Records',
-    'row_self_active': 'Self-hosted active programs',
-    'row_self_passive': 'Passive reporting channels',
-    'row_hosted': 'Platform-hosted programs',
+    'row_independent_active': 'Independent active programs',
+    'row_independent_passive': 'Passive reporting channels',
+    'row_platform': 'Platform programs',
     'row_external': 'External references',
     'row_total': 'Total',
     'link_browse_by_country': 'Browse by Country',
     'link_global_programs': 'Global Programs',
-    'link_hosted_platforms': 'Hosted Platforms',
+    'link_platform_programs': 'Platform Programs',
     'link_external_references': 'External References',
     'counts_disclaimer': 'Counts represent records, not unique organizations or authorized testing '
         'targets. Passive channels and external references do not grant testing '
@@ -146,7 +146,7 @@ def country_name(c: dict) -> str:
 def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: list) -> None:
     root = pathlib.Path(root)
     dir_root = root / "directory"
-    (dir_root / "self-hosted" / "en").mkdir(parents=True, exist_ok=True)
+    (dir_root / "independent" / "en").mkdir(parents=True, exist_ok=True)
     cmap = {c["country_code"]: c for c in countries}
     by_country = defaultdict(list)
     for p in programs:
@@ -199,7 +199,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
         is_global = (cc == "GLOBAL")
         country_en = country_name(c)
 
-        page = dir_root / "self-hosted" / "en" / f"{c['slug']}.md"
+        page = dir_root / "independent" / "en" / f"{c['slug']}.md"
         back_path = relative_link(page, root / "README.md") + "#browse-directory"
         guide_href = relative_link(page, root / "GUIDE.md")
 
@@ -216,7 +216,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
 
         title = country_name(c)
 
-        out_dir = dir_root / "self-hosted" / "en"
+        out_dir = dir_root / "independent" / "en"
         slug = c["slug"]
         country_slugs = {c["slug"] for c in countries}
         for key in (*string.ascii_lowercase, "other"):
@@ -225,7 +225,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
 
         rendered_notice = f"\n\n---\n{notice_tpl.replace('{cc}', cc.lower())}\n"
 
-        def _render_self_sections(items_all: list, include_jumps: bool) -> list[str]:
+        def _render_independent_sections(items_all: list, include_jumps: bool) -> list[str]:
             by_cat = defaultdict(list)
             for p in items_all:
                 by_cat[p["category"]].append(p)
@@ -249,7 +249,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                 sec.append(f"## {clbl} ({fmt_num(len(items))})")
                 sec.append("")
                 for p in active_items:
-                    sec.append(render_self_entry(p, country_en, is_global))
+                    sec.append(render_independent_entry(p, country_en, is_global))
                     sec.append("")
                 if passive_items:
                     sec.append(f"### {passive_heading_lbl} ({fmt_num(len(passive_items))})")
@@ -257,7 +257,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                     sec.append(passive_warn)
                     sec.append("")
                     for p in passive_items:
-                        sec.append(render_self_entry(p, country_en, is_global))
+                        sec.append(render_independent_entry(p, country_en, is_global))
                         sec.append("")
             return sec
 
@@ -269,7 +269,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
         )
         nav_line = navigation(f"[{back_lbl}]({back_path})", f"[{guide_lbl}]({guide_href})")
 
-        if len(progs) > SELF_SPLIT_THRESHOLD:
+        if len(progs) > INDEPENDENT_SPLIT_THRESHOLD:
             chunks: dict[str, list] = defaultdict(list)
             for p in progs:
                 nm = clean_display_name(p["name"], country_en, is_global).strip()
@@ -306,7 +306,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
                     "",
                     cp_stat,
                     "",
-                    *_render_self_sections(chunk_items, include_jumps=chunk_cats > 1),
+                    *_render_independent_sections(chunk_items, include_jumps=chunk_cats > 1),
                 ]
                 (out_dir / f"{slug}-{key}.md").write_text(
                     "\n".join(chunk_lines).rstrip() + rendered_notice,
@@ -330,7 +330,7 @@ def build_directory(root: pathlib.Path, programs: list, countries: list, dnt: li
             if not progs:
                 out.append(empty_msg)
             else:
-                out.extend(_render_self_sections(progs, include_jumps=True))
+                out.extend(_render_independent_sections(progs, include_jumps=True))
             (out_dir / f"{slug}.md").write_text(
                 "\n".join(out).rstrip() + rendered_notice,
                 encoding="utf-8",
@@ -370,7 +370,7 @@ def build_country_indexes(
          and active_counts[c["country_code"]] == 0 and passive_counts[c["country_code"]] > 0),
         key=lambda c: country_name(c).lower(),
     )
-    page = dir_root / "self-hosted" / "en" / "README.md"
+    page = dir_root / "independent" / "en" / "README.md"
     home = relative_link(page, repo_root / "README.md") + "#browse-directory"
     guide = relative_link(page, repo_root / "GUIDE.md")
 
@@ -424,7 +424,7 @@ def build_country_indexes(
             f"| [{esc_text(country_name(c))}]({c['slug']}.md) | "
             f"{fmt_num(passive_counts[c['country_code']])} |"
         )
-    (dir_root / "self-hosted" / "en" / "README.md").write_text(
+    (dir_root / "independent" / "en" / "README.md").write_text(
         "\n".join(lines).rstrip() + f"\n\n---\n{notice_line}\n",
         encoding="utf-8",
     )
@@ -457,7 +457,7 @@ def build_readme(root: pathlib.Path, programs: list, countries: list, platform_d
         "",
         f"![Records](https://img.shields.io/badge/records-{stats['total_raw_records']}-2563eb) "
         f"![Countries](https://img.shields.io/badge/countries-{stats['num_countries']}-2563eb) "
-        f"![Platforms](https://img.shields.io/badge/platforms-{stats['hosted_platform_count']}-7c3aed) {CIRCLECI_BADGE}",
+        f"![Platforms](https://img.shields.io/badge/platforms-{stats['platform_count']}-7c3aed) {CIRCLECI_BADGE}",
         "",
         '<a id="browse-directory"></a>',
         "",
@@ -465,16 +465,16 @@ def build_readme(root: pathlib.Path, programs: list, countries: list, platform_d
         "",
         f"| {copy['table_dataset_col']} | {copy['table_records_col']} |",
         "|---|---:|",
-        f"| {copy['row_self_active']} | {n(stats['self_active'])} |",
-        f"| {copy['row_self_passive']} | {n(stats['self_passive'])} |",
-        f"| {copy['row_hosted']} | {n(stats['hosted_total'])} |",
+        f"| {copy['row_independent_active']} | {n(stats['independent_active'])} |",
+        f"| {copy['row_independent_passive']} | {n(stats['independent_passive'])} |",
+        f"| {copy['row_platform']} | {n(stats['platform_total'])} |",
         f"| {copy['row_external']} | {n(stats['external_total'])} |",
         f"| **{copy['row_total']}** | **{n(stats['total_raw_records'])}** |",
         "",
         " · ".join([
-            f"[{copy['link_browse_by_country']}](directory/self-hosted/en/README.md)",
-            f"[{copy['link_global_programs']}](directory/self-hosted/en/global.md)",
-            f"[{copy['link_hosted_platforms']}](directory/platforms/README.md)",
+            f"[{copy['link_browse_by_country']}](directory/independent/en/README.md)",
+            f"[{copy['link_global_programs']}](directory/independent/en/global.md)",
+            f"[{copy['link_platform_programs']}](directory/platforms/README.md)",
             f"[{copy['link_external_references']}](directory/platforms/README.md#external-directories-unverified-references)",
         ]),
         "",
@@ -537,7 +537,7 @@ def main() -> None:
 
     stats = compute_stats(programs, platform_docs, countries)
     print(f"Built {len(countries)} country/global listings + do-not-test table + README: "
-          f"{stats['self_total']} self-hosted, {stats['hosted_total']} platform-hosted, "
+          f"{stats['independent_total']} independent programs, {stats['platform_total']} platform programs, "
           f"{stats['external_total']} external references.")
 
 

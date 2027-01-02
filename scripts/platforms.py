@@ -3,10 +3,10 @@
 The host list below is the authoritative denylist originally used by the one-off
 platform purge on 2026-12-10. Its current consumers are
 ``scripts/validate.py`` and ``scripts/export.py`` (plus any later wave that
-needs to tell a platform-hosted program apart from an organisation's own
+needs to tell a platform program apart from an organisation's own
 website).
 
-``raw.githubusercontent.com`` is part of the list because it is a hosted
+``raw.githubusercontent.com`` is part of the list because it is a shared hosting
 platform, not an organisation site, but callers may treat it as a reporting
 exception (RAW_EXCEPTION) when an entry legitimately points at a raw security
 policy file. That exception is decided by the caller, not by this module.

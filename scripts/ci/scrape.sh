@@ -6,10 +6,10 @@ mkdir "$out"
 INTENTIONALLY_SKIPPED=""
 if [ -z "${FIRECRAWL_API_KEY:-}" ]; then
   echo "WARNING: FIRECRAWL_API_KEY is unset; intentionally skipping secuna and redstorm (and bugbountych paid enrichment)."
-  PLATFORMS="hackerone-hosted hackerone-external bugcrowd intigriti yeswehack immunefi bugbountych gobugfree whitehub bugbase hackenproof bugbop standoff365 issuehunt"
+  PLATFORMS="hackerone-platform hackerone-external bugcrowd intigriti yeswehack immunefi bugbountych gobugfree whitehub bugbase hackenproof bugbop standoff365 issuehunt"
   INTENTIONALLY_SKIPPED="redstorm secuna"
 else
-  PLATFORMS="hackerone-hosted hackerone-external bugcrowd intigriti yeswehack immunefi bugbountych gobugfree whitehub bugbase hackenproof bugbop standoff365 issuehunt redstorm secuna"
+  PLATFORMS="hackerone-platform hackerone-external bugcrowd intigriti yeswehack immunefi bugbountych gobugfree whitehub bugbase hackenproof bugbop standoff365 issuehunt redstorm secuna"
 fi
 FAILED=""
 for p in $PLATFORMS; do
