@@ -20,8 +20,8 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CERT.UG/CC (NITA-U)](https://cert.ug/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-- [UCC CERT](https://www.ug-cert.ug/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [CERT.UG/CC (NITA-U)](mailto:servicedesk@gou.go.ug) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [UCC CERT](mailto:info@ug-cert.ug) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Companies & platforms (3)
 
 ### Passive reporting channels (3)

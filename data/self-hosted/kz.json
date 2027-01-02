@@ -4,8 +4,10 @@
     "name": "KZ-FinCERT (Agency for Regulation and Development of the Financial Market)",
     "country_code": "KZ",
     "category": "national_government",
-    "official_url": "https://www.gov.kz/org/ardfm/activities/15506?lang=en",
+    "program_type": "passive",
+    "organization_url": "https://www.gov.kz/",
     "policy_url": null,
+    "program_url": "https://www.gov.kz/org/ardfm/activities/15506?lang=en",
     "contact_url": null,
     "contact_email": "cyberalarm@finreg.kz",
     "securitytxt_url": null,
@@ -32,17 +34,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "The Information and Cybersecurity Department of the Agency for Regulation and Development of the Financial Market runs KZ-FinCERT for Kazakhstan's financial sector. The official page publishes the contact e-mail cyberalarm@finreg.kz and phone +7 (727) 237-10-28. No public VDP, reward or safe-harbor statement was found.",
-    "program_type": "passive"
+    "notes": "The Information and Cybersecurity Department of the Agency for Regulation and Development of the Financial Market runs KZ-FinCERT for Kazakhstan's financial sector. The official page publishes the contact e-mail cyberalarm@finreg.kz and phone +7 (727) 237-10-28. No public VDP, reward or safe-harbor statement was found."
   },
   {
     "id": "kz-beeline-kar-tel",
     "name": "Beeline Kazakhstan (KaR-Tel LLP)",
     "country_code": "KZ",
     "category": "company",
-    "official_url": "https://beeline.kz/",
+    "program_type": "active",
+    "organization_url": "https://beeline.kz/",
     "policy_url": "https://beeline.kz/binaries/content/assets/example/responsible-disclosure-policy.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@beeline.kz",
     "securitytxt_url": "https://beeline.kz/.well-known/security.txt",
@@ -68,9 +70,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "KaR-Tel LLP operates the Beeline brand in Kazakhstan. Its security.txt points to a responsible disclosure policy that accepts reports at security@beeline.kz, states it will not take legal action when the rules are followed, offers no monetary reward, and thanks past reporters.",
-    "program_type": "active"
+    "notes": "KaR-Tel LLP operates the Beeline brand in Kazakhstan. Its security.txt points to a responsible disclosure policy that accepts reports at security@beeline.kz, states it will not take legal action when the rules are followed, offers no monetary reward, and thanks past reporters."
   },
   {
     "id": "kz-freedom-bank-kazakhstan-vulnerability-reporting-policy",
@@ -78,8 +78,9 @@
     "country_code": "KZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://bankffin.kz/en/vulnerability-reporting-policy",
+    "organization_url": "https://bankffin.kz/",
     "policy_url": "https://bankffin.kz/en/vulnerability-reporting-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -104,7 +105,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Financial institution vulnerability reporting channel; security contact and coordinated disclosure guidelines; operational vulnerability handling."
   },
   {
@@ -113,8 +113,9 @@
     "country_code": "KZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://gamechanger.kz/",
+    "organization_url": null,
     "policy_url": "https://gamechangercraft.kz/legal/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "Developers@Gamechanger.kz",
     "securitytxt_url": null,
@@ -140,7 +141,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Detailed policy with scope, prohibited actions and AI/prompt-injection rules. It explicitly says it does not grant permission for acts prohibited by Kazakh law and does not override legislation."
   },
   {
@@ -149,8 +149,9 @@
     "country_code": "KZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://invest.gov.kz/.well-known/security.txt",
-    "policy_url": "https://invest.gov.kz/.well-known/security.txt",
+    "organization_url": "https://invest.gov.kz/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@kazinsys.kz",
     "securitytxt_url": "https://invest.gov.kz/.well-known/security.txt",
@@ -175,7 +176,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; security.txt cluster on government investment sites, security@kazinsys.kz; passive-findings channel"
   },
   {
@@ -184,8 +184,9 @@
     "country_code": "KZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.cert.gov.kz/",
-    "policy_url": "https://www.cert.gov.kz/",
+    "organization_url": "https://www.cert.gov.kz/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "team@cert.gov.kz",
     "securitytxt_url": null,
@@ -209,7 +210,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; team@cert.gov.kz, Telegram @kzcert, hotline 1400; government-site vulnerabilities go via TumarOne (see PAID); passive-findings channel"
   },
   {
@@ -218,8 +218,9 @@
     "country_code": "KZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://bmcudp.kz/",
+    "organization_url": "https://bmcudp.kz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@kazinsys.kz",
     "securitytxt_url": "https://bmcudp.kz/.well-known/security.txt",
@@ -246,7 +247,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "State hospital; its security.txt is maintained with developer Kazinsys and has no policy page."
   },
   {
@@ -255,8 +255,9 @@
     "country_code": "KZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://tumar.one/",
-    "policy_url": "https://tumar.one/",
+    "organization_url": "https://tumar.one/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -281,7 +282,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Secondary, paid platform (not an unpaid VDP). Operated by KazHackStan LLP, Astana; the same platform runs bugbounty.kz and bugbounty.kg (Kyrgyzstan). Public programs are advertised for Kaspi, eGov, MBank, Kcell and others; \"wall of fame\" for top 10 each season. Programs are contractual, which authorizes testing, but no public safe-harbor statement was found in the public offer excerpt I read. Researchers worldwide are addressed."
   }
 ]

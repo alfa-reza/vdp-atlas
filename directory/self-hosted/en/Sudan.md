@@ -23,7 +23,7 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [Sudan Consulate Aswan](https://sudanconsulate-aswan.gov.sd/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-- [Sudan-CERT](https://www.cert.sd) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Sudan-CERT](mailto:incident@cert.sd) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Subnational governments (2)
 
 ### Passive reporting channels (2)

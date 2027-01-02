@@ -11,7 +11,6 @@
       "country_code",
       "category",
       "program_type",
-      "official_url",
       "channels",
       "safe_harbor",
       "recognition",
@@ -50,26 +49,37 @@
           "passive"
         ]
       },
-      "official_url": {
+      "organization_url": {
         "type": [
           "string",
           "null"
         ],
-        "pattern": "^https?://"
+        "pattern": "^https?://",
+        "description": "Verified homepage of the organization named by this entry. Optional and nullable; leave null when no homepage has been verified. Never derive it by stripping a subdomain or path without checking that the result resolves and belongs to the organization."
       },
       "policy_url": {
         "type": [
           "string",
           "null"
         ],
-        "pattern": "^https?://"
+        "pattern": "^https?://",
+        "description": "Direct link to a known disclosure policy or policy document. Null means no policy URL is recorded; it is not stored in another field."
+      },
+      "program_url": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "pattern": "^https?://",
+        "description": "Optional program landing page, only when a separate landing page is useful beside the policy or reporting page. Do not duplicate the policy page here."
       },
       "contact_url": {
         "type": [
           "string",
           "null"
         ],
-        "pattern": "^https?://"
+        "pattern": "^https?://",
+        "description": "Actual reporting or contact page."
       },
       "contact_email": {
         "type": [
@@ -220,9 +230,6 @@
           "lissy93-bug-bounties",
           "merged"
         ]
-      },
-      "featured_beginner": {
-        "type": "boolean"
       },
       "notes": {
         "type": "string"

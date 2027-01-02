@@ -5,8 +5,9 @@
     "country_code": "EG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://afdei.org/en/market/legal/security",
+    "organization_url": "https://afdei.org/",
     "policy_url": "https://afdei.org/en/market/legal/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Public acknowledgements page promised; ack <=72h, triage <=7 days, coordinated 90-day disclosure; Arab organization (Arab Economic Unity Council orbit), Cairo HQ; ⚠️ policy still \"operational draft v0.9\"; confirm final go-live before testing; scanner output without working PoC out of scope."
   },
   {
@@ -39,8 +39,9 @@
     "country_code": "EG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://alazab.com/security",
+    "organization_url": "https://alazab.com/",
     "policy_url": "https://alazab.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -64,7 +65,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "contribution acknowledged at fix time on request; ack 48 work hours, 90-day disclosure window; scope incl. ERP + APIs; construction sector rarely hunted"
   },
   {
@@ -73,8 +73,9 @@
     "country_code": "EG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://alzayatfirm.com/security-policy/",
+    "organization_url": "https://alzayatfirm.com/",
     "policy_url": "https://alzayatfirm.com/security-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -102,7 +103,6 @@
       "description": "Policy does not grant permission to probe beyond what is necessary to demonstrate a finding; get written confirmation first"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security Hall of Fame; ack ≤5 workdays; weak wording (\"does not grant permission to probe beyond what is necessary\"); passive/minimal-PoC findings + written confirmation first; HoF contents unverified"
   },
   {
@@ -111,8 +111,9 @@
     "country_code": "EG",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.aucegypt.edu/digital-transformation/information-security",
+    "organization_url": "https://www.aucegypt.edu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.aucegypt.edu/digital-transformation/information-security",
     "contact_email": "infosec@aucegypt.edu",
     "securitytxt_url": null,
@@ -136,7 +137,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The American University in Cairo's Information Security page asks the community to report incidents by email to infosec@aucegypt.edu or support@aucegypt.edu. The page focuses on awareness and does not publish VDP terms, a scope, rewards or a safe-harbor statement."
   },
   {
@@ -145,8 +145,9 @@
     "country_code": "EG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://egcert.eg",
-    "policy_url": "https://egcert.eg",
+    "organization_url": "https://egcert.eg/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incident@egcert.eg",
     "securitytxt_url": null,
@@ -171,7 +172,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; incident@egcert.eg, 24h critical-infrastructure support, FIRST member since 2012; passive-findings channel"
   },
   {
@@ -180,8 +180,9 @@
     "country_code": "EG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.egfincirt.org.eg/",
+    "organization_url": "https://www.egfincirt.org.eg/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.cbe.org.eg/en/cybersecurity/report-an-incident",
     "contact_email": "egfincirt@cbe.org.eg",
     "securitytxt_url": null,
@@ -207,7 +208,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "EG-FinCIRT is the financial-sector incident response team of the Central Bank of Egypt and a FIRST member. It accepts cybersecurity, phishing and e-fraud reports from banks and financial institutions by email at egfincirt@cbe.org.eg or through the CBE reporting page, and publishes a hotline at 16777. No public bounty, recognition program or safe-harbor statement was found."
   },
   {
@@ -216,8 +216,9 @@
     "country_code": "EG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://myappmas.com/en/responsible-disclosure",
+    "organization_url": "https://myappmas.com/",
     "policy_url": "https://myappmas.com/en/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -242,7 +243,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "public credit after fix if desired; explicitly no paid bounty; policy updated 21 Nov 2026 (days old at research time); small site + API scope"
   },
   {
@@ -251,8 +251,9 @@
     "country_code": "EG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://nezam.nomeda.tech/security",
+    "organization_url": "https://nezam.nomeda.tech/",
     "policy_url": "https://nezam.nomeda.tech/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -276,7 +277,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; initial assessment ≤30 days; confirm scope + acceptable-use safe-harbor controls by email first"
   },
   {
@@ -285,8 +285,9 @@
     "country_code": "EG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://nomakkin.com/security",
+    "organization_url": "https://nomakkin.com/",
     "policy_url": "https://nomakkin.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -310,7 +311,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "discretionary recognition; risk-intelligence platform; no security contact email on policy page; find via site contact first"
   },
   {
@@ -319,8 +319,9 @@
     "country_code": "EG",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://onebank.eg/.well-known/security.txt",
-    "policy_url": "https://onebank.eg/.well-known/security.txt",
+    "organization_url": "https://www.onebank.eg/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://onebank.eg/.well-known/security.txt",
@@ -345,7 +346,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; only valid bank security.txt among 37 CBE banks (Nov 2026 scan), no Policy field; ⚠️ banking; passive findings only; passive-findings channel"
   },
   {
@@ -354,8 +354,9 @@
     "country_code": "EG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.rabbitmart.com/security/",
+    "organization_url": "https://www.rabbitmart.com/",
     "policy_url": "https://www.rabbitmart.com/security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@rabbitmart.com",
     "securitytxt_url": "https://rabbitmart.com/.well-known/security.txt",
@@ -384,7 +385,6 @@
       "description": "Reporters must be at least 18 and not be current or recent Rabbit employees, contractors, vendors or their family members."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Rabbit, an Egyptian e-commerce platform headquartered in Cairo, runs a paid bug bounty for *.rabbitmart.com, its API, mobile apps, business logic and reachable cloud weaknesses. Rewards range from USD 50 to USD 2,500 by CVSS severity; reports go to security@rabbitmart.com, and testers add an X-Bug-Bounty header while testing. Reporters must be 18+ and not current or recent employees, contractors, vendors or their family."
   },
   {
@@ -393,8 +393,9 @@
     "country_code": "EG",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://tanta.edu.eg/.well-known/security.txt",
-    "policy_url": "https://tanta.edu.eg/.well-known/security.txt",
+    "organization_url": "https://tanta.edu.eg/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://tanta.edu.eg/.well-known/security.txt",
@@ -419,7 +420,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "University security.txt only. No policy page, scope, SLA or safe harbor; contact is the university network support address. Passive reporting channel."
   }
 ]

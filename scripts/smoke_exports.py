@@ -31,7 +31,7 @@ def smoke_exports(root: pathlib.Path, out: pathlib.Path) -> None:
         )
         suffix = "" if lang == "all" else f".{lang}"
         payload = json.loads((out / f"vdp-atlas{suffix}.json").read_text(encoding="utf-8"))
-        if len(payload["programs"]) != total or payload["meta"]["lang"] != lang or payload["meta"]["schema_version"] != "3":
+        if len(payload["programs"]) != total or payload["meta"]["lang"] != lang or payload["meta"]["schema_version"] != "4":
             raise AssertionError(f"{lang}: JSON count or metadata mismatch")
         with sqlite3.connect(out / f"vdp-atlas{suffix}.sqlite") as conn:
             for table, expected in (("programs", total), ("v_active_programs", active), ("v_passive_programs", passive)):
@@ -39,8 +39,15 @@ def smoke_exports(root: pathlib.Path, out: pathlib.Path) -> None:
                 if actual != expected:
                     raise AssertionError(f"{lang}: {table} count {actual} != {expected}")
             meta = dict(conn.execute("SELECT key, value FROM export_meta"))
-            if meta["lang"] != lang or meta["schema_version"] != "3":
+            if meta["lang"] != lang or meta["schema_version"] != "4":
                 raise AssertionError(f"{lang}: SQLite metadata mismatch")
+            program_columns = [r[1] for r in conn.execute("PRAGMA table_info(programs)")]
+            for column in ("organization_url", "policy_url", "program_url"):
+                if column not in program_columns:
+                    raise AssertionError(f"{lang}: missing programs.{column} column")
+            for column in ("official_url", "featured_beginner"):
+                if column in program_columns:
+                    raise AssertionError(f"{lang}: removed column programs.{column} still present")
             prefixes = {"countries": ("name",), "programs": ("notes", "reward_details", "restriction"),
                         "do_not_test": ("summary",), "v_programs_enriched": ("country_name",)}
             for table, fields in prefixes.items():
@@ -52,6 +59,12 @@ def smoke_exports(root: pathlib.Path, out: pathlib.Path) -> None:
 
         with (out / f"programs{suffix}.csv").open(encoding="utf-8-sig", newline="") as fh:
             reader = csv.DictReader(fh)
+            for column in ("organization_url", "policy_url", "program_url"):
+                if column not in (reader.fieldnames or []):
+                    raise AssertionError(f"{lang}: missing CSV {column} column")
+            for column in ("official_url", "featured_beginner"):
+                if column in (reader.fieldnames or []):
+                    raise AssertionError(f"{lang}: removed CSV column {column} still present")
             if sum(1 for _ in reader) != total:
                 raise AssertionError(f"{lang}: CSV count mismatch")
             if total and lang == "all":

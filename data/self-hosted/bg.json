@@ -4,8 +4,10 @@
     "name": "A1 Bulgaria",
     "country_code": "BG",
     "category": "company",
-    "official_url": "https://www.a1.bg/mscontacts",
+    "program_type": "active",
+    "organization_url": "https://www.a1.bg/",
     "policy_url": "https://www.a1.bg/mscontacts",
+    "program_url": null,
     "contact_url": "https://www.a1.bg/mscontacts",
     "contact_email": "responsible.disclosure@a1.group",
     "securitytxt_url": null,
@@ -33,9 +35,7 @@
       "description": "Demonstration only: no DoS, no data manipulation or loss, no sharing of findings with third parties; physical security, social engineering, DDoS, spam/phishing and customer-dedicated systems are out of scope."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Telecom operator's responsible disclosure section published on its official contact page. Reports go to responsible.disclosure@a1.group; A1 states it will not press legal charges for demonstrating a vulnerability if the conditions are met. PGP key ID C451 95B3 EB90 8ADB CDD2 982C 8F52 2AE8 1AE8 85B2.",
-    "program_type": "active"
+    "notes": "Telecom operator's responsible disclosure section published on its official contact page. Reports go to responsible.disclosure@a1.group; A1 states it will not press legal charges for demonstrating a vulnerability if the conditions are met. PGP key ID C451 95B3 EB90 8ADB CDD2 982C 8F52 2AE8 1AE8 85B2."
   },
   {
     "id": "bg-cert-bulgaria",
@@ -43,8 +43,9 @@
     "country_code": "BG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.govcert.bg/en/csirt-handbook/",
+    "organization_url": "https://www.govcert.bg/",
     "policy_url": "https://www.govcert.bg/en/csirt-handbook/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@govcert.bg",
     "securitytxt_url": null,
@@ -69,44 +70,43 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Designated national CVD coordinator (ENISA list); its Vulnerability Management service accepts and processes hardware/software vulnerability reports and issues detection/mitigation recommendations; no written testing permission or safe harbor stated; public reporting procedure needs live verification; cert@govcert.bg."
   },
   {
+    "id": "bg-university-of-economics-varna",
+    "name": "University of Economics - Varna",
+    "country_code": "BG",
     "category": "university",
+    "program_type": "active",
+    "organization_url": "https://ue-varna.bg/",
+    "policy_url": "https://bugbounty.ue-varna.bg/#bugSection",
+    "program_url": null,
+    "contact_url": "https://bugbounty.ue-varna.bg/",
+    "contact_email": "i_center@ue-varna.bg",
+    "securitytxt_url": "https://ue-varna.bg/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "ue-varna.bg"
+    ],
     "channels": [
       "email",
       "form",
       "security_txt"
     ],
-    "contact_email": "i_center@ue-varna.bg",
-    "contact_url": "https://bugbounty.ue-varna.bg/",
-    "country_code": "BG",
-    "domains": [
-      "ue-varna.bg"
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "swag"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "bg-university-of-economics-varna",
+    "reward": "token",
+    "reward_details": "Choice of t-shirt, bottle or ceramic cup",
     "languages": [
       "BG",
       "EN"
     ],
-    "name": "University of Economics - Varna",
-    "notes": "University-run bug bounty page with its own report form; scope covers ue-varna.bg, info.ue-varna.bg and ksp.ue-varna.bg.",
-    "official_url": "https://ue-varna.bg/",
-    "pgp_key_url": null,
-    "policy_url": "https://bugbounty.ue-varna.bg/#bugSection",
-    "program_type": "active",
-    "recognition": [
-      "swag"
-    ],
     "restriction": null,
-    "reward": "token",
-    "reward_details": "Choice of t-shirt, bottle or ceramic cup",
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": "https://ue-varna.bg/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "source": "vdp-atlas",
+    "notes": "University-run bug bounty page with its own report form; scope covers ue-varna.bg, info.ue-varna.bg and ksp.ue-varna.bg."
   }
 ]

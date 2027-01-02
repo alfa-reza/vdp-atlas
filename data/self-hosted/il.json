@@ -5,8 +5,9 @@
     "country_code": "IL",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://7it.co.il/security/",
+    "organization_url": "https://7it.co.il/",
     "policy_url": "https://7it.co.il/security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "named thanks after fix; short reports accepted"
   },
   {
@@ -39,8 +39,9 @@
     "country_code": "IL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.fiverr.com",
+    "organization_url": "https://www.fiverr.com/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@fiverr.com",
     "securitytxt_url": "https://www.fiverr.com/.well-known/security.txt",
@@ -65,7 +66,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt publishes only a security contact email; no policy or programme terms are published on the site."
   },
   {
@@ -74,8 +74,9 @@
     "country_code": "IL",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://govforms.gov.il/mw/forms/Vulnerability@Cyber.gov.il?displang=en",
+    "organization_url": null,
     "policy_url": "https://govforms.gov.il/mw/forms/Vulnerability@Cyber.gov.il?displang=en",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -100,7 +101,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National Cyber Directorate vulnerability reporting framework; secure channel for coordinated disclosure; operational contact for vulnerability coordination."
   },
   {
@@ -109,9 +109,10 @@
     "country_code": "IL",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.gov.il/he/service/cyber-event-report",
-    "policy_url": "https://www.gov.il/he/service/cyber-event-report",
-    "contact_url": null,
+    "organization_url": "https://www.gov.il/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.gov.il/he/service/cyber-event-report",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -134,7 +135,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "24/7; coordinated disclosure via INCD only; other regional municipalities (Haifa, Beersheba, Eilat, regional councils, …) have no standalone VDP; same route; .muni.il domains sit outside the .gov.il domain scope"
   },
   {
@@ -143,8 +143,9 @@
     "country_code": "IL",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.solaredge.com/us/cyber-security-policy",
+    "organization_url": "https://www.solaredge.com/",
     "policy_url": "https://www.solaredge.com/us/cyber-security-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "HWBugBounty@solaredge.com",
     "securitytxt_url": null,
@@ -168,7 +169,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Israeli solar technology company with a cybersecurity policy and hardware bug bounty contact. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -177,8 +177,9 @@
     "country_code": "IL",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://apps.walla.co.il/.well-known/security.txt",
-    "policy_url": "https://apps.walla.co.il/.well-known/security.txt",
+    "organization_url": "https://www.walla.co.il/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://apps.walla.co.il/.well-known/security.txt",
@@ -204,7 +205,6 @@
     ],
     "restriction": null,
     "source": "public-bugbounty-programs",
-    "featured_beginner": false,
     "notes": "Walla's live security.txt at the corrected .well-known path states WE PAY BUG BOUNTY, gives support@walla.net.il as contact with preferred languages en and he, and lists named past researchers in a hall of fame, with no safe harbor text."
   },
   {
@@ -213,8 +213,9 @@
     "country_code": "IL",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.wix.com",
+    "organization_url": "https://www.wix.com/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security-report@wix.com",
     "securitytxt_url": "https://www.wix.com/security.txt",
@@ -239,7 +240,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt at the site root gives a security reporting email and points to a Wix support article about reporting a security issue."
   }
 ]

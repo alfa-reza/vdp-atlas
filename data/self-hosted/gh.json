@@ -5,9 +5,10 @@
     "country_code": "GH",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.csa.gov.gh/report",
-    "policy_url": "https://www.csa.gov.gh/report",
-    "contact_url": null,
+    "organization_url": "https://www.csa.gov.gh/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.csa.gov.gh/report",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -30,43 +31,42 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National CERT of the Cyber Security Authority of Ghana (CERT-GH, csa.gov.gh/cert-gh.php). Incident reporting form routed to CERT-GH for triage/investigation; RFC 2350 and PGP keys are linked from the CERT page. No VDP policy, scope, reward or safe harbor is published. No geographic restriction stated."
   },
   {
+    "id": "gh-garnet-csirt",
+    "name": "GARNET CSIRT (Ghanaian Academic and Research Network)",
+    "country_code": "GH",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://csirt.garnet.edu.gh/",
+    "policy_url": "https://csirt.garnet.edu.gh/contact/",
+    "program_url": null,
+    "contact_url": "https://csirt.garnet.edu.gh/contact/",
+    "contact_email": "csirt@garnet.edu.gh",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "garnet.edu.gh"
+    ],
     "channels": [
       "email",
       "cert"
     ],
-    "contact_email": "csirt@garnet.edu.gh",
-    "contact_url": "https://csirt.garnet.edu.gh/contact/",
-    "country_code": "GH",
-    "domains": [
-      "garnet.edu.gh"
-    ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "gh-garnet-csirt",
-    "languages": [
-      "EN"
-    ],
-    "name": "GARNET CSIRT (Ghanaian Academic and Research Network)",
-    "notes": "CSIRT of Ghana's research and education network, coordinating security incidents across member institutions and publishing signed advisories. Reports go to csirt@garnet.edu.gh; the contact page gives phone numbers and a PGP fingerprint. For flaws in GARNET's own systems it asks researchers to look no further than needed to show the problem. No safe harbor or reward is stated.",
-    "official_url": "https://csirt.garnet.edu.gh/",
-    "pgp_key_url": null,
-    "policy_url": "https://csirt.garnet.edu.gh/contact/",
-    "program_type": "passive",
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
     "reward": "none",
     "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": null,
-    "source": "vdp-atlas"
+    "languages": [
+      "EN"
+    ],
+    "restriction": null,
+    "source": "vdp-atlas",
+    "notes": "CSIRT of Ghana's research and education network, coordinating security incidents across member institutions and publishing signed advisories. Reports go to csirt@garnet.edu.gh; the contact page gives phone numbers and a PGP fingerprint. For flaws in GARNET's own systems it asks researchers to look no further than needed to show the problem. No safe harbor or reward is stated."
   },
   {
     "id": "gh-knust-csirt",
@@ -74,8 +74,9 @@
     "country_code": "GH",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://istad.knust.edu.gh/csirt/",
+    "organization_url": "https://www.knust.edu.gh/",
     "policy_url": "https://istad.knust.edu.gh/csirt/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@knust.edu.gh",
     "securitytxt_url": null,
@@ -99,7 +100,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; csirt@knust.edu.gh verified; on-site systems only; ⚠️ Ghana sector sensitive after Nov-Dec 2026 university portal attack; passive only"
   },
   {
@@ -107,8 +107,10 @@
     "name": "NCA-CERT (National Communications Authority Computer Emergency Response Team)",
     "country_code": "GH",
     "category": "national_government",
-    "official_url": "https://nca-cert.org.gh/",
+    "program_type": "passive",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://nca-cert.org.gh/",
     "contact_email": null,
     "securitytxt_url": null,
@@ -134,17 +136,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Sectoral CERT for Ghana's communications industry, set up by the National Communications Authority (NCA) and part of the CERT-GH ecosystem. Its own site resolved but was unreachable from this research environment (no route to host); existence is confirmed by the NCA's official page https://nca.org.gh/nca-cert/. No safe-harbor text could be read.",
-    "program_type": "passive"
+    "notes": "Sectoral CERT for Ghana's communications industry, set up by the National Communications Authority (NCA) and part of the CERT-GH ecosystem. Its own site resolved but was unreachable from this research environment (no route to host); existence is confirmed by the NCA's official page https://nca.org.gh/nca-cert/. No safe-harbor text could be read."
   },
   {
     "id": "gh-nita",
     "name": "National Information Technology Agency (NITA)",
     "country_code": "GH",
     "category": "national_government",
-    "official_url": "https://nita.gov.gh/",
+    "program_type": "passive",
+    "organization_url": "https://nita.gov.gh/",
     "policy_url": "https://nita.gov.gh/information-security-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@nita.gov.gh",
     "securitytxt_url": "https://nita.gov.gh/.well-known/security.txt",
@@ -169,8 +171,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Ghana's government ICT agency. Its RFC 9116 security.txt lists info@nita.gov.gh as contact and points to the Information Security Policy (ISMS aligned with ISO/IEC 27001). The policy page contains no safe-harbor statement.",
-    "program_type": "passive"
+    "notes": "Ghana's government ICT agency. Its RFC 9116 security.txt lists info@nita.gov.gh as contact and points to the Information Security Policy (ISMS aligned with ISO/IEC 27001). The policy page contains no safe-harbor statement."
   }
 ]

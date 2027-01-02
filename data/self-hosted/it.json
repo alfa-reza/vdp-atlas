@@ -5,8 +5,9 @@
     "country_code": "IT",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.agid.gov.it/",
+    "organization_url": "https://www.agid.gov.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://cert-agid.gov.it/contatti/",
     "contact_email": "info@cert-agid.gov.it",
     "securitytxt_url": "https://www.agid.gov.it/.well-known/security.txt",
@@ -34,7 +35,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "AgID security.txt lists the CERT-AgID contact info@cert-agid.gov.it for reporting; the file in evidence expired on 2026-07-11. This is a reporting channel only and does not authorize security testing."
   },
   {
@@ -43,8 +43,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.aimag.it/vulnerability-disclosure-policy/",
+    "organization_url": "https://www.aimag.it/",
     "policy_url": "https://www.aimag.it/vulnerability-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@aimag.it",
     "securitytxt_url": null,
@@ -68,7 +69,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Italian multi-utility company. Its vulnerability disclosure policy invites reports on publicly accessible systems to cybersecurity@aimag.it under coordinated disclosure, states no legal action against ethical researchers who follow the policy, and states there is currently no bug bounty reward."
   },
   {
@@ -77,8 +77,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.aldolat.it/",
+    "organization_url": "https://www.aldolat.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "aldolat@gmail.com",
     "securitytxt_url": "https://www.aldolat.it/.well-known/security.txt",
@@ -104,7 +105,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Italian personal site. Its signed security.txt lists aldolat@gmail.com with a PGP key, valid to 2030-12-31. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -113,8 +113,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.arcigay.it/",
+    "organization_url": "https://www.arcigay.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "fabrizio.sorbara@arcigay.it",
     "securitytxt_url": "https://arcigay.it/.well-known/security.txt",
@@ -139,7 +140,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Italian LGBTQIA+ association. Its security.txt lists fabrizio.sorbara@arcigay.it with a PGP key (expired 2025-12-31). Reporting channel only; no testing authorization is stated."
   },
   {
@@ -148,8 +148,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.arduino.cc/en/Main/Security",
+    "organization_url": "https://www.arduino.cc/",
     "policy_url": "https://www.arduino.cc/en/Main/Security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@arduino.cc",
     "securitytxt_url": null,
@@ -173,7 +174,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Italian open-source hardware company headquartered in Monza, Italy, with a security page. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -182,8 +182,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bed-and-breakfast.it/",
+    "organization_url": "https://www.bed-and-breakfast.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.bed-and-breakfast.it/supporto_ticket_nuovo.cfm?idfaq=0&locale=en",
     "contact_email": null,
     "securitytxt_url": "https://www.bed-and-breakfast.it/.well-known/security.txt",
@@ -209,45 +210,44 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Italian bed and breakfast booking portal. Its security.txt points only to its support ticket page. Reporting channel only; no testing authorization is stated."
   },
   {
-    "category": "university",
-    "channels": [
-      "email",
-      "security_txt"
-    ],
-    "contact_email": "soc@unibocconi.it",
-    "contact_url": null,
+    "id": "it-bocconi-university",
+    "name": "Bocconi University",
     "country_code": "IT",
+    "category": "university",
+    "program_type": "active",
+    "organization_url": "https://www.unibocconi.it/",
+    "policy_url": "https://unibocconi.it/security/vulnerability-disclosure",
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "soc@unibocconi.it",
+    "securitytxt_url": "https://unibocconi.it/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
     "domains": [
       "unibocconi.it",
       "sdabocconi.it"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "it-bocconi-university",
+    "channels": [
+      "email",
+      "security_txt"
+    ],
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
+    ],
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "IT",
       "EN"
     ],
-    "name": "Bocconi University",
-    "notes": "Bocconi publishes a three-page vulnerability disclosure PDF linked from its security.txt. It sets a 3-business-day response target, bans physical, social-engineering, DoS, brute-force and spam techniques, and states the university offers no legal protection against claims from third-party providers. No reward or safe harbor is offered. Scope is *.unibocconi.it and *.sdabocconi.it.",
-    "official_url": "https://www.unibocconi.it/",
-    "pgp_key_url": null,
-    "policy_url": "https://unibocconi.it/security/vulnerability-disclosure",
-    "program_type": "active",
-    "recognition": [
-      "none"
-    ],
     "restriction": null,
-    "reward": "none",
-    "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": "https://unibocconi.it/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "source": "vdp-atlas",
+    "notes": "Bocconi publishes a three-page vulnerability disclosure PDF linked from its security.txt. It sets a 3-business-day response target, bans physical, social-engineering, DoS, brute-force and spam techniques, and states the university offers no legal protection against claims from third-party providers. No reward or safe harbor is offered. Scope is *.unibocconi.it and *.sdabocconi.it."
   },
   {
     "id": "it-borsa-italiana",
@@ -255,8 +255,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.borsaitaliana.it/",
+    "organization_url": "https://www.borsaitaliana.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.euronext.com/en/contact-us",
     "contact_email": "security.incident@euronext.com",
     "securitytxt_url": "https://borsaitaliana.it/.well-known/security.txt",
@@ -285,7 +286,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Italian stock exchange operator in the Euronext group. Its security.txt lists Euronext group contacts security.incident@euronext.com and infosecdefensecsirt@euronext.com. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -294,8 +294,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://cert-rafvg.regione.fvg.it/",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://cert-rafvg.regione.fvg.it/index.asp?id=1&sez=1",
     "contact_email": "cert-rafvg@regione.fvg.it",
     "securitytxt_url": null,
@@ -320,7 +321,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Regional CERT of Friuli Venezia Giulia, active since 2005 and delivered with Insiel S.p.A. The official contact page gives cert-rafvg@regione.fvg.it and the site lists reactive services (alerts, incident handling), proactive services (technology watch, audits, intrusion detection) and security consulting. No testing rules or safe harbor are published."
   },
   {
@@ -329,9 +329,10 @@
     "country_code": "IT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://site.unibo.it/cert-unibo/en/contact/",
-    "policy_url": "https://site.unibo.it/cert-unibo/en/contact/",
-    "contact_url": null,
+    "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://site.unibo.it/cert-unibo/en/contact/",
     "contact_email": "cert@unibo.it",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -355,7 +356,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; campus CSIRT cert@unibo.it (named staff, PGP published); permission-first"
   },
   {
@@ -364,8 +364,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.claypaky.it/en/vulnerability-disclosure-policy/",
+    "organization_url": "https://www.claypaky.it/",
     "policy_url": "https://www.claypaky.it/en/vulnerability-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@claypaky.it",
     "securitytxt_url": "https://claypaky.it/.well-known/security.txt",
@@ -391,7 +392,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Italian professional lighting manufacturer. Its vulnerability disclosure policy supports coordinated disclosure, encourages responsible vulnerability testing, and asks for reports in English to security@claypaky.it, encrypted with its PGP key."
   },
   {
@@ -400,8 +400,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://clipperz.is/security_privacy/responsible_disclosure_policy/",
+    "organization_url": "https://clipperz.is/",
     "policy_url": "https://clipperz.is/security_privacy/responsible_disclosure_policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@clipperz.is",
     "securitytxt_url": null,
@@ -425,7 +426,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Italian online password manager; the .is domain is a domain hack, not Iceland. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -434,8 +434,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.comune.torino.it/amministrazione/servizio-infrastrutture-cybersecurity",
+    "organization_url": "https://www.comune.torino.it/",
     "policy_url": null,
+    "program_url": "https://www.comune.torino.it/amministrazione/servizio-infrastrutture-cybersecurity",
     "contact_url": "https://serviziweb.comune.torino.it/servizi/nuova-richiesta-assistenza",
     "contact_email": "massimo.massimino@comune.torino.it",
     "securitytxt_url": null,
@@ -460,7 +461,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The City of Turin's infrastructure and cybersecurity service within the IT systems division is responsible for protecting municipal digital infrastructure. The page publishes the office's email and phone (011 011 30501) plus the municipal assistance portal. It states no disclosure policy, testing rules or safe harbor."
   },
   {
@@ -469,8 +469,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.csipiemonte.it/it/responsible-disclosure-policy",
+    "organization_url": "https://www.csipiemonte.it/",
     "policy_url": "https://www.csipiemonte.it/it/responsible-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@csi.it",
     "securitytxt_url": null,
@@ -494,7 +495,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Report to csirt@csi.it (PGP available). \"If you have followed the instructions above, we will not take any legal action against you concerning the report.\" Response within 10 business days; 90-day confidentiality; pseudonymous or anonymous reporting possible. Scope: projects directly developed or maintained by CSI Piemonte on AS2594. \"We do not offer bounties for valid submissions.\""
   },
   {
@@ -503,9 +503,10 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.regione.abruzzo.it/argomenti/digitale/sicurezza-informatica/csirt-regione-abruzzo",
-    "policy_url": "https://www.regione.abruzzo.it/argomenti/digitale/sicurezza-informatica/csirt-regione-abruzzo",
-    "contact_url": null,
+    "organization_url": "https://www.regione.abruzzo.it/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.regione.abruzzo.it/argomenti/digitale/sicurezza-informatica/csirt-regione-abruzzo",
     "contact_email": "csirt@regione.abruzzo.it",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -528,7 +529,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; RFC 2350 dated Jun 2026 (freshest in Italy), supports local public administrations; csirt@regione.abruzzo.it; passive-findings channel"
   },
   {
@@ -537,8 +537,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://csirt-aa.provincia.bz.it/it",
+    "organization_url": "https://csirt-aa.provincia.bz.it/",
     "policy_url": "https://cert-aa.provincia.bz.it/upload/rfc2350.txt",
+    "program_url": "https://csirt-aa.provincia.bz.it/it",
     "contact_url": null,
     "contact_email": "csirt-aa@siag.it",
     "securitytxt_url": null,
@@ -564,7 +565,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Regional CSIRT of the Autonomous Province of Bolzano/Alto Adige, set up under provincial resolution n. 370 of 9 May and operated with Informatica Alto Adige. The RFC 2350 profile gives CSIRT-aa@siag.it as the relay mailbox (24/7 operations, monitored in working hours) and PGP fingerprint B60ED78199DAA36F52353550F982668E0536C704. It describes no testing rules or safe harbor."
   },
   {
@@ -573,8 +573,9 @@
     "country_code": "IT",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.csirt.gov.it",
-    "policy_url": "https://www.csirt.gov.it",
+    "organization_url": "https://www.csirt.gov.it/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@csirt.gov.it",
     "securitytxt_url": null,
@@ -598,7 +599,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. National CVD policy adopted by ACN (Oct 2026): report zero-day vulnerabilities to CSIRT Italia via the dedicated ACN platform (anonymous on request); CSIRT coordinates mitigation with vendors before public disclosure; no safe harbor stated; platform URL on csirt.gov.it needs live check; info@csirt.gov.it."
   },
   {
@@ -607,8 +607,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.provincia.tn.it/en/Administration/Projects/Cybersecurity-The-CSIRT-of-the-Autonomous-Province-of-Trento",
+    "organization_url": "https://www.provincia.tn.it/",
     "policy_url": null,
+    "program_url": "https://www.provincia.tn.it/en/Administration/Projects/Cybersecurity-The-CSIRT-of-the-Autonomous-Province-of-Trento",
     "contact_url": null,
     "contact_email": "serv.ICT-TrasformazioneDigitale@provincia.tn.it",
     "securitytxt_url": null,
@@ -634,7 +635,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Provincial CSIRT of the Autonomous Province of Trento, funded under NRRP M1C1 investment 1.5 and delivered with Trentino Digitale. Its services (event and incident management, vulnerability management, situational awareness) are being extended to the whole Trentino public system. Contact for the ICT and digital transformation office: serv.ICT-TrasformazioneDigitale@provincia.tn.it (PEC serv.ICT-TrasformazioneDigitale@pec.provincia.tn.it). No testing rules or safe harbor are published."
   },
   {
@@ -643,8 +643,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.csirt.puglia.it",
-    "policy_url": "https://www.csirt.puglia.it",
+    "organization_url": "https://www.csirt.puglia.it/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@csirt.puglia.it",
     "securitytxt_url": null,
@@ -668,7 +669,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; regional CSIRT for 200+ RUPAR local administrations, incl. vulnerability-assessment services; info@csirt.puglia.it; passive-findings channel"
   },
   {
@@ -677,8 +677,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.regione.calabria.it/wp-content/uploads/2024/12/23_RC_PC_RFC_00_RFC-2350_v1.0.txt",
+    "organization_url": "https://www.regione.calabria.it/",
     "policy_url": "https://www.regione.calabria.it/wp-content/uploads/2024/12/23_RC_PC_RFC_00_RFC-2350_v1.0.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "CSIRT@regione.calabria.it",
     "securitytxt_url": null,
@@ -702,7 +703,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; regional CSIRT affiliated with CSIRT Italia; CSIRT@regione.calabria.it; passive-findings channel"
   },
   {
@@ -711,8 +711,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://csirt.regione.campania.it",
-    "policy_url": "https://csirt.regione.campania.it",
+    "organization_url": "https://csirt.regione.campania.it/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@regione.campania.it",
     "securitytxt_url": null,
@@ -737,7 +738,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. no recognition promised; young regional CSIRT (2024) with fresh RFC 2350; csirt@regione.campania.it (PGP published); passive-findings channel"
   },
   {
@@ -746,8 +746,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.regione.emilia-romagna.it/csirt",
+    "organization_url": "https://www.regione.emilia-romagna.it/",
     "policy_url": "https://www.regione.emilia-romagna.it/csirt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -771,7 +772,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; oldest regional CSIRT at check time (2022); no public researcher email on the landing page; escalate via CSIRT Italia if no direct contact is found; passive-findings channel"
   },
   {
@@ -780,8 +780,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://csirt.regione.lombardia.it/csirt-regione-lombardia/contatti/contatta-il-csirt",
+    "organization_url": "https://csirt.regione.lombardia.it/",
     "policy_url": "https://csirt.regione.lombardia.it/csirt-regione-lombardia/contatti/contatta-il-csirt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersoc@ariaspa.it",
     "securitytxt_url": null,
@@ -805,7 +806,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; regional CSIRT via Aria S.p.A.; cybersoc@ariaspa.it; passive-findings channel"
   },
   {
@@ -814,8 +814,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://csirt.regione.toscana.it/contatti/",
+    "organization_url": null,
     "policy_url": "https://csirt.regione.toscana.it/contatti/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -839,7 +840,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; third-party contact form sits behind account registration; foreign registration eligibility unverified; escalate via CSIRT Italia if registration fails; passive-findings channel"
   },
   {
@@ -848,8 +848,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://csirt.regione.umbria.it",
-    "policy_url": "https://csirt.regione.umbria.it",
+    "organization_url": "https://csirt.regione.umbria.it/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@regione.umbria.it",
     "securitytxt_url": null,
@@ -873,7 +874,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; regional CSIRT supporting local administrations; csirt@regione.umbria.it + \"Segnalazioni\" module; passive-findings channel"
   },
   {
@@ -882,8 +882,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://cert.regione.veneto.it",
+    "organization_url": "https://cert.regione.veneto.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://cert.regione.veneto.it/contatti",
     "contact_email": "info@cert.veneto.it",
     "securitytxt_url": null,
@@ -908,7 +909,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Regional CSIRT of the Veneto Region, run by the ICT and Digital Agenda directorate. The contact page lists info@cert.veneto.it, PEC ictagendadigitale@pec.regione.veneto.it and phone 041 279.2202-2204. It describes no testing rules or safe harbor."
   },
   {
@@ -917,8 +917,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.cybersecurity360.it/",
+    "organization_url": "https://www.cybersecurity360.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ctmobi.it",
     "securitytxt_url": "https://cybersecurity360.it/security.txt",
@@ -951,7 +952,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Italian Digital360 media group. Eight of its publication sites publish an identical security.txt listing security@ctmobi.it as the contact. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -960,8 +960,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://doctorsa.com/.well-known/security.txt",
-    "policy_url": "https://doctorsa.com/.well-known/security.txt",
+    "organization_url": "https://doctorsa.com/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://doctorsa.com/.well-known/security.txt",
@@ -987,7 +988,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Small Italian health-booking platform with an LLM booking agent/MCP API (findapi.doctorsa.com). Scope and PHI rules written directly in security.txt; do not touch real patient data. No participant limit."
   },
   {
@@ -996,8 +996,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.enav.it/",
+    "organization_url": "https://www.enav.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@enav.it",
     "securitytxt_url": "https://www.enav.it/.well-known/security.txt",
@@ -1024,7 +1025,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "ENAV, the Italian air navigation service provider, publishes a security.txt listing cert@enav.it. This is a reporting channel only and does not authorize security testing."
   },
   {
@@ -1033,8 +1033,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.fastweb.it/corporate/responsible-disclosure/",
+    "organization_url": "https://www.fastweb.it/",
     "policy_url": "https://www.fastweb.it/corporate/responsible-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@fastweb.it",
     "securitytxt_url": null,
@@ -1058,7 +1059,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Italian telecommunications provider Fastweb. Listed in diodb as full safe harbor (unverified)."
   },
   {
@@ -1067,8 +1067,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.gay.it/",
+    "organization_url": "https://www.gay.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@gay.it",
     "securitytxt_url": "https://gay.it/.well-known/security.txt",
@@ -1093,7 +1094,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Italian media site with a security.txt reporting contact only. No testing authorization is stated."
   },
   {
@@ -1102,8 +1102,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.item.to.it/en/cybersecurity/",
+    "organization_url": "https://www.item.to.it/",
     "policy_url": "https://www.item.to.it/en/cybersecurity/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@item.to.it",
     "securitytxt_url": "https://www.item.to.it/.well-known/security.txt",
@@ -1132,7 +1133,6 @@
       "description": "Test only on equipment you own or are authorised to test, never on systems installed at customer sites."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "ITEM welcomes good-faith research on its products and website, credits reporters in security advisories unless they prefer anonymity, and offers no financial rewards."
   },
   {
@@ -1141,8 +1141,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://csirt.regione.lazio.it",
+    "organization_url": "https://csirt.regione.lazio.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@regione.lazio.it",
     "securitytxt_url": null,
@@ -1167,7 +1168,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Regional CSIRT of Regione Lazio serving entities and organisations of the Sistema Regionale Laziale. The page publishes an email contact and a PGP public key for reports; it does not describe testing rules or safe harbor."
   },
   {
@@ -1176,8 +1176,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.regione.liguria.it/homepage-attivita-istituzionale/agenda-digitale/csirt.html",
+    "organization_url": "https://www.regione.liguria.it/",
     "policy_url": null,
+    "program_url": "https://www.regione.liguria.it/homepage-attivita-istituzionale/agenda-digitale/csirt.html",
     "contact_url": null,
     "contact_email": "csirt@regione.liguria.it",
     "securitytxt_url": null,
@@ -1202,7 +1203,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "CSIRT of Regione Liguria, established by decree n. 7835 of 30 October 2025 and run with Liguria Digitale and the entities of the regional SIIR community network. Reports go to csirt@regione.liguria.it or the PEC CSIRT.liguria@cert.regione.liguria.it; an RFC 2350 profile and PGP key are linked. No testing rules or safe harbor are published."
   },
   {
@@ -1211,8 +1211,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.macitynet.it/",
+    "organization_url": "https://www.macitynet.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.macitynet.it/contatti",
     "contact_email": null,
     "securitytxt_url": "https://www.macitynet.it/.well-known/security.txt",
@@ -1237,7 +1238,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Italian technology news site whose security.txt points to its own contact page only. No testing authorization is stated."
   },
   {
@@ -1246,8 +1246,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.regione.marche.it/Regione-Utile/Digitalizzazione/Cybersecurity/CSIRT",
+    "organization_url": "https://www.regione.marche.it/",
     "policy_url": null,
+    "program_url": "https://www.regione.marche.it/Regione-Utile/Digitalizzazione/Cybersecurity/CSIRT",
     "contact_url": null,
     "contact_email": "segreteria.sisinf@regione.marche.it",
     "securitytxt_url": null,
@@ -1272,7 +1273,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Regional CSIRT of Regione Marche, being activated under PNRR Investment 1.5 and the ACN guidelines (DGR 1637 of 28 October 2024). It serves regional structures, associated municipalities, regional health bodies and entities hosted in regional data centres. The page publishes the digital transition sector contacts segreteria.sisinf@regione.marche.it and PEC regione.marche.informatica@emarche.it; it describes vulnerability management activities but no testing rules or safe harbor."
   },
   {
@@ -1281,8 +1281,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://meteotrentino.it/",
+    "organization_url": "https://www.meteotrentino.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "segnalazione_ext@tndigit.it",
     "securitytxt_url": "https://meteotrentino.it/.well-known/security.txt",
@@ -1307,7 +1308,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Weather service of the Autonomous Province of Trento. Its security.txt lists segnalazione_ext@tndigit.it at Trentino Digitale, expired 2024-05-31. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -1316,8 +1316,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://movieplayer.it/",
+    "organization_url": "https://movieplayer.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@netaddiction.it",
     "securitytxt_url": "https://movieplayer.it/.well-known/security.txt",
@@ -1343,11 +1344,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Italian film and TV site with a security.txt reporting contact only. No testing authorization is stated."
   },
   {
+    "id": "it-open-fiber",
+    "name": "Open Fiber",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "organization_url": "https://openfiber.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@openfiber.it",
     "securitytxt_url": "https://openfiber.it/security.txt",
@@ -1373,13 +1380,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "id": "it-open-fiber",
-    "name": "Open Fiber",
-    "country_code": "IT",
-    "category": "company",
-    "program_type": "passive",
-    "official_url": "https://openfiber.it/",
     "notes": "Italian fiber network operator. A verified security.txt lists a cybersecurity contact and PGP key; the linked disclosure policy was not reachable in the evidence, so this is a reporting channel only with no permission to test."
   },
   {
@@ -1388,8 +1388,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.opencontent.it/responsible-disclosure-policy.html",
+    "organization_url": "https://www.opencontent.it/",
     "policy_url": "https://www.opencontent.it/responsible-disclosure-policy.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@opencontent.it",
     "securitytxt_url": null,
@@ -1413,7 +1414,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Hall of Fame for the first verified reporter; same non-prosecution template as PagoPA; response ≤7 workdays, 90-day embargo; security@opencontent.it; platform used by many comuni; confirm the bug is in the platform, not a single comune's content"
   },
   {
@@ -1422,8 +1422,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.pagopa.gov.it/security.html",
+    "organization_url": "https://www.pagopa.gov.it/",
     "policy_url": "https://www.pagopa.gov.it/security.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@pagopa.it",
     "securitytxt_url": null,
@@ -1447,11 +1448,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official policy notes Hall of Fame credit may be listed at PagoPA's discretion for first verified major issues (no dedicated HoF URL published). Response <=7 workdays; 90-day confidentiality; security@pagopa.it (PGP)."
   },
   {
+    "id": "it-peacelink",
+    "name": "PeaceLink",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "active",
+    "organization_url": "https://www.peacelink.it/",
     "policy_url": "https://www.peacelink.it/peacelink/sicurezza",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@peacelink.it",
     "securitytxt_url": "https://www.peacelink.it/.well-known/security.txt",
@@ -1477,13 +1484,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "id": "it-peacelink",
-    "name": "PeaceLink",
-    "country_code": "IT",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.peacelink.it/peacelink/sicurezza",
     "notes": "Italian volunteer association running digital services for civil society. Its policy invites responsible vulnerability reports for peacelink.it, mailing lists and hosted collaborative platforms, offers public recognition, and states that no financial compensation is offered."
   },
   {
@@ -1492,8 +1492,9 @@
     "country_code": "IT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://unigre.it/",
+    "organization_url": "https://www.unigre.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@unigre.it",
     "securitytxt_url": "https://www.unigre.it/.well-known/security.txt",
@@ -1519,7 +1520,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization is stated."
   },
   {
@@ -1528,8 +1528,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.comune.preganziol.tv.it/responsible-disclosure-policy/",
+    "organization_url": null,
     "policy_url": "https://www.comune.preganziol.tv.it/responsible-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -1553,7 +1554,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. first-reporter HoF; response SLA 7 workdays; scope 6 services"
   },
   {
@@ -1562,8 +1562,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.helloprima.com/security",
+    "organization_url": "https://www.helloprima.com/",
     "policy_url": "https://www.helloprima.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security-report@prima.it",
     "securitytxt_url": null,
@@ -1588,11 +1589,17 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Check the official policy for current scope and rules."
   },
   {
+    "id": "it-privacylab",
+    "name": "PrivacyLab",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "organization_url": "https://www.privacylab.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@privacylab.it",
     "securitytxt_url": "https://www.privacylab.it/.well-known/security.txt",
@@ -1618,13 +1625,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "id": "it-privacylab",
-    "name": "PrivacyLab",
-    "country_code": "IT",
-    "category": "company",
-    "program_type": "passive",
-    "official_url": "https://www.privacylab.it/",
     "notes": "Italian GDPR compliance service based in Reggio Emilia. A verified security.txt lists a support contact and PGP key; this is a reporting channel only with no permission to test."
   },
   {
@@ -1633,8 +1633,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.provincia.benevento.it/responsible-disclosure-policy",
+    "organization_url": "https://www.provincia.benevento.it/",
     "policy_url": "https://www.provincia.benevento.it/responsible-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -1658,7 +1659,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. explicitly no bounties; response SLA 15 workdays; no HoF; ask for a thank-you letter"
   },
   {
@@ -1667,8 +1667,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.radioradicale.it/",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@radioradicale.it",
     "securitytxt_url": "https://www.radioradicale.it/.well-known/security.txt",
@@ -1693,7 +1694,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Italian political radio station. Its security.txt lists abuse@radioradicale.it as the security address, with no policy linked, so this is a reporting contact only with no testing authorization."
   },
   {
@@ -1702,8 +1702,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://retano.ai/coordinated-vulnerability-disclosure-policy/",
+    "organization_url": "https://retano.ai/",
     "policy_url": "https://retano.ai/coordinated-vulnerability-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@retano.ai",
     "securitytxt_url": null,
@@ -1727,11 +1728,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Scope is the Retano Shelfplan product within its support period; coordinated disclosure target is 90 days and no compensation is offered."
   },
   {
+    "id": "it-rhoss",
+    "name": "Rhoss",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "organization_url": "https://www.rhoss.it/",
     "policy_url": "https://www.rhoss.it/cyber-resilience-act/",
+    "program_url": null,
     "contact_url": "https://vdp.nibegroup.com/",
     "contact_email": "security@rhoss.com",
     "securitytxt_url": null,
@@ -1756,17 +1763,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "id": "it-rhoss",
-    "name": "Rhoss",
-    "country_code": "IT",
-    "category": "company",
-    "program_type": "passive",
-    "official_url": "https://www.rhoss.it/cyber-resilience-act/",
     "notes": "Italian air conditioning and air handling manufacturer based in Codroipo. Its Cyber Resilience Act page directs product vulnerability reports to parent company NIBE Group, which manages responsible disclosure on behalf of Rhoss; this is a reporting channel only with no permission to test."
   },
   {
+    "id": "it-richslots",
+    "name": "RichSlots",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "organization_url": "https://www.richslots.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@infadawork.ee",
     "securitytxt_url": "https://richslots.it/.well-known/security.txt",
@@ -1792,17 +1799,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "id": "it-richslots",
-    "name": "RichSlots",
-    "country_code": "IT",
-    "category": "company",
-    "program_type": "passive",
-    "official_url": "https://www.richslots.it/",
     "notes": "Italian online slot comparison site. A verified security.txt lists an admin contact on infadawork.ee; this is a reporting channel only with no permission to test."
   },
   {
+    "id": "it-riello-solartech",
+    "name": "Riello Solartech",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "active",
+    "organization_url": "https://www.riello-solartech.com/",
     "policy_url": "https://www.riello-solartech.com/insight/vulnerability-and-incident-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security-incident@riello-ups.com",
     "securitytxt_url": "https://www.riello-solartech.it/.well-known/security.txt",
@@ -1828,13 +1835,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "id": "it-riello-solartech",
-    "name": "Riello Solartech",
-    "country_code": "IT",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.riello-solartech.com/insight/vulnerability-and-incident-disclosure",
     "notes": "Italian solar inverter and energy storage brand of Riello. The RPS (Riello UPS) disclosure statement supports coordinated vulnerability disclosure, encourages responsible vulnerability testing, and asks for PGP encrypted email reports."
   },
   {
@@ -1843,8 +1843,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.riello-ups.com/pages/177-vulnerability-and-incident-disclosure",
+    "organization_url": "https://www.riello-ups.com/",
     "policy_url": "https://www.riello-ups.com/pages/177-vulnerability-and-incident-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security-incident@riello-ups.com",
     "securitytxt_url": "https://riello-ups.hu/.well-known/security.txt",
@@ -1872,7 +1873,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Italian UPS maker Riello UPS (RPS), part of the Riello Elettronica group, supports coordinated vulnerability disclosure and encourages responsible vulnerability testing, with reports by PGP encrypted email."
   },
   {
@@ -1881,8 +1881,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.comune.roma.it/web/it/dipartimento-cybersecurity-e-privacy-uffici-e-contatti.page?contentId=UFF1068264",
+    "organization_url": "https://www.comune.roma.it/",
     "policy_url": null,
+    "program_url": "https://www.comune.roma.it/web/it/dipartimento-cybersecurity-e-privacy-uffici-e-contatti.page?contentId=UFF1068264",
     "contact_url": null,
     "contact_email": "segreteria.cybersecurity@comune.roma.it",
     "securitytxt_url": null,
@@ -1906,7 +1907,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Contact page of the Roma Capitale cybersecurity department's threat and vulnerability management office. It lists segreteria.cybersecurity@comune.roma.it and the PEC protocollo.cybersecurity@pec.comune.roma.it, but publishes no public disclosure policy, testing rules or safe harbor."
   },
   {
@@ -1915,8 +1915,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.sandenvendo.it/",
+    "organization_url": "https://www.sandenvendo.it/",
     "policy_url": "https://www.sandenvendo.it/en/cra-security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@sandenvendo.it",
     "securitytxt_url": "https://www.sandenvendo.it/.well-known/security.txt",
@@ -1942,7 +1943,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Italian vending machine manufacturer. Its CRA security page supports coordinated vulnerability disclosure, encourages responsible vulnerability testing, and asks for reports in English to security@sandenvendo.it, with a PGP key available. No safe harbor statement was read, so safe harbor is recorded as unknown."
   },
   {
@@ -1951,8 +1951,9 @@
     "country_code": "IT",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.sardegnaambiente.it/j/v/2647?&s=1&v=9&c=94510&na=1&n=10&aclang=en-US,en;q=0.5",
+    "organization_url": "https://www.sardegnaambiente.it/",
     "policy_url": "https://www.sardegnaambiente.it/j/v/2647?&s=1&v=9&c=94510&na=1&n=10&aclang=en-US,en;q=0.5",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ldevola@regione.sardegna.it",
     "securitytxt_url": null,
@@ -1976,11 +1977,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; regional CERT structure without a promoted public reporting channel; ldevola@regione.sardegna.it; main route remains CSIRT Italia; passive-findings channel"
   },
   {
+    "id": "it-seeweb",
+    "name": "Seeweb",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "passive",
+    "organization_url": "https://www.seeweb.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@seeweb.it",
     "securitytxt_url": "https://www.seeweb.it/.well-known/security.txt",
@@ -2006,17 +2013,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "id": "it-seeweb",
-    "name": "Seeweb",
-    "country_code": "IT",
-    "category": "company",
-    "program_type": "passive",
-    "official_url": "https://www.seeweb.it/",
     "notes": "Italian cloud computing provider. A verified signed security.txt lists its SOC contact; this is a reporting channel only with no permission to test."
   },
   {
+    "id": "it-tim",
+    "name": "TIM",
+    "country_code": "IT",
+    "category": "company",
+    "program_type": "active",
+    "organization_url": "https://www.gruppotim.it/",
     "policy_url": "https://www.gruppotim.it/en/footer/responsible-disclosure.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "responsible-disclosure@telecomitalia.it",
     "securitytxt_url": "https://www.tim.it/security.txt",
@@ -2042,13 +2049,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "id": "it-tim",
-    "name": "TIM",
-    "country_code": "IT",
-    "category": "company",
-    "program_type": "active",
-    "official_url": "https://www.gruppotim.it/en/footer/responsible-disclosure.html",
     "notes": "Italian telecommunications group. Its responsible disclosure policy covers TIM portals, mobile apps, TIM branded devices and network equipment, sets reporting rules including personal data and proof of concept details, and offers Hall of Fame listing with consent."
   },
   {
@@ -2057,8 +2057,9 @@
     "country_code": "IT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://unipegaso.it/",
+    "organization_url": "https://www.unipegaso.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@multiversity.it",
     "securitytxt_url": "https://unipegaso.it/security.txt",
@@ -2083,7 +2084,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt, with the Multiversity group security mailbox as contact; no testing authorization is stated."
   },
   {
@@ -2092,8 +2092,9 @@
     "country_code": "IT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.unive.it/.well-known/security.txt",
-    "policy_url": "https://www.unive.it/.well-known/security.txt",
+    "organization_url": "https://www.unive.it/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@unive.it",
     "securitytxt_url": "https://www.unive.it/.well-known/security.txt",
@@ -2119,44 +2120,43 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Contact security@unive.it; expires 2026-12-31. No policy or testing rules published in the file."
   },
   {
+    "id": "it-universita-degli-studi-di-milano",
+    "name": "Università degli Studi di Milano (Settore Cybersecurity)",
+    "country_code": "IT",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://work.unimi.it/",
+    "policy_url": "https://work.unimi.it/servizi/security_gdpr/135078.htm",
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "sicurezza@unimi.it",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "unimi.it"
+    ],
     "channels": [
       "email",
       "portal"
     ],
-    "contact_email": "sicurezza@unimi.it",
-    "contact_url": null,
-    "country_code": "IT",
-    "domains": [
-      "unimi.it"
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "it-universita-degli-studi-di-milano",
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "IT",
       "EN"
     ],
-    "name": "Università degli Studi di Milano (Settore Cybersecurity)",
-    "notes": "NIS2 page: the academic community must report vulnerabilities in its systems to sicurezza@unimi.it or via a SPOC ticket; the full vulnerability management plan is restricted to university staff. No public testing authorization.",
-    "official_url": "https://work.unimi.it/servizi/security_gdpr/135078.htm",
-    "pgp_key_url": null,
-    "policy_url": "https://work.unimi.it/servizi/security_gdpr/135078.htm",
-    "program_type": "passive",
-    "recognition": [
-      "none"
-    ],
     "restriction": null,
-    "reward": "none",
-    "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": null,
-    "source": "vdp-atlas"
+    "source": "vdp-atlas",
+    "notes": "NIS2 page: the academic community must report vulnerabilities in its systems to sicurezza@unimi.it or via a SPOC ticket; the full vulnerability management plan is restricted to university staff. No public testing authorization."
   },
   {
     "id": "it-universita-di-genova",
@@ -2164,8 +2164,9 @@
     "country_code": "IT",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://unige.it",
+    "organization_url": "https://unige.it/",
     "policy_url": "https://intranet.unige.it/notifica-incidenti-informatici",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incidenti.ict@unige.it",
     "securitytxt_url": "https://unige.it/.well-known/security.txt",
@@ -2192,7 +2193,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The University of Genoa security.txt points to its Incident Response Team mailbox incidenti.ict@unige.it. The linked policy is an intranet page with the NIS2 computer-incident notification procedure: suspected cyber attacks or other IT incidents must be reported immediately to the IRT by a person, not through automated systems. No testing rules or safe harbor are published."
   },
   {
@@ -2201,8 +2201,9 @@
     "country_code": "IT",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://youmath.it/",
+    "organization_url": "https://www.youmath.it/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@youmath.it",
     "securitytxt_url": "https://www.youmath.it/.well-known/security.txt",
@@ -2229,7 +2230,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization is stated."
   }
 ]

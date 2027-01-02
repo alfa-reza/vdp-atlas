@@ -5,8 +5,9 @@
     "country_code": "GE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://bitsec.ge/responsible-disclosure",
+    "organization_url": "https://bitsec.ge/",
     "policy_url": "https://bitsec.ge/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@bitsec.ge",
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "acknowledgment + fix updates promised; info@bitsec.ge, subject \"Security report\"; no accessing others' data, no DoS/social engineering; niche Tbilisi security firm, very low competition"
   },
   {
@@ -39,8 +39,9 @@
     "country_code": "GE",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cert.dga.gov.ge",
+    "organization_url": "https://dga.gov.ge/",
     "policy_url": "https://cert.dga.gov.ge",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@dga.gov.ge",
     "securitytxt_url": null,
@@ -64,7 +65,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; cert@dga.gov.ge; Digital Governance Agency CERT covering government sites; passive-findings channel"
   },
   {
@@ -72,8 +72,10 @@
     "name": "CERT-GE (GRENA)",
     "country_code": "GE",
     "category": "national_government",
-    "official_url": "https://cert.ge/eng/about",
+    "program_type": "passive",
+    "organization_url": "https://cert.ge/",
     "policy_url": null,
+    "program_url": "https://cert.ge/eng/about",
     "contact_url": "https://cert.ge/eng/contact",
     "contact_email": "cert@cert.ge",
     "securitytxt_url": null,
@@ -100,9 +102,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "CERT of the Georgian Research and Educational Networking Association (GRENA), established in 2007. It provides incident handling consultations and accepts reports at cert@cert.ge or through the incident reporting form.",
-    "program_type": "passive"
+    "notes": "CERT of the Georgian Research and Educational Networking Association (GRENA), established in 2007. It provides incident handling consultations and accepts reports at cert@cert.ge or through the incident reporting form."
   },
   {
     "id": "ge-foxlab-responsible-disclosure",
@@ -110,8 +110,9 @@
     "country_code": "GE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://foxlab.ge/",
+    "organization_url": "https://foxlab.ge/",
     "policy_url": "https://foxlab.ge/responsible-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@foxlab.ge",
     "securitytxt_url": "https://foxlab.ge/.well-known/security.txt",
@@ -137,7 +138,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Scope foxlab.ge and subdomains; client systems out of scope. Credit given with permission; no paid bounty at the moment."
   },
   {
@@ -146,8 +146,9 @@
     "country_code": "GE",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://pog.gov.ge/",
+    "organization_url": "https://pog.gov.ge/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "report@proservice.ge",
     "securitytxt_url": "https://pog.gov.ge/.well-known/security.txt",
@@ -172,7 +173,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt names the service provider Proservice as contact and publishes no policy or scope."
   },
   {
@@ -180,8 +180,10 @@
     "name": "TBC Insurance",
     "country_code": "GE",
     "category": "company",
-    "official_url": "https://tbcinsurance.ge/",
+    "program_type": "active",
+    "organization_url": "https://tbcinsurance.ge/",
     "policy_url": "https://tbcinsurance.ge/static/file/202412185307-responsible-disclosure-policy.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "websecurity@tbcinsurance.ge",
     "securitytxt_url": null,
@@ -205,8 +207,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "TBC Insurance publishes a responsible disclosure policy for *.tbcinsurance.ge. Reports go to websecurity@tbcinsurance.ge; the company offers Hall of Fame recognition but no monetary bounty.",
-    "program_type": "active"
+    "notes": "TBC Insurance publishes a responsible disclosure policy for *.tbcinsurance.ge. Reports go to websecurity@tbcinsurance.ge; the company offers Hall of Fame recognition but no monetary bounty."
   }
 ]

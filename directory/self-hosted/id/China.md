@@ -40,7 +40,7 @@
 - [ByteDance](https://security.bytedance.com/src/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat">
 - [Meituan](https://security.meituan.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat">
 - [OPPO](https://security.oppo.com/en/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
-- [Tencent](https://en.security.tencent.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat">
+- [Tencent](https://en.security.tencent.com/index.php/policy) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat">
 - [UnionPay](https://security.unionpay.com/) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [vivo](https://security.vivo.com.cn/#/home) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar">
 - [ZTE](https://www.zte.com.cn/global/about/trust-center/ztepsirt.html) <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
@@ -52,7 +52,7 @@
 - [Alibaba](https://security.alibaba.com/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/coins.svg" width="16" height="16" alt="Bounty berbayar" title="Bounty berbayar"> <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat"> (pasif)
 ## Universitas & institusi (3)
 
-- [Nanjing University of Posts and Telecommunications Security Response Center (NJUPT SRC)](https://src.njupt.edu.cn/) <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
+- [Nanjing University of Posts and Telecommunications Security Response Center (NJUPT SRC)](https://src.njupt.edu.cn/index.php?a=view&c=page&id=2&m=) <img src="../../../assets/icons/chart-column.svg" width="16" height="16" alt="Papan peringkat" title="Papan peringkat"> <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Suvenir / imbalan token" title="Suvenir / imbalan token">
 ### Kontak pelaporan pasif (2)
 
 > [!WARNING]

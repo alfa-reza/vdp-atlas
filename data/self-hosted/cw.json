@@ -5,8 +5,9 @@
     "country_code": "CW",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.caricert.cw/caricert-profile/",
+    "organization_url": "https://www.caricert.cw/",
     "policy_url": "https://www.caricert.cw/caricert-profile/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; RFC 2350 profile, reporting email hidden behind contact form"
   },
   {
@@ -39,8 +39,9 @@
     "country_code": "CW",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.slots.lv/bug-bounty",
+    "organization_url": "https://www.slots.lv/",
     "policy_url": "https://www.slots.lv/bug-bounty",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@slots.lv",
     "securitytxt_url": "https://www.slots.lv/.well-known/security.txt",
@@ -68,7 +69,6 @@
       "description": "Employees and business partners are excluded; automated tools and AI agents that send traffic on their own must not be used."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Bug bounty program of SlotsLV, operated by Arbol Media B.V. incorporated in Curacao. Reports go by email to security@slots.lv under the published scope and rules; no safe harbor commitment is stated."
   }
 ]

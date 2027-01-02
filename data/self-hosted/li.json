@@ -4,8 +4,10 @@
     "name": "LGT Group Foundation (LGT Bank)",
     "country_code": "LI",
     "category": "company",
-    "official_url": "https://www.lgt.com/",
+    "program_type": "passive",
+    "organization_url": "https://www.lgt.com/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability-disclosure@lgt.com",
     "securitytxt_url": "https://www.lgt.com/.well-known/security.txt",
@@ -31,8 +33,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "security.txt published by LGT Group Foundation, a private bank headquartered in Vaduz, Liechtenstein. Contact is vulnerability-disclosure@lgt.com; no public policy page was found, so this is recorded as a passive channel only.",
-    "program_type": "passive"
+    "notes": "security.txt published by LGT Group Foundation, a private bank headquartered in Vaduz, Liechtenstein. Contact is vulnerability-disclosure@lgt.com; no public policy page was found, so this is recorded as a passive channel only."
   }
 ]

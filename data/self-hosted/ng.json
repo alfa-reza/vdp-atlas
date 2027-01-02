@@ -5,8 +5,9 @@
     "country_code": "NG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://aaua.edu.ng/newupload/security/",
+    "organization_url": "https://aaua.edu.ng/",
     "policy_url": "https://aaua.edu.ng/newupload/security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "very new program (Oct-Nov 2026); check the official page live for the exact email"
   },
   {
@@ -39,8 +39,9 @@
     "country_code": "NG",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://efl.ng/en-ng/responsible-disclosure",
+    "organization_url": "https://efl.ng/",
     "policy_url": "https://efl.ng/en-ng/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -64,7 +65,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Logistics subsidiary of CEVA Logistics/CMA CGM. In scope: efl.africa and subdomains, efl.ng, myEFL customer portal. CEVA Logistics and CMA CGM Group systems are covered by the group programme at vdp.cma-cgm.com (group-level, not counted here). Use own accounts/data only; no DoS, high-volume automated tests, social engineering or physical attacks; give reasonable time before public sharing. Reports are acknowledged and tracked. No participant limit stated."
   },
   {
@@ -73,8 +73,9 @@
     "country_code": "NG",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://covenantuniversity.edu.ng/.well-known/security.txt",
-    "policy_url": "https://covenantuniversity.edu.ng/.well-known/security.txt",
+    "organization_url": "https://covenantuniversity.edu.ng/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://covenantuniversity.edu.ng/.well-known/security.txt",
@@ -98,7 +99,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "permission first"
   },
   {
@@ -107,8 +107,9 @@
     "country_code": "NG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.devwalls.com.ng/disclosure",
+    "organization_url": "https://www.devwalls.com.ng/",
     "policy_url": "https://www.devwalls.com.ng/disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -132,7 +133,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Digital services platform security contact; vulnerability reporting channel; operational security coordination."
   },
   {
@@ -140,8 +140,10 @@
     "name": "Jiji Vulnerability Disclosure",
     "country_code": "NG",
     "category": "company",
-    "official_url": "https://jiji.ng",
+    "program_type": "passive",
+    "organization_url": "https://jiji.ng/",
     "policy_url": "https://jiji.ng/vdp.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@jijiafrica.com",
     "securitytxt_url": "https://jiji.ng/.well-known/security.txt",
@@ -166,9 +168,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Jiji marketplace in Nigeria. Its security.txt names security@jijiafrica.com and a vulnerability disclosure policy at jiji.ng/vdp.txt; the policy is behind a Cloudflare challenge, so its text and safe harbor could not be read.",
-    "program_type": "passive"
+    "notes": "Jiji marketplace in Nigeria. Its security.txt names security@jijiafrica.com and a vulnerability disclosure policy at jiji.ng/vdp.txt; the policy is behind a Cloudflare challenge, so its text and safe harbor could not be read."
   },
   {
     "id": "ng-jumia-group-security-vulnerability-disclosure",
@@ -176,8 +176,9 @@
     "country_code": "NG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://group.jumia.com/security",
+    "organization_url": "https://group.jumia.com/",
     "policy_url": "https://group.jumia.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -201,7 +202,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Pan-African e-commerce group. Scope: *.jumia.* domains and Jumia iOS/Android apps. No social engineering, phishing, DDoS, spam or physical attacks. Report should include impact, reproduction steps/PoC and reporter handle. PGP key published. No geographic restriction stated."
   },
   {
@@ -209,8 +209,10 @@
     "name": "Kuda Microfinance Bank",
     "country_code": "NG",
     "category": "company",
-    "official_url": "https://www.kuda.com/",
+    "program_type": "active",
+    "organization_url": "https://www.kuda.com/",
     "policy_url": "https://www.kuda.com/policies/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "disclosure@kuda.com",
     "securitytxt_url": null,
@@ -234,9 +236,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Public vulnerability disclosure policy published in the Policies page: report to disclosure@kuda.com, scope *.kuda.com, strict non-disclosure (public disclosure never permitted, even after resolution), discretionary rewards.",
-    "program_type": "active"
+    "notes": "Public vulnerability disclosure policy published in the Policies page: report to disclosure@kuda.com, scope *.kuda.com, strict non-disclosure (public disclosure never permitted, even after resolution), discretionary rewards."
   },
   {
     "id": "ng-moniepoint-vulnerability-disclosure-policy",
@@ -244,8 +244,9 @@
     "country_code": "NG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://moniepoint.com/report-a-vulnerability",
+    "organization_url": "https://moniepoint.com/",
     "policy_url": "https://moniepoint.com/report-a-vulnerability",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -269,7 +270,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Fintech. Policy lists prohibited actions (no exploitation, no destructive scanning, no DoS, no social engineering), confidentiality requirement, response/timeline promise. Submission goes directly to their HackerOne program. No geographic restriction stated."
   },
   {
@@ -277,8 +277,10 @@
     "name": "NCC-CSIRT (Nigerian Communications Commission Computer Security Incident Response Team)",
     "country_code": "NG",
     "category": "national_government",
-    "official_url": "https://csirt.ncc.gov.ng/",
+    "program_type": "passive",
+    "organization_url": "https://csirt.ncc.gov.ng/",
     "policy_url": "https://csirt.ncc.gov.ng/index.php/resources/rfc",
+    "program_url": null,
     "contact_url": "https://csirt.ncc.gov.ng/vulnerability-report-form",
     "contact_email": "incident@csirt.ncc.gov.ng",
     "securitytxt_url": null,
@@ -306,9 +308,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Telecommunications-sector CSIRT of the Nigerian Communications Commission. Public intake: incident report form, vulnerability report form, incident@csirt.ncc.gov.ng, +234-9-624-4000 (incident line) and published PGP keys. The pages read contain no safe-harbor statement.",
-    "program_type": "passive"
+    "notes": "Telecommunications-sector CSIRT of the Nigerian Communications Commission. Public intake: incident report form, vulnerability report form, incident@csirt.ncc.gov.ng, +234-9-624-4000 (incident line) and published PGP keys. The pages read contain no safe-harbor statement."
   },
   {
     "id": "ng-ngcert-vulnerability-report",
@@ -316,8 +316,9 @@
     "country_code": "NG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cert.gov.ng/vulnerability-report/individual",
+    "organization_url": "https://cert.gov.ng/",
     "policy_url": "https://cert.gov.ng/vulnerability-report/individual",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@cert.gov.ng",
     "securitytxt_url": null,
@@ -342,7 +343,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Nigeria's national CERT. Separate individual and corporate forms. No published VDP policy, scope or safe harbor on the form pages; treat as a report intake. Contact info@cert.gov.ng, +234 905 555 4499. Additional official link: (and /corporate)"
   },
   {
@@ -350,8 +350,10 @@
     "name": "NITDA-CERRT (Computer Emergency Readiness and Response Team)",
     "country_code": "NG",
     "category": "national_government",
-    "official_url": "https://cerrt.nitda.gov.ng/",
+    "program_type": "passive",
+    "organization_url": "https://nitda.gov.ng/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://cerrt.nitda.gov.ng/contact/",
     "contact_email": "cerrt@nitda.gov.ng",
     "securitytxt_url": null,
@@ -379,9 +381,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "NITDA's government-sector CERT for federal public institutions. It runs a 24/7 incident hotline (+234 817 877 4580), a public incident report form covering phishing, malware, ransomware, unauthorized access, data breach and defacement, and publishes a PGP key. No public safe-harbor statement on the pages read.",
-    "program_type": "passive"
+    "notes": "NITDA's government-sector CERT for federal public institutions. It runs a 24/7 incident hotline (+234 817 877 4580), a public incident report form covering phishing, malware, ransomware, unauthorized access, data breach and defacement, and publishes a PGP key. No public safe-harbor statement on the pages read."
   },
   {
     "id": "ng-ospre-vdp",
@@ -389,8 +389,9 @@
     "country_code": "NG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://osprenigeria.gov.ng/",
+    "organization_url": "https://osprenigeria.gov.ng/",
     "policy_url": "https://osprenigeria.gov.ng/acceptable-use",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@osprenigeria.gov.ng",
     "securitytxt_url": null,
@@ -417,7 +418,6 @@
       "description": "Probing, scanning or testing vulnerabilities without authorisation is prohibited; report discovered vulnerabilities to security@osprenigeria.gov.ng."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Federal Government of Nigeria initiative under National Centre for Early Warning and Response Coordination. The Acceptable Use Policy (effective 1 July 2026, last updated 3 July 2026) includes a Responsible Security Disclosure section. Explicit safe harbor: 'Researchers acting in good faith within these bounds will not be pursued by OSPRE for the disclosure itself.' Prohibited: probing, scanning or testing vulnerabilities without authorisation. Reporting: security@osprenigeria.gov.ng. Emergency hotline: 0800-OSPRE-1 (toll-free, 24/7). No probe/scans allowed - passive in practice only."
   },
   {
@@ -425,8 +425,10 @@
     "name": "WhiteHat NG",
     "country_code": "NG",
     "category": "company",
-    "official_url": "https://whitehat.ng/",
+    "program_type": "passive",
+    "organization_url": "https://whitehat.ng/",
     "policy_url": "https://whitehat.ng/vdp/report/",
+    "program_url": null,
     "contact_url": "https://whitehat.ng/contact/?type=vulnerability",
     "contact_email": "cert@projectwhitehat.ng",
     "securitytxt_url": null,
@@ -452,8 +454,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Community CERT/ISAC for Nigeria's cyberspace with a public coordinated vulnerability disclosure program. Accepts reports affecting Nigerian government, critical infrastructure and partner organizations; valid reports may be acknowledged in advisories with permission. Partners with ngCERT and the Nigeria Police National Cyber Crime Center.",
-    "program_type": "passive"
+    "notes": "Community CERT/ISAC for Nigeria's cyberspace with a public coordinated vulnerability disclosure program. Accepts reports affecting Nigerian government, critical infrastructure and partner organizations; valid reports may be acknowledged in advisories with permission. Partners with ngCERT and the Nigeria Police National Cyber Crime Center."
   }
 ]

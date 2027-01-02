@@ -31,7 +31,7 @@
 
 - [ELOT / LotoBola](https://lotobola.com.pe/soporte/politica-divulgacion-responsable) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Koana](https://www.koana.fit/security) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
-- [LOTOWOW.COM (MOHIO LATAM S.A.C.)](https://lotowow.com) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (partial)
+- [LOTOWOW.COM (MOHIO LATAM S.A.C.)](https://www.lotowow.com/static/uploads/avales/docs/politica-vulnerabilidades.pdf) <img src="../../../assets/icons/shield.svg" width="16" height="16" alt="Safe harbor: stated/partial (as stated, not verified)" title="Safe harbor: stated/partial (as stated, not verified)"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)"> (partial)
   - Active testing requires prior, express, specific and documented authorization from LOTOWOW.COM.
 - [Piloto](https://www.piloto.pe/seguridad) <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
 - [Verisure Perú](https://www.verisure.pe/responsible-disclosure-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)">
@@ -40,7 +40,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Axus Advisory Group - CyberSOC CSIRT](https://www.axusadvisorygroup.com/reportar-un-incidente/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Axus Advisory Group - CyberSOC CSIRT](https://www.axusadvisorygroup.com/politica-de-seguridad-de-la-informacion/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [La Tinka](https://blog.latinka.com.pe/politica-de-divulgacion/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---

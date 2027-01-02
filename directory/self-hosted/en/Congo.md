@@ -20,7 +20,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [ANSSI Congo (Agence Nationale de la Sécurité des Systèmes d'Information)](https://anssi.cg/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [ANSSI Congo (Agence Nationale de la Sécurité des Systèmes d'Information)](https://anssi.cg/agence/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [Ministère du Développement Durable security.txt (Republic of Congo)](https://developpement-durable.gouv.cg/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [PSSN Congo Vulnerability Reporting](https://pssn.cg/declaration) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 

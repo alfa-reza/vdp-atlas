@@ -5,8 +5,9 @@
     "country_code": "LA",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.laocert.gov.la/",
+    "organization_url": null,
     "policy_url": "https://www.laocert.gov.la/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "report@laocert.gov.la",
     "securitytxt_url": null,
@@ -31,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National CERT and cybersecurity department reporting channel; incident response contact; passive findings mechanism."
   }
 ]

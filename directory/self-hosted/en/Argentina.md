@@ -44,7 +44,7 @@
 
 - [Cobratia](https://cobratia.com/seguridad/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/mail.svg" width="16" height="16" alt="Appreciation letter" title="Appreciation letter">
 - [InvGate](https://www.invgate.com/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
-- [RENOVA SA (Grupo Viterra)](https://renova.com.ar/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
+- [RENOVA SA (Grupo Viterra)](https://renova.com.ar/assets/files/document-es.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Tech del Fuego](https://www.techdelfuego.com/legal/divulgacion/) <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit">
 - [Vanthal](https://vanthal.com/seguridad/divulgacion)
 ### Passive reporting channels (4)
@@ -54,8 +54,8 @@
 
 - [Boldt / B-Gaming](https://www.boldt.com.ar/category/uncategorised/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [CSIRT Córdoba](https://csirtcordoba.ar/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-- [Flybondi](https://flybondi.com) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-- [Lemon Cash](https://lemon.me) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Flybondi](https://flybondi.com/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Lemon Cash](https://lemon.me/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Universities & institutions (5)
 
 ### Passive reporting channels (5)
@@ -64,10 +64,10 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [CERTUNLP (Universidad Nacional de La Plata): CSIRT](https://www.cert.unlp.edu.ar/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-- [Ciberseguridad UNCo (Universidad Nacional del Comahue)](https://ciberseguridad.uncoma.edu.ar/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Ciberseguridad UNCo (Universidad Nacional del Comahue)](https://ciberseguridad.uncoma.edu.ar/index.php/reportar-un-incidente-informatico/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [CSIRT de ARIU (Asociación de Redes de Interconexión Universitaria)](https://riu.edu.ar/csirt-ciberseguridad/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [CSIRT UNC (Universidad Nacional de Córdoba)](https://csirt.unc.edu.ar/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-- [Universidad de San Andrés](https://www.udesa.edu.ar/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Universidad de San Andrés](https://www.udesa.edu.ar/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/ar.json`](../../../data/self-hosted/ar.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

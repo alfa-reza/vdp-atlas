@@ -22,7 +22,7 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [CI-CERT / ANSSI](https://signalement.anssi.gouv.ci/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [CI-CERT / ANSSI](mailto:cert.incidents@anssi.gouv.ci) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Companies & platforms (4)
 
 - [CLINIK Africa Responsible Disclosure](https://clinik.africa/legal/responsible-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame">
@@ -33,7 +33,7 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [JELOGO](https://www.jelogo.net/securite.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-- [Tabora](https://tabora.ci/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Tabora](https://tabora.ci/security) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/ci.json`](../../../data/self-hosted/ci.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

@@ -5,9 +5,10 @@
     "country_code": "CM",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cirt.cm/report-incident/",
-    "policy_url": "https://cirt.cm/report-incident/",
-    "contact_url": null,
+    "organization_url": "https://cirt.cm/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://cirt.cm/report-incident/",
     "contact_email": "alerts@cirt.cm",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -31,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; 24/7, alerts@cirt.cm; also does digital forensics; passive findings only; report-incident page requires direct browser verification; passive-findings channel"
   },
   {
@@ -39,8 +39,10 @@
     "name": "Grace Technologie",
     "country_code": "CM",
     "category": "company",
-    "official_url": "https://gracetechnologie.com/",
+    "program_type": "passive",
+    "organization_url": "https://gracetechnologie.com/",
     "policy_url": "https://gracetechnologie.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@gracetechnologie.com",
     "securitytxt_url": null,
@@ -67,9 +69,7 @@
       "description": "The responsible disclosure programme is described as open to accredited security researchers."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Technology company in Cameroon. Its security page describes a responsible disclosure programme with reports sent to security@gracetechnologie.com. No disclosure policy details, reward amounts or safe harbor statement are published.",
-    "program_type": "passive"
+    "notes": "Technology company in Cameroon. Its security page describes a responsible disclosure programme with reports sent to security@gracetechnologie.com. No disclosure policy details, reward amounts or safe harbor statement are published."
   },
   {
     "id": "cm-otopcy",
@@ -77,8 +77,9 @@
     "country_code": "CM",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://otopcy.com/fr/legal/mentions-legales",
+    "organization_url": "https://otopcy.com/",
     "policy_url": "https://otopcy.com/fr/legal/mentions-legales",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -102,7 +103,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "thanks to good-faith reporters; ack 2 workdays; confirm exact email live (Cloudflare-masked); passive-findings channel"
   }
 ]

@@ -4,8 +4,10 @@
     "name": "CayneticVPN (Caynetic Ltd.)",
     "country_code": "BS",
     "category": "company",
-    "official_url": "https://cayneticvpn.com/responsible-disclosure/",
+    "program_type": "active",
+    "organization_url": "https://cayneticvpn.com/",
     "policy_url": "https://cayneticvpn.com/responsible-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@cayneticvpn.com",
     "securitytxt_url": null,
@@ -29,9 +31,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "VPN service built and operated by Caynetic Ltd. in The Bahamas. Its Responsible Disclosure page sets research boundaries, asks for reports at support@cayneticvpn.com and promises no referral for legal action for good-faith reports within those boundaries. No bounty or fixed remediation deadline is promised.",
-    "program_type": "active"
+    "notes": "VPN service built and operated by Caynetic Ltd. in The Bahamas. Its Responsible Disclosure page sets research boundaries, asks for reports at support@cayneticvpn.com and promises no referral for legal action for good-faith reports within those boundaries. No bounty or fixed remediation deadline is promised."
   },
   {
     "id": "bs-cirt-bs",
@@ -39,8 +39,9 @@
     "country_code": "BS",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.cirt.bs/updates/",
+    "organization_url": "https://www.cirt.bs/",
     "policy_url": "https://www.cirt.bs/updates/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -64,7 +65,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel"
   }
 ]

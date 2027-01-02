@@ -20,7 +20,7 @@
 
 ## National government (4)
 
-- [DICT Vulnerability Disclosure Initiative, Safe Harbor, and Bug Bounty Program](https://dict.gov.ph/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
+- [DICT Vulnerability Disclosure Initiative, Safe Harbor, and Bug Bounty Program](https://cms-cdn.e.gov.ph/DICT/pdf/Department%20Circular%20No%20HRA-002%20s%202026.pdf) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: explicit (verified)" title="Safe harbor: explicit (verified)"> <img src="../../../assets/icons/certificate.svg" width="16" height="16" alt="Certificate" title="Certificate"> <img src="../../../assets/icons/trophy.svg" width="16" height="16" alt="Hall of Fame" title="Hall of Fame"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Restricted or invite-only (see text)" title="Restricted or invite-only (see text)">
   - Cash rewards require DICT Know Your Contributor (KYC) verification: a valid government-issued ID, verified contact details, and a signed Researcher Participation Agreement (plus NBI Clearance for the private bug bounty program). Reports without KYC still receive non-monetary recognition.
 ### Passive reporting channels (3)
 
@@ -29,7 +29,7 @@
 
 - [Department of Energy](https://doe.gov.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 - [National Computer Emergency Response Team (NCERT / CERT-PH) incident submission](https://www.ncert.gov.ph/submit-an-incident/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-- [PCSSD](https://pcssd.gov.ph/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [PCSSD](https://pcssd.gov.ph/contact) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 ## Subnational governments (4)
 
 ### Passive reporting channels (4)

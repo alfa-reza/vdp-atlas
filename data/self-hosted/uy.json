@@ -5,8 +5,9 @@
     "country_code": "UY",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.afapitau.com.uy/ciberseguridad",
+    "organization_url": "https://www.afapitau.com.uy/",
     "policy_url": "https://www.afapitau.com.uy/ciberseguridad",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition; publication prohibited without Itaú approval; conditional safe harbor, response ≤2 workdays; automated scanners banned; public credit weak unless publication is negotiated; see TRAPS"
   },
   {
@@ -38,8 +38,10 @@
     "name": "CSIRT Antel",
     "country_code": "UY",
     "category": "company",
-    "official_url": "https://antel.com.uy/web/csirt",
+    "program_type": "passive",
+    "organization_url": "https://antel.com.uy/",
     "policy_url": null,
+    "program_url": "https://antel.com.uy/web/csirt",
     "contact_url": null,
     "contact_email": "csirt@antel.com.uy",
     "securitytxt_url": null,
@@ -67,9 +69,7 @@
       "description": "The CSIRT serves Antel and its customers as its target community."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "CSIRT Antel is the state telecom's incident response team, a FIRST member founded in 2005. It accepts security event reports by email at csirt@antel.com.uy, supports PGP-encrypted mail, and treats reports as confidential under Uruguayan law 18.381.",
-    "program_type": "passive"
+    "notes": "CSIRT Antel is the state telecom's incident response team, a FIRST member founded in 2005. It accepts security event reports by email at csirt@antel.com.uy, supports PGP-encrypted mail, and treats reports as confidential under Uruguayan law 18.381."
   },
   {
     "id": "uy-certuy",
@@ -77,9 +77,10 @@
     "country_code": "UY",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente",
-    "policy_url": "https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente",
-    "contact_url": null,
+    "organization_url": "https://www.gub.uy/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.gub.uy/centro-nacional-respuesta-incidentes-seguridad-informatica/comunicacion/publicaciones/reportar-incidente",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -102,7 +103,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; voluntary reports handled by priority"
   },
   {
@@ -110,9 +110,11 @@
     "name": "GNS Software",
     "country_code": "UY",
     "category": "company",
-    "official_url": "https://www.gns.com.uy/legal/gestion-de-incidentes",
-    "policy_url": "https://www.gns.com.uy/legal/gestion-de-incidentes",
-    "contact_url": null,
+    "program_type": "passive",
+    "organization_url": "https://www.gns.com.uy/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.gns.com.uy/legal/gestion-de-incidentes",
     "contact_email": "27001@gns.com.uy",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -135,17 +137,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "GNS Software, a Uruguayan ERP vendor, documents an incident and vulnerability reporting process with email intake at 27001@gns.com.uy under subject Reporte de seguridad. The page asks reporters not to disclose findings before a fix but states no safe-harbor commitment.",
-    "program_type": "passive"
+    "notes": "GNS Software, a Uruguayan ERP vendor, documents an incident and vulnerability reporting process with email intake at 27001@gns.com.uy under subject Reporte de seguridad. The page asks reporters not to disclose findings before a fix but states no safe-harbor commitment."
   },
   {
     "id": "uy-itau",
     "name": "Banco Itaú Uruguay",
     "country_code": "UY",
     "category": "company",
-    "official_url": "https://www.itau.com.uy/inst/divulgacion-responsable.html",
+    "program_type": "active",
+    "organization_url": "https://www.itau.com.uy/",
     "policy_url": "https://www.itau.com.uy/inst/divulgacion-responsable.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@itau-unibanco.com.br",
     "securitytxt_url": null,
@@ -169,9 +171,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Itaú Uruguay publishes a self-hosted responsible disclosure policy. Reports go by email to abuse@itau-unibanco.com.br; the policy promises a reply within two business days and states that no monetary reward is offered. AFAP Itaú, already in the repo, is a separate pension entity.",
-    "program_type": "active"
+    "notes": "Itaú Uruguay publishes a self-hosted responsible disclosure policy. Reports go by email to abuse@itau-unibanco.com.br; the policy promises a reply within two business days and states that no monetary reward is offered. AFAP Itaú, already in the repo, is a separate pension entity."
   },
   {
     "id": "uy-la-banca-de-quinielas",
@@ -179,8 +179,9 @@
     "country_code": "UY",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable",
+    "organization_url": null,
     "policy_url": "https://labanca-cloud-testing.bqmtest.com.uy/pages/ayuda/politica_divulgacion_responsable",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -204,7 +205,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "general thanks, no HoF; conditional non-litigation promise, explicitly no economic compensation; ⚠ policy verified only on the bqmtest.com.uy testing subdomain; verify the production labanca.com.uy policy before testing anything"
   },
   {
@@ -212,8 +212,10 @@
     "name": "OCA",
     "country_code": "UY",
     "category": "company",
-    "official_url": "https://oca.uy/ciber-seguridad/divulgacion-responsable.html",
+    "program_type": "active",
+    "organization_url": "https://oca.uy/",
     "policy_url": "https://oca.uy/ciber-seguridad/divulgacion-responsable.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@oca.com.uy",
     "securitytxt_url": null,
@@ -237,8 +239,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "OCA, a Uruguayan payments and services company, publishes a responsible disclosure policy on oca.uy. Reports go to abuse@oca.com.uy, the policy promises a reply within two business days, and it states that no bug bounty rewards are offered.",
-    "program_type": "active"
+    "notes": "OCA, a Uruguayan payments and services company, publishes a responsible disclosure policy on oca.uy. Reports go to abuse@oca.com.uy, the policy promises a reply within two business days, and it states that no bug bounty rewards are offered."
   }
 ]

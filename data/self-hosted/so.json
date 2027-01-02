@@ -5,8 +5,9 @@
     "country_code": "SO",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.somcirt.gov.so",
-    "policy_url": "https://www.somcirt.gov.so",
+    "organization_url": "https://somcirt.gov.so/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; newly launched under NCA; verify official URL/contacts live; passive-findings channel"
   }
 ]

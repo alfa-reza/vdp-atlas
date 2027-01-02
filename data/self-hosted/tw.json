@@ -5,8 +5,9 @@
     "country_code": "TW",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.asus.com/security-advisory",
+    "organization_url": "https://www.asus.com/",
     "policy_url": "https://www.asus.com/security-advisory",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. active monthly Hall of Fame (±50 names/year, incl. Indonesian researchers); responsible-reporting rules without a written non-prosecution promise; ack ≤3 workdays; compensation explicitly not considered; manual analysis + PoC required; tool-only reports are deprioritized"
   },
   {
@@ -39,8 +39,9 @@
     "country_code": "TW",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://auodplus.com/en-global/prod_psirt/index/PSIRT/PSIRT_Policy",
+    "organization_url": "https://auodplus.com/",
     "policy_url": "https://auodplus.com/en-global/prod_psirt/index/PSIRT/PSIRT_Policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -65,7 +66,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. advisory + CVE credit + HoF; anonymous reports accepted; policy v1.0 Nov 2026"
   },
   {
@@ -74,8 +74,9 @@
     "country_code": "TW",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.britemed.com.tw/en/support/con_show.php?op=showone&cid=7",
+    "organization_url": "https://www.britemed.com.tw/",
     "policy_url": "https://www.britemed.com.tw/en/support/con_show.php?op=showone&cid=7",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@britemed.com.tw",
     "securitytxt_url": null,
@@ -100,7 +101,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security bounty for BriteMED products and system software. Encrypt reports with the PGP key on the official page. Safe harbor is not stated."
   },
   {
@@ -109,8 +109,9 @@
     "country_code": "TW",
     "category": "company",
     "program_type": "passive",
-    "official_url": "http://securityadvisories.dlink.com/security/",
+    "organization_url": "http://securityadvisories.dlink.com/",
     "policy_url": "http://securityadvisories.dlink.com/security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@dlink.com",
     "securitytxt_url": null,
@@ -134,7 +135,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "advisories with reporter/CVE references (legacy pattern); weak channel, current policy page unverified; prefer reporting D-Link product vulnerabilities via TWCERT/CC for CVE/TVN credit; security@dlink.com"
   },
   {
@@ -142,8 +142,10 @@
     "name": "Financial Information Sharing and Analysis Center (F-ISAC Taiwan)",
     "country_code": "TW",
     "category": "national_government",
-    "official_url": "https://www.fisac.tw/",
+    "program_type": "passive",
+    "organization_url": "https://www.fisac.tw/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.fisac.tw/ORG/QueryOrgIntroduce/Query",
     "contact_email": "notice@fisac.tw",
     "securitytxt_url": null,
@@ -168,9 +170,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Established by Taiwan's Financial Supervisory Commission in 2017, F-ISAC shares cyber threat intelligence with member banks, securities and insurance firms. Public contacts are service@fisac.tw and the intelligence sharing/reporting mailbox notice@fisac.tw.",
-    "program_type": "passive"
+    "notes": "Established by Taiwan's Financial Supervisory Commission in 2017, F-ISAC shares cyber threat intelligence with member banks, securities and insurance firms. Public contacts are service@fisac.tw and the intelligence sharing/reporting mailbox notice@fisac.tw."
   },
   {
     "id": "tw-hitcon-zeroday",
@@ -178,8 +178,9 @@
     "country_code": "TW",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://zeroday.hitcon.org",
-    "policy_url": "https://zeroday.hitcon.org",
+    "organization_url": "https://zeroday.hitcon.org/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -204,7 +205,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "trusted intermediary for government sites incl. cities; open publication + ZD-xxxx IDs; high competition"
   },
   {
@@ -213,8 +213,9 @@
     "country_code": "TW",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.htc.com/us/terms/product-security/",
+    "organization_url": "https://www.htc.com/",
     "policy_url": "https://www.htc.com/us/terms/product-security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@htc.com",
     "securitytxt_url": null,
@@ -238,7 +239,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Taiwanese consumer electronics maker with a product security page."
   },
   {
@@ -247,8 +247,9 @@
     "country_code": "TW",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.ite.com.tw/en/about/vision",
+    "organization_url": "https://www.ite.com.tw/",
     "policy_url": "https://www.ite.com.tw/en/about/vision",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "PSIRT@ite.com.tw",
     "securitytxt_url": null,
@@ -272,7 +273,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "product advisories still empty (\"TBA\"); first-reporter opportunity; Taiwan PSIRT with explicit safe harbor; PSIRT@ite.com.tw, PGP published, ISO 29147/30111; verify the exact policy wording directly in a browser before reporting"
   },
   {
@@ -281,8 +281,9 @@
     "country_code": "TW",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://meritlilin.com/en/security",
+    "organization_url": "https://meritlilin.com/",
     "policy_url": "https://meritlilin.com/en/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -306,7 +307,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "public Security Bulletins; reporter credit not promised; reply ≤72h; camera/NVR/VMS niche; confirm the reporting email directly on the live page"
   },
   {
@@ -315,8 +315,9 @@
     "country_code": "TW",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://corp.mediatek.com/product-security-bulletin/January-2026",
+    "organization_url": "https://www.mediatek.com/",
     "policy_url": "https://corp.mediatek.com/product-security-bulletin/January-2026",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -340,7 +341,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Acknowledgements page + monthly bulletins marking report source (mostly External); disclosure-policy page unverified; high competition and a steep chipset-research barrier; low priority for an early public credit"
   },
   {
@@ -348,8 +348,10 @@
     "name": "NTU Information Security Center (臺大資訊安全中心)",
     "country_code": "TW",
     "category": "university",
-    "official_url": "https://cert.ntu.edu.tw/",
+    "program_type": "passive",
+    "organization_url": "https://cert.ntu.edu.tw/",
     "policy_url": "https://isms.ntu.edu.tw/notification.html",
+    "program_url": null,
     "contact_url": "https://isms.ntu.edu.tw/notification.html",
     "contact_email": "security@ntu.edu.tw",
     "securitytxt_url": null,
@@ -373,9 +375,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "National Taiwan University's Information Security Center lists security@ntu.edu.tw and abuse@ntu.edu.tw plus a phone number for security incident reports. The isms.ntu.edu.tw page documents the reporting procedure via scyteam@ntu.edu.tw. No VDP policy or safe harbor statement was found.",
-    "program_type": "passive"
+    "notes": "National Taiwan University's Information Security Center lists security@ntu.edu.tw and abuse@ntu.edu.tw plus a phone number for security incident reports. The isms.ntu.edu.tw page documents the reporting procedure via scyteam@ntu.edu.tw. No VDP policy or safe harbor statement was found."
   },
   {
     "id": "tw-starnum",
@@ -383,8 +383,9 @@
     "country_code": "TW",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://starnum.com.tw/security-policy/zh-TW",
+    "organization_url": "https://starnum.com.tw/",
     "policy_url": "https://starnum.com.tw/security-policy/zh-TW",
+    "program_url": null,
     "contact_url": "https://www.instagram.com/mychenan/",
     "contact_email": null,
     "securitytxt_url": "https://starnum.com.tw/.well-known/security.txt",
@@ -410,7 +411,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Responsible disclosure policy with a defined testing scope for the main domain and subdomains; reports go through Instagram DM. No reward is stated."
   },
   {
@@ -419,8 +419,9 @@
     "country_code": "TW",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://no8.io/zh-tw/",
+    "organization_url": "https://no8.io/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://no8.io/zh-tw/contact",
     "contact_email": "mkt@no8.io",
     "securitytxt_url": "https://no8.io/hubfs/Web_SAGEO_Data/security.txt",
@@ -445,7 +446,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "SUPER 8 Studio is an enterprise AI platform whose security.txt lists reporting contacts. Reporting channel only; no permission to test is stated."
   },
   {
@@ -454,8 +454,9 @@
     "country_code": "TW",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.synology.com/de-de/security/bounty_program#scope_and_reward",
+    "organization_url": "https://www.synology.com/",
     "policy_url": "https://www.synology.com/de-de/security/bounty_program#scope_and_reward",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bounty@synology.com with https://www.synology.com/de-de/support/security_pgp_key",
     "securitytxt_url": null,
@@ -479,7 +480,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Taiwanese NAS and storage vendor with a security bounty program."
   },
   {
@@ -488,8 +488,9 @@
     "country_code": "TW",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://doit.gov.taipei/News_Content.aspx?n=621FC8F065A3C654&s=11B6758EFF5FEFBE",
+    "organization_url": "https://doit.gov.taipei/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://doit.gov.taipei/News_Content.aspx?n=621FC8F065A3C654&s=11B6758EFF5FEFBE",
     "contact_email": null,
     "securitytxt_url": null,
@@ -514,7 +515,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official contact page of the Taipei City cybersecurity team; reachable by phone through the 1999 hotline or 02-27208889 (security center extension 51501). Internal incident reporting only, no public vulnerability intake is published."
   },
   {
@@ -523,8 +523,9 @@
     "country_code": "TW",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://info.cert.tanet.edu.tw/",
-    "policy_url": "https://info.cert.tanet.edu.tw/",
+    "organization_url": "https://info.cert.tanet.edu.tw/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "service@cert.tanet.edu.tw",
     "securitytxt_url": null,
@@ -548,7 +549,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; education-network CERT that forwards TWCERT/CC alerts to campuses; report campus-site findings to the campus itself and request a written reply; service@cert.tanet.edu.tw; passive-findings channel"
   },
   {
@@ -557,8 +557,9 @@
     "country_code": "TW",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.twcert.org.tw/en/dl-45-75e0a2e1be7b42c99bbc2c11377e796b.html",
+    "organization_url": "https://www.twcert.org.tw/",
     "policy_url": "https://www.twcert.org.tw/en/dl-45-75e0a2e1be7b42c99bbc2c11377e796b.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cve@cert.org.tw",
     "securitytxt_url": null,
@@ -584,7 +585,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. official CVE credit (CNA since 2018) + Taiwan Vulnerability Note publication naming the reporter (nickname/organisation allowed, anonymous on request); publish ≤90 calendar days; scope is product vulnerabilities within CNA scope; website/SaaS-only findings receive no CVE; test products you own, government sites go via HITCON ZeroDay; cve@cert.org.tw (PGP)"
   },
   {
@@ -593,8 +593,9 @@
     "country_code": "TW",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.zytemp.com/support/security/",
+    "organization_url": "https://www.zytemp.com/",
     "policy_url": "https://www.zytemp.com/support/security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "inbound-psirt-v26@radiantek.com.tw",
     "securitytxt_url": null,
@@ -618,7 +619,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition stated; scope covers websites + products + services, so web findings need no hardware; lean/new-looking program, very low competition; inbound-psirt-v26@radiantek.com.tw"
   },
   {
@@ -627,8 +627,9 @@
     "country_code": "TW",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.zyxel.com/global/en/support/security-psirt-policy",
+    "organization_url": "https://www.zyxel.com/",
     "policy_url": "https://www.zyxel.com/global/en/support/security-psirt-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@zyxel.com.tw",
     "securitytxt_url": null,
@@ -652,7 +653,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "public security advisories; reporter credit unconfirmed; ask when reporting; explicitly no bug bounty/rewards; reports must be in English and demonstrated on a physical device with latest firmware (emulation/static-only analysis not assessed); security@zyxel.com.tw"
   }
 ]

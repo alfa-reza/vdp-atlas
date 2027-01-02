@@ -5,8 +5,9 @@
     "country_code": "OM",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://bugbounty.om/Home/BugbountyProgram",
+    "organization_url": "https://bugbounty.om/",
     "policy_url": "https://bugbounty.om/Home/BugbountyProgram",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Omani bug-bounty platform operated by a private company (CR 1413362) and listed in MTCIT's cybersecurity services catalogue. Public and private programs. Foreign eligibility not stated. Platform terms have not yet been reviewed."
   },
   {
@@ -40,8 +40,9 @@
     "country_code": "OM",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://mithaq.om/.well-known/security.txt",
+    "organization_url": "https://mithaq.om/",
     "policy_url": "https://mithaq.om/security",
+    "program_url": null,
     "contact_url": "https://mithaq.om/#contact",
     "contact_email": "security@mithaq.om",
     "securitytxt_url": "https://mithaq.om/.well-known/security.txt",
@@ -67,7 +68,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Mithaq, a Muscat-based board-management software provider, publishes an RFC 9116 security.txt asking researchers to report issues privately to security@mithaq.om before disclosure. Its security page describes tenant isolation and other controls but offers no reward, recognition or safe-harbour statement."
   },
   {
@@ -76,8 +76,9 @@
     "country_code": "OM",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.cert.gov.om",
-    "policy_url": "https://www.cert.gov.om",
+    "organization_url": "https://cert.gov.om/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ocert999@ita.gov.om",
     "securitytxt_url": null,
@@ -102,7 +103,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "ocert999@ita.gov.om (verify at cert.gov.om); passive findings only; other regional municipalities (Dhofar, Sohar, Nizwa, Sur, …) all route to OCERT; some gov security.txt files are vendor-inherited security.txt files"
   },
   {
@@ -111,8 +111,9 @@
     "country_code": "OM",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://ompay.om/security-infrastructure",
+    "organization_url": "https://ompay.om/",
     "policy_url": "https://ompay.om/security-infrastructure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@ompay.com",
     "securitytxt_url": null,
@@ -140,7 +141,6 @@
       "description": "Do not access customer data, modify systems or run denial-of-service tests, and allow reasonable time for remediation before public disclosure."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "OMPAY, a digital wallet and payment provider in Oman operated by Global Financial Technology LLC and backed by Omantel, lists a responsible disclosure section on its Security Infrastructure page. Researchers are asked to send details to support@ompay.com, avoid customer data and denial-of-service testing, and allow reasonable time before public disclosure. No bounty, recognition or legal safe harbor is stated."
   },
   {
@@ -149,8 +149,9 @@
     "country_code": "OM",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://thawani.om/security-and-compliance",
+    "organization_url": "https://thawani.om/",
     "policy_url": "https://thawani.om/security-and-compliance",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@thawani.om",
     "securitytxt_url": null,
@@ -174,7 +175,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Thawani Pay, a payment service provider licensed by the Central Bank of Oman, publishes security@thawani.om on its Security and Compliance page for vulnerability reports. The page states no scope, reward or safe harbor terms beyond that contact channel."
   },
   {
@@ -183,8 +183,9 @@
     "country_code": "OM",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.vodafone.om/report-a-vulnerability",
+    "organization_url": "https://www.vodafone.om/",
     "policy_url": "https://www.vodafone.om/report-a-vulnerability",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@vodafone.om",
     "securitytxt_url": null,
@@ -209,7 +210,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Omani telecom. Out-of-scope list published; no acknowledgement SLA; promises confidential handling and timely fixes, but no legal no-action assurance. No participant limit. No AI rules stated."
   }
 ]

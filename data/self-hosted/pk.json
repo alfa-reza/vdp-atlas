@@ -5,8 +5,9 @@
     "country_code": "PK",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.malkiyat.com.pk/legal/responsible-disclosure-policy/",
+    "organization_url": "https://www.malkiyat.com.pk/",
     "policy_url": "https://www.malkiyat.com.pk/legal/responsible-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Explicitly not a bug bounty; no rewards or compensation. First researcher to report a confirmed vulnerability is named in the Hall of Fame unless anonymous. Pledge not to initiate legal action for good-faith adherence to the policy. Reports by email (see the live page for the contact address); PGP key available. 90-day confidentiality commitment."
   },
   {
@@ -39,8 +39,9 @@
     "country_code": "PK",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://meripharmacy.pk/",
+    "organization_url": "https://meripharmacy.pk/",
     "policy_url": "https://meripharmacy.pk/pages/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@meripharmacy.pk",
     "securitytxt_url": null,
@@ -64,7 +65,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Scope limited to meripharmacy.pk web properties; DoS, social engineering and physical testing are not authorised. No bounty is offered."
   },
   {
@@ -72,8 +72,10 @@
     "name": "NayaPay Responsible Disclosure Program",
     "country_code": "PK",
     "category": "company",
-    "official_url": "https://www.nayapay.com/responsible-disclosure-program",
+    "program_type": "active",
+    "organization_url": "https://www.nayapay.com/",
     "policy_url": "https://www.nayapay.com/responsible-disclosure-program",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@nayapay.com",
     "securitytxt_url": "https://www.nayapay.com/.well-known/security.txt",
@@ -98,9 +100,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "NayaPay is a State Bank of Pakistan-licensed electronic money institution. Its responsible disclosure program covers all *.nayapay.com subdomains plus the Android and iOS apps; reports go to security@nayapay.com (PGP supported). The policy sets confidentiality and testing rules but contains no safe-harbor statement and no monetary reward; researchers are credited in a hall of fame.",
-    "program_type": "active"
+    "notes": "NayaPay is a State Bank of Pakistan-licensed electronic money institution. Its responsible disclosure program covers all *.nayapay.com subdomains plus the Android and iOS apps; reports go to security@nayapay.com (PGP supported). The policy sets confidentiality and testing rules but contains no safe-harbor statement and no monetary reward; researchers are credited in a hall of fame."
   },
   {
     "id": "pk-nccia",
@@ -108,8 +108,9 @@
     "country_code": "PK",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://nccia.gov.pk/.well-known/security.txt",
-    "policy_url": "https://nccia.gov.pk/.well-known/security.txt",
+    "organization_url": "https://www.nccia.gov.pk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@nccia.gov.pk",
     "securitytxt_url": "https://nccia.gov.pk/.well-known/security.txt",
@@ -134,7 +135,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "No recognition promised; security.txt contact admin@nccia.gov.pk; government cyber agency; passive findings only, never actively test; passive-findings channel."
   },
   {
@@ -143,8 +143,9 @@
     "country_code": "PK",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://otspk.com/vulnerability-disclosure-policy/",
+    "organization_url": "https://otspk.com/",
     "policy_url": "https://otspk.com/vulnerability-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@otspk.com",
     "securitytxt_url": null,
@@ -170,7 +171,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Public acknowledgment + letter of appreciation + future Hall of Fame; explicit safe harbor stated in policy; ack ≤5 workdays; info@otspk.com; stay strictly in scope."
   },
   {
@@ -179,8 +179,9 @@
     "country_code": "PK",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://coder.pak-llm.com/security",
+    "organization_url": "https://coder.pak-llm.com/",
     "policy_url": "https://coder.pak-llm.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@pak-llm.com",
     "securitytxt_url": null,
@@ -204,7 +205,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security Hall of Fame; request written permission before active testing; AI coding platform (WASM sandbox surface); security@pak-llm.com."
   },
   {
@@ -213,8 +213,9 @@
     "country_code": "PK",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://pkcert.gov.pk/cyber-patriot-program",
+    "organization_url": "https://pkcert.gov.pk/",
     "policy_url": "https://pkcert.gov.pk/cyber-patriot-program",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -239,7 +240,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National CERT VDP initiative; structured reporting channel; operational vulnerability handling framework."
   },
   {
@@ -247,8 +247,10 @@
     "name": "Pakistan Telecommunication Authority - National Telecom CERT (NTCERT)",
     "country_code": "PK",
     "category": "national_government",
-    "official_url": "https://ntcert.pta.gov.pk/",
+    "program_type": "passive",
+    "organization_url": "https://ntcert.pta.gov.pk/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://ntcert.pta.gov.pk/contact.html",
     "contact_email": "cert@pta.gov.pk",
     "securitytxt_url": null,
@@ -273,9 +275,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Sectoral CERT run by the Pakistan Telecommunication Authority for the telecom sector. Incidents can be reported by email to cert@pta.gov.pk or by phone; no vulnerability disclosure policy, safe harbor, or rewards are published.",
-    "program_type": "passive"
+    "notes": "Sectoral CERT run by the Pakistan Telecommunication Authority for the telecom sector. Incidents can be reported by email to cert@pta.gov.pk or by phone; no vulnerability disclosure policy, safe harbor, or rewards are published."
   },
   {
     "id": "pk-rozee-vdp",
@@ -283,8 +283,9 @@
     "country_code": "PK",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.rozee.pk/",
+    "organization_url": "https://www.rozee.pk/",
     "policy_url": "https://www.rozee.pk/bug-bounty",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "responsible.disclosure@rozee.pk",
     "securitytxt_url": null,
@@ -309,7 +310,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Page states the public prosecutor's office, not ROZEE.PK, decides on prosecution, so the no-action promise is limited."
   },
   {
@@ -318,8 +318,9 @@
     "country_code": "PK",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://scatterinstrumentsonline.com/vulnerability-disclosure-policy-vdp",
+    "organization_url": "https://scatterinstrumentsonline.com/",
     "policy_url": "https://scatterinstrumentsonline.com/vulnerability-disclosure-policy-vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@scatterinstruments.com",
     "securitytxt_url": null,
@@ -343,7 +344,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security Researcher Hall of Fame; ack 2-3 workdays; explicitly no money bounty; small Sialkot instrument exporter, very low competition; contact@scatterinstruments.com."
   }
 ]

@@ -5,8 +5,9 @@
     "country_code": "TD",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.ansice.td",
+    "organization_url": null,
     "policy_url": "https://www.ansice.td",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@ansice.td",
     "securitytxt_url": null,
@@ -31,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; contact@ansice.td from official poster, verify live; passive-findings channel"
   }
 ]

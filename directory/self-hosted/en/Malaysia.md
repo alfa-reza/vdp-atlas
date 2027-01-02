@@ -65,7 +65,7 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [UMCert (University of Malaya) ICT security incident reporting](https://it.um.edu.my/how-to-report) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-- [Universiti Teknologi Malaysia security.txt](https://www.utm.my) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Universiti Teknologi Malaysia security.txt](https://www.utm.my/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/my.json`](../../../data/self-hosted/my.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

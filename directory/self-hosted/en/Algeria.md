@@ -41,7 +41,7 @@
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
 - [Université d'El Oued Research Portal Vulnerability Reporting](https://research.univ-eloued.dz/ar/about/report-vulnerability/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-- [Université Ferhat Abbas Sétif 1](https://www.univ-setif.dz/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+- [Université Ferhat Abbas Sétif 1](https://www.univ-setif.dz/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/dz.json`](../../../data/self-hosted/dz.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

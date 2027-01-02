@@ -2,40 +2,40 @@
   {
     "id": "bn-bcsa-vulnerability-disclosure",
     "name": "Brunei Cybersecurity Association (BCSA) Vulnerability Disclosure",
+    "country_code": "BN",
     "category": "national_government",
-    "official_url": "https://bcsa.bn/security",
+    "program_type": "active",
+    "organization_url": "https://bcsa.bn/",
     "policy_url": "https://bcsa.bn/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@bcsa.bn",
     "securitytxt_url": "https://bcsa.bn/.well-known/security.txt",
+    "pgp_key_url": null,
     "hall_of_fame_url": null,
+    "domains": [
+      "bcsa.bn"
+    ],
     "channels": [
       "email",
       "security_txt"
     ],
-    "domains": [
-      "bcsa.bn"
-    ],
     "safe_harbor": "explicit",
     "safe_harbor_evidence": "We will not pursue legal action against researchers who report in good faith and follow the guidance on this page.",
-    "reward": "none",
-    "reward_details": null,
     "recognition": [
       "thanks"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
     ],
     "restriction": {
       "type": "permission_first",
       "description": "Only test accounts you own or have explicit permission to use."
     },
-    "notes": "VDP of Brunei's national member-driven cybersecurity association. It acknowledges reports within 5 working days, offers public credit on request, runs no paid bounty, and publishes an RFC 9116 security.txt.",
-    "featured_beginner": false,
-    "country_code": "BN",
-    "pgp_key_url": null,
-    "languages": [
-      "EN"
-    ],
     "source": "vdp-atlas",
-    "program_type": "active"
+    "notes": "VDP of Brunei's national member-driven cybersecurity association. It acknowledges reports within 5 working days, offers public credit on request, runs no paid bounty, and publishes an RFC 9116 security.txt."
   },
   {
     "id": "bn-brucert-cyber-security-brunei",
@@ -43,8 +43,9 @@
     "country_code": "BN",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://csb.gov.bn/brucert",
+    "organization_url": "https://www.csb.gov.bn/",
     "policy_url": "https://csb.gov.bn/brucert",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@brucert.org.bn",
     "securitytxt_url": null,
@@ -68,7 +69,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; cert@brucert.org.bn; national CERT since 2004 (APCERT/FIRST/OIC-CERT); passive-findings channel"
   }
 ]

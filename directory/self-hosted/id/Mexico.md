@@ -41,10 +41,10 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [CSIRT-CUDI (Corporación Universitaria para el Desarrollo de Internet)](https://csirt.cudi.edu.mx/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+- [CSIRT-CUDI (Corporación Universitaria para el Desarrollo de Internet)](https://csirt.cudi.edu.mx/page6.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [CSIRT-UADY (Universidad Autónoma de Yucatán)](https://cgtic.uady.mx/csirt-uady/RFC2350) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 - [UNAM-CERT](https://www.cert.unam.mx/incidentes) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
-- [UV-CSIRT (Universidad Veracruzana)](https://www.uv.mx/csirt/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> (pasif)
+- [UV-CSIRT (Universidad Veracruzana)](https://www.uv.mx/csirt/rfc-2350/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> <img src="../../../assets/icons/lock.svg" width="16" height="16" alt="Terbatas atau khusus undangan (lihat teks)" title="Terbatas atau khusus undangan (lihat teks)"> (pasif)
   - Layanan pelaporan insiden disebutkan tersedia bagi pengguna komunitas Universidad Veracruzana, dan CSIRT melayani unit akademik universitas tersebut.
 
 ---

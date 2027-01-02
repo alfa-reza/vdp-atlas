@@ -4,8 +4,10 @@
     "name": "Azercell CSIRT (Telecom CERT)",
     "country_code": "AZ",
     "category": "company",
-    "official_url": "https://www.azercell.com/en/about-us/rfc2350.html",
-    "policy_url": null,
+    "program_type": "passive",
+    "organization_url": "https://www.azercell.com/",
+    "policy_url": "https://www.azercell.com/en/about-us/rfc2350.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incident@azercell.com",
     "securitytxt_url": null,
@@ -30,17 +32,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Azercell's Telecom CERT, a FIRST member since 2026, publishes an RFC 2350 description. Incident reports go to incident@azercell.com; cert@azercell.com is the general collaboration address, with PGP available.",
-    "program_type": "passive"
+    "notes": "Azercell's Telecom CERT, a FIRST member since 2026, publishes an RFC 2350 description. Incident reports go to incident@azercell.com; cert@azercell.com is the general collaboration address, with PGP available."
   },
   {
     "id": "az-azercosmos",
     "name": "Azercosmos",
     "country_code": "AZ",
     "category": "national_government",
-    "official_url": "https://azercosmos.az/",
+    "program_type": "active",
+    "organization_url": "https://azercosmos.az/",
     "policy_url": "https://azercosmos.az/.well-known/security-policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@azercosmos.az",
     "securitytxt_url": "https://azercosmos.az/.well-known/security.txt",
@@ -66,9 +68,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Azerbaijan's space agency publishes security.txt and a vulnerability disclosure policy. Reports go to security@azercosmos.az; the policy promises acknowledgement within 3 business days and an initial assessment within 10 business days, and states it will not pursue legal action against good-faith researchers.",
-    "program_type": "active"
+    "notes": "Azerbaijan's space agency publishes security.txt and a vulnerability disclosure policy. Reports go to security@azercosmos.az; the policy promises acknowledgement within 3 business days and an initial assessment within 10 business days, and states it will not pursue legal action against good-faith researchers."
   },
   {
     "id": "az-azerlotereya-responsible-disclosure",
@@ -76,8 +76,9 @@
     "country_code": "AZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.misli.az/",
+    "organization_url": "https://misli.az/",
     "policy_url": "https://www.misli.az/mesuliyyetli-aciqlama-siyaseti/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@azerlotereya.com",
     "securitytxt_url": null,
@@ -101,7 +102,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reports are invited but the page warns that interfering with personal data could lead to criminal liability, and it promises no legal protection."
   },
   {
@@ -110,8 +110,9 @@
     "country_code": "AZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cert.gov.az",
-    "policy_url": "https://cert.gov.az",
+    "organization_url": "https://cert.gov.az/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@cert.gov.az",
     "securitytxt_url": null,
@@ -136,7 +137,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; hotline 1654; government testing only inside Qarabug rounds (see PAID); passive-findings channel. Identity note: this is CERT.GOV.AZ (FIRST-listed team, info@cert.gov.az); distinct from CERT.AZ proper (National Cybersecurity Agency, https://www.cert.az), which this entry previously conflated"
   },
   {
@@ -145,8 +145,9 @@
     "country_code": "AZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://cyberstar.az/",
+    "organization_url": "https://cyberstar.az/",
     "policy_url": "https://cyberstar.az/en/security-txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@cyberstar.az",
     "securitytxt_url": null,
@@ -171,7 +172,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Scope is the cyberstar.az domain and subdomains. Confirmed reporters can be credited by name; no paid bounty programme."
   },
   {
@@ -180,8 +180,9 @@
     "country_code": "AZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://tendir.fun/",
+    "organization_url": null,
     "policy_url": "https://tendir.fun/vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@tendir.fun",
     "securitytxt_url": null,
@@ -205,7 +206,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Scope: *.tendir.fun, mobile apps and API; no DoS, social engineering or data tampering. Reports acknowledged within 48 hours."
   }
 ]

@@ -5,8 +5,9 @@
     "country_code": "BT",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://web.systems.gov.bt/vdp/?embed=1&domain=errh.gov.bt",
+    "organization_url": "https://web.systems.gov.bt/",
     "policy_url": "https://web.systems.gov.bt/vdp/?embed=1&domain=errh.gov.bt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cirt@btcirt.bt",
     "securitytxt_url": null,
@@ -33,7 +34,6 @@
       "description": "deep research requires registration + BtCIRT approval"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "⚠️ Conditional eligibility; without written permission only normal browsing/inspection of public information is authorized; deeper research on any government domain requires prior registration and approval from cirt@btcirt.bt. GovTech/BtCIRT VDP applied per government domain (incl. Ministry of Health, moh.gov.bt; its policy page body needs live verification); good-faith policy-compliant researchers will not face legal action; confirm ≤5 workdays; no financial compensation"
   },
   {
@@ -42,8 +42,9 @@
     "country_code": "BT",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://zhichar.systems.gov.bt/.well-known/security.txt",
-    "policy_url": "https://zhichar.systems.gov.bt/.well-known/security.txt",
+    "organization_url": "https://zhichar.systems.gov.bt/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@gov.bt",
     "securitytxt_url": "https://zhichar.systems.gov.bt/.well-known/security.txt",
@@ -68,7 +69,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; government security.txt, security@gov.bt; the only Bhutan government security.txt outside the GovTech VDP; passive-findings channel"
   }
 ]

@@ -5,8 +5,9 @@
     "country_code": "UG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cert.ug/",
-    "policy_url": "https://cert.ug/",
+    "organization_url": "https://cert.ug/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "servicedesk@gou.go.ug",
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; national CERT under NITA-U (also info@nita.go.ug). Identity note: distinct from UCC CERT below; this entry previously merged the two"
   },
   {
@@ -39,8 +39,9 @@
     "country_code": "UG",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://dicts.mak.ac.ug/articles/setting-your-it-resources-makerere-university",
+    "organization_url": "https://dicts.mak.ac.ug/",
     "policy_url": "https://dicts.mak.ac.ug/articles/setting-your-it-resources-makerere-university",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ictsupport@mak.ac.ug",
     "securitytxt_url": null,
@@ -64,7 +65,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; verified incident channel ictsupport@mak.ac.ug; passive-findings channel"
   },
   {
@@ -72,8 +72,10 @@
     "name": "MTN Uganda security.txt",
     "country_code": "UG",
     "category": "company",
-    "official_url": "https://www.mtn.co.ug/.well-known/security.txt",
+    "program_type": "passive",
+    "organization_url": "https://www.mtn.co.ug/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ITSSSecurity.UG@mtn.com",
     "securitytxt_url": "https://www.mtn.co.ug/.well-known/security.txt",
@@ -98,9 +100,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Local RFC 9116 security.txt headed 'MTN Secure Vulnerability Disclosure'; contacts are cybersecurity@mtn.com (group) and ITSSSecurity.UG@mtn.com (Uganda). The MTN Group HackerOne program is already listed separately in GLOBAL; this entry records the Uganda subsidiary's own domain-level channel. No policy, safe harbor or reward is stated.",
-    "program_type": "passive"
+    "notes": "Local RFC 9116 security.txt headed 'MTN Secure Vulnerability Disclosure'; contacts are cybersecurity@mtn.com (group) and ITSSSecurity.UG@mtn.com (Uganda). The MTN Group HackerOne program is already listed separately in GLOBAL; this entry records the Uganda subsidiary's own domain-level channel. No policy, safe harbor or reward is stated."
   },
   {
     "id": "ug-renu-cert-uganda",
@@ -108,8 +108,9 @@
     "country_code": "UG",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://cert.renu.ac.ug/about/",
+    "organization_url": "https://cert.renu.ac.ug/",
     "policy_url": "https://cert.renu.ac.ug/about/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@renu.ac.ug",
     "securitytxt_url": null,
@@ -134,7 +135,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "education-network coordination channel (not open testing); constituency = RENU member institutions; RFC 2350 at https://cert.renu.ac.ug/csirt-character/ (also info@renu.ac.ug); strongest track record of this group; passive-findings channel"
   },
   {
@@ -143,8 +143,9 @@
     "country_code": "UG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.ug-cert.ug/",
-    "policy_url": "https://www.ug-cert.ug/",
+    "organization_url": "https://ug-cert.ug/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@ug-cert.ug",
     "securitytxt_url": null,
@@ -169,7 +170,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; Uganda Communications Commission CERT; distinct from CERT.UG/CC (NITA-U) above"
   },
   {
@@ -178,8 +178,9 @@
     "country_code": "UG",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.likycorporation.com/legal/security",
+    "organization_url": null,
     "policy_url": "https://www.likycorporation.com/legal/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -203,7 +204,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; ack within 24 work hours claimed; verify full policy + scope live before active testing"
   }
 ]

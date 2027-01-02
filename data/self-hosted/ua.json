@@ -5,8 +5,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.agro-center.com.ua/",
+    "organization_url": "https://www.agro-center.com.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "rman10@agro-center.com.ua",
     "securitytxt_url": "https://www.agro-center.com.ua/.well-known/security.txt",
@@ -33,7 +34,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ukrainian agricultural machinery parts retailer. Its security.txt lists rman10@agro-center.com.ua with Ukrainian, Russian, and English preferred. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only."
   },
   {
@@ -42,8 +42,9 @@
     "country_code": "UA",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://arma.gov.ua/",
+    "organization_url": "https://arma.gov.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@arma.gov.ua",
     "securitytxt_url": "https://arma.gov.ua/.well-known/security.txt",
@@ -69,7 +70,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ukrainian national agency for tracing and managing assets derived from corruption and other crimes. Its security.txt lists security@arma.gov.ua. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only."
   },
   {
@@ -78,8 +78,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://autoline.com.ua/",
+    "organization_url": "https://autoline.com.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@linemedia.com",
     "securitytxt_url": "https://autoline.com.ua/.well-known/security.txt",
@@ -106,7 +107,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via parent Linemedia; the security.txt states no testing is authorized."
   },
   {
@@ -115,8 +115,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://avrora.ua/vulnerability-disclosure-policy.html",
+    "organization_url": "https://avrora.ua/",
     "policy_url": "https://avrora.ua/vulnerability-disclosure-policy.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "infbez@avrora.ua",
     "securitytxt_url": "https://avrora.ua/.well-known/security.txt",
@@ -140,7 +141,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official policy invites vulnerability reporting within avrora.ua scope with good faith protection."
   },
   {
@@ -149,8 +149,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://biotus.ua/security-policy",
+    "organization_url": "https://biotus.ua/",
     "policy_url": "https://biotus.ua/security-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@biotus.ua",
     "securitytxt_url": "https://biotus.ua/.well-known/security.txt",
@@ -174,7 +175,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official policy permits testing Biotus web apps, domains, and mobile apps within scope."
   },
   {
@@ -182,8 +182,10 @@
     "name": "CERT-UA (Computer Emergency Response Team of Ukraine)",
     "country_code": "UA",
     "category": "national_government",
-    "official_url": "https://cert.gov.ua/",
+    "program_type": "passive",
+    "organization_url": "https://cert.gov.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://cert.gov.ua/contact-us",
     "contact_email": "cert@cert.gov.ua",
     "securitytxt_url": "https://cert.gov.ua/.well-known/security.txt",
@@ -209,9 +211,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "National CERT of Ukraine under the State Service of Special Communications and Information Protection. Its published security.txt lists cert@cert.gov.ua, telephone contacts and a PGP key; no disclosure policy or safe-harbor statement is published.",
-    "program_type": "passive"
+    "notes": "National CERT of Ukraine under the State Service of Special Communications and Information Protection. Its published security.txt lists cert@cert.gov.ua, telephone contacts and a PGP key; no disclosure policy or safe-harbor statement is published."
   },
   {
     "id": "ua-cityhost",
@@ -219,8 +219,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://cityhost.ua/",
+    "organization_url": "https://cityhost.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@cityhost.net.ua",
     "securitytxt_url": "https://cityhost.ua/.well-known/security.txt",
@@ -246,7 +247,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ukrainian web hosting provider. Its security.txt lists security@cityhost.net.ua. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only."
   },
   {
@@ -255,8 +255,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://comfy.ua/",
+    "organization_url": "https://comfy.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "siem@comfy.ua",
     "securitytxt_url": "https://comfy.ua/.well-known/security.txt",
@@ -281,7 +282,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -290,8 +290,9 @@
     "country_code": "UA",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cvk.gov.ua/",
+    "organization_url": "https://cvk.gov.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bugbounty@cvk.gov.ua",
     "securitytxt_url": "https://cvk.gov.ua/.well-known/security.txt",
@@ -317,7 +318,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ukraine's central election commission. Its security.txt lists bugbounty@cvk.gov.ua with English and Ukrainian preferred. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only."
   },
   {
@@ -326,8 +326,9 @@
     "country_code": "UA",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://czo.gov.ua/",
+    "organization_url": "https://czo.gov.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support.its@czo.gov.ua",
     "securitytxt_url": "https://czo.gov.ua/.well-known/security.txt",
@@ -353,7 +354,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ukrainian central certification authority under the Ministry of Digital Transformation. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
@@ -362,8 +362,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://denovo.ua/",
+    "organization_url": "https://denovo.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "itsec@denovo.ua",
     "securitytxt_url": "https://denovo.ua/.well-known/security.txt",
@@ -389,7 +390,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ukrainian cloud services provider. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
@@ -398,8 +398,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://deltahost.ua/",
+    "organization_url": "https://deltahost.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@deltahost.com.ua",
     "securitytxt_url": "https://deltahost.ua/.well-known/security.txt",
@@ -424,7 +425,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ukrainian hosting provider. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
@@ -433,8 +433,9 @@
     "country_code": "UA",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.fg.gov.ua/",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@fg.gov.ua",
     "securitytxt_url": "https://www.fg.gov.ua/.well-known/security.txt",
@@ -459,7 +460,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; the security.txt expired in December 2025 and no testing authorization is stated."
   },
   {
@@ -468,8 +468,9 @@
     "country_code": "UA",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://diia.gov.ua/",
+    "organization_url": "https://diia.gov.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@diia.gov.ua",
     "securitytxt_url": "https://diia.gov.ua/.well-known/security.txt",
@@ -495,7 +496,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -504,8 +504,9 @@
     "country_code": "UA",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://dpsu.gov.ua/",
+    "organization_url": "https://dpsu.gov.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cyber@dpsu.gov.ua",
     "securitytxt_url": "https://dpsu.gov.ua/.well-known/security.txt",
@@ -531,7 +532,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -540,8 +540,9 @@
     "country_code": "UA",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.drv.gov.ua/",
+    "organization_url": "https://www.drv.gov.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bugbounty@cvk.gov.ua",
     "securitytxt_url": "https://www.drv.gov.ua/.well-known/security.txt",
@@ -567,7 +568,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ukrainian state register of voters, contact via the Central Election Commission. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
@@ -576,8 +576,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://endorphone.com.ua/",
+    "organization_url": "https://endorphone.com.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "alternati.tm@gmail.com",
     "securitytxt_url": "https://endorphone.com.ua/.well-known/security.txt",
@@ -602,7 +603,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -611,8 +611,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.eridon.ua/",
+    "organization_url": "https://www.eridon.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@eridon.ua",
     "securitytxt_url": "https://eridon.ua/.well-known/security.txt",
@@ -638,7 +639,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ukrainian agricultural distributor. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
@@ -647,8 +647,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://fozzyshop.ua/",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "appsec@fozzy.ua",
     "securitytxt_url": "https://fozzyshop.ua/.well-known/security.txt",
@@ -674,7 +675,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ukrainian online shop of the Fozzy Group. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
@@ -683,8 +683,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://gas.ua/",
+    "organization_url": "https://gas.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it@gas.ua",
     "securitytxt_url": "https://gas.ua/.well-known/security.txt",
@@ -709,7 +710,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ukrainian gas services site gas.ua. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
@@ -718,8 +718,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://grmu.com.ua/",
+    "organization_url": "https://grmu.com.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ib@grmu.com.ua",
     "securitytxt_url": "https://grmu.com.ua/.well-known/security.txt",
@@ -745,7 +746,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ukrainian gas distribution networks company. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
@@ -754,8 +754,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.ukraine.com.ua/info/bug-bounty/",
+    "organization_url": "https://www.ukraine.com.ua/",
     "policy_url": "https://www.ukraine.com.ua/info/bug-bounty/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bugbounty@ukraine.com.ua",
     "securitytxt_url": "https://www.ukraine.com.ua/.well-known/security.txt",
@@ -784,7 +785,6 @@
       "description": "Email first to ask about submitting a report and test exploitability only after consent is given."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Bug bounty program for vulnerabilities such as unauthorized access and privilege escalation; email first and test only after consent."
   },
   {
@@ -793,8 +793,9 @@
     "country_code": "UA",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://id.gov.ua/",
+    "organization_url": "https://id.gov.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contract@id.gov.ua",
     "securitytxt_url": "https://id.gov.ua/.well-known/security.txt",
@@ -820,7 +821,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ukrainian integrated electronic identification system. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
@@ -829,8 +829,9 @@
     "country_code": "UA",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://irbis-nbuv.gov.ua/",
+    "organization_url": "https://irbis-nbuv.gov.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "shilo65alex@gmail.com",
     "securitytxt_url": "https://irbis-nbuv.gov.ua/.well-known/security.txt",
@@ -855,7 +856,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Library portal of the National Academy of Sciences of Ukraine (Vernadsky National Library). Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
@@ -864,8 +864,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://japan-cars.com.ua/",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@japan-cars.com.ua",
     "securitytxt_url": "https://japan-cars.com.ua/.well-known/security.txt",
@@ -890,7 +891,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -899,8 +899,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://jetsetter.ua/",
+    "organization_url": "https://jetsetter.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "hawkandroid@gmail.com",
     "securitytxt_url": "https://jetsetter.ua/.well-known/security.txt",
@@ -927,7 +928,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists hawkandroid@gmail.com as a reporting contact only; no testing authorization is stated."
   },
   {
@@ -936,8 +936,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://kg.ua/sc_txt/security-policy.html",
+    "organization_url": "https://kg.ua/",
     "policy_url": "https://kg.ua/sc_txt/security-policy.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "kgua-security@proton.me",
     "securitytxt_url": "https://kg.ua/.well-known/security.txt",
@@ -962,44 +963,43 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official policy permits technical security testing, with no monetary bounty."
   },
   {
+    "id": "ua-kherson-state-university",
+    "name": "Kherson State University",
+    "country_code": "UA",
     "category": "university",
+    "program_type": "active",
+    "organization_url": "https://kspu.edu/",
+    "policy_url": "https://kspu.edu/security",
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "webmaster@ksu.ks.ua",
+    "securitytxt_url": "https://kspu.edu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "kspu.edu"
+    ],
     "channels": [
       "email",
       "security_txt"
     ],
-    "contact_email": "webmaster@ksu.ks.ua",
-    "contact_url": null,
-    "country_code": "UA",
-    "domains": [
-      "kspu.edu"
+    "safe_harbor": "explicit",
+    "safe_harbor_evidence": "Якщо ви дієте в межах цієї політики, повідомляєте про знахідку нам і не завдаєте шкоди даним чи роботі сервісів, Університет не ініціюватиме проти вас дій через таке дослідження.",
+    "recognition": [
+      "thanks"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "ua-kherson-state-university",
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "UK",
       "EN"
     ],
-    "name": "Kherson State University",
-    "notes": "Ukrainian-language vulnerability reporting page in force since 7 August 2026, with a machine-readable security.txt. It excludes social engineering, physical access and content modification, and says the university has no bug bounty but can publicly thank researchers on request.",
-    "official_url": "https://kspu.edu/",
-    "pgp_key_url": null,
-    "policy_url": "https://kspu.edu/security",
-    "program_type": "active",
-    "recognition": [
-      "thanks"
-    ],
     "restriction": null,
-    "reward": "none",
-    "reward_details": null,
-    "safe_harbor": "explicit",
-    "safe_harbor_evidence": "Якщо ви дієте в межах цієї політики, повідомляєте про знахідку нам і не завдаєте шкоди даним чи роботі сервісів, Університет не ініціюватиме проти вас дій через таке дослідження.",
-    "securitytxt_url": "https://kspu.edu/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "source": "vdp-atlas",
+    "notes": "Ukrainian-language vulnerability reporting page in force since 7 August 2026, with a machine-readable security.txt. It excludes social engineering, physical access and content modification, and says the university has no bug bounty but can publicly thank researchers on request."
   },
   {
     "id": "ua-kontramarka",
@@ -1007,8 +1007,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://kontramarka.ua/",
+    "organization_url": "https://kontramarka.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin.odessa@gmail.com",
     "securitytxt_url": "https://kontramarka.ua/.well-known/security.txt",
@@ -1033,7 +1034,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists admin.odessa@gmail.com as a reporting contact only; no testing authorization is stated."
   },
   {
@@ -1042,8 +1042,9 @@
     "country_code": "UA",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://land.gov.ua/",
+    "organization_url": "https://land.gov.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "adyrkhaev@land.gov.ua",
     "securitytxt_url": "https://land.gov.ua/.well-known/security.txt",
@@ -1069,7 +1070,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists adyrkhaev@land.gov.ua as a reporting contact only; no testing authorization is stated."
   },
   {
@@ -1078,8 +1078,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://lifecell.ua/",
+    "organization_url": "https://www.lifecell.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bounty@lifecell.com.ua",
     "securitytxt_url": "https://lifecell.ua/.well-known/security.txt",
@@ -1104,7 +1105,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1112,8 +1112,10 @@
     "name": "MacPaw",
     "country_code": "UA",
     "category": "company",
-    "official_url": "https://macpaw.com/",
+    "program_type": "active",
+    "organization_url": "https://macpaw.com/",
     "policy_url": "https://macpaw.com/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@macpaw.com",
     "securitytxt_url": "https://macpaw.com/.well-known/security.txt",
@@ -1141,9 +1143,7 @@
       "description": "Testing must use test accounts only; the bug bounty program itself is hosted on HackerOne."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Ukrainian software developer (Kyiv). Self-published vulnerability disclosure policy with email intake at security@macpaw.com and explicit no-legal-action pledge. Rewards are handled by its HackerOne bug bounty program, which is separate from the email VDP. Prohibits testing with anything other than test accounts.",
-    "program_type": "active"
+    "notes": "Ukrainian software developer (Kyiv). Self-published vulnerability disclosure policy with email intake at security@macpaw.com and explicit no-legal-action pledge. Rewards are handled by its HackerOne bug bounty program, which is separate from the email VDP. Prohibits testing with anything other than test accounts."
   },
   {
     "id": "ua-medoc",
@@ -1151,8 +1151,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://medoc.ua/",
+    "organization_url": "https://medoc.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@medoc.ua",
     "securitytxt_url": "https://medoc.ua/.well-known/security.txt",
@@ -1177,7 +1178,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1186,8 +1186,9 @@
     "country_code": "UA",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://mfa.gov.ua/",
+    "organization_url": "https://mfa.gov.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it-security@mfa.gov.ua",
     "securitytxt_url": "https://mfa.gov.ua/.well-known/security.txt",
@@ -1213,7 +1214,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists it-security@mfa.gov.ua as a reporting contact only; no testing authorization is stated."
   },
   {
@@ -1222,8 +1222,9 @@
     "country_code": "UA",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://minregion.gov.ua/",
+    "organization_url": "https://minregion.gov.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "doc@minregion.gov.ua",
     "securitytxt_url": "https://minregion.gov.ua/.well-known/security.txt",
@@ -1249,7 +1250,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists doc@minregion.gov.ua as a reporting contact only; no testing authorization is stated."
   },
   {
@@ -1258,8 +1258,9 @@
     "country_code": "UA",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://zp.edu.ua/",
+    "organization_url": "https://zp.edu.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "nuzpcontact@gmail.com",
     "securitytxt_url": "https://zp.edu.ua/.well-known/security.txt",
@@ -1286,7 +1287,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists nuzpcontact@gmail.com for security reports; no testing authorization is stated."
   },
   {
@@ -1295,8 +1295,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.okko.ua/",
+    "organization_url": "https://www.okko.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "firstsecurity@gng.com.ua",
     "securitytxt_url": "https://www.okko.ua/.well-known/security.txt",
@@ -1321,7 +1322,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via the group security address; the security.txt expired in August 2024 and no testing authorization is stated."
   },
   {
@@ -1330,8 +1330,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://overblock.io/security/",
+    "organization_url": "https://overblock.io/",
     "policy_url": "https://overblock.io/security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@overblock.io",
     "securitytxt_url": "https://overblock.io/.well-known/security.txt",
@@ -1357,7 +1358,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "OverBlock provides managed blockchain data apps and a vulnerability reporting policy with advisory credit. Reporting channel only; no permission to test is stated."
   },
   {
@@ -1366,8 +1366,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://pethouse.ua/ua/security-policy/",
+    "organization_url": "https://pethouse.ua/",
     "policy_url": "https://pethouse.ua/ua/security-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@pethouse.ua",
     "securitytxt_url": "https://pethouse.ua/.well-known/security.txt",
@@ -1392,7 +1393,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official policy invites research on the site, apps, and public APIs, with thanks recognition and no reward duty."
   },
   {
@@ -1401,8 +1401,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://podushka.com.ua/",
+    "organization_url": "https://podushka.com.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@podushka.com.ua",
     "securitytxt_url": "https://podushka.com.ua/.well-known/security.txt",
@@ -1428,7 +1429,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ukrainian home goods store; security.txt lists a security email but its expiry date was 2026-12-01, so verify the contact before reporting. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
@@ -1436,8 +1436,10 @@
     "name": "PrivatBank BugBounty",
     "country_code": "UA",
     "category": "company",
-    "official_url": "https://privatbank.ua/informational-security",
+    "program_type": "active",
+    "organization_url": "https://privatbank.ua/",
     "policy_url": "https://privatbank.ua/informational-security",
+    "program_url": null,
     "contact_url": "https://bugbounty.privatbank.ua/login",
     "contact_email": null,
     "securitytxt_url": null,
@@ -1466,9 +1468,7 @@
       "description": "Researchers must test only with their own (or authorized) accounts and notify the bank at least 3 days before testing."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Self-hosted bug bounty program run by PrivatBank (the portal is bugbounty.privatbank.ua, not a third-party platform). Public pages state rewards up to USD 1,000 and rules requiring researchers to use their own accounts and to notify the bank at least 3 days before testing.",
-    "program_type": "active"
+    "notes": "Self-hosted bug bounty program run by PrivatBank (the portal is bugbounty.privatbank.ua, not a third-party platform). Public pages state rewards up to USD 1,000 and rules requiring researchers to use their own accounts and to notify the bank at least 3 days before testing."
   },
   {
     "id": "ua-pulse",
@@ -1476,8 +1476,9 @@
     "country_code": "UA",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://pulse.gov.ua/",
+    "organization_url": "https://pulse.gov.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@prozorro.sale",
     "securitytxt_url": "https://pulse.gov.ua/.well-known/security.txt",
@@ -1503,7 +1504,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ukrainian government platform for business feedback; security.txt points to the operator security email. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
@@ -1512,8 +1512,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://redo.ua/",
+    "organization_url": "https://redo.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@redo.ua",
     "securitytxt_url": "https://redo.ua/.well-known/security.txt",
@@ -1540,7 +1541,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ukrainian hosting and domain registrar; security.txt lists a support email contact. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
@@ -1549,8 +1549,9 @@
     "country_code": "UA",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://rivnerada.gov.ua/",
+    "organization_url": "https://rivnerada.gov.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@rivnerada.gov.ua",
     "securitytxt_url": "https://rivnerada.gov.ua/.well-known/security.txt",
@@ -1576,7 +1577,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Rivne city council website; security.txt lists an admin email contact. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
@@ -1585,8 +1585,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://s-pro.io/",
+    "organization_url": "https://s-pro.io/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "devops@s-pro.io",
     "securitytxt_url": "https://s-pro.io/.well-known/security.txt",
@@ -1612,7 +1613,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "S-PRO builds AI agents and software for banks; its security.txt lists a devops contact. Reporting channel only; no permission to test is stated."
   },
   {
@@ -1621,8 +1621,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://sendpulse.ua/",
+    "organization_url": "https://sendpulse.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@sendpulse.com",
     "securitytxt_url": "https://sendpulse.ua/security.txt",
@@ -1648,7 +1649,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Email marketing and chatbot platform; security.txt lists a support email contact. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
@@ -1657,8 +1657,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://silpovoyage.ua/",
+    "organization_url": "https://www.silpovoyage.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "appsec@fozzy.ua",
     "securitytxt_url": "https://silpovoyage.ua/.well-known/security.txt",
@@ -1684,7 +1685,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Travel service of the Fozzy Group; security.txt points to the group application security email. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
@@ -1693,8 +1693,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://thecapital.com.ua/",
+    "organization_url": "https://thecapital.com.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "dev@thecapital.com.ua",
     "securitytxt_url": "https://thecapital.com.ua/.well-known/security.txt",
@@ -1719,7 +1720,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Kyiv real estate agency; security.txt lists a developer email contact. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
@@ -1728,8 +1728,9 @@
     "country_code": "UA",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://udpu.edu.ua/",
+    "organization_url": "https://udpu.edu.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ioc@udpu.edu.ua",
     "securitytxt_url": "https://udpu.edu.ua/.well-known/security.txt",
@@ -1754,7 +1755,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists ioc@udpu.edu.ua for security reports (the security.txt expiry date has passed); no testing authorization is stated."
   },
   {
@@ -1763,8 +1763,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://usain.ua/",
+    "organization_url": "https://usain.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@usain.ua",
     "securitytxt_url": "https://usain.ua/.well-known/security.txt",
@@ -1791,7 +1792,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists info@usain.ua for security reports; no testing authorization is stated."
   },
   {
@@ -1800,8 +1800,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://vchasno.ua/",
+    "organization_url": "https://vchasno.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@vchasno.ua",
     "securitytxt_url": "https://vchasno.ua/.well-known/security.txt",
@@ -1828,7 +1829,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists security@vchasno.ua for security reports; no testing authorization is stated."
   },
   {
@@ -1837,8 +1837,9 @@
     "country_code": "UA",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.vkksu.gov.ua/.well-known/security.txt",
+    "organization_url": "https://www.vkksu.gov.ua/",
     "policy_url": "https://www.vkksu.gov.ua/.well-known/security.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@vkksu.gov.ua",
     "securitytxt_url": null,
@@ -1862,7 +1863,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Ukrainian judicial qualification commission publishes an official security policy for vulnerability reports."
   },
   {
@@ -1871,8 +1871,9 @@
     "country_code": "UA",
     "category": "university",
     "program_type": "active",
-    "official_url": "https://vntu.edu.ua/files/security.html",
+    "organization_url": "https://vntu.edu.ua/",
     "policy_url": "https://vntu.edu.ua/files/security.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@vntu.edu.ua",
     "securitytxt_url": "https://vntu.edu.ua/.well-known/security.txt",
@@ -1900,7 +1901,6 @@
       "description": "Only VNTU staff and students may be admitted to the bug bounty program."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Bug bounty admission is limited to VNTU staff and students; everyone may report harmful content."
   },
   {
@@ -1909,8 +1909,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.work.ua/bounty.txt",
+    "organization_url": "https://www.work.ua/",
     "policy_url": "https://www.work.ua/bounty.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@work.ua",
     "securitytxt_url": "https://www.work.ua/.well-known/security.txt",
@@ -1935,7 +1936,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official rules invite responsible research in scope; no paid bounty, donations are made for confirmed reports."
   },
   {
@@ -1944,8 +1944,9 @@
     "country_code": "UA",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://yaware.com.ua/",
+    "organization_url": "https://yaware.com.ua/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@yaware.com",
     "securitytxt_url": "https://yaware.com.ua/.well-known/security.txt",
@@ -1971,7 +1972,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists security@yaware.com for security reports; no testing authorization is stated."
   }
 ]

@@ -4,8 +4,10 @@
     "name": "CERT-Bourse (Bourse de Tunis / BVMT)",
     "country_code": "TN",
     "category": "company",
-    "official_url": "https://www.cert-bourse.tn/",
+    "program_type": "passive",
+    "organization_url": "https://www.cert-bourse.tn/",
     "policy_url": "https://www.cert-bourse.tn/fr/RFC2350_CERT-Bourse_vf.pdf",
+    "program_url": null,
     "contact_url": "https://www.cert-bourse.tn/",
     "contact_email": "cert@bvmt.com.tn",
     "securitytxt_url": null,
@@ -31,9 +33,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Computer security incident response team of the Tunis Stock Exchange (BVMT). It publishes incident coordination contacts, a PGP key and an RFC 2350 description; the displayed email is cert@bvmt.com.tn, with cert@bourse.tn as alias. No safe harbor or reward terms are published.",
-    "program_type": "passive"
+    "notes": "Computer security incident response team of the Tunis Stock Exchange (BVMT). It publishes incident coordination contacts, a PGP key and an RFC 2350 description; the displayed email is cert@bvmt.com.tn, with cert@bourse.tn as alias. No safe harbor or reward terms are published."
   },
   {
     "id": "tn-go2-tn",
@@ -41,8 +41,9 @@
     "country_code": "TN",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.go2.tn/security",
+    "organization_url": "https://www.go2.tn/",
     "policy_url": "https://www.go2.tn/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -66,7 +67,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; contact form only, no direct security email found; URL-shortener surface (open-redirect abuse, link IDOR, preview SSRF)"
   },
   {
@@ -75,8 +75,9 @@
     "country_code": "TN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.idaraty.tn/public/fr/legal/vulnerability-disclosure",
+    "organization_url": "https://www.idaraty.tn/",
     "policy_url": "https://www.idaraty.tn/public/fr/legal/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -101,7 +102,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Tunisian e-government services operator. No automated scanning/testing; no physical tests, social engineering, phishing, DoS or resource exhaustion. Acknowledges reports within 2 business days and keeps reporters informed. No geographic restriction stated."
   },
   {
@@ -109,8 +109,10 @@
     "name": "IID (International Information Developments)",
     "country_code": "TN",
     "category": "company",
-    "official_url": "https://www.iid.tn/",
+    "program_type": "passive",
+    "organization_url": "https://www.iid.tn/",
     "policy_url": "https://www.iid.tn/fr/politique-de-divulgation-de-vulnerabilites.html",
+    "program_url": null,
     "contact_url": "https://www.iid.tn/fr/politique-de-divulgation-de-vulnerabilites/formulaire.html",
     "contact_email": null,
     "securitytxt_url": null,
@@ -134,17 +136,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Tunisian technology subsidiary of Euro-Information (Crédit Mutuel group). It publishes a vulnerability disclosure policy with a dedicated declaration form handled by the CERT CM-EI. The policy states that no remuneration is provided and that vulnerabilities will not be published.",
-    "program_type": "passive"
+    "notes": "Tunisian technology subsidiary of Euro-Information (Crédit Mutuel group). It publishes a vulnerability disclosure policy with a dedicated declaration form handled by the CERT CM-EI. The policy states that no remuneration is provided and that vulnerabilities will not be published."
   },
   {
     "id": "tn-itberg",
     "name": "ITBerg",
     "country_code": "TN",
     "category": "company",
-    "official_url": "https://itberg.tn/",
+    "program_type": "active",
+    "organization_url": "https://itberg.tn/",
     "policy_url": "https://itberg.tn/signaler-une-faille",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@itberg.tn",
     "securitytxt_url": "https://itberg.tn/.well-known/security.txt",
@@ -171,9 +173,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Tunisian AI and software company. Its responsible disclosure page and RFC 9116 security.txt ask for reports by email to contact@itberg.tn with [Securite] in the subject, and commit to acknowledging within 3 business days, a first assessment within 10 business days, and public thanks if the reporter wishes. No safe harbor statement or payment is published.",
-    "program_type": "active"
+    "notes": "Tunisian AI and software company. Its responsible disclosure page and RFC 9116 security.txt ask for reports by email to contact@itberg.tn with [Securite] in the subject, and commit to acknowledging within 3 business days, a first assessment within 10 business days, and public thanks if the reporter wishes. No safe harbor statement or payment is published."
   },
   {
     "id": "tn-jortia",
@@ -181,8 +181,9 @@
     "country_code": "TN",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://jortia.tn/cgu",
+    "organization_url": "https://jortia.tn/",
     "policy_url": "https://jortia.tn/cgu",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -207,7 +208,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Recognition unverified; ack 72h per index snippets; policy page is JS-rendered; verify live before any testing."
   },
   {
@@ -215,8 +215,10 @@
     "name": "Keystone (CSIRT.TN)",
     "country_code": "TN",
     "category": "company",
-    "official_url": "https://csirt.tn/",
+    "program_type": "passive",
+    "organization_url": "https://csirt.tn/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://csirt.tn/report-incident",
     "contact_email": null,
     "securitytxt_url": null,
@@ -240,9 +242,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Private Tunisian cybersecurity company, listed by AfricaCERT as CSIRT.TN (Private). Its official site offers a public incident report form for triage and containment. No vulnerability disclosure policy, safe harbor statement or reward is published.",
-    "program_type": "passive"
+    "notes": "Private Tunisian cybersecurity company, listed by AfricaCERT as CSIRT.TN (Private). Its official site offers a public incident report form for triage and containment. No vulnerability disclosure policy, safe harbor statement or reward is published."
   },
   {
     "id": "tn-mynthism",
@@ -250,8 +250,9 @@
     "country_code": "TN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://mynthism.vercel.app/security",
+    "organization_url": "https://mynthism.vercel.app/",
     "policy_url": "https://mynthism.vercel.app/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -275,7 +276,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "public credit with permission after fix; ack 48h; very small/new org (Vercel + Gmail); limited public credit weight"
   },
   {
@@ -284,8 +284,9 @@
     "country_code": "TN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://espaceclient.ooredoo.tn/public/security-report",
+    "organization_url": "https://ooredoo.tn/",
     "policy_url": "https://espaceclient.ooredoo.tn/public/security-report",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -310,7 +311,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Telecommunications provider security report channel; vulnerability disclosure contact; operational security handling."
   },
   {
@@ -319,8 +319,9 @@
     "country_code": "TN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.saraf.tn/en/responsible-disclosure",
+    "organization_url": "https://www.saraf.tn/",
     "policy_url": "https://www.saraf.tn/en/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -344,7 +345,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": true,
     "notes": "Tunisian digital services platform contact; security reporting channel; operational vulnerability handling."
   },
   {
@@ -353,8 +353,9 @@
     "country_code": "TN",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.ancs.tn/fr/tuncert",
+    "organization_url": "https://www.ancs.tn/",
     "policy_url": "https://www.ancs.tn/fr/tuncert",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incident@ancs.tn",
     "securitytxt_url": null,
@@ -378,7 +379,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "No recognition promised; incident@ancs.tn / assistance@ancs.tn; passive findings only; passive-findings channel."
   },
   {
@@ -387,8 +387,9 @@
     "country_code": "TN",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://tunicyberlabs.com/ar/legal/responsible-disclosure",
+    "organization_url": "https://tunicyberlabs.com/",
     "policy_url": "https://tunicyberlabs.com/ar/legal/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -414,7 +415,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Tunisian AI/cybersecurity company operating from Sousse and Estonia. Coordinated disclosure with confidentiality by default, agreed timeline. Test only assets you are explicitly authorised to test; no social engineering, physical attacks or DoS. Aligns with ANCS practice. No geographic restriction stated."
   },
   {
@@ -422,8 +422,10 @@
     "name": "Tunisian FinancialCERT (CERT Bancaire)",
     "country_code": "TN",
     "category": "national_government",
-    "official_url": "https://www.financialcert.tn/",
+    "program_type": "passive",
+    "organization_url": "https://www.financialcert.tn/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incident@financialcert.tn",
     "securitytxt_url": null,
@@ -448,17 +450,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Sectoral CERT for the Tunisian banking and financial sector, a FIRST member. Its published PGP key names the incident address incident@financialcert.tn; the contact form is restricted to members. No safe harbor or reward statement was found.",
-    "program_type": "passive"
+    "notes": "Sectoral CERT for the Tunisian banking and financial sector, a FIRST member. Its published PGP key names the incident address incident@financialcert.tn; the contact form is restricted to members. No safe harbor or reward statement was found."
   },
   {
     "id": "tn-universite-virtuelle-de-tunis",
     "name": "Université Virtuelle de Tunis",
     "country_code": "TN",
     "category": "university",
-    "official_url": "https://www.uvt.rnu.tn/",
+    "program_type": "passive",
+    "organization_url": "https://www.uvt.rnu.tn/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "aymen.jabeur@uvt.tn",
     "securitytxt_url": "https://www.uvt.rnu.tn/.well-known/security.txt",
@@ -485,8 +487,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Université Virtuelle de Tunis publishes an RFC 9116 security.txt with a contact address for security reports. No policy page or safe harbor statement is published.",
-    "program_type": "passive"
+    "notes": "Université Virtuelle de Tunis publishes an RFC 9116 security.txt with a contact address for security reports. No policy page or safe harbor statement is published."
   }
 ]

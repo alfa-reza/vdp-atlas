@@ -30,7 +30,7 @@
   - Demonstration only: no DoS, no data manipulation or loss, no sharing of findings with third parties; physical security, social engineering, DDoS, spam/phishing and customer-dedicated systems are out of scope.
 ## Universities & institutions (1)
 
-- [University of Economics - Varna](https://ue-varna.bg/) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
+- [University of Economics - Varna](https://bugbounty.ue-varna.bg/#bugSection) <img src="../../../assets/icons/gift.svg" width="16" height="16" alt="Swag / token reward" title="Swag / token reward">
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/bg.json`](../../../data/self-hosted/bg.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

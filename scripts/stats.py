@@ -75,7 +75,6 @@ def compute_stats(self_hosted: list[dict], platform_docs: list[dict], countries:
         "self_passive": sum(by_country_passive.values()),
         "self_explicit_safe_harbor": sum(1 for p in self_hosted if p.get("safe_harbor") == "explicit"),
         "self_partial_safe_harbor": sum(1 for p in self_hosted if p.get("safe_harbor") == "partial"),
-        "featured_beginner": sum(1 for p in self_hosted if p.get("featured_beginner")),
         "by_country_active": defaultdict(int, by_country_active),
         "by_country_passive": defaultdict(int, by_country_passive),
         "hosted_total": len(hosted_entries),

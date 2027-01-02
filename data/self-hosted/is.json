@@ -5,9 +5,10 @@
     "country_code": "IS",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://island.is/en/report-security-incidents-to-cert-is",
-    "policy_url": "https://island.is/en/report-security-incidents-to-cert-is",
-    "contact_url": null,
+    "organization_url": "https://island.is/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://island.is/en/report-security-incidents-to-cert-is",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -34,7 +35,6 @@
       "description": "report form requires Icelandic eID"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "is is the fallback). Incident channel for telecom operators + ministries; no CVD policy or safe harbor; passive-findings channel"
   },
   {
@@ -43,8 +43,9 @@
     "country_code": "IS",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://vdp.defendiceland.is/onboarding/",
+    "organization_url": "https://defendiceland.is/",
     "policy_url": "https://vdp.defendiceland.is/onboarding/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -68,7 +69,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "per-program recognition; free VDP tier with published security policy + safe harbor template for participating Icelandic SMEs/government bodies; enumerate the program list and foreign eligibility in the portal before touching any target; avoid participating banks at first; project funding ended 21 Oct 2026; check continuation"
   },
   {
@@ -77,8 +77,9 @@
     "country_code": "IS",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://vdp.fenris.com",
+    "organization_url": "https://fenris.com/",
     "policy_url": "https://vdp.fenris.com",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ccpgames.com",
     "securitytxt_url": null,
@@ -102,7 +103,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Icelandic game studio CCP Games publishes a responsible disclosure policy for EVE Online."
   },
   {
@@ -110,8 +110,10 @@
     "name": "Íslandsbanki",
     "country_code": "IS",
     "category": "company",
-    "official_url": "https://www.islandsbanki.is/",
+    "program_type": "passive",
+    "organization_url": "https://www.islandsbanki.is/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "secops@islandsbanki.is",
     "securitytxt_url": "https://www.islandsbanki.is/.well-known/security.txt",
@@ -137,9 +139,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Íslandsbanki publishes an RFC 9116 security.txt with a direct SecOps mailbox (secops@islandsbanki.is), a public thanks page listing responsible disclosures, and Icelandic/English language preferences. Its BugBounty field points to the Defend Iceland platform; no own policy page with safe-harbor terms was found.",
-    "program_type": "passive"
+    "notes": "Íslandsbanki publishes an RFC 9116 security.txt with a direct SecOps mailbox (secops@islandsbanki.is), a public thanks page listing responsible disclosures, and Icelandic/English language preferences. Its BugBounty field points to the Defend Iceland platform; no own policy page with safe-harbor terms was found."
   },
   {
     "id": "is-isnic-is-registry",
@@ -147,8 +147,9 @@
     "country_code": "IS",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.isnic.is/en/about/disclosure",
+    "organization_url": "https://www.isnic.is/",
     "policy_url": "https://www.isnic.is/en/about/disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "isnic@isnic.is",
     "securitytxt_url": null,
@@ -172,7 +173,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "public credit on website + social media, explicitly no monetary compensation; very short RFPolicy 2.0-style policy (notify, allow time, coordinate timeline); isnic@isnic.is; passive/minimal findings only, coordinate the timeline first"
   }
 ]

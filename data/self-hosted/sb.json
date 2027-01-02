@@ -5,8 +5,9 @@
     "country_code": "SB",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.mca.gov.sb/news-updates/520-solomon-islands-launches-sicert-project-to-combat-cybersecurity-threats.html",
+    "organization_url": "https://www.mca.gov.sb/",
     "policy_url": "https://www.mca.gov.sb/news-updates/520-solomon-islands-launches-sicert-project-to-combat-cybersecurity-threats.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; launched 2 Apr 2025; early-mover passive channel, public report contact still to confirm; passive-findings channel"
   }
 ]

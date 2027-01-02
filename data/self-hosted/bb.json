@@ -5,8 +5,9 @@
     "country_code": "BB",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://bra.gov.bb/.well-known/security.txt",
-    "policy_url": "https://bra.gov.bb/.well-known/security.txt",
+    "organization_url": "https://bra.gov.bb/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://bra.gov.bb/.well-known/security.txt",
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; security.txt states \"Permission: none\"; not a testing authorization; policy page body needs live check"
   },
   {
@@ -39,8 +39,9 @@
     "country_code": "BB",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://epd.gov.bb/.well-known/security.txt",
-    "policy_url": "https://epd.gov.bb/.well-known/security.txt",
+    "organization_url": "https://epd.gov.bb/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://epd.gov.bb/.well-known/security.txt",
@@ -64,7 +65,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; security.txt states \"Permission: none\""
   },
   {
@@ -73,8 +73,9 @@
     "country_code": "BB",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://health.gov.bb/.well-known/security.txt",
-    "policy_url": "https://health.gov.bb/.well-known/security.txt",
+    "organization_url": "https://health.gov.bb/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://health.gov.bb/.well-known/security.txt",
@@ -98,7 +99,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; security.txt states \"Permission: none\"; linked policy page body could not be verified."
   },
   {
@@ -107,8 +107,9 @@
     "country_code": "BB",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://portal.tourism.gov.bb/.well-known/security.txt",
-    "policy_url": "https://portal.tourism.gov.bb/.well-known/security.txt",
+    "organization_url": "https://tourism.gov.bb/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://portal.tourism.gov.bb/.well-known/security.txt",
@@ -132,7 +133,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; security.txt states \"Permission: none\""
   }
 ]

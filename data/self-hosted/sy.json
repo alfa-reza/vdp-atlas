@@ -5,8 +5,9 @@
     "country_code": "SY",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://cybersyria.org/en/security/",
+    "organization_url": "https://cybersyria.org/",
     "policy_url": "https://cybersyria.org/en/security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Civil-society organization, not a government body. Scope: cybersyria.org and subdomains, its own infrastructure, and provider misconfigurations belonging to it. Third-party services, DoS, social engineering and raw scanner output are excluded. No SLA stated. No participant limit. No AI rules stated."
   },
   {
@@ -40,9 +40,10 @@
     "country_code": "SY",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.nans.gov.sy/en/department/information_security_center",
-    "policy_url": "https://www.nans.gov.sy/en/department/information_security_center",
-    "contact_url": null,
+    "organization_url": null,
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.nans.gov.sy/en/department/information_security_center",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -66,7 +67,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Syrian government network agency; it sells security scanning/pen-testing services and runs an incident centre, not a VDP. No disclosure policy or safe harbor. Contact only, never test."
   }
 ]

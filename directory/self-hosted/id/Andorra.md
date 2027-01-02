@@ -27,7 +27,7 @@
   - konstituensinya entitas yang berbasis di Andorra dan orang di Andorra
 ## Perusahaan & platform (1)
 
-- [BlackDogs CSIRT Andorra (BD-CSIRT-AD)](https://blackdogs.io/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
+- [BlackDogs CSIRT Andorra (BD-CSIRT-AD)](https://blackdogs.io/csirt/vulnerability-disclosure) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Kredit publik" title="Kredit publik">
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/ad.json`](../../../data/self-hosted/ad.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

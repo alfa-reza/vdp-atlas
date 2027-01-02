@@ -4,8 +4,10 @@
     "name": "Cliff Security Responsible Disclosure",
     "country_code": "ZW",
     "category": "company",
-    "official_url": "https://www.cliffsecurity.net/",
+    "program_type": "active",
+    "organization_url": "https://www.cliffsecurity.net/",
     "policy_url": "https://www.cliffsecurity.net/legal/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@cliffsecurity.co.zw",
     "securitytxt_url": null,
@@ -30,17 +32,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Cliff Security, a Harare-based security company, publishes a coordinated disclosure page for cliffsecurity.net and its Sentinel360 platform. Reports go to info@cliffsecurity.co.zw with the subject Security report. The live page promises acknowledgement and updates, states no paid bug bounty, and contains no safe harbour statement.",
-    "program_type": "active"
+    "notes": "Cliff Security, a Harare-based security company, publishes a coordinated disclosure page for cliffsecurity.net and its Sentinel360 platform. Reports go to info@cliffsecurity.co.zw with the subject Security report. The live page promises acknowledgement and updates, states no paid bug bounty, and contains no safe harbour statement."
   },
   {
     "id": "zw-erudyt",
     "name": "Erudyt Responsible Disclosure",
     "country_code": "ZW",
     "category": "company",
-    "official_url": "https://www.erudyt.co.zw/",
+    "program_type": "active",
+    "organization_url": "https://erudyt.co.zw/",
     "policy_url": "https://security.erudyt.co.zw/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@erudyt.co.zw",
     "securitytxt_url": null,
@@ -64,9 +66,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Erudyt, a Zimbabwean school management and protected-books platform, publishes a responsible disclosure policy at security.erudyt.co.zw. Reports go to security@erudyt.co.zw, with acknowledgement within 3 working days. The policy offers an explicit safe harbour, pays no cash rewards and thanks reporters by name. Several template placeholders remain in the published text.",
-    "program_type": "active"
+    "notes": "Erudyt, a Zimbabwean school management and protected-books platform, publishes a responsible disclosure policy at security.erudyt.co.zw. Reports go to security@erudyt.co.zw, with acknowledgement within 3 working days. The policy offers an explicit safe harbour, pays no cash rewards and thanks reporters by name. Several template placeholders remain in the published text."
   },
   {
     "id": "zw-zorithal",
@@ -74,8 +74,9 @@
     "country_code": "ZW",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://zorithal.com/security",
+    "organization_url": "https://zorithal.com/",
     "policy_url": "https://zorithal.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -99,7 +100,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "⚠️ No testing authorization; written permission first / channel not yet active. no recognition promised; page expressly grants no testing authorization; passive-findings channel"
   }
 ]

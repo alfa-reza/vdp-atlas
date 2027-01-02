@@ -16,7 +16,7 @@
 
 ## Pemerintah pusat (2)
 
-- [RNIDS (Serbian National Internet Domain Registry)](https://www.rnids.rs/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
+- [RNIDS (Serbian National Internet Domain Registry)](https://www.rnids.rs/en/security-policy) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 ### Kontak pelaporan pasif (1)
 
 > [!WARNING]
@@ -25,7 +25,7 @@
 - [SRB-CERT + GOVCERT.RS](https://www.cert.rs/en/cesto-postavljana-pitanja.html) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
 ## Perusahaan & platform (1)
 
-- [A1 Srbija](https://a1.rs/) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
+- [A1 Srbija](https://a1.rs/o-a1/o_nama/odgovorno-obelodanjivanje) <img src="../../../assets/icons/shield-check.svg" width="16" height="16" alt="Safe harbor: eksplisit (terverifikasi)" title="Safe harbor: eksplisit (terverifikasi)">
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/rs.json`](../../../data/self-hosted/rs.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

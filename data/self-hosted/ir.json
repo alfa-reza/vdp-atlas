@@ -5,8 +5,9 @@
     "country_code": "IR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://divar.ir/bugbounty-en",
+    "organization_url": "https://divar.ir/",
     "policy_url": "https://divar.ir/bugbounty-en",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bugbounty@divar.ir",
     "securitytxt_url": "https://divar.ir/.well-known/security.txt",
@@ -37,7 +38,6 @@
       "description": "Passport identity verification is required before payment."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Bug bounty with a defined testing scope on Divar assets. Check asset priority and severity tables on the official page before testing."
   },
   {
@@ -46,8 +46,9 @@
     "country_code": "IR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cert.ir/",
+    "organization_url": null,
     "policy_url": "https://cert.ir/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -72,7 +73,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National CERT vulnerability reporting channel; incident management and coordination contact; passive reporting mechanism."
   }
 ]
