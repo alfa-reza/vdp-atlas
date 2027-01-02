@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Exercise weekly readiness classification with mock scraper outputs (no network).
+# Exercise scrape classification and rejected-output cleanup with no network.
 set -euo pipefail
 scrape=$(cd "$(dirname "$0")" && pwd)/scrape.sh
 root=$(mktemp -d)
@@ -15,17 +15,26 @@ while [[ $# -gt 0 ]]; do
   esac
   shift
 done
-if [[ "$platform" == bugbase && "$CASE" == failed ]]; then exit 1; fi
+mkdir -p "$out/scopes"
+echo '{}' > "$out/scopes/$platform.json"
+if [[ "$CASE" == all_failed || ( "$platform" == hackenproof && "$CASE" == failed ) ]]; then
+  echo '{}' > "$out/$platform.json"  # even partially written output is discarded
+  exit 1
+fi
 if [[ "$platform" == bugbase && "$CASE" == missing ]]; then exit 0; fi
 status=complete date=2027-01-10
 if [[ "$platform" == bugbase && "$CASE" == partial ]]; then status=partial; fi
-if [[ "$platform" == bugbase && "$CASE" == stale ]]; then date=2027-01-01; fi
+if [[ "$CASE" == all_stale || ( "$platform" == bugbase && "$CASE" == stale ) ]]; then date=2027-01-01; fi
 echo '{"programs":[]}' > "$out/$platform.json"
+if [[ "$platform" == bugbase && "$CASE" == malformed ]]; then
+  echo '{broken' > "$out/$platform.meta.json"
+  exit 0
+fi
 printf '{"platform":"%s","status":"%s","synced_at":"%s"}\n' "$platform" "$status" "$date" > "$out/$platform.meta.json"
 MOCK
 chmod +x "$root/bin/bundle"
 export PATH="$root/bin:$PATH" FIRECRAWL_API_KEY=fixture
-for CASE in complete failed missing partial stale skipped; do
+for CASE in complete failed missing partial stale malformed skipped; do
   export CASE
   workspace="$root/$CASE"
   mkdir "$workspace"
@@ -37,5 +46,40 @@ for CASE in complete failed missing partial stale skipped; do
   else
     test "$(cat "$workspace/scrape-status")" = incomplete
   fi
+  case "$CASE" in
+    failed)
+      grep -q 'failed (1): hackenproof' "$workspace/scrape-report"
+      rejected=hackenproof ;;
+    missing)
+      grep -q 'missing (1): bugbase' "$workspace/scrape-report"
+      rejected=bugbase ;;
+    stale|malformed)
+      grep -q 'rejected (invalid or stale metadata) (1): bugbase' "$workspace/scrape-report"
+      rejected=bugbase ;;
+    partial)
+      grep -q 'partial (1): bugbase' "$workspace/scrape-report"
+      test -f "$workspace/platforms/bugbase.json"
+      rejected= ;;
+    skipped)
+      grep -q 'intentionally skipped (2): redstorm, secuna' "$workspace/scrape-report"
+      rejected= ;;
+    *) rejected= ;;
+  esac
+  if [[ -n "$rejected" ]]; then
+    test ! -e "$workspace/platforms/$rejected.json"
+    test ! -e "$workspace/platforms/$rejected.meta.json"
+    test ! -e "$workspace/platforms/scopes/$rejected.json"
+  fi
 done
-echo 'PASS: scrape readiness (complete, failed, missing, partial, stale, intentionally skipped)'
+export FIRECRAWL_API_KEY=fixture
+for CASE in all_failed all_stale; do
+  export CASE
+  workspace="$root/$CASE"
+  mkdir "$workspace"
+  echo 2027-01-10 > "$workspace/scrape-date"
+  if bash "$scrape" "$workspace"; then
+    echo "Zero valid datasets accepted ($CASE)" >&2; exit 1
+  fi
+  test -z "$(find "$workspace/platforms" -name '*.json' -print)"
+done
+echo 'PASS: scrape classification (complete, failed, missing, partial, stale, malformed, intentionally skipped, zero valid candidates)'

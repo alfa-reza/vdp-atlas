@@ -46,6 +46,7 @@ jobs:
             - scraper-sha
             - scrape-date
             - scrape-status
+            - scrape-report
             - sync_to_atlas.py
             - platforms
 
