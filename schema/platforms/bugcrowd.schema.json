@@ -13,7 +13,7 @@
     "programs": {
       "type": "array",
       "items": {
-        "allOf": [{"$ref": "core.schema.json#/$defs/hosted_core"}],
+        "allOf": [{"$ref": "core.schema.json#/$defs/platform_core"}],
         "properties": {
           "platform": {"const": "bugcrowd"},
           "platform_data": {

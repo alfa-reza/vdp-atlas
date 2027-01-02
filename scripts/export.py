@@ -10,10 +10,10 @@ Exports canonical JSON under `data/` to `dist/` (gitignored):
 
 Run with no arguments for a interactive prompt, or pass CLI flags.
 
-Use --source self-hosted (default, legacy behaviour), hosted (platform-hosted
-listings), external (external directory references), or all (self-hosted +
-hosted + external, distinguished by the dataset field). Platform/external
-records use program_type platform_hosted/external_reference (never `active`)
+Use --source independent (default), platform (platform-program
+listings), external (external directory references), or all (independent +
+platform + external, distinguished by the dataset field). Platform/external
+records use program_type platform_program/external_reference (never `active`)
 and are never written to domains.txt active targets.
 """
 from __future__ import annotations
@@ -36,7 +36,7 @@ from dataset import load_dataset, load_platform_docs  # noqa: E402
 from platforms import is_platform_host  # noqa: E402
 from validate import _ENUMS  # noqa: E402
 
-SOURCES = ("self-hosted", "hosted", "external", "all")
+SOURCES = ("independent", "platform", "external", "all")
 
 FORMATS = ("json", "sqlite", "csv", "jsonl", "domains")
 VALID_CATEGORIES = _ENUMS["category"]
@@ -56,18 +56,18 @@ class Config:
     reward: list[str] = field(default_factory=list)
     search: str = ""
     compact: bool = False
-    # self-hosted (default, legacy behaviour) | hosted | external | all
-    # `all` = self-hosted + platform-hosted + external references, each record
+    # independent (default) | platform | external | all
+    # `all` = independent + platform + external references, each record
     # tagged with dataset/program_type so consumers can separate them.
     # External references are never merged into `domains.txt` active targets.
-    source: str = "self-hosted"
+    source: str = "independent"
 
 
 def normalize_platform_entry(e: dict, kind: str) -> dict:
     """Map a scraper listing onto the exporter's flat program shape.
 
-    Hosted/external listings are deliberately NOT program_type=active:
-    `active` is reserved for hand-verified self-hosted programs, so SQLite
+    Platform/external listings are deliberately NOT program_type=active:
+    `active` is reserved for hand-verified independent programs, so SQLite
     views v_active_programs and domains.txt can never absorb them.
     `stated` safe harbor is preserved as-is, never upgraded to `explicit`.
     The untouched scraper record is kept under `platform_listing`.
@@ -82,8 +82,8 @@ def normalize_platform_entry(e: dict, kind: str) -> dict:
         "name": e.get("name", ""),
         "country_code": e.get("country_code") or "GLOBAL",
         "category": category,
-        "program_type": "external_reference" if is_external else "platform_hosted",
-        "dataset": "external" if is_external else "platform_hosted",
+        "program_type": "external_reference" if is_external else "platform_program",
+        "dataset": "external" if is_external else "platform_program",
         "verified": False,
         "submission_state": e.get("submission_state"),
         "organization_url": e.get("website") or "",
@@ -110,18 +110,18 @@ def normalize_platform_entry(e: dict, kind: str) -> dict:
 
 
 def load_source_dataset(root: pathlib.Path, source: str) -> tuple[list[dict], list[dict], list[dict]]:
-    """Default (`self-hosted`) exports the canonical dataset."""
+    """Default (`independent`) exports the canonical dataset."""
     programs, countries, dnt = load_dataset(root)
-    if source == "self-hosted":
+    if source == "independent":
         return programs, countries, dnt
     docs = load_platform_docs(root)
-    kinds = {"hosted": {"hosted"}, "external": {"external"}, "all": {"hosted", "external"}}[source]
+    kinds = {"platform": {"platform"}, "external": {"external"}, "all": {"platform", "external"}}[source]
     extra = [normalize_platform_entry(e, d["kind"]) for d in docs if d["kind"] in kinds for e in d["entries"]]
     return (programs + extra) if source == "all" else extra, countries, dnt
 
 
 def _source_tag(cfg: Config) -> str:
-    return "" if cfg.source == "self-hosted" else f".{cfg.source}"
+    return "" if cfg.source == "independent" else f".{cfg.source}"
 
 
 def filter_programs(programs: list[dict], cfg: Config) -> list[dict]:
@@ -176,7 +176,7 @@ def export_json(
 ) -> tuple[pathlib.Path, str]:
     payload = {
         "meta": {
-            "schema_version": "5",
+            "schema_version": "6",
             "exported_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
             "total_programs": len(programs),
             "source": cfg.source,
@@ -268,7 +268,7 @@ def export_csv(
 ) -> tuple[pathlib.Path, str]:
     out_path = out_dir / f"programs{_source_tag(cfg)}.csv"
     rows = [_program_flat_row(p, cmap, for_sqlite=False,
-                              include_platform_listing=cfg.source != "self-hosted") for p in programs]
+                              include_platform_listing=cfg.source != "independent") for p in programs]
     with out_path.open("w", encoding="utf-8-sig", newline="") as fh:
         if rows:
             writer = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
@@ -297,7 +297,7 @@ def export_sqlite(
     if out_path.exists():
         out_path.unlink()
 
-    platform_col = ", platform_listing_json TEXT" if cfg.source != "self-hosted" else ""
+    platform_col = ", platform_listing_json TEXT" if cfg.source != "independent" else ""
     conn = sqlite3.connect(str(out_path))
     cur = conn.cursor()
     cur.executescript(f"""
@@ -334,14 +334,14 @@ def export_sqlite(
     """)
 
     cur.executemany("INSERT INTO export_meta VALUES (?, ?)", [
-        ("schema_version", "5"),
+        ("schema_version", "6"),
         ("exported_at", dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")),
         ("total_programs", str(len(programs))),
     ])
     _insert_dicts(cur, "countries", countries)
     _insert_dicts(
         cur, "programs", [_program_flat_row(p, cmap, for_sqlite=True,
-                           include_platform_listing=cfg.source != "self-hosted") for p in programs]
+                           include_platform_listing=cfg.source != "independent") for p in programs]
     )
     _insert_dicts(cur, "do_not_test", [
         {**{k: v for k, v in d.items() if k != "domains"},
@@ -378,9 +378,9 @@ def run_wizard(programs: list[dict], countries: list[dict], cfg: Config) -> Conf
     print(f"\nVDP Atlas Exporter ({len(programs):,} entries: {active_cnt:,} active | {passive_cnt:,} passive | {len(countries)} countries)\n")
 
     print("Source dataset:")
-    print("  1) self-hosted (default)  2) hosted (platform listings)  3) external (references)  4) all")
-    smap = {"1": "self-hosted", "2": "hosted", "3": "external", "4": "all",
-            "self-hosted": "self-hosted", "hosted": "hosted", "external": "external", "all": "all"}
+    print("  1) independent (default)  2) platform (platform listings)  3) external (references)  4) all")
+    smap = {"1": "independent", "2": "platform", "3": "external", "4": "all",
+            "independent": "independent", "platform": "platform", "external": "external", "all": "all"}
     while True:
         ans = _ask("Source", "1").lower()
         if ans in smap:
@@ -444,10 +444,10 @@ def parse_args(argv: list[str]) -> tuple[argparse.Namespace, bool]:
     p.add_argument("--reward", default="", help="Filter reward: paid,token,discretionary,none,unknown")
     p.add_argument("--search", default="", help="Search text in name, domains, or notes")
     p.add_argument("--compact", action="store_true", help="Minify JSON output (.min.json)")
-    p.add_argument("--source", choices=SOURCES, default="self-hosted",
-                   help="Dataset source (default: self-hosted, legacy behaviour). "
-                        "hosted = platform-hosted listings, external = external references, "
-                        "all = self-hosted + hosted + external (tagged by dataset field; "
+    p.add_argument("--source", choices=SOURCES, default="independent",
+                   help="Dataset source (default: independent, legacy behaviour). "
+                        "platform = platform-program listings, external = external references, "
+                        "all = independent + platform + external (tagged by dataset field; "
                         "external/platform records are never exported as active domains)")
     p.add_argument("--out", default="dist", help="Output directory (default: dist)")
     p.add_argument("-i", "--interactive", action="store_true", help="Run interactive prompt")
@@ -481,10 +481,10 @@ def main(argv: list[str] | None = None) -> int:
     raw = sys.argv[1:] if argv is None else argv
     args, interactive = parse_args(raw)
     cfg = Config(out_dir=pathlib.Path(args.out))
-    cfg.source = getattr(args, "source", "self-hosted") or "self-hosted"
+    cfg.source = getattr(args, "source", "independent") or "independent"
 
     if interactive:
-        # Wizard counts reflect the self-hosted view; source is chosen inside.
+        # Wizard counts reflect the independent view; source is chosen inside.
         programs, countries, dnt = load_dataset(cfg.root)
         cfg = run_wizard(programs, countries, cfg)
         programs, countries, dnt = load_source_dataset(cfg.root, cfg.source)

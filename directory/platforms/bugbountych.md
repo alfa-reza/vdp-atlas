@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md)
 
 > [!NOTE]
-> **45 public programs** synced from Bug Bounty CH (SignalFisher) (last synced `2026-12-30`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Safe harbor is omitted when unknown. Hosted listings are not counted as hand-verified self-hosted programs.
+> **45 public programs** synced from Bug Bounty CH (SignalFisher) (last synced `2026-12-30`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Safe harbor is omitted when unknown. Platform listings are not counted as hand-verified independent programs.
 
 <details>
 <summary><strong>Aargau Verkehr AG (AVA) - VDP</strong> · open · no bounty</summary>

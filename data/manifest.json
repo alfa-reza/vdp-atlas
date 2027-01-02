@@ -1,9 +1,9 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "platforms": [
     {
       "id": "bugbase",
-      "source_kind": "hosted",
+      "source_kind": "platform",
       "id_prefix": "bugbase-",
       "count": 20,
       "synced_at": "2026-12-30",
@@ -12,7 +12,7 @@
     },
     {
       "id": "bugbop",
-      "source_kind": "hosted",
+      "source_kind": "platform",
       "id_prefix": "bugbop-",
       "count": 12,
       "synced_at": "2026-12-30",
@@ -21,7 +21,7 @@
     },
     {
       "id": "bugbountych",
-      "source_kind": "hosted",
+      "source_kind": "platform",
       "id_prefix": "bbch-",
       "count": 45,
       "synced_at": "2026-12-30",
@@ -30,7 +30,7 @@
     },
     {
       "id": "bugcrowd",
-      "source_kind": "hosted",
+      "source_kind": "platform",
       "id_prefix": "bc-",
       "count": 515,
       "synced_at": "2026-12-30",
@@ -39,7 +39,7 @@
     },
     {
       "id": "gobugfree",
-      "source_kind": "hosted",
+      "source_kind": "platform",
       "id_prefix": "gbf-",
       "count": 29,
       "synced_at": "2026-12-30",
@@ -48,7 +48,7 @@
     },
     {
       "id": "hackenproof",
-      "source_kind": "hosted",
+      "source_kind": "platform",
       "id_prefix": "hp-",
       "count": 192,
       "synced_at": "2026-12-21",
@@ -65,17 +65,17 @@
       "scope_path": null
     },
     {
-      "id": "hackerone-hosted",
-      "source_kind": "hosted",
-      "id_prefix": "h1-hosted-",
+      "id": "hackerone-platform",
+      "source_kind": "platform",
+      "id_prefix": "h1-platform-",
       "count": 590,
       "synced_at": "2026-12-30",
-      "path": "data/platforms/hackerone-hosted.json",
-      "scope_path": "data/platforms/scopes/hackerone-hosted.json"
+      "path": "data/platforms/hackerone-platform.json",
+      "scope_path": "data/platforms/scopes/hackerone-platform.json"
     },
     {
       "id": "immunefi",
-      "source_kind": "hosted",
+      "source_kind": "platform",
       "id_prefix": "immunefi-",
       "count": 150,
       "synced_at": "2026-12-30",
@@ -84,7 +84,7 @@
     },
     {
       "id": "intigriti",
-      "source_kind": "hosted",
+      "source_kind": "platform",
       "id_prefix": "ig-",
       "count": 124,
       "synced_at": "2026-12-30",
@@ -93,7 +93,7 @@
     },
     {
       "id": "issuehunt",
-      "source_kind": "hosted",
+      "source_kind": "platform",
       "id_prefix": "issuehunt-",
       "count": 26,
       "synced_at": "2026-12-30",
@@ -102,7 +102,7 @@
     },
     {
       "id": "redstorm",
-      "source_kind": "hosted",
+      "source_kind": "platform",
       "id_prefix": "redstorm-",
       "count": 1,
       "synced_at": "2026-12-30",
@@ -111,7 +111,7 @@
     },
     {
       "id": "secuna",
-      "source_kind": "hosted",
+      "source_kind": "platform",
       "id_prefix": "sec-",
       "count": 4,
       "synced_at": "2026-12-30",
@@ -120,7 +120,7 @@
     },
     {
       "id": "standoff365",
-      "source_kind": "hosted",
+      "source_kind": "platform",
       "id_prefix": "standoff365-",
       "count": 75,
       "synced_at": "2026-12-30",
@@ -129,7 +129,7 @@
     },
     {
       "id": "whitehub",
-      "source_kind": "hosted",
+      "source_kind": "platform",
       "id_prefix": "wh-",
       "count": 10,
       "synced_at": "2026-12-30",
@@ -138,7 +138,7 @@
     },
     {
       "id": "yeswehack",
-      "source_kind": "hosted",
+      "source_kind": "platform",
       "id_prefix": "ywh-",
       "count": 47,
       "synced_at": "2026-12-30",
@@ -152,1225 +152,1225 @@
       "slug": "Andorra",
       "name": "Andorra",
       "count": 2,
-      "path": "data/self-hosted/ad.json"
+      "path": "data/independent/ad.json"
     },
     {
       "country_code": "AE",
       "slug": "United-Arab-Emirates",
       "name": "United Arab Emirates",
       "count": 20,
-      "path": "data/self-hosted/ae.json"
+      "path": "data/independent/ae.json"
     },
     {
       "country_code": "AG",
       "slug": "Antigua-and-Barbuda",
       "name": "Antigua and Barbuda",
       "count": 1,
-      "path": "data/self-hosted/ag.json"
+      "path": "data/independent/ag.json"
     },
     {
       "country_code": "AL",
       "slug": "Albania",
       "name": "Albania",
       "count": 2,
-      "path": "data/self-hosted/al.json"
+      "path": "data/independent/al.json"
     },
     {
       "country_code": "AM",
       "slug": "Armenia",
       "name": "Armenia",
       "count": 3,
-      "path": "data/self-hosted/am.json"
+      "path": "data/independent/am.json"
     },
     {
       "country_code": "AR",
       "slug": "Argentina",
       "name": "Argentina",
       "count": 22,
-      "path": "data/self-hosted/ar.json"
+      "path": "data/independent/ar.json"
     },
     {
       "country_code": "AT",
       "slug": "Austria",
       "name": "Austria",
       "count": 93,
-      "path": "data/self-hosted/at.json"
+      "path": "data/independent/at.json"
     },
     {
       "country_code": "AU",
       "slug": "Australia",
       "name": "Australia",
       "count": 67,
-      "path": "data/self-hosted/au.json"
+      "path": "data/independent/au.json"
     },
     {
       "country_code": "AZ",
       "slug": "Azerbaijan",
       "name": "Azerbaijan",
       "count": 6,
-      "path": "data/self-hosted/az.json"
+      "path": "data/independent/az.json"
     },
     {
       "country_code": "BA",
       "slug": "Bosnia-and-Herzegovina",
       "name": "Bosnia and Herzegovina",
       "count": 1,
-      "path": "data/self-hosted/ba.json"
+      "path": "data/independent/ba.json"
     },
     {
       "country_code": "BB",
       "slug": "Barbados",
       "name": "Barbados",
       "count": 4,
-      "path": "data/self-hosted/bb.json"
+      "path": "data/independent/bb.json"
     },
     {
       "country_code": "BD",
       "slug": "Bangladesh",
       "name": "Bangladesh",
       "count": 22,
-      "path": "data/self-hosted/bd.json"
+      "path": "data/independent/bd.json"
     },
     {
       "country_code": "BE",
       "slug": "Belgium",
       "name": "Belgium",
       "count": 89,
-      "path": "data/self-hosted/be.json"
+      "path": "data/independent/be.json"
     },
     {
       "country_code": "BF",
       "slug": "Burkina-Faso",
       "name": "Burkina Faso",
       "count": 1,
-      "path": "data/self-hosted/bf.json"
+      "path": "data/independent/bf.json"
     },
     {
       "country_code": "BG",
       "slug": "Bulgaria",
       "name": "Bulgaria",
       "count": 3,
-      "path": "data/self-hosted/bg.json"
+      "path": "data/independent/bg.json"
     },
     {
       "country_code": "BH",
       "slug": "Bahrain",
       "name": "Bahrain",
       "count": 3,
-      "path": "data/self-hosted/bh.json"
+      "path": "data/independent/bh.json"
     },
     {
       "country_code": "BJ",
       "slug": "Benin",
       "name": "Benin",
       "count": 3,
-      "path": "data/self-hosted/bj.json"
+      "path": "data/independent/bj.json"
     },
     {
       "country_code": "BN",
       "slug": "Brunei",
       "name": "Brunei",
       "count": 2,
-      "path": "data/self-hosted/bn.json"
+      "path": "data/independent/bn.json"
     },
     {
       "country_code": "BO",
       "slug": "Bolivia",
       "name": "Bolivia",
       "count": 3,
-      "path": "data/self-hosted/bo.json"
+      "path": "data/independent/bo.json"
     },
     {
       "country_code": "BR",
       "slug": "Brazil",
       "name": "Brazil",
       "count": 112,
-      "path": "data/self-hosted/br.json"
+      "path": "data/independent/br.json"
     },
     {
       "country_code": "BS",
       "slug": "Bahamas",
       "name": "Bahamas",
       "count": 2,
-      "path": "data/self-hosted/bs.json"
+      "path": "data/independent/bs.json"
     },
     {
       "country_code": "BT",
       "slug": "Bhutan",
       "name": "Bhutan",
       "count": 2,
-      "path": "data/self-hosted/bt.json"
+      "path": "data/independent/bt.json"
     },
     {
       "country_code": "BW",
       "slug": "Botswana",
       "name": "Botswana",
       "count": 3,
-      "path": "data/self-hosted/bw.json"
+      "path": "data/independent/bw.json"
     },
     {
       "country_code": "BY",
       "slug": "Belarus",
       "name": "Belarus",
       "count": 1,
-      "path": "data/self-hosted/by.json"
+      "path": "data/independent/by.json"
     },
     {
       "country_code": "BZ",
       "slug": "Belize",
       "name": "Belize",
       "count": 1,
-      "path": "data/self-hosted/bz.json"
+      "path": "data/independent/bz.json"
     },
     {
       "country_code": "CA",
       "slug": "Canada",
       "name": "Canada",
       "count": 35,
-      "path": "data/self-hosted/ca.json"
+      "path": "data/independent/ca.json"
     },
     {
       "country_code": "CD",
       "slug": "DR-Congo",
       "name": "DR Congo",
       "count": 4,
-      "path": "data/self-hosted/cd.json"
+      "path": "data/independent/cd.json"
     },
     {
       "country_code": "CG",
       "slug": "Congo",
       "name": "Republic of the Congo",
       "count": 3,
-      "path": "data/self-hosted/cg.json"
+      "path": "data/independent/cg.json"
     },
     {
       "country_code": "CH",
       "slug": "Switzerland",
       "name": "Switzerland",
       "count": 246,
-      "path": "data/self-hosted/ch.json"
+      "path": "data/independent/ch.json"
     },
     {
       "country_code": "CI",
       "slug": "Cote-d-Ivoire",
       "name": "Côte d'Ivoire",
       "count": 5,
-      "path": "data/self-hosted/ci.json"
+      "path": "data/independent/ci.json"
     },
     {
       "country_code": "CK",
       "slug": "Cook-Islands",
       "name": "Cook Islands",
       "count": 1,
-      "path": "data/self-hosted/ck.json"
+      "path": "data/independent/ck.json"
     },
     {
       "country_code": "CL",
       "slug": "Chile",
       "name": "Chile",
       "count": 9,
-      "path": "data/self-hosted/cl.json"
+      "path": "data/independent/cl.json"
     },
     {
       "country_code": "CM",
       "slug": "Cameroon",
       "name": "Cameroon",
       "count": 3,
-      "path": "data/self-hosted/cm.json"
+      "path": "data/independent/cm.json"
     },
     {
       "country_code": "CN",
       "slug": "China",
       "name": "China",
       "count": 13,
-      "path": "data/self-hosted/cn.json"
+      "path": "data/independent/cn.json"
     },
     {
       "country_code": "CO",
       "slug": "Colombia",
       "name": "Colombia",
       "count": 8,
-      "path": "data/self-hosted/co.json"
+      "path": "data/independent/co.json"
     },
     {
       "country_code": "CR",
       "slug": "Costa-Rica",
       "name": "Costa Rica",
       "count": 3,
-      "path": "data/self-hosted/cr.json"
+      "path": "data/independent/cr.json"
     },
     {
       "country_code": "CU",
       "slug": "Cuba",
       "name": "Cuba",
       "count": 1,
-      "path": "data/self-hosted/cu.json"
+      "path": "data/independent/cu.json"
     },
     {
       "country_code": "CV",
       "slug": "Cabo-Verde",
       "name": "Cabo Verde",
       "count": 2,
-      "path": "data/self-hosted/cv.json"
+      "path": "data/independent/cv.json"
     },
     {
       "country_code": "CW",
       "slug": "Curacao",
       "name": "Curaçao",
       "count": 2,
-      "path": "data/self-hosted/cw.json"
+      "path": "data/independent/cw.json"
     },
     {
       "country_code": "CY",
       "slug": "Cyprus",
       "name": "Cyprus",
       "count": 3,
-      "path": "data/self-hosted/cy.json"
+      "path": "data/independent/cy.json"
     },
     {
       "country_code": "CZ",
       "slug": "Czech-Republic",
       "name": "Czech Republic",
       "count": 168,
-      "path": "data/self-hosted/cz.json"
+      "path": "data/independent/cz.json"
     },
     {
       "country_code": "DE",
       "slug": "Germany",
       "name": "Germany",
       "count": 395,
-      "path": "data/self-hosted/de.json"
+      "path": "data/independent/de.json"
     },
     {
       "country_code": "DJ",
       "slug": "Djibouti",
       "name": "Djibouti",
       "count": 1,
-      "path": "data/self-hosted/dj.json"
+      "path": "data/independent/dj.json"
     },
     {
       "country_code": "DK",
       "slug": "Denmark",
       "name": "Denmark",
       "count": 86,
-      "path": "data/self-hosted/dk.json"
+      "path": "data/independent/dk.json"
     },
     {
       "country_code": "DO",
       "slug": "Dominican-Republic",
       "name": "Dominican Republic",
       "count": 5,
-      "path": "data/self-hosted/do.json"
+      "path": "data/independent/do.json"
     },
     {
       "country_code": "DZ",
       "slug": "Algeria",
       "name": "Algeria",
       "count": 6,
-      "path": "data/self-hosted/dz.json"
+      "path": "data/independent/dz.json"
     },
     {
       "country_code": "EC",
       "slug": "Ecuador",
       "name": "Ecuador",
       "count": 7,
-      "path": "data/self-hosted/ec.json"
+      "path": "data/independent/ec.json"
     },
     {
       "country_code": "EE",
       "slug": "Estonia",
       "name": "Estonia",
       "count": 21,
-      "path": "data/self-hosted/ee.json"
+      "path": "data/independent/ee.json"
     },
     {
       "country_code": "EG",
       "slug": "Egypt",
       "name": "Egypt",
       "count": 12,
-      "path": "data/self-hosted/eg.json"
+      "path": "data/independent/eg.json"
     },
     {
       "country_code": "ES",
       "slug": "Spain",
       "name": "Spain",
       "count": 47,
-      "path": "data/self-hosted/es.json"
+      "path": "data/independent/es.json"
     },
     {
       "country_code": "ET",
       "slug": "Ethiopia",
       "name": "Ethiopia",
       "count": 3,
-      "path": "data/self-hosted/et.json"
+      "path": "data/independent/et.json"
     },
     {
       "country_code": "FI",
       "slug": "Finland",
       "name": "Finland",
       "count": 66,
-      "path": "data/self-hosted/fi.json"
+      "path": "data/independent/fi.json"
     },
     {
       "country_code": "FJ",
       "slug": "Fiji",
       "name": "Fiji",
       "count": 1,
-      "path": "data/self-hosted/fj.json"
+      "path": "data/independent/fj.json"
     },
     {
       "country_code": "FR",
       "slug": "France",
       "name": "France",
       "count": 115,
-      "path": "data/self-hosted/fr.json"
+      "path": "data/independent/fr.json"
     },
     {
       "country_code": "GB",
       "slug": "United-Kingdom",
       "name": "United Kingdom",
       "count": 151,
-      "path": "data/self-hosted/gb.json"
+      "path": "data/independent/gb.json"
     },
     {
       "country_code": "GD",
       "slug": "Grenada",
       "name": "Grenada",
       "count": 1,
-      "path": "data/self-hosted/gd.json"
+      "path": "data/independent/gd.json"
     },
     {
       "country_code": "GE",
       "slug": "Georgia",
       "name": "Georgia",
       "count": 6,
-      "path": "data/self-hosted/ge.json"
+      "path": "data/independent/ge.json"
     },
     {
       "country_code": "GH",
       "slug": "Ghana",
       "name": "Ghana",
       "count": 5,
-      "path": "data/self-hosted/gh.json"
+      "path": "data/independent/gh.json"
     },
     {
       "country_code": "GLOBAL",
       "slug": "global",
       "name": "Global & Multi-Country Programs",
       "count": 1048,
-      "path": "data/self-hosted/global.json"
+      "path": "data/independent/global.json"
     },
     {
       "country_code": "GM",
       "slug": "Gambia",
       "name": "Gambia",
       "count": 1,
-      "path": "data/self-hosted/gm.json"
+      "path": "data/independent/gm.json"
     },
     {
       "country_code": "GN",
       "slug": "Guinea",
       "name": "Guinea",
       "count": 2,
-      "path": "data/self-hosted/gn.json"
+      "path": "data/independent/gn.json"
     },
     {
       "country_code": "GR",
       "slug": "Greece",
       "name": "Greece",
       "count": 16,
-      "path": "data/self-hosted/gr.json"
+      "path": "data/independent/gr.json"
     },
     {
       "country_code": "GT",
       "slug": "Guatemala",
       "name": "Guatemala",
       "count": 1,
-      "path": "data/self-hosted/gt.json"
+      "path": "data/independent/gt.json"
     },
     {
       "country_code": "GY",
       "slug": "Guyana",
       "name": "Guyana",
       "count": 2,
-      "path": "data/self-hosted/gy.json"
+      "path": "data/independent/gy.json"
     },
     {
       "country_code": "HK",
       "slug": "Hong-Kong",
       "name": "Hong Kong",
       "count": 7,
-      "path": "data/self-hosted/hk.json"
+      "path": "data/independent/hk.json"
     },
     {
       "country_code": "HN",
       "slug": "Honduras",
       "name": "Honduras",
       "count": 1,
-      "path": "data/self-hosted/hn.json"
+      "path": "data/independent/hn.json"
     },
     {
       "country_code": "HR",
       "slug": "Croatia",
       "name": "Croatia",
       "count": 5,
-      "path": "data/self-hosted/hr.json"
+      "path": "data/independent/hr.json"
     },
     {
       "country_code": "HU",
       "slug": "Hungary",
       "name": "Hungary",
       "count": 24,
-      "path": "data/self-hosted/hu.json"
+      "path": "data/independent/hu.json"
     },
     {
       "country_code": "ID",
       "slug": "Indonesia",
       "name": "Indonesia",
       "count": 329,
-      "path": "data/self-hosted/id.json"
+      "path": "data/independent/id.json"
     },
     {
       "country_code": "IE",
       "slug": "Ireland",
       "name": "Ireland",
       "count": 4,
-      "path": "data/self-hosted/ie.json"
+      "path": "data/independent/ie.json"
     },
     {
       "country_code": "IL",
       "slug": "Israel",
       "name": "Israel",
       "count": 7,
-      "path": "data/self-hosted/il.json"
+      "path": "data/independent/il.json"
     },
     {
       "country_code": "IN",
       "slug": "India",
       "name": "India",
       "count": 112,
-      "path": "data/self-hosted/in.json"
+      "path": "data/independent/in.json"
     },
     {
       "country_code": "IQ",
       "slug": "Iraq",
       "name": "Iraq",
       "count": 7,
-      "path": "data/self-hosted/iq.json"
+      "path": "data/independent/iq.json"
     },
     {
       "country_code": "IR",
       "slug": "Iran",
       "name": "Iran",
       "count": 2,
-      "path": "data/self-hosted/ir.json"
+      "path": "data/independent/ir.json"
     },
     {
       "country_code": "IS",
       "slug": "Iceland",
       "name": "Iceland",
       "count": 5,
-      "path": "data/self-hosted/is.json"
+      "path": "data/independent/is.json"
     },
     {
       "country_code": "IT",
       "slug": "Italy",
       "name": "Italy",
       "count": 63,
-      "path": "data/self-hosted/it.json"
+      "path": "data/independent/it.json"
     },
     {
       "country_code": "JM",
       "slug": "Jamaica",
       "name": "Jamaica",
       "count": 5,
-      "path": "data/self-hosted/jm.json"
+      "path": "data/independent/jm.json"
     },
     {
       "country_code": "JO",
       "slug": "Jordan",
       "name": "Jordan",
       "count": 4,
-      "path": "data/self-hosted/jo.json"
+      "path": "data/independent/jo.json"
     },
     {
       "country_code": "JP",
       "slug": "Japan",
       "name": "Japan",
       "count": 67,
-      "path": "data/self-hosted/jp.json"
+      "path": "data/independent/jp.json"
     },
     {
       "country_code": "KE",
       "slug": "Kenya",
       "name": "Kenya",
       "count": 14,
-      "path": "data/self-hosted/ke.json"
+      "path": "data/independent/ke.json"
     },
     {
       "country_code": "KG",
       "slug": "Kyrgyzstan",
       "name": "Kyrgyzstan",
       "count": 1,
-      "path": "data/self-hosted/kg.json"
+      "path": "data/independent/kg.json"
     },
     {
       "country_code": "KH",
       "slug": "Cambodia",
       "name": "Cambodia",
       "count": 2,
-      "path": "data/self-hosted/kh.json"
+      "path": "data/independent/kh.json"
     },
     {
       "country_code": "KM",
       "slug": "Comoros",
       "name": "Comoros",
       "count": 1,
-      "path": "data/self-hosted/km.json"
+      "path": "data/independent/km.json"
     },
     {
       "country_code": "KR",
       "slug": "South-Korea",
       "name": "South Korea",
       "count": 12,
-      "path": "data/self-hosted/kr.json"
+      "path": "data/independent/kr.json"
     },
     {
       "country_code": "KW",
       "slug": "Kuwait",
       "name": "Kuwait",
       "count": 4,
-      "path": "data/self-hosted/kw.json"
+      "path": "data/independent/kw.json"
     },
     {
       "country_code": "KZ",
       "slug": "Kazakhstan",
       "name": "Kazakhstan",
       "count": 8,
-      "path": "data/self-hosted/kz.json"
+      "path": "data/independent/kz.json"
     },
     {
       "country_code": "LA",
       "slug": "Laos",
       "name": "Laos",
       "count": 1,
-      "path": "data/self-hosted/la.json"
+      "path": "data/independent/la.json"
     },
     {
       "country_code": "LB",
       "slug": "Lebanon",
       "name": "Lebanon",
       "count": 3,
-      "path": "data/self-hosted/lb.json"
+      "path": "data/independent/lb.json"
     },
     {
       "country_code": "LI",
       "slug": "Liechtenstein",
       "name": "Liechtenstein",
       "count": 1,
-      "path": "data/self-hosted/li.json"
+      "path": "data/independent/li.json"
     },
     {
       "country_code": "LK",
       "slug": "Sri-Lanka",
       "name": "Sri Lanka",
       "count": 19,
-      "path": "data/self-hosted/lk.json"
+      "path": "data/independent/lk.json"
     },
     {
       "country_code": "LR",
       "slug": "Liberia",
       "name": "Liberia",
       "count": 1,
-      "path": "data/self-hosted/lr.json"
+      "path": "data/independent/lr.json"
     },
     {
       "country_code": "LS",
       "slug": "Lesotho",
       "name": "Lesotho",
       "count": 2,
-      "path": "data/self-hosted/ls.json"
+      "path": "data/independent/ls.json"
     },
     {
       "country_code": "LT",
       "slug": "Lithuania",
       "name": "Lithuania",
       "count": 15,
-      "path": "data/self-hosted/lt.json"
+      "path": "data/independent/lt.json"
     },
     {
       "country_code": "LU",
       "slug": "Luxembourg",
       "name": "Luxembourg",
       "count": 4,
-      "path": "data/self-hosted/lu.json"
+      "path": "data/independent/lu.json"
     },
     {
       "country_code": "LV",
       "slug": "Latvia",
       "name": "Latvia",
       "count": 19,
-      "path": "data/self-hosted/lv.json"
+      "path": "data/independent/lv.json"
     },
     {
       "country_code": "LY",
       "slug": "Libya",
       "name": "Libya",
       "count": 2,
-      "path": "data/self-hosted/ly.json"
+      "path": "data/independent/ly.json"
     },
     {
       "country_code": "MA",
       "slug": "Morocco",
       "name": "Morocco",
       "count": 21,
-      "path": "data/self-hosted/ma.json"
+      "path": "data/independent/ma.json"
     },
     {
       "country_code": "MC",
       "slug": "Monaco",
       "name": "Monaco",
       "count": 1,
-      "path": "data/self-hosted/mc.json"
+      "path": "data/independent/mc.json"
     },
     {
       "country_code": "MD",
       "slug": "Moldova",
       "name": "Moldova",
       "count": 3,
-      "path": "data/self-hosted/md.json"
+      "path": "data/independent/md.json"
     },
     {
       "country_code": "ME",
       "slug": "Montenegro",
       "name": "Montenegro",
       "count": 2,
-      "path": "data/self-hosted/me.json"
+      "path": "data/independent/me.json"
     },
     {
       "country_code": "MG",
       "slug": "Madagascar",
       "name": "Madagascar",
       "count": 1,
-      "path": "data/self-hosted/mg.json"
+      "path": "data/independent/mg.json"
     },
     {
       "country_code": "MK",
       "slug": "North-Macedonia",
       "name": "North Macedonia",
       "count": 2,
-      "path": "data/self-hosted/mk.json"
+      "path": "data/independent/mk.json"
     },
     {
       "country_code": "ML",
       "slug": "Mali",
       "name": "Mali",
       "count": 1,
-      "path": "data/self-hosted/ml.json"
+      "path": "data/independent/ml.json"
     },
     {
       "country_code": "MM",
       "slug": "Myanmar",
       "name": "Myanmar",
       "count": 4,
-      "path": "data/self-hosted/mm.json"
+      "path": "data/independent/mm.json"
     },
     {
       "country_code": "MN",
       "slug": "Mongolia",
       "name": "Mongolia",
       "count": 4,
-      "path": "data/self-hosted/mn.json"
+      "path": "data/independent/mn.json"
     },
     {
       "country_code": "MO",
       "slug": "Macau",
       "name": "Macau",
       "count": 2,
-      "path": "data/self-hosted/mo.json"
+      "path": "data/independent/mo.json"
     },
     {
       "country_code": "MT",
       "slug": "Malta",
       "name": "Malta",
       "count": 3,
-      "path": "data/self-hosted/mt.json"
+      "path": "data/independent/mt.json"
     },
     {
       "country_code": "MU",
       "slug": "Mauritius",
       "name": "Mauritius",
       "count": 2,
-      "path": "data/self-hosted/mu.json"
+      "path": "data/independent/mu.json"
     },
     {
       "country_code": "MV",
       "slug": "Maldives",
       "name": "Maldives",
       "count": 3,
-      "path": "data/self-hosted/mv.json"
+      "path": "data/independent/mv.json"
     },
     {
       "country_code": "MW",
       "slug": "Malawi",
       "name": "Malawi",
       "count": 2,
-      "path": "data/self-hosted/mw.json"
+      "path": "data/independent/mw.json"
     },
     {
       "country_code": "MX",
       "slug": "Mexico",
       "name": "Mexico",
       "count": 8,
-      "path": "data/self-hosted/mx.json"
+      "path": "data/independent/mx.json"
     },
     {
       "country_code": "MY",
       "slug": "Malaysia",
       "name": "Malaysia",
       "count": 20,
-      "path": "data/self-hosted/my.json"
+      "path": "data/independent/my.json"
     },
     {
       "country_code": "MZ",
       "slug": "Mozambique",
       "name": "Mozambique",
       "count": 5,
-      "path": "data/self-hosted/mz.json"
+      "path": "data/independent/mz.json"
     },
     {
       "country_code": "NA",
       "slug": "Namibia",
       "name": "Namibia",
       "count": 3,
-      "path": "data/self-hosted/na.json"
+      "path": "data/independent/na.json"
     },
     {
       "country_code": "NG",
       "slug": "Nigeria",
       "name": "Nigeria",
       "count": 13,
-      "path": "data/self-hosted/ng.json"
+      "path": "data/independent/ng.json"
     },
     {
       "country_code": "NI",
       "slug": "Nicaragua",
       "name": "Nicaragua",
       "count": 1,
-      "path": "data/self-hosted/ni.json"
+      "path": "data/independent/ni.json"
     },
     {
       "country_code": "NL",
       "slug": "Netherlands",
       "name": "Netherlands",
       "count": 490,
-      "path": "data/self-hosted/nl.json"
+      "path": "data/independent/nl.json"
     },
     {
       "country_code": "NO",
       "slug": "Norway",
       "name": "Norway",
       "count": 153,
-      "path": "data/self-hosted/no.json"
+      "path": "data/independent/no.json"
     },
     {
       "country_code": "NP",
       "slug": "Nepal",
       "name": "Nepal",
       "count": 14,
-      "path": "data/self-hosted/np.json"
+      "path": "data/independent/np.json"
     },
     {
       "country_code": "NZ",
       "slug": "New-Zealand",
       "name": "New Zealand",
       "count": 27,
-      "path": "data/self-hosted/nz.json"
+      "path": "data/independent/nz.json"
     },
     {
       "country_code": "OM",
       "slug": "Oman",
       "name": "Oman",
       "count": 6,
-      "path": "data/self-hosted/om.json"
+      "path": "data/independent/om.json"
     },
     {
       "country_code": "PA",
       "slug": "Panama",
       "name": "Panama",
       "count": 2,
-      "path": "data/self-hosted/pa.json"
+      "path": "data/independent/pa.json"
     },
     {
       "country_code": "PE",
       "slug": "Peru",
       "name": "Peru",
       "count": 8,
-      "path": "data/self-hosted/pe.json"
+      "path": "data/independent/pe.json"
     },
     {
       "country_code": "PG",
       "slug": "Papua-New-Guinea",
       "name": "Papua New Guinea",
       "count": 2,
-      "path": "data/self-hosted/pg.json"
+      "path": "data/independent/pg.json"
     },
     {
       "country_code": "PH",
       "slug": "Philippines",
       "name": "Philippines",
       "count": 14,
-      "path": "data/self-hosted/ph.json"
+      "path": "data/independent/ph.json"
     },
     {
       "country_code": "PK",
       "slug": "Pakistan",
       "name": "Pakistan",
       "count": 10,
-      "path": "data/self-hosted/pk.json"
+      "path": "data/independent/pk.json"
     },
     {
       "country_code": "PL",
       "slug": "Poland",
       "name": "Poland",
       "count": 66,
-      "path": "data/self-hosted/pl.json"
+      "path": "data/independent/pl.json"
     },
     {
       "country_code": "PS",
       "slug": "Palestine",
       "name": "Palestine",
       "count": 2,
-      "path": "data/self-hosted/ps.json"
+      "path": "data/independent/ps.json"
     },
     {
       "country_code": "PT",
       "slug": "Portugal",
       "name": "Portugal",
       "count": 38,
-      "path": "data/self-hosted/pt.json"
+      "path": "data/independent/pt.json"
     },
     {
       "country_code": "PY",
       "slug": "Paraguay",
       "name": "Paraguay",
       "count": 3,
-      "path": "data/self-hosted/py.json"
+      "path": "data/independent/py.json"
     },
     {
       "country_code": "QA",
       "slug": "Qatar",
       "name": "Qatar",
       "count": 3,
-      "path": "data/self-hosted/qa.json"
+      "path": "data/independent/qa.json"
     },
     {
       "country_code": "RO",
       "slug": "Romania",
       "name": "Romania",
       "count": 45,
-      "path": "data/self-hosted/ro.json"
+      "path": "data/independent/ro.json"
     },
     {
       "country_code": "RS",
       "slug": "Serbia",
       "name": "Serbia",
       "count": 3,
-      "path": "data/self-hosted/rs.json"
+      "path": "data/independent/rs.json"
     },
     {
       "country_code": "RU",
       "slug": "Russia",
       "name": "Russia",
       "count": 32,
-      "path": "data/self-hosted/ru.json"
+      "path": "data/independent/ru.json"
     },
     {
       "country_code": "RW",
       "slug": "Rwanda",
       "name": "Rwanda",
       "count": 3,
-      "path": "data/self-hosted/rw.json"
+      "path": "data/independent/rw.json"
     },
     {
       "country_code": "SA",
       "slug": "Saudi-Arabia",
       "name": "Saudi Arabia",
       "count": 21,
-      "path": "data/self-hosted/sa.json"
+      "path": "data/independent/sa.json"
     },
     {
       "country_code": "SB",
       "slug": "Solomon-Islands",
       "name": "Solomon Islands",
       "count": 1,
-      "path": "data/self-hosted/sb.json"
+      "path": "data/independent/sb.json"
     },
     {
       "country_code": "SC",
       "slug": "Seychelles",
       "name": "Seychelles",
       "count": 1,
-      "path": "data/self-hosted/sc.json"
+      "path": "data/independent/sc.json"
     },
     {
       "country_code": "SD",
       "slug": "Sudan",
       "name": "Sudan",
       "count": 5,
-      "path": "data/self-hosted/sd.json"
+      "path": "data/independent/sd.json"
     },
     {
       "country_code": "SE",
       "slug": "Sweden",
       "name": "Sweden",
       "count": 213,
-      "path": "data/self-hosted/se.json"
+      "path": "data/independent/se.json"
     },
     {
       "country_code": "SG",
       "slug": "Singapore",
       "name": "Singapore",
       "count": 18,
-      "path": "data/self-hosted/sg.json"
+      "path": "data/independent/sg.json"
     },
     {
       "country_code": "SI",
       "slug": "Slovenia",
       "name": "Slovenia",
       "count": 13,
-      "path": "data/self-hosted/si.json"
+      "path": "data/independent/si.json"
     },
     {
       "country_code": "SK",
       "slug": "Slovakia",
       "name": "Slovakia",
       "count": 20,
-      "path": "data/self-hosted/sk.json"
+      "path": "data/independent/sk.json"
     },
     {
       "country_code": "SL",
       "slug": "Sierra-Leone",
       "name": "Sierra Leone",
       "count": 2,
-      "path": "data/self-hosted/sl.json"
+      "path": "data/independent/sl.json"
     },
     {
       "country_code": "SN",
       "slug": "Senegal",
       "name": "Senegal",
       "count": 7,
-      "path": "data/self-hosted/sn.json"
+      "path": "data/independent/sn.json"
     },
     {
       "country_code": "SO",
       "slug": "Somalia",
       "name": "Somalia",
       "count": 1,
-      "path": "data/self-hosted/so.json"
+      "path": "data/independent/so.json"
     },
     {
       "country_code": "SR",
       "slug": "Suriname",
       "name": "Suriname",
       "count": 1,
-      "path": "data/self-hosted/sr.json"
+      "path": "data/independent/sr.json"
     },
     {
       "country_code": "SS",
       "slug": "South-Sudan",
       "name": "South Sudan",
       "count": 2,
-      "path": "data/self-hosted/ss.json"
+      "path": "data/independent/ss.json"
     },
     {
       "country_code": "SV",
       "slug": "El-Salvador",
       "name": "El Salvador",
       "count": 1,
-      "path": "data/self-hosted/sv.json"
+      "path": "data/independent/sv.json"
     },
     {
       "country_code": "SY",
       "slug": "Syria",
       "name": "Syria",
       "count": 2,
-      "path": "data/self-hosted/sy.json"
+      "path": "data/independent/sy.json"
     },
     {
       "country_code": "SZ",
       "slug": "Eswatini",
       "name": "Eswatini",
       "count": 1,
-      "path": "data/self-hosted/sz.json"
+      "path": "data/independent/sz.json"
     },
     {
       "country_code": "TD",
       "slug": "Chad",
       "name": "Chad",
       "count": 1,
-      "path": "data/self-hosted/td.json"
+      "path": "data/independent/td.json"
     },
     {
       "country_code": "TG",
       "slug": "Togo",
       "name": "Togo",
       "count": 2,
-      "path": "data/self-hosted/tg.json"
+      "path": "data/independent/tg.json"
     },
     {
       "country_code": "TH",
       "slug": "Thailand",
       "name": "Thailand",
       "count": 21,
-      "path": "data/self-hosted/th.json"
+      "path": "data/independent/th.json"
     },
     {
       "country_code": "TJ",
       "slug": "Tajikistan",
       "name": "Tajikistan",
       "count": 1,
-      "path": "data/self-hosted/tj.json"
+      "path": "data/independent/tj.json"
     },
     {
       "country_code": "TL",
       "slug": "Timor-Leste",
       "name": "Timor-Leste",
       "count": 1,
-      "path": "data/self-hosted/tl.json"
+      "path": "data/independent/tl.json"
     },
     {
       "country_code": "TN",
       "slug": "Tunisia",
       "name": "Tunisia",
       "count": 14,
-      "path": "data/self-hosted/tn.json"
+      "path": "data/independent/tn.json"
     },
     {
       "country_code": "TO",
       "slug": "Tonga",
       "name": "Tonga",
       "count": 1,
-      "path": "data/self-hosted/to.json"
+      "path": "data/independent/to.json"
     },
     {
       "country_code": "TR",
       "slug": "Turkey",
       "name": "Turkey",
       "count": 36,
-      "path": "data/self-hosted/tr.json"
+      "path": "data/independent/tr.json"
     },
     {
       "country_code": "TT",
       "slug": "Trinidad-and-Tobago",
       "name": "Trinidad and Tobago",
       "count": 1,
-      "path": "data/self-hosted/tt.json"
+      "path": "data/independent/tt.json"
     },
     {
       "country_code": "TW",
       "slug": "Taiwan",
       "name": "Taiwan",
       "count": 19,
-      "path": "data/self-hosted/tw.json"
+      "path": "data/independent/tw.json"
     },
     {
       "country_code": "TZ",
       "slug": "Tanzania",
       "name": "Tanzania",
       "count": 4,
-      "path": "data/self-hosted/tz.json"
+      "path": "data/independent/tz.json"
     },
     {
       "country_code": "UA",
       "slug": "Ukraine",
       "name": "Ukraine",
       "count": 55,
-      "path": "data/self-hosted/ua.json"
+      "path": "data/independent/ua.json"
     },
     {
       "country_code": "UG",
       "slug": "Uganda",
       "name": "Uganda",
       "count": 6,
-      "path": "data/self-hosted/ug.json"
+      "path": "data/independent/ug.json"
     },
     {
       "country_code": "US",
       "slug": "United-States",
       "name": "United States",
       "count": 446,
-      "path": "data/self-hosted/us.json"
+      "path": "data/independent/us.json"
     },
     {
       "country_code": "UY",
       "slug": "Uruguay",
       "name": "Uruguay",
       "count": 7,
-      "path": "data/self-hosted/uy.json"
+      "path": "data/independent/uy.json"
     },
     {
       "country_code": "UZ",
       "slug": "Uzbekistan",
       "name": "Uzbekistan",
       "count": 12,
-      "path": "data/self-hosted/uz.json"
+      "path": "data/independent/uz.json"
     },
     {
       "country_code": "VE",
       "slug": "Venezuela",
       "name": "Venezuela",
       "count": 2,
-      "path": "data/self-hosted/ve.json"
+      "path": "data/independent/ve.json"
     },
     {
       "country_code": "VN",
       "slug": "Vietnam",
       "name": "Vietnam",
       "count": 13,
-      "path": "data/self-hosted/vn.json"
+      "path": "data/independent/vn.json"
     },
     {
       "country_code": "VU",
       "slug": "Vanuatu",
       "name": "Vanuatu",
       "count": 1,
-      "path": "data/self-hosted/vu.json"
+      "path": "data/independent/vu.json"
     },
     {
       "country_code": "WS",
       "slug": "Samoa",
       "name": "Samoa",
       "count": 1,
-      "path": "data/self-hosted/ws.json"
+      "path": "data/independent/ws.json"
     },
     {
       "country_code": "YE",
       "slug": "Yemen",
       "name": "Yemen",
       "count": 1,
-      "path": "data/self-hosted/ye.json"
+      "path": "data/independent/ye.json"
     },
     {
       "country_code": "ZA",
       "slug": "South-Africa",
       "name": "South Africa",
       "count": 25,
-      "path": "data/self-hosted/za.json"
+      "path": "data/independent/za.json"
     },
     {
       "country_code": "ZM",
       "slug": "Zambia",
       "name": "Zambia",
       "count": 2,
-      "path": "data/self-hosted/zm.json"
+      "path": "data/independent/zm.json"
     },
     {
       "country_code": "ZW",
       "slug": "Zimbabwe",
       "name": "Zimbabwe",
       "count": 3,
-      "path": "data/self-hosted/zw.json"
+      "path": "data/independent/zw.json"
     }
   ],
   "stats": {
@@ -1378,8 +1378,8 @@
     "do_not_test_total": 79,
     "by_source_kind": {
       "external": 5583,
-      "hosted": 1840,
-      "self_hosted": 5729
+      "independent": 5729,
+      "platform": 1840
     },
     "by_platform": {
       "bugbase": 20,
@@ -1389,7 +1389,7 @@
       "gobugfree": 29,
       "hackenproof": 192,
       "hackerone-external": 5583,
-      "hackerone-hosted": 590,
+      "hackerone-platform": 590,
       "immunefi": 150,
       "intigriti": 124,
       "issuehunt": 26,
@@ -1589,8 +1589,8 @@
     "by_program_type": {
       "active": 2472,
       "external": 5583,
-      "hosted": 1840,
-      "passive": 3257
+      "passive": 3257,
+      "platform": 1840
     },
     "by_reward": {
       "bounty": 1135,
@@ -1608,5 +1608,5 @@
       "unknown": 9770
     }
   },
-  "generated_at": "2027-01-01T17:32:36Z"
+  "generated_at": "2027-01-02T12:04:43Z"
 }

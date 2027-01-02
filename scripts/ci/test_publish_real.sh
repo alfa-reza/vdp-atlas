@@ -157,7 +157,7 @@ git clone -q --branch main "$atlas" "$root/fresh"
 test "$(git -C "$atlas" rev-parse "$weekly:README-id.md")" = "$(git -C "$atlas" rev-parse "$human:README-id.md")"
 test "$(git -C "$atlas" rev-parse "$staged:README-id.md")" = "$(git -C "$atlas" rev-parse "$human:README-id.md")"
 test ! -e "$root/fresh/locales"
-test ! -e "$root/fresh/directory/self-hosted/id"
+test ! -e "$root/fresh/directory/independent/id"
 test ! -e "$root/fresh/directory/do-not-test-id.md"
 for readme in README.md README-id.md; do
   grep -q 'https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/directory/platforms' "$root/fresh/$readme"

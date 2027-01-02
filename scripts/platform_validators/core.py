@@ -34,8 +34,8 @@ COMPACT_REQUIRED = [
     "scope_out_count", "submission_state", "managed",
 ]
 COMPACT_ALLOWED = set(COMPACT_REQUIRED) | {"policy_url", "disclosure_url", "contact_email"}
-HOSTED_REQUIRED = COMPACT_REQUIRED + ["platform_data"]
-HOSTED_ALLOWED = set(HOSTED_REQUIRED)
+PLATFORM_REQUIRED = COMPACT_REQUIRED + ["platform_data"]
+PLATFORM_ALLOWED = set(PLATFORM_REQUIRED)
 EXTERNAL_REQUIRED = [
     "id", "platform", "name", "program_url", "website",
     "country_code", "country_basis", "org_type", "platform_data",
@@ -429,7 +429,7 @@ def validate_platforms(data_dir: pathlib.Path) -> list:
         elif is_external_per_platform:
             required_keys, allowed_keys = EXTERNAL_REQUIRED, EXTERNAL_ALLOWED
         else:
-            required_keys, allowed_keys = HOSTED_REQUIRED, HOSTED_ALLOWED
+            required_keys, allowed_keys = PLATFORM_REQUIRED, PLATFORM_ALLOWED
         plat_progs: dict = {}
         platform_meta[platform] = {
             "schema_version": schema_version,

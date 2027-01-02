@@ -2,7 +2,7 @@
 """Shared dataset loaders/normalisation helpers for VDP Atlas generators.
 
 Raw JSON on disk is never mutated. This module is the single place that knows
-where each dataset lives and how platform files split into hosted listings
+where each dataset lives and how platform files split into platform-program listings
 vs. external directory references.
 """
 from __future__ import annotations
@@ -17,7 +17,7 @@ if _SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, _SCRIPTS_DIR)
 
 PLATFORM_NAMES = {
-    "hackerone-hosted": "HackerOne (Hosted)",
+    "hackerone-platform": "HackerOne (Platform)",
     "hackerone-external": "HackerOne (External Directory)",
     "bugcrowd": "Bugcrowd",
     "intigriti": "Intigriti",
@@ -66,10 +66,10 @@ def present_list(values) -> list:
     return [v for v in values if not is_uninformative(v)]
 
 
-def load_self_hosted(root: pathlib.Path) -> list[dict]:
+def load_independent(root: pathlib.Path) -> list[dict]:
     root = pathlib.Path(root)
     out: list[dict] = []
-    for pfile in sorted((root / "data" / "self-hosted").glob("*.json")):
+    for pfile in sorted((root / "data" / "independent").glob("*.json")):
         out.extend(json.loads(pfile.read_text(encoding="utf-8")))
     return out
 
@@ -86,7 +86,7 @@ def load_do_not_test(root: pathlib.Path) -> list[dict]:
 
 def load_dataset(root: pathlib.Path) -> tuple[list[dict], list[dict], list[dict]]:
     """Load the canonical dataset without transforming records."""
-    return load_self_hosted(root), load_countries(root), load_do_not_test(root)
+    return load_independent(root), load_countries(root), load_do_not_test(root)
 
 
 def load_platform_docs(root: pathlib.Path) -> list[dict]:
@@ -103,7 +103,7 @@ def load_platform_docs(root: pathlib.Path) -> list[dict]:
         docs.append({
             "stem": pfile.stem,
             "name": PLATFORM_NAMES.get(pfile.stem, pfile.stem),
-            "kind": "external" if pfile.stem in EXTERNAL_PLATFORMS else "hosted",
+            "kind": "external" if pfile.stem in EXTERNAL_PLATFORMS else "platform",
             "schema_version": doc.get("schema_version", 1),
             "synced_at": doc.get("synced_at", ""),
             "entries": entries,

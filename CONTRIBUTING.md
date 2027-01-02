@@ -33,6 +33,12 @@ If in doubt, choose `unknown`; never guess.
 
 **We cannot accept:** rumors or unverified claims · private/invite-only programs without a public policy page · programs that exist only on a bug-bounty platform · default vendor `security.txt` files on client domains · bulk submissions without live source quotes.
 
+## Program classification
+
+- **Independent Programs** are published and run by the organisation itself, whatever form it uses for report intake. They are hand-verified and live in `data/independent/`. An organisation-owned policy that uses a platform solely for report intake remains independent; record that route with the `portal` channel.
+- **Platform Programs** are officially listed and operated through a third-party bug bounty or disclosure platform, which holds the official program listing, scope, and submission workflow. The platform does not necessarily manage triage. They are synced automatically into `data/platforms/` and are not accepted as independent entries.
+- **External References** are unverified links collected from an external directory. They are kept distinct from both datasets above and are never promoted to platform programs merely because they were scraped from a platform directory.
+
 ## Correct an existing entry
 
 Open the [correction form](https://github.com/alfa-reza/vdp-atlas/issues/new?template=correction.md) with the current value, the updated value, the official source, the date checked, and a direct quote or evidence.
@@ -40,7 +46,7 @@ Open the [correction form](https://github.com/alfa-reza/vdp-atlas/issues/new?tem
 ## Submit a pull request
 
 1. Fork and branch.
-2. Edit only `data/self-hosted/<country>.json` (e.g. `nl.json`, `global.json`) or `data/do-not-test.json`; regenerate `data/manifest.json` with the build when the data changes. For do-not-test domains, add only verified lowercase hostnames; use an empty array for unknown domains rather than infer them from a third-party source URL.
+2. Edit only `data/independent/<country>.json` (e.g. `nl.json`, `global.json`) or `data/do-not-test.json`; regenerate `data/manifest.json` with the build when the data changes. For do-not-test domains, add only verified lowercase hostnames; use an empty array for unknown domains rather than infer them from a third-party source URL.
 3. Validate locally (below), run the builder, and commit generated pages together with the source changes before opening the PR. Rebase on current `main` and regenerate if CI reports stale output. Never edit generated output by hand.
 
 **One rule to know before you start:** the `portal` channel only *labels* the reporting route. It never makes a platform URL acceptable. If reports go through HackerOne etc. but the policy page is organisation-owned, record `portal`, yet every URL field, `domains[]`, and the contact-email domain must still be the organisation's own, never a platform host.
@@ -98,7 +104,7 @@ python3 scripts/build.py .
 <details>
 <summary><strong>Field values</strong></summary>
 
-Authoritative list: [`schema/self-hosted.schema.json`](schema/self-hosted.schema.json) (`validate.py` loads its enums from there and applies its own checks).
+Authoritative list: [`schema/independent.schema.json`](schema/independent.schema.json) (`validate.py` loads its enums from there and applies its own checks).
 
 - `category`: `national_government` · `subnational_government` · `company` · `university` · `open_source`
 - `program_type`: `active` · `passive`
@@ -128,7 +134,7 @@ The failures reviewers see most often:
 <details>
 <summary><strong>Dataset export (optional)</strong></summary>
 
-Use `python3 scripts/export.py --format all` to write English-only JSON, SQLite, CSV, JSONL and `domains.txt` to `dist/` (gitignored). Use `--source hosted|external|all` for platform-hosted listings or external references; the default is self-hosted. Platform and external records are never exported as active targets. See [export documentation](data/README.md).
+Use `python3 scripts/export.py --format all` to write English-only JSON, SQLite, CSV, JSONL and `domains.txt` to `dist/` (gitignored). Use `--source platform|external|all` for platform listings or external references; the default is independent. Platform and external records are never exported as active targets. See [export documentation](data/README.md).
 
 </details>
 
@@ -138,7 +144,7 @@ Please don't edit `data/platforms/*.json` here. Those listings stay synced from 
 
 ## Technical reference
 
-- Schema: [`schema/self-hosted.schema.json`](schema/self-hosted.schema.json) · [`schema/platforms/README.md`](schema/platforms/README.md)
+- Schema: [`schema/independent.schema.json`](schema/independent.schema.json) · [`schema/platforms/README.md`](schema/platforms/README.md)
 - Validators: [`scripts/validate.py`](scripts/validate.py) · [`scripts/validate_platforms.py`](scripts/validate_platforms.py)
 - Platform hosts: [`scripts/platforms.py`](scripts/platforms.py)
 - Countries: [`data/countries.json`](data/countries.json)

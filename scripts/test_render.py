@@ -24,7 +24,7 @@ class TestRenderPanels(unittest.TestCase):
         self.assertEqual(out.count("<details>"), 1)
         self.assertEqual(out.count("</details>"), 1)
 
-    def test_self_entry_canonical_fields_and_separate_urls(self) -> None:
+    def test_independent_entry_canonical_fields_and_separate_urls(self) -> None:
         prog = {
             "id": "id-example",
             "name": "Example Corp <Lab> & Co",
@@ -51,7 +51,7 @@ class TestRenderPanels(unittest.TestCase):
             "source": "vdp-atlas",
             "notes": "Response in 5 days.",
         }
-        en = render.render_self_entry(prog, "Indonesia", False)
+        en = render.render_independent_entry(prog, "Indonesia", False)
 
         self._assert_panel_structure(en)
 
@@ -65,7 +65,7 @@ class TestRenderPanels(unittest.TestCase):
         # Summary carries provenance + escaped HTML + English text labels.
         en_summary = en.splitlines()[1]
         self.assertIn("Example Corp &lt;Lab&gt; &amp; Co", en_summary)
-        self.assertIn("self-hosted", en_summary)
+        self.assertIn("independent", en_summary)
         self.assertIn("active", en_summary)
         self.assertIn("Paid bounty", en_summary)
         self.assertIn("restricted", en_summary)
@@ -73,7 +73,7 @@ class TestRenderPanels(unittest.TestCase):
         self.assertIn("NDA required", en)
         self.assertIn("Response in 5 days.", en)
 
-    def test_self_entry_passive_tag(self) -> None:
+    def test_independent_entry_passive_tag(self) -> None:
         prog = {
             "id": "id-csirt",
             "name": "Example CSIRT",
@@ -88,12 +88,12 @@ class TestRenderPanels(unittest.TestCase):
             "source": "vdp-atlas",
             "notes": "",
         }
-        en = render.render_self_entry(prog, "Indonesia", False)
-        self.assertIn(" · self-hosted · passive</summary>", en)
+        en = render.render_independent_entry(prog, "Indonesia", False)
+        self.assertIn(" · independent · passive</summary>", en)
 
-    def test_hosted_entry_tables_scope_humanize_and_omit_noise(self) -> None:
+    def test_platform_entry_tables_scope_humanize_and_omit_noise(self) -> None:
         entry = {
-            "id": "h1-hosted-1080",
+            "id": "h1-platform-1080",
             "name": "Airbnb & Hosts",
             "program_url": "https://hackerone.com/airbnb",
             "website": "https://www.airbnb.com",
@@ -149,10 +149,10 @@ class TestRenderPanels(unittest.TestCase):
             ],
             "out_of_scope": [],
         }
-        out = render.render_hosted_entry(
+        out = render.render_platform_entry(
             entry,
             scope_data=scope,
-            scope_sidecar_link="../../data/platforms/scopes/hackerone-hosted.json",
+            scope_sidecar_link="../../data/platforms/scopes/hackerone-platform.json",
         )
         self._assert_panel_structure(out)
         summary = out.splitlines()[1]
@@ -181,8 +181,8 @@ class TestRenderPanels(unittest.TestCase):
         self.assertIn("- Launch date: 2024-07-30", out)
         self.assertIn("id: 1530", out)
         self.assertNotIn("id: 1,530", out)
-        self.assertIn('key `scopes["h1-hosted-1080"]`', out)
-        self.assertIn("[platform-wide JSON snapshot](../../data/platforms/scopes/hackerone-hosted.json)", out)
+        self.assertIn('key `scopes["h1-platform-1080"]`', out)
+        self.assertIn("[platform-wide JSON snapshot](../../data/platforms/scopes/hackerone-platform.json)", out)
 
         # Unknown safe harbor and omitted/volatile/dead keys are not printed.
         for omitted in (
@@ -197,7 +197,7 @@ class TestRenderPanels(unittest.TestCase):
         ):
             self.assertNotIn(omitted, out)
 
-    def test_hosted_entry_missing_and_mismatched_sidecar(self) -> None:
+    def test_platform_entry_missing_and_mismatched_sidecar(self) -> None:
         base = {
             "id": "bb-test",
             "name": "TestProg",
@@ -206,14 +206,14 @@ class TestRenderPanels(unittest.TestCase):
             "scope_out_count": 1,
             "submission_state": "open",
         }
-        missing = render.render_hosted_entry(
+        missing = render.render_platform_entry(
             base,
             scope_data=None,
             scope_sidecar_link="../../data/platforms/scopes/bb.json",
         )
         self.assertIn('no snapshot record for key `scopes["bb-test"]`', missing)
 
-        mismatched = render.render_hosted_entry(
+        mismatched = render.render_platform_entry(
             base,
             scope_data={"in_scope": [{"target": "a", "type": "url"}], "out_of_scope": []},
             scope_sidecar_link="../../data/platforms/scopes/bb.json",
@@ -363,31 +363,31 @@ class TestAlphaIndexAndBuilder(unittest.TestCase):
                     "notes": "",
                 },
             ]
-            orig_threshold = build.SELF_SPLIT_THRESHOLD
+            orig_threshold = build.INDEPENDENT_SPLIT_THRESHOLD
             try:
-                build.SELF_SPLIT_THRESHOLD = 1
+                build.INDEPENDENT_SPLIT_THRESHOLD = 1
                 build.build_directory(root, programs, countries, dnt)
             finally:
-                build.SELF_SPLIT_THRESHOLD = orig_threshold
+                build.INDEPENDENT_SPLIT_THRESHOLD = orig_threshold
 
-            en_id_md = (root / "directory/self-hosted/en/Indonesia.md").read_text(encoding="utf-8")
+            en_id_md = (root / "directory/independent/en/Indonesia.md").read_text(encoding="utf-8")
             self.assertEqual(en_id_md.splitlines()[0], "# Indonesia")
-            self.assertFalse((root / "directory/self-hosted/id").exists())
+            self.assertFalse((root / "directory/independent/id").exists())
             self.assertFalse((root / "directory/do-not-test-id.md").exists())
 
-            en_glob = (root / "directory/self-hosted/en/global.md").read_text(encoding="utf-8")
+            en_glob = (root / "directory/independent/en/global.md").read_text(encoding="utf-8")
             self.assertEqual(en_glob.splitlines()[0], "# Global & Multi-Country Programs")
             self.assertIn("| Bucket | Total | Active | Passive |", en_glob)
             self.assertIn("| [A](global-a.md) | 2 | 1 | 1 |", en_glob)
             self.assertIn("| [#](global-other.md) | 1 | 1 | 0 |", en_glob)
 
-            en_glob_a = (root / "directory/self-hosted/en/global-a.md").read_text(encoding="utf-8")
+            en_glob_a = (root / "directory/independent/en/global-a.md").read_text(encoding="utf-8")
             self.assertEqual(en_glob_a.splitlines()[0], "# Global & Multi-Country Programs: A (2)")
             # Category shortcuts restored on multi-category letter page.
             self.assertIn("[Companies & platforms (1)](#companies--platforms-1)", en_glob_a)
             self.assertIn("[Open-source & infrastructure (1)](#open-source--infrastructure-1)", en_glob_a)
 
-            en_glob_other = (root / "directory/self-hosted/en/global-other.md").read_text(encoding="utf-8")
+            en_glob_other = (root / "directory/independent/en/global-other.md").read_text(encoding="utf-8")
             self.assertEqual(en_glob_other.splitlines()[0], "# Global & Multi-Country Programs: # (1)")
 
 

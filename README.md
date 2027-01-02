@@ -15,13 +15,13 @@ An open dataset of vulnerability disclosure programs, bug bounties, and security
 
 | Dataset | Records |
 |---|---:|
-| Self-hosted active programs | 2,472 |
+| Independent active programs | 2,472 |
 | Passive reporting channels | 3,257 |
-| Platform-hosted programs | 1,840 |
+| Platform programs | 1,840 |
 | External references | 5,583 |
 | **Total** | **13,152** |
 
-[Browse by Country](directory/self-hosted/en/README.md) · [Global Programs](directory/self-hosted/en/global.md) · [Hosted Platforms](directory/platforms/README.md) · [External References](directory/platforms/README.md#external-directories-unverified-references)
+[Browse by Country](directory/independent/en/README.md) · [Global Programs](directory/independent/en/global.md) · [Platform Programs](directory/platforms/README.md) · [External References](directory/platforms/README.md#external-directories-unverified-references)
 
 Counts represent records, not unique organizations or authorized testing targets. Passive channels and external references do not grant testing authorization.
 

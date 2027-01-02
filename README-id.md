@@ -11,7 +11,7 @@ Dataset terbuka program pengungkapan kerentanan (VDP), bug bounty, dan kanal pel
 
 Data dan halaman direktori tersedia dalam bahasa Inggris:
 
-- [Indeks Negara](directory/self-hosted/en/README.md) · [Program Global](directory/self-hosted/en/global.md)
+- [Indeks Negara](directory/independent/en/README.md) · [Program Global](directory/independent/en/global.md)
 - [Program Platform](directory/platforms/README.md) · [Referensi Eksternal](directory/platforms/README.md#external-directories-unverified-references)
 
 Lihat [README utama](README.md#browse-directory) untuk jumlah record terkini. Angka menunjukkan jumlah record, bukan organisasi unik atau target pengujian yang diizinkan. Kanal pasif dan referensi eksternal tidak memberikan izin pengujian.

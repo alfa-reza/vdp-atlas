@@ -3,7 +3,7 @@
 [Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md)
 
 > [!NOTE]
-> **1 public programs** synced from RedStorm (last synced `2026-12-30`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Safe harbor is omitted when unknown. Hosted listings are not counted as hand-verified self-hosted programs.
+> **1 public programs** synced from RedStorm (last synced `2026-12-30`). Entries are automated scraper listings for initial discovery only; verify live scope, rewards, eligibility, and safe harbor directly on the platform before testing. Safe harbor is omitted when unknown. Platform listings are not counted as hand-verified independent programs.
 
 <details>
 <summary><strong>Bug Bounty RedStorm Web Application</strong> · open · bounty 0-2,000,000 IDR · scope 1 in / 0 out</summary>

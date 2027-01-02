@@ -12,5 +12,5 @@
 # data/README.md, README-id.md, GUIDE-id.md, ...) is intentionally not matched.
 /README.md linguist-generated=true
 directory/*.md linguist-generated=true
-directory/self-hosted/*/*.md linguist-generated=true
+directory/independent/*/*.md linguist-generated=true
 directory/platforms/*.md linguist-generated=true

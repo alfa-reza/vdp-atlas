@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Shared collapsible-panel Markdown renderer for every VDP Atlas dataset.
 
-Every entry (self-hosted, hosted platform, external reference) renders as a
+Every entry (independent program, platform program, external reference) renders as a
 GitHub-compatible ``<details><summary>`` panel: the summary line carries the
 scanning essentials as plain text (never icon-only), and the body exposes the
 full stored record with blank lines around the Markdown list so GitHub renders
@@ -80,7 +80,7 @@ PANEL_LABELS = {
     'summary_safe_harbor': 'safe harbor: {state}',
     'organization_url': 'Organization homepage',
     'program_url': 'Program',
-    'provenance': 'self-hosted',
+    'provenance': 'independent',
 }
 
 def _restriction_text(p: dict) -> str:
@@ -468,7 +468,7 @@ def _fmt_scope_summary(sc_in: Any, sc_out: Any, in_bd: str = "", out_bd: str = "
     return " / ".join(bits)
 
 
-def primary_self_link(p: dict) -> str:
+def primary_independent_link(p: dict) -> str:
     """Derive the headline link from the stored URL roles.
 
     Prefer the live policy, then a separate program landing page, then the
@@ -486,8 +486,8 @@ def primary_self_link(p: dict) -> str:
     return present_str(p.get("organization_url"))
 
 
-def render_self_entry(p: dict, country_en: str, is_global: bool) -> str:
-    """Collapsible panel for a hand-verified self-hosted entry."""
+def render_independent_entry(p: dict, country_en: str, is_global: bool) -> str:
+    """Collapsible panel for a hand-verified independent entry."""
     L = PANEL_LABELS.__getitem__
 
     dname = clean_display_name(p["name"], country_en, is_global)
@@ -516,7 +516,7 @@ def render_self_entry(p: dict, country_en: str, is_global: bool) -> str:
 
     body: list[str] = []
     links: list[str] = []
-    # 1. Links first, ordered by the same roles as primary_self_link.
+    # 1. Links first, ordered by the same roles as primary_independent_link.
     # The summary remains a plain disclosure control, not a nested hyperlink.
     for field in ("policy_url", "program_url", "contact_url", "securitytxt_url",
                   "contact_email", "organization_url", "pgp_key_url", "hall_of_fame_url"):
@@ -582,13 +582,13 @@ def render_self_entry(p: dict, country_en: str, is_global: bool) -> str:
     return _fmt_panel(summary, body)
 
 
-def render_hosted_entry(
+def render_platform_entry(
     e: dict,
     *,
     scope_data: dict[str, Any] | None = None,
     scope_sidecar_link: str = "",
 ) -> str:
-    """Collapsible panel for a hosted platform listing (English)."""
+    """Collapsible panel for a platform-program listing (English)."""
     name = str(e.get("name", "")).strip()
     pid = present_str(e.get("id"))
     state = present_str(e.get("submission_state"))

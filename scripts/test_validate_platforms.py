@@ -33,17 +33,17 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
         ],
     )
 
-    # Per-platform: hackerone-hosted + sidecar
+    # Per-platform: hackerone-platform + sidecar
     _write_json(
-        data_dir / "platforms" / "hackerone-hosted.json",
+        data_dir / "platforms" / "hackerone-platform.json",
         {
             "schema_version": 2,
-            "platform": "hackerone-hosted",
+            "platform": "hackerone-platform",
             "synced_at": "2026-12-28",
             "programs": [
                 {
-                    "id": "h1-hosted-13",
-                    "platform": "hackerone-hosted",
+                    "id": "h1-platform-13",
+                    "platform": "hackerone-platform",
                     "name": "Security",
                     "program_url": "https://hackerone.com/security",
                     "website": "https://hackerone.com",
@@ -72,13 +72,13 @@ def _build_valid_fixture_tree(data_dir: pathlib.Path) -> None:
         },
     )
     _write_json(
-        data_dir / "platforms" / "scopes" / "hackerone-hosted.json",
+        data_dir / "platforms" / "scopes" / "hackerone-platform.json",
         {
             "schema_version": 2,
-            "platform": "hackerone-hosted",
+            "platform": "hackerone-platform",
             "synced_at": "2026-12-28",
             "scopes": {
-                "h1-hosted-13": {
+                "h1-platform-13": {
                     "in_scope": [{"target": "hackerone.com", "type": "url", "eligible_for_bounty": True}],
                     "out_of_scope": [{"target": "blog.hackerone.com", "type": "url", "eligible_for_bounty": False}],
                 }
@@ -1611,14 +1611,14 @@ class TestValidatePlatforms(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             data_dir = pathlib.Path(tmp) / "data"
             _build_valid_fixture_tree(data_dir)
-            sidecar_path = data_dir / "platforms" / "scopes" / "hackerone-hosted.json"
+            sidecar_path = data_dir / "platforms" / "scopes" / "hackerone-platform.json"
             doc = json.loads(sidecar_path.read_text(encoding="utf-8"))
-            doc["scopes"]["h1-hosted-13"]["in_scope"] = []
+            doc["scopes"]["h1-platform-13"]["in_scope"] = []
             _write_json(sidecar_path, doc)
             errs = vp.validate_platforms(data_dir)
             self.assertTrue(any("in_scope length 0 != scope_in_count 1" in e for e in errs), errs)
 
-    def test_external_record_with_hosted_only_field_rejected(self) -> None:
+    def test_external_record_with_platform_only_field_rejected(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             data_dir = pathlib.Path(tmp) / "data"
             _build_valid_fixture_tree(data_dir)
@@ -1690,11 +1690,11 @@ class TestValidatePlatforms(unittest.TestCase):
         defs = core["$defs"]
         # Ensure no unused dead defs remain in core.schema.json
         self.assertEqual(
-            {"platform_enum", "synced_at", "url", "nullable_url", "hosted_core", "external_core"},
+            {"platform_enum", "synced_at", "url", "nullable_url", "platform_core", "external_core"},
             set(defs.keys()),
         )
-        self.assertEqual(set(vp.HOSTED_REQUIRED), set(defs["hosted_core"]["required"]))
-        self.assertEqual(set(vp.HOSTED_ALLOWED), set(defs["hosted_core"]["properties"].keys()))
+        self.assertEqual(set(vp.PLATFORM_REQUIRED), set(defs["platform_core"]["required"]))
+        self.assertEqual(set(vp.PLATFORM_ALLOWED), set(defs["platform_core"]["properties"].keys()))
         self.assertEqual(set(vp.EXTERNAL_REQUIRED), set(defs["external_core"]["required"]))
         self.assertEqual(set(vp.EXTERNAL_ALLOWED), set(defs["external_core"]["properties"].keys()))
 
@@ -1720,9 +1720,9 @@ class TestValidatePlatforms(unittest.TestCase):
 
         # Scope sidecar schema platform enum and asset defs must match validator rules
         scopes_schema = json.loads((schema_dir / "scopes.schema.json").read_text(encoding="utf-8"))
-        hosted_per_platform = vp.PER_PLATFORM_PLATFORMS - vp.EXTERNAL_PLATFORMS
+        non_external_per_platform = vp.PER_PLATFORM_PLATFORMS - vp.EXTERNAL_PLATFORMS
         self.assertEqual([2, 3], scopes_schema["properties"]["schema_version"]["enum"])
-        self.assertEqual(hosted_per_platform, set(scopes_schema["properties"]["platform"]["enum"]))
+        self.assertEqual(non_external_per_platform, set(scopes_schema["properties"]["platform"]["enum"]))
         sdefs = scopes_schema["$defs"]
 
         # Verify key regex patterns stay aligned with validate_platforms.py
@@ -1872,7 +1872,7 @@ class TestValidatePlatforms(unittest.TestCase):
                 )
             },
         }
-        check_nested("hackerone-hosted", ("bounty_table",), h1_tier_nums)
+        check_nested("hackerone-platform", ("bounty_table",), h1_tier_nums)
         check_nested(
             "bugcrowd",
             ("reward_summary",),
@@ -2236,7 +2236,7 @@ class TestValidatePlatforms(unittest.TestCase):
         )
 
         check_types(
-            pdata_props("hackerone-hosted"),
+            pdata_props("hackerone-platform"),
             {
                 "currency": NS, "started_accepting_at": ISO, "launched_at": ISO,
                 "response_efficiency_percentage": NI0, "response_efficiency_indicator": NS,
@@ -2247,7 +2247,7 @@ class TestValidatePlatforms(unittest.TestCase):
                 "bounty_table_use_range": NB, "bounty_table_updated_at": ISO,
                 "logo_url": URL,
             },
-            "hackerone-hosted.platform_data",
+            "hackerone-platform.platform_data",
         )
         check_types(
             pdata_props("hackerone-external"),
@@ -2693,15 +2693,15 @@ class TestValidatePlatforms(unittest.TestCase):
         def build_reconciled_tree(data_dir: pathlib.Path) -> None:
             _build_valid_fixture_tree(data_dir)
             _write_json(
-                data_dir / "platforms" / "hackerone-hosted.json",
+                data_dir / "platforms" / "hackerone-platform.json",
                 {
                     "schema_version": 3,
-                    "platform": "hackerone-hosted",
+                    "platform": "hackerone-platform",
                     "synced_at": "2026-12-30",
                     "programs": [
                         {
-                            "id": "h1-hosted-42",
-                            "platform": "hackerone-hosted",
+                            "id": "h1-platform-42",
+                            "platform": "hackerone-platform",
                             "name": "Example Corp",
                             "program_url": "https://hackerone.com/example",
                             "website": "https://example.com",
@@ -2758,13 +2758,13 @@ class TestValidatePlatforms(unittest.TestCase):
                 },
             )
             _write_json(
-                data_dir / "platforms" / "scopes" / "hackerone-hosted.json",
+                data_dir / "platforms" / "scopes" / "hackerone-platform.json",
                 {
                     "schema_version": 3,
-                    "platform": "hackerone-hosted",
+                    "platform": "hackerone-platform",
                     "synced_at": "2026-12-30",
                     "scopes": {
-                        "h1-hosted-42": {
+                        "h1-platform-42": {
                             "in_scope": [
                                 {
                                     "target": "example.com",
@@ -3129,10 +3129,10 @@ class TestValidatePlatforms(unittest.TestCase):
             assert_bad(mod("scopes/yeswehack.json", lambda d: d.__setitem__("schema_version", 2)), "schema_version 2 != primary 3")
             # Reconciled schema_version 3 rejected on platforms that do not define it
             assert_bad(mod("immunefi.json", lambda d: d.__setitem__("schema_version", 3)), "schema_version 3 is not defined")
-            # H1 hosted invalid field & missing asset field
-            assert_bad(mod("hackerone-hosted.json", lambda d: d["programs"][0]["platform_data"].__setitem__("response_efficiency_percentage", -1)), "response_efficiency_percentage")
-            assert_bad(mod("hackerone-hosted.json", lambda d: d["programs"][0]["platform_data"]["bounty_table"][0].pop("low_minimum")), "missing keys low_minimum")
-            assert_bad(mod("scopes/hackerone-hosted.json", lambda d: d["scopes"]["h1-hosted-42"]["in_scope"][0].pop("max_severity")), "missing asset keys max_severity")
+            # H1 platform invalid field & missing asset field
+            assert_bad(mod("hackerone-platform.json", lambda d: d["programs"][0]["platform_data"].__setitem__("response_efficiency_percentage", -1)), "response_efficiency_percentage")
+            assert_bad(mod("hackerone-platform.json", lambda d: d["programs"][0]["platform_data"]["bounty_table"][0].pop("low_minimum")), "missing keys low_minimum")
+            assert_bad(mod("scopes/hackerone-platform.json", lambda d: d["scopes"]["h1-platform-42"]["in_scope"][0].pop("max_severity")), "missing asset keys max_severity")
             # H1 external invalid URL & offers_rewards
             assert_bad(mod("hackerone-external.json", lambda d: d["programs"][0]["platform_data"].__setitem__("offers_rewards", "yes")), "offers_rewards")
             assert_bad(mod("hackerone-external.json", lambda d: d["programs"][0]["platform_data"].__setitem__("thanks_url", "not-a-url")), "thanks_url")

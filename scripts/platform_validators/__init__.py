@@ -5,11 +5,11 @@ checks, scope-asset extras, and check_asset. Adding a platform means adding
 one module here and registering it in _MODULES below (plus its schema).
 """
 from . import bugbase, bugbop, bugbountych, bugcrowd, core, gobugfree, hackenproof
-from . import hackerone_external, hackerone_hosted, immunefi, intigriti, issuehunt
+from . import hackerone_external, hackerone_platform, immunefi, intigriti, issuehunt
 from . import redstorm, secuna, standoff365, whitehub, yeswehack
 
 _MODULES = (
-    hackerone_hosted, hackerone_external, bugcrowd, intigriti, yeswehack, immunefi,
+    hackerone_platform, hackerone_external, bugcrowd, intigriti, yeswehack, immunefi,
     hackenproof, standoff365, issuehunt, bugbase, bugbountych, gobugfree, bugbop,
     whitehub, redstorm, secuna,
 )

@@ -1,11 +1,11 @@
-# Platform programs
+# Platform Programs
 
 [Back to Home](../../README.md) · [Researcher Guide](../../GUIDE.md)
 
 > [!NOTE]
-> **1,840 public programs** hosted on third-party bug bounty and disclosure platforms, synced automatically from [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). These are separate from the hand-verified [self-hosted directory](../self-hosted/en/global.md) and are not counted as verified self-hosted programs.
+> **1,840 public programs** run on third-party bug bounty and disclosure platforms, synced automatically from [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). These are separate from the hand-verified [independent directory](../independent/en/global.md) and are not counted as verified independent programs.
 
-## Hosted Platforms
+## Platform Programs
 
 | Platform | Programs | Last synced |
 |---|---:|---|
@@ -15,7 +15,7 @@
 | [Bugcrowd](bugcrowd.md) | 515 | `2026-12-30` |
 | [GoBugFree](gobugfree.md) | 29 | `2026-12-30` |
 | [HackenProof](hackenproof.md) | 192 | `2026-12-21` |
-| [HackerOne (Hosted)](hackerone-hosted.md) | 590 | `2026-12-30` |
+| [HackerOne (Platform)](hackerone-platform.md) | 590 | `2026-12-30` |
 | [Immunefi](immunefi.md) | 150 | `2026-12-30` |
 | [Intigriti](intigriti.md) | 124 | `2026-12-30` |
 | [IssueHunt](issuehunt.md) | 26 | `2026-12-30` |
@@ -28,7 +28,7 @@
 ## External Directories (Unverified References)
 
 > [!WARNING]
-> External Directory lists **5,583 program and security-contact references** collected automatically from third-party directories. These entries are **not hosted by HackerOne**, have **not been verified by VDP Atlas**, are **not counted as active VDPs**, and may overlap or duplicate entries in the self-hosted directory or other platforms.
+> External Directory lists **5,583 program and security-contact references** collected automatically from third-party directories. These entries are **not official HackerOne program listings**, have **not been verified by VDP Atlas**, are **not counted as active VDPs**, and may overlap or duplicate entries in the independent directory or other platforms.
 
 | Directory | Reference entries | Last synced |
 |---|---:|---|
