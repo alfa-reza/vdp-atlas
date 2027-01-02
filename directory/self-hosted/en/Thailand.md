@@ -1,6 +1,6 @@
 # Thailand
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Thailand.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **4 active VDPs/bounties** · **17 passive reporting channels**
 

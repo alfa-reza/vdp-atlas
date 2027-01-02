@@ -1,6 +1,6 @@
 # Iraq
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Iraq.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **3 active VDPs/bounties** · **4 passive reporting channels**
 

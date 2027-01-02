@@ -1,6 +1,6 @@
 # Nepal
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Nepal.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **9 active VDPs/bounties** · **5 passive reporting channels**
 

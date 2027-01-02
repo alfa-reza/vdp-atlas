@@ -1,6 +1,6 @@
 # Barbados
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Barbados.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **0 active VDPs/bounties** · **4 passive reporting channels**
 

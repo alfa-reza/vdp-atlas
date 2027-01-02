@@ -1,6 +1,6 @@
 # Denmark
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Denmark.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **16 active VDPs/bounties** · **70 passive reporting channels**
 

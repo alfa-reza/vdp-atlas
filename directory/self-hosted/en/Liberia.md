@@ -1,6 +1,6 @@
 # Liberia
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Liberia.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **1 active VDPs/bounties** · **0 passive reporting channels**
 

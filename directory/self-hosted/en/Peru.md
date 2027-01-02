@@ -1,6 +1,6 @@
 # Peru
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Peru.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **5 active VDPs/bounties** · **3 passive reporting channels**
 

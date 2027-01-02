@@ -1,6 +1,6 @@
 # Global & Multi-Country Programs: Q (9)
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/global-q.md) · [All letters](global.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [All letters](global.md)
 
 **9 active VDPs/bounties** · **0 passive reporting channels**
 

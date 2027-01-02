@@ -1,6 +1,6 @@
 # Portugal
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Portugal.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **6 active VDPs/bounties** · **32 passive reporting channels**
 

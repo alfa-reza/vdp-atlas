@@ -1,6 +1,6 @@
 # Global & Multi-Country Programs: X (3)
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/global-x.md) · [All letters](global.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [All letters](global.md)
 
 **3 active VDPs/bounties** · **0 passive reporting channels**
 

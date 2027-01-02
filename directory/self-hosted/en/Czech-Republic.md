@@ -1,6 +1,6 @@
 # Czech Republic
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Czech-Republic.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **17 active VDPs/bounties** · **151 passive reporting channels**
 

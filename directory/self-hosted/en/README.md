@@ -1,6 +1,6 @@
 # Self-hosted programs by country
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/README.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 - [Global & Multi-Country Programs](global.md) · 839 active · 209 passive
 

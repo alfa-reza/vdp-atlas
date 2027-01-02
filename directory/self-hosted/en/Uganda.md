@@ -1,6 +1,6 @@
 # Uganda
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Uganda.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **0 active VDPs/bounties** · **6 passive reporting channels**
 

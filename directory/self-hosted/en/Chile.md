@@ -1,6 +1,6 @@
 # Chile
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Chile.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **3 active VDPs/bounties** · **6 passive reporting channels**
 

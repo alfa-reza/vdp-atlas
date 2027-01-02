@@ -1,6 +1,6 @@
 # Switzerland
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Switzerland.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **36 active VDPs/bounties** · **210 passive reporting channels**
 

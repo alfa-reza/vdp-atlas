@@ -1,6 +1,6 @@
 # Global & Multi-Country Programs: E (48)
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/global-e.md) · [All letters](global.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [All letters](global.md)
 
 **29 active VDPs/bounties** · **19 passive reporting channels**
 

@@ -1,6 +1,6 @@
 # South Korea
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/South-Korea.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **8 active VDPs/bounties** · **4 passive reporting channels**
 

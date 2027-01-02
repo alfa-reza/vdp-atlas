@@ -1,6 +1,6 @@
 # Uzbekistan
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Uzbekistan.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **6 active VDPs/bounties** · **6 passive reporting channels**
 

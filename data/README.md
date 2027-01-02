@@ -1,6 +1,6 @@
 # VDP Atlas Dataset & Export Documentation
 
-Structured JSON files in `data/` are the canonical English single source of truth for VDP Atlas. Translations live separately in [`locales/`](../locales/), and all Markdown pages in [`directory/`](../directory/), `README.md`, and `locales/<lang>/README.md` are generated deterministically from `data/` and `locales/`.
+Structured JSON files in `data/` are the canonical English single source of truth for VDP Atlas. All Markdown pages in [`directory/`](../directory/) and `README.md` are generated deterministically from these files. The Indonesian README and GUIDE are maintained separately as static documentation.
 
 ## Structure
 
@@ -19,21 +19,9 @@ Statistics count raw records, including external references: `by_category` uses 
 
 Do-not-test `domains` is a required array of lowercase hostnames associated with a warning, based on recorded evidence. Use an empty array if no domain is supported by the evidence. Empty domains mean coverage is incomplete, not that a target is safe. A `source_url` is evidence, not necessarily a domain covered by the warning; do not infer coverage from its hostname. A domain association is not a complete scope statement, and does not establish that every subdomain is covered. Always read the original source and current policy.
 
-## Canonical English Schema & Breaking Changes
+## Canonical English schema
 
-Raw JSON files under `data/` store **English-only** flat strings. Localized text is no longer embedded in `data/` JSON; it lives in sharded overlays under [`locales/<lang>/`](../locales/README.md).
-
-If your scripts or pipelines read raw files in `data/` directly, update your field mappings as follows:
-
-| File | Previous field (bilingual) | New canonical field (English) | Type |
-|---|---|---|---|
-| `data/self-hosted/*.json` | `notes.en` / `notes.id` | `notes` | `string` (may be `""`) |
-| `data/self-hosted/*.json` | `reward_details.en` / `reward_details.id` | `reward_details` | `string \| null` |
-| `data/self-hosted/*.json` | `restriction.en` / `restriction.id` | `restriction.description` (with `restriction.type`) | `string` (when `restriction` is non-null) |
-| `data/countries.json` | `name_en` / `name_id` | `name` | `string` |
-| `data/do-not-test.json` | `summary_en` / `summary_id` | `summary` | `string` |
-
-**Multilingual consumers:** Do not rely on `data/` alone for non-English text. Either combine `data/` with the sharded overlays in [`locales/<lang>/`](../locales/README.md), or run `python3 scripts/export.py --lang all` (default) to generate hydrated multilingual JSON, SQLite, CSV, and JSONL outputs (`schema_version` `"4"`).
+Text is stored directly as flat English strings: `notes`, optional `reward_details`, `restriction.description`, country `name`, and do-not-test `summary`. Program `languages` still describes accepted report languages, not dataset translations.
 
 ## Schemas & Validation
 
@@ -43,19 +31,17 @@ Authoritative JSON schemas live in [`schema/`](../schema/):
 - [`schema/platforms.schema.json`](../schema/platforms.schema.json)
 - [`schema/countries.schema.json`](../schema/countries.schema.json)
 - [`schema/do-not-test.schema.json`](../schema/do-not-test.schema.json)
-- Locale overlay schemas: `schema/locale-self-hosted.schema.json`, `schema/locale-countries.schema.json`, `schema/locale-do-not-test.schema.json`, `schema/locale-ui.schema.json`
 
-Validate datasets and locale sync locally:
+Validate datasets locally:
 
 ```bash
 python3 scripts/validate.py data
-python3 scripts/i18n_sync.py --lang id --check
 python3 scripts/validate_platforms.py data
 ```
 
 ## Build Markdown Pages
 
-Regenerate `README.md`, `locales/<lang>/README.md`, and all `directory/` pages:
+Regenerate `README.md` and all `directory/` pages:
 
 ```bash
 python3 scripts/build.py .
@@ -66,12 +52,15 @@ python3 scripts/build.py .
 Export normalized datasets for downstream tools or websites:
 
 ```bash
-python3 scripts/export.py                   # self-hosted, bilingual hydrated (--lang all, default)
-python3 scripts/export.py --lang en         # self-hosted, English-only flat fields
-python3 scripts/export.py --lang id         # self-hosted, Indonesian (with English fallback)
+python3 scripts/export.py                   # self-hosted JSON and SQLite
+python3 scripts/export.py --format all      # all supported formats
 python3 scripts/export.py --source hosted   # platform-hosted listings only
 python3 scripts/export.py --source external # external references only
 python3 scripts/export.py --source all      # self-hosted + hosted + external
 ```
 
-`domains.txt` is generated only from self-hosted active programs; platform-hosted domains and external references are never exported as active targets. DNT domain associations are preserved in every JSON language variant and in SQLite `do_not_test.domains_json`. Hosted/external records retain their original listing (including `platform_data`) as `platform_listing` in JSON/JSONL and `platform_listing_json` in CSV/SQLite; mixed exports leave that column empty or null for self-hosted rows. Scope asset sidecars remain separate.
+`domains.txt` is generated only from self-hosted active programs; platform-hosted domains and external references are never exported as active targets. DNT domain associations are preserved in JSON and SQLite `do_not_test.domains_json`. Hosted/external records retain their original listing (including `platform_data`) as `platform_listing` in JSON/JSONL and `platform_listing_json` in CSV/SQLite; mixed exports leave that column empty or null for self-hosted rows. Scope asset sidecars remain separate.
+
+### Export compatibility
+
+Export schema version `5` replaces version `4` multilingual exports. The locale selection flag `--lang` and metadata field `lang` are removed. JSON and JSONL use the raw canonical fields above; CSV and SQLite use the unsuffixed columns `notes`, `reward_details`, `restriction`, `country_name` (where applicable), `name` (countries) and `summary` (do-not-test). Output filenames no longer include a language suffix; use `vdp-atlas.json`, `vdp-atlas.sqlite`, `programs.csv`, `programs.jsonl` and `domains.txt` (non-default sources retain their source suffix, e.g. `vdp-atlas.hosted.json`). No translation overlays are included.

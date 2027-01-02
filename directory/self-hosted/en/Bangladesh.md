@@ -1,6 +1,6 @@
 # Bangladesh
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Bangladesh.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **13 active VDPs/bounties** · **9 passive reporting channels**
 

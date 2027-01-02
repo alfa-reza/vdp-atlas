@@ -2,10 +2,10 @@
 
 Thanks for helping keep this directory accurate. Contributions go through [GitHub](https://github.com/alfa-reza/vdp-atlas) (GitLab/Codeberg are read-only mirrors).
 
-**[Report a new program](https://github.com/alfa-reza/vdp-atlas/issues/new?template=new-vdp.md)** · **[Correct an entry](https://github.com/alfa-reza/vdp-atlas/issues/new?template=correction.md)** · [Submit a pull request](#submit-a-pull-request) · [Translate VDP Atlas](#translate-vdp-atlas) · [Fix a platform listing](#fix-a-platform-listing)
+**[Report a new program](https://github.com/alfa-reza/vdp-atlas/issues/new?template=new-vdp.md)** · **[Correct an entry](https://github.com/alfa-reza/vdp-atlas/issues/new?template=correction.md)** · [Submit a pull request](#submit-a-pull-request) · [Fix a platform listing](#fix-a-platform-listing)
 
 > [!WARNING]
-> **Never hand-edit** `README.md`, `locales/<lang>/README.md`, `directory/`, or `data/platforms/*.json`: they are generated or synced automatically.
+> **Never hand-edit** `README.md`, `directory/`, or `data/platforms/*.json`: they are generated or synced automatically.
 
 ## Report a new program
 
@@ -40,16 +40,15 @@ Open the [correction form](https://github.com/alfa-reza/vdp-atlas/issues/new?tem
 ## Submit a pull request
 
 1. Fork and branch.
-2. Edit only `data/self-hosted/<country>.json` (e.g. `nl.json`, `global.json`) or `data/do-not-test.json`; regenerate `data/manifest.json` with the build when the data changes. For do-not-test domains, add only verified lowercase hostnames; leave unknown domains absent rather than infer them from a third-party source URL.
+2. Edit only `data/self-hosted/<country>.json` (e.g. `nl.json`, `global.json`) or `data/do-not-test.json`; regenerate `data/manifest.json` with the build when the data changes. For do-not-test domains, add only verified lowercase hostnames; use an empty array for unknown domains rather than infer them from a third-party source URL.
 3. Validate locally (below), run the builder, and commit generated pages together with the source changes before opening the PR. Rebase on current `main` and regenerate if CI reports stale output. Never edit generated output by hand.
 
 **One rule to know before you start:** the `portal` channel only *labels* the reporting route. It never makes a platform URL acceptable. If reports go through HackerOne etc. but the policy page is organisation-owned, record `portal`, yet every URL field, `domains[]`, and the contact-email domain must still be the organisation's own, never a platform host.
 
-**Language:** Data PRs under `data/` are **English-only**. Write canonical English strings directly in `notes`, `reward_details`, `restriction.description`, `countries.name`, and `do-not-test.summary`. Translations live separately under [`locales/<lang>/`](locales/README.md) and are completely optional in data PRs — untranslated entries automatically fall back to English until translated in a `locales/` PR using `scripts/i18n_sync.py`.
+**Language:** Data PRs under `data/` are **English-only**. Write canonical English strings directly in `notes`, `reward_details`, `restriction.description`, `countries.name`, and `do-not-test.summary`. Indonesian README and GUIDE are static documentation, not generated from the dataset.
 
 ```bash
 python3 scripts/validate.py data
-python3 scripts/i18n_sync.py --lang all --check
 python3 scripts/validate_platforms.py data
 python3 scripts/build.py .
 ```
@@ -129,20 +128,9 @@ The failures reviewers see most often:
 <details>
 <summary><strong>Dataset export (optional)</strong></summary>
 
-`python3 scripts/export.py` writes JSON/SQLite/CSV/JSONL/`domains.txt` to `dist/` (gitignored). `--lang all|<locale>` selects multilingual (default, hydrated from `locales/`) or single-language output; `--source hosted|external|all` selects platform-hosted listings or external references; the default `self-hosted` output is unchanged, and platform/external records are never exported as active targets.
+Use `python3 scripts/export.py --format all` to write English-only JSON, SQLite, CSV, JSONL and `domains.txt` to `dist/` (gitignored). Use `--source hosted|external|all` for platform-hosted listings or external references; the default is self-hosted. Platform and external records are never exported as active targets. See [export documentation](data/README.md).
 
 </details>
-
-## Translate VDP Atlas
-
-Translations live in sharded JSON overlays under `locales/<lang>/` (for example, `locales/id/`). To add or update translations:
-
-1. Run `python3 scripts/i18n_sync.py --lang id --check` to list missing or stale entries (or `--extract worklist.json` to export them).
-2. Edit only the relevant files under `locales/<lang>/` (never hand-edit `locales/<lang>/README.md` or `directory/`).
-3. Run `python3 scripts/i18n_sync.py --lang id --update-hashes` so source hashes match the current English text.
-4. Validate with `python3 scripts/validate.py data` and `python3 scripts/i18n_sync.py --lang id --check`, then run `python3 scripts/build.py .`, commit the generated files and open a PR.
-
-See [`locales/README.md`](locales/README.md) for the full overlay format, hash tracking rules, and instructions for starting a new locale. Adding locale files alone enables generated self-hosted pages and exports; hosted platform and external reference Markdown stays English-only.
 
 ## Fix a platform listing
 
@@ -152,7 +140,6 @@ Please don't edit `data/platforms/*.json` here. Those listings stay synced from 
 
 - Schema: [`schema/self-hosted.schema.json`](schema/self-hosted.schema.json) · [`schema/platforms/README.md`](schema/platforms/README.md)
 - Validators: [`scripts/validate.py`](scripts/validate.py) · [`scripts/validate_platforms.py`](scripts/validate_platforms.py)
-- Localization: [`locales/README.md`](locales/README.md) · [`scripts/i18n_sync.py`](scripts/i18n_sync.py)
 - Platform hosts: [`scripts/platforms.py`](scripts/platforms.py)
 - Countries: [`data/countries.json`](data/countries.json)
 

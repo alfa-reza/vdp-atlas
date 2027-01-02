@@ -1,6 +1,6 @@
 # Sweden
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Sweden.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **22 active VDPs/bounties** · **191 passive reporting channels**
 

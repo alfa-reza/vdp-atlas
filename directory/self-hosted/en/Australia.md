@@ -1,6 +1,6 @@
 # Australia
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Australia.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **42 active VDPs/bounties** · **25 passive reporting channels**
 

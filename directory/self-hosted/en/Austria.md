@@ -1,6 +1,6 @@
 # Austria
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Austria.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **11 active VDPs/bounties** · **82 passive reporting channels**
 

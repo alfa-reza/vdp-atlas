@@ -1,6 +1,6 @@
 # Indonesia
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Indonesia.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **90 active VDPs/bounties** · **239 passive reporting channels**
 

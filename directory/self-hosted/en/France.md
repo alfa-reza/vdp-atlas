@@ -1,6 +1,6 @@
 # France
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/France.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **17 active VDPs/bounties** · **98 passive reporting channels**
 

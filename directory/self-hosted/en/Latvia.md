@@ -1,6 +1,6 @@
 # Latvia
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Latvia.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **9 active VDPs/bounties** · **10 passive reporting channels**
 

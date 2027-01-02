@@ -1,6 +1,6 @@
 # India
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/India.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **75 active VDPs/bounties** · **37 passive reporting channels**
 

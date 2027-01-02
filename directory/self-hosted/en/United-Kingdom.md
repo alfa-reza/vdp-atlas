@@ -1,6 +1,6 @@
 # United Kingdom
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/United-Kingdom.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **103 active VDPs/bounties** · **48 passive reporting channels**
 

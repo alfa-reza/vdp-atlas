@@ -1,6 +1,6 @@
 # China
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/China.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **8 active VDPs/bounties** · **5 passive reporting channels**
 

@@ -1,6 +1,6 @@
 # New Zealand
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/New-Zealand.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **16 active VDPs/bounties** · **11 passive reporting channels**
 

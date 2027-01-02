@@ -1,6 +1,6 @@
 # Ukraine
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Ukraine.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **11 active VDPs/bounties** · **44 passive reporting channels**
 

@@ -94,7 +94,7 @@ for attempt in 1 2 3; do
   sync_report=$(env -u GITHUB_TOKEN -u GITLAB_TOKEN -u CODEBERG_TOKEN -u GIT_AUTH_TOKEN python3 "$workspace/sync_to_atlas.py" "$workspace/platforms" "$PWD")
   printf '%s\n' "$scrape_report" "$sync_report"
   env -u GITHUB_TOKEN -u GITLAB_TOKEN -u CODEBERG_TOKEN -u GIT_AUTH_TOKEN bash scripts/ci/check.sh
-  git add -A -- data/platforms data/manifest.json README.md ':(glob)locales/*/README.md' directory/
+  git add -A -- data/platforms data/manifest.json README.md directory/
   tree=$(git write-tree)
   # Per-platform failures and guard rejections retain the last valid data.
   # A nonzero adapter exit (including zero accepted candidates) or a failed

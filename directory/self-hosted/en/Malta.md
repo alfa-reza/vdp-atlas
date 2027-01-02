@@ -1,6 +1,6 @@
 # Malta
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Malta.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **3 active VDPs/bounties** · **0 passive reporting channels**
 

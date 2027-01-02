@@ -1,6 +1,6 @@
 # Pakistan
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Pakistan.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **8 active VDPs/bounties** · **2 passive reporting channels**
 

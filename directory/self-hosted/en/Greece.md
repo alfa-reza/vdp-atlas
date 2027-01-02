@@ -1,6 +1,6 @@
 # Greece
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Greece.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **1 active VDPs/bounties** · **15 passive reporting channels**
 

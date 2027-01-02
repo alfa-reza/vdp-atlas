@@ -1,6 +1,6 @@
 # Israel
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Israel.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **4 active VDPs/bounties** · **3 passive reporting channels**
 

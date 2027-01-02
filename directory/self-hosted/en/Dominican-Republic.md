@@ -1,6 +1,6 @@
 # Dominican Republic
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Dominican-Republic.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **5 active VDPs/bounties** · **0 passive reporting channels**
 

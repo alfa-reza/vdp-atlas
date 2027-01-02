@@ -14,10 +14,6 @@ import build  # noqa: E402
 import render  # noqa: E402
 
 
-def _body_bullet_count(panel: str) -> int:
-    return sum(1 for line in panel.splitlines() if line.startswith("- "))
-
-
 class TestRenderPanels(unittest.TestCase):
     def _assert_panel_structure(self, out: str) -> None:
         self.assertTrue(out.startswith("<details>\n<summary>"))
@@ -28,7 +24,7 @@ class TestRenderPanels(unittest.TestCase):
         self.assertEqual(out.count("<details>"), 1)
         self.assertEqual(out.count("</details>"), 1)
 
-    def test_self_entry_en_id_field_parity_and_separate_urls(self) -> None:
+    def test_self_entry_canonical_fields_and_separate_urls(self) -> None:
         prog = {
             "id": "id-example",
             "name": "Example Corp <Lab> & Co",
@@ -49,44 +45,33 @@ class TestRenderPanels(unittest.TestCase):
             "safe_harbor": "partial",
             "safe_harbor_evidence": "Good-faith testing is protected.",
             "reward": "paid",
-            "reward_details": {"en": "Up to $500", "id": "Hingga $500"},
+            "reward_details": "Up to $500",
             "recognition": ["hall_of_fame", "certificate"],
-            "restriction": {"type": "other", "en": "NDA required", "id": "Wajib NDA"},
+            "restriction": {"type": "other", "description": "NDA required"},
             "source": "vdp-atlas",
-            "notes": {"en": "Response in 5 days.", "id": "Respons dalam 5 hari."},
+            "notes": "Response in 5 days.",
         }
-        en = render.render_self_entry(prog, "Indonesia", False, "en")
-        id_ = render.render_self_entry(prog, "Indonesia", False, "id")
+        en = render.render_self_entry(prog, "Indonesia", False)
 
         self._assert_panel_structure(en)
-        self._assert_panel_structure(id_)
-        self.assertEqual(_body_bullet_count(en), _body_bullet_count(id_))
 
         # All explicit URL roles are preserved, including policy/contact overlap.
         self.assertIn("- Organization homepage: https://example.id/\n", en)
         self.assertIn("- Program: https://example.id/security\n", en)
         self.assertIn("- Policy: https://example.id/security/\n", en)
-        self.assertIn("- Situs organisasi: https://example.id/\n", id_)
-        self.assertIn("- Program: https://example.id/security\n", id_)
-        self.assertIn("- Kebijakan: https://example.id/security/\n", id_)
         self.assertLess(en.index("- Policy:"), en.index("- Program:"))
         self.assertNotIn("Official URL", en)
 
-        # Summary carries provenance + escaped HTML + localized text labels.
+        # Summary carries provenance + escaped HTML + English text labels.
         en_summary = en.splitlines()[1]
-        id_summary = id_.splitlines()[1]
         self.assertIn("Example Corp &lt;Lab&gt; &amp; Co", en_summary)
         self.assertIn("self-hosted", en_summary)
         self.assertIn("active", en_summary)
-        self.assertIn("aktif", id_summary)
         self.assertIn("Paid bounty", en_summary)
-        self.assertIn("Bounty berbayar", id_summary)
         self.assertIn("restricted", en_summary)
-        self.assertIn("terbatas", id_summary)
         self.assertIn("Up to $500", en)
-        self.assertIn("Hingga $500", id_)
-        self.assertIn("Wajib NDA", id_)
-        self.assertIn("Respons dalam 5 hari.", id_)
+        self.assertIn("NDA required", en)
+        self.assertIn("Response in 5 days.", en)
 
     def test_self_entry_passive_tag(self) -> None:
         prog = {
@@ -103,10 +88,8 @@ class TestRenderPanels(unittest.TestCase):
             "source": "vdp-atlas",
             "notes": "",
         }
-        en = render.render_self_entry(prog, "Indonesia", False, "en")
-        id_ = render.render_self_entry(prog, "Indonesia", False, "id")
+        en = render.render_self_entry(prog, "Indonesia", False)
         self.assertIn(" · self-hosted · passive</summary>", en)
-        self.assertIn(" · self-hosted · pasif</summary>", id_)
 
     def test_hosted_entry_tables_scope_humanize_and_omit_noise(self) -> None:
         entry = {
@@ -299,12 +282,11 @@ class TestAlphaIndexAndBuilder(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = pathlib.Path(tmp)
             countries = [
-                {"country_code": "ID", "slug": "Indonesia", "name_en": "Indonesia", "name_id": "Indonesia"},
+                {"country_code": "ID", "slug": "Indonesia", "name": "Indonesia"},
                 {
                     "country_code": "GLOBAL",
                     "slug": "global",
-                    "name_en": "Global & Multi-Country Programs",
-                    "name_id": "Program Global & Lintas Negara",
+                    "name": "Global & Multi-Country Programs",
                 },
             ]
             dnt = [
@@ -314,8 +296,8 @@ class TestAlphaIndexAndBuilder(unittest.TestCase):
                     "country_code": "ID",
                     "category": "testing_prohibited",
                     "source_url": "https://example.invalid",
-                    "summary_en": "Testing prohibited.",
-                    "summary_id": "Pengujian dilarang.",
+                    "summary": "Testing prohibited.",
+                    "domains": [],
                     "last_checked": "2026-12-31",
                 }
             ]
@@ -333,7 +315,7 @@ class TestAlphaIndexAndBuilder(unittest.TestCase):
                     "recognition": ["none"],
                     "reward": "none",
                     "source": "vdp-atlas",
-                    "notes": {"en": "", "id": ""},
+                    "notes": "",
                 },
                 {
                     "id": "global-a1",
@@ -348,7 +330,7 @@ class TestAlphaIndexAndBuilder(unittest.TestCase):
                     "recognition": ["none"],
                     "reward": "none",
                     "source": "vdp-atlas",
-                    "notes": {"en": "", "id": ""},
+                    "notes": "",
                 },
                 {
                     "id": "global-a2",
@@ -363,7 +345,7 @@ class TestAlphaIndexAndBuilder(unittest.TestCase):
                     "recognition": ["none"],
                     "reward": "none",
                     "source": "vdp-atlas",
-                    "notes": {"en": "", "id": ""},
+                    "notes": "",
                 },
                 {
                     "id": "global-other",
@@ -378,15 +360,9 @@ class TestAlphaIndexAndBuilder(unittest.TestCase):
                     "recognition": ["none"],
                     "reward": "none",
                     "source": "vdp-atlas",
-                    "notes": {"en": "", "id": ""},
+                    "notes": "",
                 },
             ]
-            for lang in ("en", "id"):
-                loc = root / "locales" / lang
-                loc.mkdir(parents=True, exist_ok=True)
-                src_ui = pathlib.Path(__file__).resolve().parent.parent / "locales" / lang / "ui.json"
-                (loc / "ui.json").write_text(src_ui.read_text(encoding="utf-8"), encoding="utf-8")
-
             orig_threshold = build.SELF_SPLIT_THRESHOLD
             try:
                 build.SELF_SPLIT_THRESHOLD = 1
@@ -395,23 +371,18 @@ class TestAlphaIndexAndBuilder(unittest.TestCase):
                 build.SELF_SPLIT_THRESHOLD = orig_threshold
 
             en_id_md = (root / "directory/self-hosted/en/Indonesia.md").read_text(encoding="utf-8")
-            id_id_md = (root / "directory/self-hosted/id/Indonesia.md").read_text(encoding="utf-8")
             self.assertEqual(en_id_md.splitlines()[0], "# Indonesia")
-            self.assertEqual(id_id_md.splitlines()[0], "# Indonesia")
+            self.assertFalse((root / "directory/self-hosted/id").exists())
+            self.assertFalse((root / "directory/do-not-test-id.md").exists())
 
             en_glob = (root / "directory/self-hosted/en/global.md").read_text(encoding="utf-8")
-            id_glob = (root / "directory/self-hosted/id/global.md").read_text(encoding="utf-8")
             self.assertEqual(en_glob.splitlines()[0], "# Global & Multi-Country Programs")
-            self.assertEqual(id_glob.splitlines()[0], "# Program Global & Lintas Negara")
             self.assertIn("| Bucket | Total | Active | Passive |", en_glob)
-            self.assertIn("| Kelompok | Total | Aktif | Pasif |", id_glob)
             self.assertIn("| [A](global-a.md) | 2 | 1 | 1 |", en_glob)
             self.assertIn("| [#](global-other.md) | 1 | 1 | 0 |", en_glob)
 
             en_glob_a = (root / "directory/self-hosted/en/global-a.md").read_text(encoding="utf-8")
-            id_glob_a = (root / "directory/self-hosted/id/global-a.md").read_text(encoding="utf-8")
             self.assertEqual(en_glob_a.splitlines()[0], "# Global & Multi-Country Programs: A (2)")
-            self.assertEqual(id_glob_a.splitlines()[0], "# Program Global & Lintas Negara: A (2)")
             # Category shortcuts restored on multi-category letter page.
             self.assertIn("[Companies & platforms (1)](#companies--platforms-1)", en_glob_a)
             self.assertIn("[Open-source & infrastructure (1)](#open-source--infrastructure-1)", en_glob_a)
