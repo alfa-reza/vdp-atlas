@@ -1,6 +1,6 @@
 # Poland
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Poland.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **9 active VDPs/bounties** · **57 passive reporting channels**
 

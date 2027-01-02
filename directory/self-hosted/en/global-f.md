@@ -1,6 +1,6 @@
 # Global & Multi-Country Programs: F (41)
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/global-f.md) · [All letters](global.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [All letters](global.md)
 
 **33 active VDPs/bounties** · **8 passive reporting channels**
 

@@ -1,6 +1,6 @@
 # Senegal
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Senegal.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **2 active VDPs/bounties** · **5 passive reporting channels**
 

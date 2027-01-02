@@ -1,6 +1,6 @@
 # Kazakhstan
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Kazakhstan.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **4 active VDPs/bounties** · **4 passive reporting channels**
 

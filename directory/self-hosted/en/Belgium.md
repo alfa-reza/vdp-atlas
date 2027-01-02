@@ -1,6 +1,6 @@
 # Belgium
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Belgium.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **24 active VDPs/bounties** · **65 passive reporting channels**
 

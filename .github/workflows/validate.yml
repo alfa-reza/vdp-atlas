@@ -34,7 +34,7 @@ jobs:
           bash scripts/ci/test_publish.sh
       - name: Require generated outputs in the PR
         run: |
-          if [ -n "$(git status --porcelain README.md ':(glob)locales/*/README.md' directory/ data/manifest.json)" ]; then
+          if [ -n "$(git status --porcelain README.md directory/ data/manifest.json)" ]; then
             echo "Run python3 scripts/build.py . and commit the generated files to this PR."
             exit 1
           fi

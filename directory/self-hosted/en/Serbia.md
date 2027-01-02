@@ -1,6 +1,6 @@
 # Serbia
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Serbia.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **2 active VDPs/bounties** · **1 passive reporting channels**
 

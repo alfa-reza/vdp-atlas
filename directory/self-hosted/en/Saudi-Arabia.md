@@ -1,6 +1,6 @@
 # Saudi Arabia
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Saudi-Arabia.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **10 active VDPs/bounties** · **11 passive reporting channels**
 

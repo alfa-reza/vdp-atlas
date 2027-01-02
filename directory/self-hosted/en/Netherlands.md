@@ -1,6 +1,6 @@
 # Netherlands
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Netherlands.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **286 active VDPs/bounties** · **204 passive reporting channels**
 

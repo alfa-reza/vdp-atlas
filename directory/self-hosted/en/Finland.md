@@ -1,6 +1,6 @@
 # Finland
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Finland.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **8 active VDPs/bounties** · **58 passive reporting channels**
 

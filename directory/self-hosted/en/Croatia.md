@@ -1,6 +1,6 @@
 # Croatia
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Croatia.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **3 active VDPs/bounties** · **2 passive reporting channels**
 

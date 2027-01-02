@@ -16,8 +16,6 @@ _SCRIPTS_DIR = str(pathlib.Path(__file__).resolve().parent)
 if _SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, _SCRIPTS_DIR)
 
-import i18n  # noqa: E402
-
 PLATFORM_NAMES = {
     "hackerone-hosted": "HackerOne (Hosted)",
     "hackerone-external": "HackerOne (External Directory)",
@@ -86,32 +84,9 @@ def load_do_not_test(root: pathlib.Path) -> list[dict]:
     return json.loads((root / "data" / "do-not-test.json").read_text(encoding="utf-8"))
 
 
-def load_hydrated_dataset(
-    root: pathlib.Path,
-    langs: list[str] | None = None,
-    lang: str = "all",
-) -> tuple[list[dict], list[dict], list[dict]]:
-    """Load canonical English data/ and hydrate with locales/ overlays.
-
-    - ``lang="all"`` (default): hydrates multilingual objects/fields across all
-      requested or discovered non-base locales (e.g. ``en``, ``id``).
-    - ``lang="en"`` / ``lang="id"`` / ...: hydrates flat single-language fields
-      with English fallback for missing or empty translations.
-    """
-    root = pathlib.Path(root)
-    programs = load_self_hosted(root)
-    countries = load_countries(root)
-    dnt = load_do_not_test(root)
-
-    if lang == "all":
-        bundles = i18n.load_all_locales(root, langs=langs, include_base=False)
-        return i18n.hydrate_dataset(programs, countries, dnt, bundles, lang="all")
-
-    if lang == i18n.BASE_LANG:
-        return i18n.hydrate_dataset(programs, countries, dnt, None, lang=i18n.BASE_LANG)
-
-    bundle = i18n.load_locale(root, lang)
-    return i18n.hydrate_dataset(programs, countries, dnt, bundle, lang=lang)
+def load_dataset(root: pathlib.Path) -> tuple[list[dict], list[dict], list[dict]]:
+    """Load the canonical dataset without transforming records."""
+    return load_self_hosted(root), load_countries(root), load_do_not_test(root)
 
 
 def load_platform_docs(root: pathlib.Path) -> list[dict]:
@@ -177,7 +152,7 @@ def _starts_with_identifier(tail: str) -> bool:
     ))
 
 
-def clean_note_prose(note: str, contact_email: str | None, lang: str) -> str:
+def clean_note_prose(note: str, contact_email: str | None) -> str:
     if not note:
         return ""
     s = note.strip()
@@ -195,17 +170,16 @@ def clean_note_prose(note: str, contact_email: str | None, lang: str) -> str:
         r";?\s*returned \d+[^;]*",
         r";?\s*accordion text[^;]*",
         r";?\s*Demoted to passive:[^;]*",
-        r";?\s*Diturunkan ke pasif:[^;]*",
         r";?\s*lowest competition in the US wave[^;]*",
         r"(?:^|(?<=[;.]))\s*(?:re-check live|check live|verify-live)(?=$|[;,.])",
-        r"(?:^|(?<=[;.]))\s*(?:passive-findings channel|passive findings channel|kanal temuan pasif|saluran temuan pasif)(?=$|[;,.])",
-        r"(?:^|(?<=[;.]))\s*(?:no recognition promised|tanpa pengakuan yang dijanjikan)(?=$|[;,.])",
+        r"(?:^|(?<=[;.]))\s*(?:passive-findings channel|passive findings channel)(?=$|[;,.])",
+        r"(?:^|(?<=[;.]))\s*(?:no recognition promised)(?=$|[;,.])",
     ]
     for pat in noise_pats:
         s = re.sub(pat, "", s, flags=re.I)
     s = re.sub(r"\.\s*[;,]+\s*", ". ", s)
     s = re.sub(r"(?:\s*[;,]\s*){2,}", "; ", s)
-    s = re.sub(r"((?:Open to international researchers|Terbuka untuk peneliti internasional)\.)(?=[A-Za-z0-9])", r"\1 ", s)
+    s = re.sub(r"((?:Open to international researchers)\.)(?=[A-Za-z0-9])", r"\1 ", s)
     s = re.sub(r"\s{2,}", " ", s).strip(" ;,.")
     abbrev_before = {"incl", "e.g", "i.e", "etc", "vs", "art", "no", "approx", "al", "dr", "mr", "ms", "st", "fig", "sec"}
 

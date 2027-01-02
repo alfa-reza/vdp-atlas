@@ -1,6 +1,6 @@
 # Slovakia
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Slovakia.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **1 active VDPs/bounties** · **19 passive reporting channels**
 

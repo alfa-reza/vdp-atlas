@@ -1,6 +1,6 @@
 # Global & Multi-Country Programs: J (14)
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/global-j.md) · [All letters](global.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [All letters](global.md)
 
 **13 active VDPs/bounties** · **1 passive reporting channels**
 

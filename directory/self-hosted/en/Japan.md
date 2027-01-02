@@ -1,6 +1,6 @@
 # Japan
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Japan.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **6 active VDPs/bounties** · **61 passive reporting channels**
 

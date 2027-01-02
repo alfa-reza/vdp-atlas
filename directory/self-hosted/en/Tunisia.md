@@ -1,6 +1,6 @@
 # Tunisia
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Tunisia.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **6 active VDPs/bounties** · **8 passive reporting channels**
 

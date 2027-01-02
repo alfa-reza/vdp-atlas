@@ -1,6 +1,6 @@
 # Panduan Peneliti & Etika Pengujian Aman
 
-[Kembali ke Beranda (ID)](README.md) · [English Version](../../GUIDE.md) · [Direktori Indonesia](../../directory/self-hosted/id/Indonesia.md) · [Program Platform](../../directory/platforms/README.md) · [Daftar Do-Not-Test](../../directory/do-not-test-id.md)
+[Kembali ke Beranda (ID)](README-id.md) · [English Version](GUIDE.md) · [Direktori Indonesia](directory/self-hosted/en/Indonesia.md) · [Program Platform](directory/platforms/README.md) · [Daftar Do-Not-Test](directory/do-not-test.md)
 
 > [!NOTE]
 > Selalu baca **kebijakan resmi terbaru** langsung di situs organisasi sebelum menguji sistem apa pun.
@@ -24,22 +24,24 @@ flowchart TD
 > **Program pasif (`program_type: "passive"`) BUKAN izin pengujian.** Ini adalah saluran kontak saja seperti CSIRT atau entri `security.txt` tanpa VDP atau bug bounty. Jangan memindai atau mengeksploitasi target tersebut; laporkan hanya kerentanan yang ditemukan secara tidak sengaja.
 
 ### Pemisahan direktori self-hosted vs program platform
-Direktori **self-hosted** (`directory/self-hosted/`) hanya mencantumkan program yang halaman pengungkapan resminya berada di situs organisasi sendiri dan diverifikasi secara manual. Program yang hanya ada di platform bug bounty pihak ketiga (seperti **HackerOne (Hosted)**, Bugcrowd, Intigriti, YesWeHack, dan platform lain yang terdaftar di `scripts/platforms.py`) dipisahkan ke [`directory/platforms/`](../../directory/platforms/README.md) melalui sinkronisasi otomatis dari [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). Halaman indeks tersebut juga memisahkan **External Directories** (seperti **HackerOne (External Directory)**, referensi otomatis ke program dan kontak eksternal yang tidak di-host oleh HackerOne, belum diverifikasi VDP Atlas, tidak dihitung sebagai VDP aktif, dan berpotensi duplikat dengan entri self-hosted maupun platform lain). Pada daftar platform, `country_code` dan `org_type` merupakan inferensi otomatis dari domain untuk informasi awal; selalu periksa halaman resmi program sebelum menguji. Jika halaman resmi program adalah milik organisasi sendiri tetapi pelaporan juga berjalan melalui platform, maka platform dicatat sebagai saluran bertipe `portal` di `data/self-hosted/`.
+Direktori **self-hosted** (`directory/self-hosted/`) hanya mencantumkan program yang halaman pengungkapan resminya berada di situs organisasi sendiri dan diverifikasi secara manual. Program yang hanya ada di platform bug bounty pihak ketiga (seperti **HackerOne (Hosted)**, Bugcrowd, Intigriti, YesWeHack, dan platform lain yang terdaftar di `scripts/platforms.py`) dipisahkan ke [`directory/platforms/`](directory/platforms/README.md) melalui sinkronisasi otomatis dari [`vdp-atlas-scraper`](https://github.com/alfa-reza/vdp-atlas-scraper). Halaman indeks tersebut juga memisahkan **External Directories** (seperti **HackerOne (External Directory)**, referensi otomatis ke program dan kontak eksternal yang tidak di-host oleh HackerOne, belum diverifikasi VDP Atlas, tidak dihitung sebagai VDP aktif, dan berpotensi duplikat dengan entri self-hosted maupun platform lain). Pada daftar platform, `country_code` dan `org_type` merupakan inferensi otomatis dari domain untuk informasi awal; selalu periksa halaman resmi program sebelum menguji. Jika halaman resmi program adalah milik organisasi sendiri tetapi pelaporan juga berjalan melalui platform, maka platform dicatat sebagai saluran bertipe `portal` di `data/self-hosted/`.
 
 ---
 
 ## Kamus Label Direktori
 
+Direktori kini tersedia dalam bahasa Inggris. Penjelasan berikut membantu memahami label yang digunakan.
+
 ### 1. Status *Safe Harbor*
 | Label | Apa yang Dinyatakan Organisasi Secara Publik | Apa yang Sebaiknya Dilakukan? |
 |---|---|---|
-| **Eksplisit** | Halaman resmi menyatakan *safe harbor* atau izin pengujian beriktikad baik secara tertulis | Buka halaman resmi, baca sendiri ruang lingkup (*scope*) serta aturannya sebelum mulai |
-| **Parsial** | Halaman resmi menyatakan ketentuan bersyarat atau cakupan terbatas (mis. khusus instans lokal) | Baca syarat langsung di situs program; uji hanya dalam batas yang dinyatakan |
-| **Tidak ada** | Tidak ada pernyataan *safe harbor* di halaman resmi | **Jangan memindai aktif.** Kirim temuan pasif saja atau minta izin tertulis terlebih dulu |
-| **Belum diketahui** | Belum terkonfirmasi dari halaman kebijakan publik yang dapat dibaca | Buka halaman resminya sendiri dan baca seluruh aturannya sebelum bertindak |
+| **Explicit (Eksplisit)** | Halaman resmi menyatakan *safe harbor* atau izin pengujian beriktikad baik secara tertulis | Buka halaman resmi, baca sendiri ruang lingkup (*scope*) serta aturannya sebelum mulai |
+| **Partial (Parsial)** | Halaman resmi menyatakan ketentuan bersyarat atau cakupan terbatas (mis. khusus instans lokal) | Baca syarat langsung di situs program; uji hanya dalam batas yang dinyatakan |
+| **None (Tidak ada)** | Tidak ada pernyataan *safe harbor* di halaman resmi | **Jangan memindai aktif.** Kirim temuan pasif saja atau minta izin tertulis terlebih dulu |
+| **Unknown (Belum diketahui)** | Belum terkonfirmasi dari halaman kebijakan publik yang dapat dibaca | Buka halaman resminya sendiri dan baca seluruh aturannya sebelum bertindak |
 
 ### 2. Apresiasi & Metadata
-- **Imbalan (`Berbayar` / `Suvenir / poin` / `Imbalan opsional`):** Hadiah yang ditawarkan program bila dinyatakan secara publik; tanpa label imbalan berarti VDP non-hadiah atau program pasif (`program_type: "passive"`).
+- **Imbalan (`Paid bounty` / `Swag / points` / `Discretionary reward`):** Hadiah yang ditawarkan program bila dinyatakan secara publik; tanpa label imbalan berarti VDP non-hadiah atau program pasif (`program_type: "passive"`).
 - **Pengakuan:** Kredit publik seperti `Hall of Fame`, `Ucapan terima kasih`, `Surat apresiasi`, `Sertifikat`, `Kredit CVE`, `Papan peringkat`, `Suvenir`, atau `Opsional`.
 - **Bahasa Laporan (`ID`, `EN`, dll.):** Kode bahasa yang diterima dalam laporan, bukan syarat kewarganegaraan pelapor. Pembatasan peserta (mis. wajib KTP/NIK atau khusus mahasiswa) dicantumkan terpisah pada **Batasan**.
 

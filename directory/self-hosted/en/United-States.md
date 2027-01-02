@@ -1,6 +1,6 @@
 # United States
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/United-States.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **354 active VDPs/bounties** · **92 passive reporting channels**
 

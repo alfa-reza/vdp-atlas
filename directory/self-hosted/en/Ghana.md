@@ -1,6 +1,6 @@
 # Ghana
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Ghana.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **0 active VDPs/bounties** · **5 passive reporting channels**
 

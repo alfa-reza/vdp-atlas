@@ -1,6 +1,6 @@
 # Mauritius
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Mauritius.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **2 active VDPs/bounties** · **0 passive reporting channels**
 

@@ -1,6 +1,6 @@
 # Global & Multi-Country Programs
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/global.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 > [!NOTE]
 > **1,048 self-hosted programs** (839 active VDPs/bounties · 209 passive reporting channels), split alphabetically to keep each page readable. Passive channels do not grant active testing authorization; always read the official policy.

@@ -1,6 +1,6 @@
 # South Africa
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/South-Africa.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **15 active VDPs/bounties** · **10 passive reporting channels**
 

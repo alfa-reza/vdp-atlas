@@ -1,6 +1,6 @@
 # Côte d'Ivoire
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Cote-d-Ivoire.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **2 active VDPs/bounties** · **3 passive reporting channels**
 

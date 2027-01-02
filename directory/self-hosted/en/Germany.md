@@ -1,6 +1,6 @@
 # Germany
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Germany.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **70 active VDPs/bounties** · **325 passive reporting channels**
 

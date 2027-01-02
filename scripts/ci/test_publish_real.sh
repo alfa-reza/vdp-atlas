@@ -102,18 +102,20 @@ first=$(ref "$stage_ref")
 test "$(ref "$main_ref")" = "$base"
 test "$(git -C "$atlas" rev-parse "$first:data/platforms")" != "$(git -C "$atlas" rev-parse "$base:data/platforms")"
 
-# A human change to localized copy arrives on main midweek. The next staging
+# A human change to English copy arrives on main midweek. The next staging
 # build must incorporate it without copying a stale generated README.
-python3 - "$source_repo/locales/en/ui.json" <<'PY'
-import json, pathlib, sys
+python3 - "$source_repo/scripts/build.py" <<'PYFIX'
+import pathlib, sys
 path = pathlib.Path(sys.argv[1])
-doc = json.loads(path.read_text())
-doc["pages"]["readme"]["tagline"] += " Fixture human change."
-path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n")
-PY
+text = path.read_text()
+old = "An open dataset of vulnerability disclosure programs"
+assert old in text
+path.write_text(text.replace(old, old + " Fixture human change.", 1))
+PYFIX
+printf '\n<!-- Fixture static Indonesian documentation change. -->\n' >> "$source_repo/README-id.md"
 (cd "$source_repo" && python3 scripts/build.py .)
 git -C "$source_repo" add .
-git -C "$source_repo" commit -qm 'Human change to localized copy'
+git -C "$source_repo" commit -qm 'Human change to English copy'
 git -C "$source_repo" push -q origin main
 human=$(ref "$main_ref")
 
@@ -152,7 +154,12 @@ done
 
 git clone -q --branch main "$atlas" "$root/fresh"
 (cd "$root/fresh" && python3 scripts/build.py . && git diff --exit-code)
-for readme in README.md locales/id/README.md; do
+test "$(git -C "$atlas" rev-parse "$weekly:README-id.md")" = "$(git -C "$atlas" rev-parse "$human:README-id.md")"
+test "$(git -C "$atlas" rev-parse "$staged:README-id.md")" = "$(git -C "$atlas" rev-parse "$human:README-id.md")"
+test ! -e "$root/fresh/locales"
+test ! -e "$root/fresh/directory/self-hosted/id"
+test ! -e "$root/fresh/directory/do-not-test-id.md"
+for readme in README.md README-id.md; do
   grep -q 'https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/directory/platforms' "$root/fresh/$readme"
   grep -q 'https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/data/platforms' "$root/fresh/$readme"
 done

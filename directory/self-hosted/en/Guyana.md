@@ -1,6 +1,6 @@
 # Guyana
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Guyana.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **0 active VDPs/bounties** · **2 passive reporting channels**
 

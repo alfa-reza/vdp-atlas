@@ -1,6 +1,6 @@
 # Benin
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Benin.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **0 active VDPs/bounties** · **3 passive reporting channels**
 

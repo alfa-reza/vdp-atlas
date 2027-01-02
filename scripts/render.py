@@ -21,59 +21,71 @@ _SCRIPTS_DIR = str(pathlib.Path(__file__).resolve().parent)
 if _SCRIPTS_DIR not in sys.path:
     sys.path.insert(0, _SCRIPTS_DIR)
 
-import i18n  # noqa: E402
 from dataset import clean_display_name, is_uninformative, present_list, present_str  # noqa: E402
 
-_REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
-_UI_CACHE: dict[tuple[str, str, float, float], dict[str, Any]] = {}
+RECOGNITION_LABELS = {
+    'hall_of_fame': 'Hall of Fame',
+    'thanks': 'Thank-you credit',
+    'letter': 'Appreciation letter',
+    'certificate': 'Certificate',
+    'cve': 'CVE credit',
+    'leaderboard': 'Leaderboard',
+    'swag': 'Swag',
+    'discretionary': 'Discretionary recognition',
+}
 
+REWARD_LABELS = {'paid': 'Paid bounty', 'token': 'Swag / points', 'discretionary': 'Discretionary reward'}
 
+SAFE_HARBOR_LABELS = {'explicit': 'Explicit', 'partial': 'Partial'}
 
-def _get_ui(lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> dict[str, Any]:
-    if ui is not None:
-        return ui
-    base = pathlib.Path(root) if root is not None else _REPO_ROOT
-    en_path = base / "locales" / i18n.BASE_LANG / "ui.json"
-    lang_path = base / "locales" / lang / "ui.json"
-    en_mtime = en_path.stat().st_mtime if en_path.is_file() else -1.0
-    lang_mtime = lang_path.stat().st_mtime if lang_path.is_file() else -1.0
-    key = (str(base), lang, en_mtime, lang_mtime)
-    if key in _UI_CACHE:
-        return _UI_CACHE[key]
-    loaded = i18n.load_ui(base, lang)
-    _UI_CACHE[key] = loaded
-    return loaded
+SUBMISSION_STATES = {'paused': 'paused', 'closed': 'closed', 'invite_only': 'invite-only'}
 
+CATEGORY_LABELS = {
+    'national_government': 'National government',
+    'subnational_government': 'Subnational governments',
+    'company': 'Companies & platforms',
+    'university': 'Universities & institutions',
+    'open_source': 'Open-source & infrastructure',
+}
 
-def _ui_str(ui: dict[str, Any], section: str, key: str, default: str) -> str:
-    sec = ui.get(section)
-    if isinstance(sec, dict):
-        val = sec.get(key)
-        if isinstance(val, str) and val != "":
-            return val
-    return default
+PANEL_LABELS = {
+    'policy_url': 'Policy',
+    'contact_url': 'Contact',
+    'contact_email': 'Email',
+    'securitytxt_url': 'security.txt',
+    'pgp_key_url': 'PGP key',
+    'hall_of_fame_url': 'Hall of Fame',
+    'category': 'Category',
+    'program_type': 'Type',
+    'type_active': 'active',
+    'type_passive': 'passive',
+    'domains': 'Domains',
+    'channels': 'Channels',
+    'languages': 'Languages',
+    'safe_harbor': 'Safe harbor',
+    'safe_harbor_none': 'none',
+    'safe_harbor_unknown': 'unknown',
+    'safe_harbor_evidence': 'Safe harbor evidence',
+    'reward': 'Reward',
+    'reward_none': 'none',
+    'reward_details': 'Reward details',
+    'recognition': 'Recognition',
+    'recognition_none': 'none',
+    'restriction': 'Restriction',
+    'source': 'Source',
+    'notes': 'Notes',
+    'yes': 'yes',
+    'no': 'no',
+    'restricted_tag': 'restricted',
+    'summary_safe_harbor': 'safe harbor: {state}',
+    'organization_url': 'Organization homepage',
+    'program_url': 'Program',
+    'provenance': 'self-hosted',
+}
 
-
-def recognition_label(key: str, lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> str:
-    return _ui_str(_get_ui(lang, root, ui), "recognition", key, "")
-
-
-def reward_label(key: str, lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> str:
-    return _ui_str(_get_ui(lang, root, ui), "reward", key, "")
-
-
-def safe_harbor_label(key: str, lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> str:
-    return _ui_str(_get_ui(lang, root, ui), "safe_harbor", key, "")
-
-
-def _restriction_text(p: dict, lang: str = "en") -> str:
-    """Extract restriction text from either multilingual or single-lang hydrated programs."""
-    restr = p.get("restriction")
-    if not isinstance(restr, dict):
-        return ""
-    if "description" in restr:
-        return present_str(restr.get("description"))
-    return present_str(restr.get(lang) or restr.get(i18n.BASE_LANG))
+def _restriction_text(p: dict) -> str:
+    restriction = p.get("restriction")
+    return present_str(restriction.get("description")) if isinstance(restriction, dict) else ""
 
 
 def esc_text(s) -> str:
@@ -175,14 +187,6 @@ _SEVERITY_ORDER = ("none", "informational", "info", "low", "medium", "high", "cr
 
 def _esc_summary(s: Any) -> str:
     return html.escape(esc_text(s), quote=False)
-
-
-def _loc_text(val: Any, lang: str) -> str:
-    if isinstance(val, dict):
-        if "description" in val:
-            return present_str(val.get("description"))
-        return present_str(val.get(lang) or val.get(i18n.BASE_LANG))
-    return present_str(val)
 
 
 def _fmt_num_simple(val: Any) -> str:
@@ -482,27 +486,16 @@ def primary_self_link(p: dict) -> str:
     return present_str(p.get("organization_url"))
 
 
-def render_self_entry(
-    p: dict,
-    country_en: str,
-    is_global: bool,
-    lang: str,
-    icon_base: str = "",
-    *,
-    root: pathlib.Path | None = None,
-    ui: dict[str, Any] | None = None,
-) -> str:
-    """Collapsible panel for a hand-verified self-hosted entry in any locale."""
-    del icon_base  # kept for backwards-compatible signature
-    ui_doc = _get_ui(lang, root, ui)
-    L = ui_doc["panel"].__getitem__
+def render_self_entry(p: dict, country_en: str, is_global: bool) -> str:
+    """Collapsible panel for a hand-verified self-hosted entry."""
+    L = PANEL_LABELS.__getitem__
 
     dname = clean_display_name(p["name"], country_en, is_global)
     ptype = present_str(p.get("program_type"))
     reward = present_str(p.get("reward"))
     recs = [r for r in present_list(p.get("recognition")) if r != "none"]
     sh = present_str(p.get("safe_harbor"))
-    restr_text = _restriction_text(p, lang)
+    restr_text = _restriction_text(p)
     restr_type = present_str((p.get("restriction") or {}).get("type")) if isinstance(p.get("restriction"), dict) else ""
 
     # Summary order: name, provenance, type/status, reward/recognition, safe harbor, restriction.
@@ -512,11 +505,11 @@ def render_self_entry(
     elif ptype == "active":
         summary.append(_esc_summary(L("type_active")))
     if reward and reward != "none":
-        summary.append(_esc_summary(reward_label(reward, lang, ui=ui_doc) or reward))
+        summary.append(_esc_summary(REWARD_LABELS.get(reward, reward) or reward))
     elif recs:
-        summary.append(_esc_summary(", ".join(recognition_label(r, lang, ui=ui_doc) or r for r in recs[:2])))
+        summary.append(_esc_summary(", ".join(RECOGNITION_LABELS.get(r, r) or r for r in recs[:2])))
     if sh in ("explicit", "partial"):
-        sh_lbl = safe_harbor_label(sh, lang, ui=ui_doc) or sh
+        sh_lbl = SAFE_HARBOR_LABELS.get(sh, sh) or sh
         summary.append(_esc_summary(L("summary_safe_harbor").format(state=sh_lbl)))
     if restr_text:
         summary.append(_esc_summary(L("restricted_tag")))
@@ -540,7 +533,7 @@ def render_self_entry(
         details.append(f"- {L('program_type')}: {esc_text(pt_lbl)}")
     cat = present_str(p.get("category"))
     if cat:
-        cat_lbl = _ui_str(ui_doc, "categories", cat, cat)
+        cat_lbl = CATEGORY_LABELS.get(cat, cat)
         details.append(f"- {L('category')}: {esc_text(cat_lbl)}")
     domains = present_list(p.get("domains"))
     if domains:
@@ -553,7 +546,7 @@ def render_self_entry(
         details.append(f"- {L('languages')}: {', '.join(esc_text(l) for l in languages)}")
     if sh:
         if sh in ("explicit", "partial"):
-            sh_val = safe_harbor_label(sh, lang, ui=ui_doc) or sh
+            sh_val = SAFE_HARBOR_LABELS.get(sh, sh) or sh
         elif sh == "none":
             sh_val = L("safe_harbor_none")
         else:
@@ -563,18 +556,18 @@ def render_self_entry(
     if sh_ev:
         details.append(f"- {L('safe_harbor_evidence')}: {esc_text(sh_ev)}")
     if reward:
-        rw_val = reward_label(reward, lang, ui=ui_doc) if reward != "none" else L("reward_none")
+        rw_val = REWARD_LABELS.get(reward, reward) if reward != "none" else L("reward_none")
         details.append(f"- {L('reward')}: {esc_text(rw_val or reward)}")
-    rw_details = _loc_text(p.get("reward_details"), lang)
+    rw_details = present_str(p.get("reward_details"))
     if rw_details:
         details.append(f"- {L('reward_details')}: {esc_text(rw_details)}")
     if recs:
-        rec_str = ", ".join(recognition_label(r, lang, ui=ui_doc) or r for r in recs)
+        rec_str = ", ".join(RECOGNITION_LABELS.get(r, r) or r for r in recs)
         details.append(f"- {L('recognition')}: {esc_text(rec_str)}")
     if restr_text:
         rline = f"{restr_type}: {restr_text}" if restr_type else restr_text
         details.append(f"- {L('restriction')}: {esc_text(rline)}")
-    notes = _loc_text(p.get("notes"), lang)
+    notes = present_str(p.get("notes"))
     if notes:
         details.append(f"- {L('notes')}: {esc_text(notes)}")
     # 3. Source metadata last.
@@ -589,30 +582,17 @@ def render_self_entry(
     return _fmt_panel(summary, body)
 
 
-# Backwards-compatible names (older imports/tests may reference them).
-def format_active_card(p: dict, country_en: str, is_global: bool, lang: str, icon_base: str = "") -> str:
-    return render_self_entry(p, country_en, is_global, lang, icon_base)
-
-
-def format_passive_line(p: dict, country_en: str, is_global: bool, lang: str, icon_base: str = "") -> str:
-    return render_self_entry(p, country_en, is_global, lang, icon_base)
-
-
 def render_hosted_entry(
     e: dict,
-    icon_base: str = "",
     *,
-    root: pathlib.Path | None = None,
-    ui: dict[str, Any] | None = None,
     scope_data: dict[str, Any] | None = None,
     scope_sidecar_link: str = "",
 ) -> str:
     """Collapsible panel for a hosted platform listing (English)."""
-    del icon_base  # kept for backwards-compatible signature
     name = str(e.get("name", "")).strip()
     pid = present_str(e.get("id"))
     state = present_str(e.get("submission_state"))
-    state_lbl = _ui_str(_get_ui("en", root, ui), "submission_state", state, state)
+    state_lbl = SUBMISSION_STATES.get(state, state)
     reward_sum = _fmt_reward_summary(e)
     sh = present_str(e.get("safe_harbor"))
     sc_in = e.get("scope_in_count")

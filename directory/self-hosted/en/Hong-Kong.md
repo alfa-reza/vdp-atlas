@@ -1,6 +1,6 @@
 # Hong Kong
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Hong-Kong.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **1 active VDPs/bounties** · **6 passive reporting channels**
 

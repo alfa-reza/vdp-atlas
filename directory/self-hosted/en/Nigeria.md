@@ -1,6 +1,6 @@
 # Nigeria
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Nigeria.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **5 active VDPs/bounties** · **8 passive reporting channels**
 

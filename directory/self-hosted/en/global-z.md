@@ -1,6 +1,6 @@
 # Global & Multi-Country Programs: Z (16)
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/global-z.md) · [All letters](global.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [All letters](global.md)
 
 **16 active VDPs/bounties** · **0 passive reporting channels**
 

@@ -1,6 +1,6 @@
 # Lithuania
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Lithuania.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **3 active VDPs/bounties** · **12 passive reporting channels**
 

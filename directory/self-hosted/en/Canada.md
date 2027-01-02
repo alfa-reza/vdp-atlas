@@ -1,6 +1,6 @@
 # Canada
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Canada.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **24 active VDPs/bounties** · **11 passive reporting channels**
 

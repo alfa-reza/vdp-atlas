@@ -1,6 +1,6 @@
 # Global & Multi-Country Programs: T (67)
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/global-t.md) · [All letters](global.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [All letters](global.md)
 
 **52 active VDPs/bounties** · **15 passive reporting channels**
 

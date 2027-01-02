@@ -1,6 +1,6 @@
 # Norway
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Norway.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **23 active VDPs/bounties** · **130 passive reporting channels**
 

@@ -1,6 +1,6 @@
 # Italy
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Italy.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **20 active VDPs/bounties** · **43 passive reporting channels**
 

@@ -1,6 +1,6 @@
 # Oman
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Oman.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **4 active VDPs/bounties** · **2 passive reporting channels**
 

@@ -1,6 +1,6 @@
 # Turkey
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Turkey.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **12 active VDPs/bounties** · **24 passive reporting channels**
 

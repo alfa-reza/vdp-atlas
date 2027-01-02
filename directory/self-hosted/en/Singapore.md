@@ -1,6 +1,6 @@
 # Singapore
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Singapore.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **8 active VDPs/bounties** · **10 passive reporting channels**
 

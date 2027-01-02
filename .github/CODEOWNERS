@@ -3,5 +3,6 @@
 /.github/workflows/ @alfa-reza
 /.circleci/ @alfa-reza
 
-# Locale maintainers
-/locales/id/ @alfa-reza
+# Static Indonesian documentation
+/README-id.md @alfa-reza
+/GUIDE-id.md @alfa-reza

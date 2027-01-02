@@ -1,6 +1,6 @@
 # Morocco
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Morocco.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **9 active VDPs/bounties** · **12 passive reporting channels**
 

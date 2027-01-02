@@ -1,6 +1,6 @@
 # Myanmar
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Myanmar.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **1 active VDPs/bounties** · **3 passive reporting channels**
 

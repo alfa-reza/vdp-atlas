@@ -1,6 +1,6 @@
 # United Arab Emirates
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/United-Arab-Emirates.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **13 active VDPs/bounties** · **7 passive reporting channels**
 

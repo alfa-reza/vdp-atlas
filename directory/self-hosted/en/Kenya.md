@@ -1,6 +1,6 @@
 # Kenya
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Kenya.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **6 active VDPs/bounties** · **8 passive reporting channels**
 

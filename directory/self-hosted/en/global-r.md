@@ -1,6 +1,6 @@
 # Global & Multi-Country Programs: R (50)
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/global-r.md) · [All letters](global.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [All letters](global.md)
 
 **45 active VDPs/bounties** · **5 passive reporting channels**
 

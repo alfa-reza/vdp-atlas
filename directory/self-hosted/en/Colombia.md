@@ -1,6 +1,6 @@
 # Colombia
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Colombia.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md)
 
 **2 active VDPs/bounties** · **6 passive reporting channels**
 

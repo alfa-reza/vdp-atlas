@@ -1,6 +1,6 @@
 # Global & Multi-Country Programs: K (25)
 
-[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/global-k.md) · [All letters](global.md)
+[Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [All letters](global.md)
 
 **20 active VDPs/bounties** · **5 passive reporting channels**
 
