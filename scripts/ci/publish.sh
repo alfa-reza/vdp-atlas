@@ -8,6 +8,8 @@ workspace=$(realpath "${1:?workspace is required}")
 scraper_sha=$(cat "$workspace/scraper-sha")
 scrape_date=$(cat "$workspace/scrape-date")
 scrape_status=$(cat "$workspace/scrape-status")
+scrape_report=$(cat "$workspace/scrape-report")
+[[ -n "$scrape_report" ]]
 [[ "$scrape_status" == complete || "$scrape_status" == incomplete ]]
 [[ "$scraper_sha" =~ ^[0-9a-f]{40}$ ]]
 # Refuse replay of an old workspace. A failed scrape never reaches here.
@@ -40,7 +42,6 @@ bot_email=235009506+lilac-pony@users.noreply.github.com
 # from the new main/staging base; never rebase already-generated Markdown.
 for attempt in 1 2 3; do
   unset published
-  landing_skipped=0
   git fetch origin main
   base=$(git rev-parse FETCH_HEAD)
   stage=$(git ls-remote --refs origin "$stage_ref" | cut -f1)
@@ -91,20 +92,18 @@ for attempt in 1 2 3; do
 
   # The scraper-side module only materializes guarded datasets locally.
   sync_report=$(env -u GITHUB_TOKEN -u GITLAB_TOKEN -u CODEBERG_TOKEN -u GIT_AUTH_TOKEN python3 "$workspace/sync_to_atlas.py" "$workspace/platforms" "$PWD")
-  printf '%s\n' "$sync_report"
+  printf '%s\n' "$scrape_report" "$sync_report"
   env -u GITHUB_TOKEN -u GITLAB_TOKEN -u CODEBERG_TOKEN -u GIT_AUTH_TOKEN bash scripts/ci/check.sh
   git add -A -- data/platforms data/manifest.json README.md ':(glob)locales/*/README.md' directory/
   tree=$(git write-tree)
-  # sync_to_atlas.py reports per-platform guards even when its exit status is
-  # successful (other platforms were accepted). Never land that partial result.
-  weekly_ready=0
+  # Per-platform failures and guard rejections retain the last valid data.
+  # A nonzero adapter exit (including zero accepted candidates) or a failed
+  # full validation above still aborts before publishing.
   if [[ "$scrape_status" == complete ]] && grep -qx 'Preserved by sanity guard: none' <<< "$sync_report"; then
-    weekly_ready=1
-  fi
-  if [[ "$weekly_ready" == 0 ]]; then
-    scrape_status_report="incomplete or guarded"
-  else
     scrape_status_report="complete"
+  else
+    scrape_status_report="incomplete or guarded"
+    echo "WARNING: publishing validated data with incomplete or guarded platform results; see the scrape and sync reports." >&2
   fi
   counts=$(python3 - <<'PYCOUNTS'
 import json
@@ -121,7 +120,7 @@ PYCOUNTS
   landed_today=$(git log --first-parent -1 --format=%H --grep="^chore(platforms): weekly platform sync (.* to $scrape_date)$" "$base")
   # On Sunday UTC land the current validated data as one ordinary main commit.
   # Reset the automation-owned staging ref atomically with that landing.
-  if [[ "$weekday" == 7 && "$weekly_ready" == 1 && -z "$landed_today" ]]; then
+  if [[ "$weekday" == 7 && -z "$landed_today" ]]; then
     if [[ "$tree" == "$(git rev-parse "$base^{tree}")" ]]; then
       published="$base"
     else
@@ -135,7 +134,7 @@ PYCOUNTS
       published=$(git commit-tree "$tree" -p "$base" \
         -m "chore(platforms): weekly platform sync ($first_date to $scrape_date)" \
         -m "Daily staging commits:" -m "${summary:-No prior staging changes.}" \
-        -m "Scraper: $scraper_sha" -m "Scrape status: $scrape_status_report" -m "$sync_report" -m "$counts")
+        -m "Scraper: $scraper_sha" -m "Scrape status: $scrape_status_report" -m "$scrape_report" -m "$sync_report" -m "$counts")
     fi
     # No force update of main; only the staging ref uses an explicit lease.
     if git push --atomic --force-with-lease="$stage_ref:$stage" origin \
@@ -143,10 +142,6 @@ PYCOUNTS
       break
     fi
   else
-    if [[ "$weekday" == 7 && -z "$landed_today" ]]; then
-      landing_skipped=1
-      echo "Weekly landing skipped: scrape incomplete or a sanity guard preserved stale data." >&2
-    fi
     # Keep staging history until weekly landing; incorporate current main
     # ancestry and use its tree plus the latest staged platform data.
     if [[ "$tree" == "$(git rev-parse "$parent^{tree}")" && "$latest_stage_date" == "$scrape_date" ]] && git merge-base --is-ancestor "$base" "$parent"; then
@@ -157,7 +152,7 @@ PYCOUNTS
         parents+=(-p "$base")
       fi
       candidate=$(git commit-tree "$tree" "${parents[@]}" \
-        -m "chore(platforms): daily staging sync ($scrape_date)" -m "Scraper: $scraper_sha" -m "Scrape status: $scrape_status_report" -m "$sync_report" -m "$counts")
+        -m "chore(platforms): daily staging sync ($scrape_date)" -m "Scraper: $scraper_sha" -m "Scrape status: $scrape_status_report" -m "$scrape_report" -m "$sync_report" -m "$counts")
     fi
     if [[ "$(git ls-remote origin refs/heads/main | cut -f1)" != "$base" ]]; then
       continue
@@ -210,5 +205,4 @@ mirror() (
 status=0
 mirror https://gitlab.com/alfa-reza/vdp-atlas.git oauth2 "$GITLAB_TOKEN" github-mirror-bot github-mirror-bot@users.noreply.gitlab.com "$tmp/gitlab" || status=1
 mirror https://codeberg.org/alfa-reza/vdp-atlas.git alfa-reza "$CODEBERG_TOKEN" "Faturahman Alfareza" alfareza.dv@gmail.com "$tmp/codeberg" || status=1
-if [[ "$landing_skipped" == 1 ]]; then status=1; fi
 exit "$status"

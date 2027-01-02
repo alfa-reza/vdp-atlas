@@ -30,25 +30,46 @@ out_dir = workspace / "platforms"
 from datetime import date, timedelta
 started = date.fromisoformat((workspace / "scrape-date").read_text().strip())
 valid_dates = {started.isoformat(), (started + timedelta(days=1)).isoformat()}
-complete, partial = [], []
-for mfile in sorted(out_dir.glob("*.meta.json")):
-    meta = json.loads(mfile.read_text(encoding="utf-8"))
-    name = meta.get("platform", mfile.stem.removesuffix(".meta"))
-    if (meta.get("status") == "complete" and meta.get("synced_at") in valid_dates
-            and name == mfile.name.removesuffix(".meta.json")
-            and (out_dir / f"{name}.json").is_file()):
-        complete.append(name)
-    else:
-        partial.append(name)
-print(f"Scrape summary — complete ({len(complete)}): {', '.join(complete) or 'none'}")
-print(f"Scrape summary — partial ({len(partial)}): {', '.join(partial) or 'none'}")
-print(f"Scrape summary — intentionally skipped ({len(skipped)}): {', '.join(skipped) or 'none'}")
-missing = expected - set(complete) - set(partial) - set(failed)
-print(f"Scrape summary — missing ({len(missing)}): {', '.join(sorted(missing)) or 'none'}")
-print(f"Scrape summary — failed ({len(failed)}): {', '.join(failed) or 'none'}")
-# Weekly main publication requires a fresh, complete scrape of every platform.
-# Daily staging may preserve incomplete or intentionally skipped data.
-ready = bool(expected) and not (partial or skipped or failed or missing) and set(complete) == expected
+complete, partial, missing, rejected = [], [], [], []
+def discard(name):
+    for path in (out_dir / f"{name}.json", out_dir / f"{name}.meta.json",
+                 out_dir / "scopes" / f"{name}.json"):
+        path.unlink(missing_ok=True)
+
+for name in sorted(expected - set(failed)):
+    mfile = out_dir / f"{name}.meta.json"
+    if not mfile.is_file() or not (out_dir / f"{name}.json").is_file():
+        missing.append(name)
+        discard(name)
+        continue
+    try:
+        meta = json.loads(mfile.read_text(encoding="utf-8"))
+    except (ValueError, OSError):
+        meta = None
+    # Never apply an old or unidentifiable candidate as today's result.
+    if (not isinstance(meta, dict) or meta.get("platform") != name
+            or meta.get("status") not in ("complete", "partial")
+            or not isinstance(meta.get("synced_at"), str)
+            or meta["synced_at"] not in valid_dates):
+        rejected.append(name)
+        discard(name)
+        continue
+    (complete if meta["status"] == "complete" else partial).append(name)
+
+groups = (
+    ("complete", complete), ("partial", partial),
+    ("intentionally skipped", skipped), ("missing", missing),
+    ("failed", failed), ("rejected (invalid or stale metadata)", rejected),
+)
+report = "\n".join(
+    f"Scrape summary — {label} ({len(names)}): {', '.join(names) or 'none'}"
+    for label, names in groups
+)
+print(report)
+(workspace / "scrape-report").write_text(report + "\n", encoding="utf-8")
+# Record degraded results without blocking other platforms. The sync adapter
+# still validates each candidate and the whole dataset must pass validation.
+ready = bool(expected) and not (partial or skipped or failed or missing or rejected) and set(complete) == expected
 (workspace / "scrape-status").write_text("complete\n" if ready else "incomplete\n")
 if not complete and not partial:
     print("ERROR: zero valid datasets produced.", file=sys.stderr)

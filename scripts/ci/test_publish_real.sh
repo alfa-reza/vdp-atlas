@@ -20,7 +20,6 @@ mkdir -p "$root/source" "$root/ws/platforms" "$root/bin"
 git -C "$repo" ls-files -z | tar -C "$repo" --null -T - -cf - | tar -C "$root/source" -xf -
 cp "$sync_script" "$root/ws/sync_to_atlas.py"
 git -C "$(dirname "$sync_script")" rev-parse HEAD > "$root/ws/scraper-sha" 2>/dev/null || printf '%040d\n' 0 > "$root/ws/scraper-sha"
-echo complete > "$root/ws/scrape-status"
 cat > "$root/bin/date" <<'DATE'
 #!/usr/bin/env bash
 if [[ "$*" == "-u +%F" ]]; then echo "$FIXTURE_TODAY"; else exec /usr/bin/date "$@"; fi
@@ -40,30 +39,47 @@ git -C "$source_repo" remote add origin "$atlas"
 git -C "$source_repo" push -q origin main
 base=$(ref "$main_ref")
 
-# Copy all the existing datasets into a scraper workspace and remove a small
-# number of existing records and matching scope entries from one platform.
+# Copy valid datasets into a scraper workspace. Vary two counts to prove
+# staging retention. On Sunday, simulate HackenProof failing and Immunefi
+# returning an empty dataset rejected by the actual scraper sanity guard.
 # Produce the same metadata shape/hashes as the real scraper.
 prepare() {
   export FIXTURE_TODAY="$1"
   printf '%s\n' "$1" > "$root/ws/scrape-date"
-  python3 - "$source_repo" "$root/ws/platforms" "$1" "$2" <<'PY'
+  mode="${3:-complete}"
+  if [[ "$mode" == degraded ]]; then
+    echo incomplete > "$root/ws/scrape-status"
+    echo "Scrape summary — failed (1): hackenproof" > "$root/ws/scrape-report"
+  else
+    echo complete > "$root/ws/scrape-status"
+    echo "Scrape summary — complete (16): all platforms" > "$root/ws/scrape-report"
+  fi
+  python3 - "$source_repo" "$root/ws/platforms" "$1" "$2" "$mode" <<'PY'
 import hashlib, json, pathlib, sys
 source = pathlib.Path(sys.argv[1]) / "data/platforms"
 out = pathlib.Path(sys.argv[2])
-date, remove = sys.argv[3], int(sys.argv[4])
+date, remove, mode = sys.argv[3], int(sys.argv[4]), sys.argv[5]
 (out / "scopes").mkdir(exist_ok=True)
 def write(path, doc):
     raw = (json.dumps(doc, ensure_ascii=False, indent=2) + "\n").encode()
     path.write_bytes(raw)
     return hashlib.sha256(raw).hexdigest()
 for path in sorted(source.glob("*.json")):
+    # Failed scraper output has no candidate; simulate scrape.sh cleanup.
+    if mode == "degraded" and path.stem == "hackenproof":
+        for candidate in (out / path.name, out / f"{path.stem}.meta.json", out / "scopes" / path.name):
+            candidate.unlink(missing_ok=True)
+        continue
     doc = json.loads(path.read_text())
     doc["synced_at"] = date
     removed = set()
-    if path.stem == "bugbase":
+    if path.stem in {"bugbase", "hackenproof"}:
         assert len(doc["programs"]) > 2 * remove
         removed = {p["id"] for p in doc["programs"][:remove]}
         doc["programs"] = doc["programs"][remove:]
+    elif mode == "degraded" and path.stem == "immunefi":
+        removed = {p["id"] for p in doc["programs"]}
+        doc["programs"] = []
     side_path = source / "scopes" / path.name
     meta = {"platform": path.stem, "status": "complete", "limited": False,
             "synced_at": date, "schema_version": doc.get("schema_version", 1),
@@ -107,16 +123,29 @@ staged=$(ref "$stage_ref")
 test "$(ref "$main_ref")" = "$human"
 git -C "$atlas" merge-base --is-ancestor "$human" "$staged"
 git -C "$atlas" show "$staged:README.md" | grep -q 'Fixture human change.'
-stage_data=$(git -C "$atlas" rev-parse "$staged:data/platforms")
+hackenproof_stage=$(git -C "$atlas" rev-parse "$staged:data/platforms/hackenproof.json")
+test "$hackenproof_stage" != "$(git -C "$atlas" rev-parse "$human:data/platforms/hackenproof.json")"
+immunefi_stage=$(git -C "$atlas" rev-parse "$staged:data/platforms/immunefi.json")
+immunefi_scopes_stage=$(git -C "$atlas" rev-parse "$staged:data/platforms/scopes/immunefi.json")
 
-prepare 2027-01-10 2
+prepare 2027-01-10 3 degraded
 publish
 weekly=$(ref "$main_ref")
 test "$(ref "$stage_ref")" = "$weekly"
 test "$(ref "$weekly^")" = "$human"
 test "$(git -C "$atlas" rev-list --count "$human..$weekly")" = 1
-test "$(git -C "$atlas" rev-parse "$weekly:data/platforms")" = "$stage_data"
-test "$(git -C "$atlas" rev-parse "$weekly:directory")" = "$(git -C "$atlas" rev-parse "$staged:directory")"
+# Keep the latest staged snapshot, not an older main snapshot, byte for byte.
+test "$(git -C "$atlas" rev-parse "$weekly:data/platforms/hackenproof.json")" = "$hackenproof_stage"
+test "$(git -C "$atlas" rev-parse "$weekly:data/platforms/immunefi.json")" = "$immunefi_stage"
+test "$(git -C "$atlas" rev-parse "$weekly:data/platforms/scopes/immunefi.json")" = "$immunefi_scopes_stage"
+test "$(git -C "$atlas" rev-parse "$weekly:data/platforms/bugbase.json")" != "$(git -C "$atlas" rev-parse "$staged:data/platforms/bugbase.json")"
+bugbase_before=$(git -C "$atlas" show "$human:data/platforms/bugbase.json" | python3 -c 'import json,sys; print(len(json.load(sys.stdin)["programs"]))')
+git -C "$atlas" show "$weekly:data/platforms/bugbase.json" | python3 -c 'import json,sys; d=json.load(sys.stdin); assert d["synced_at"] == "2027-01-10"; assert len(d["programs"]) == int(sys.argv[1]) - 3' "$bugbase_before"
+git -C "$atlas" show "$weekly:data/platforms/hackenproof.json" | python3 -c 'import json,sys; d=json.load(sys.stdin); assert d["synced_at"] == "2027-01-07"'
+git -C "$atlas" show "$weekly:data/manifest.json" | python3 -c 'import json,sys; p={p["id"]:p for p in json.load(sys.stdin)["platforms"]}; assert p["hackenproof"]["synced_at"] == "2027-01-07"; assert p["bugbase"]["synced_at"] == "2027-01-10"'
+git -C "$atlas" log -1 --format=%B "$weekly" | grep -q 'failed (1): hackenproof'
+git -C "$atlas" log -1 --format=%B "$weekly" | grep -q 'Preserved by sanity guard: immunefi'
+git -C "$atlas" log -1 --format=%B "$weekly" | grep -q 'Scrape status: incomplete or guarded'
 for target in gitlab codeberg; do
   test "$(git -C "$root/$target.git" rev-parse main^{tree})" = "$(ref "$weekly^{tree}")"
 done
@@ -127,5 +156,5 @@ for readme in README.md locales/id/README.md; do
   grep -q 'https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/directory/platforms' "$root/fresh/$readme"
   grep -q 'https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/data/platforms' "$root/fresh/$readme"
 done
-printf 'PASS: real Atlas data, full validation, human change, one weekly commit, equal staged data and generated directory, mirror trees and fresh clone\n'
+printf 'PASS: real Atlas data, full validation, human change, one degraded weekly commit, unchanged failed and guarded platform snapshots, mirror trees and fresh clone\n'
 git -C "$atlas" log -3 --format='%h %s' "$main_ref"

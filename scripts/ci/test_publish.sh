@@ -42,12 +42,16 @@ mkdir -p "$root/ws/platforms" "$root/bin"
 echo 0123456789012345678901234567890123456789 > "$root/ws/scraper-sha"
 echo 2027-01-04 > "$root/ws/scrape-date"
 echo complete > "$root/ws/scrape-status"
+echo "Scrape summary — complete (1): fixture" > "$root/ws/scrape-report"
 cat > "$root/ws/sync_to_atlas.py" <<'PY'
 import pathlib, sys
 p = pathlib.Path(sys.argv[2])
+if (pathlib.Path(sys.argv[1]) / "all-rejected").exists():
+    print("ERROR: no accepted platform datasets.", file=sys.stderr)
+    sys.exit(1)
 (p / "data/platforms/test.json").write_text((pathlib.Path(sys.argv[1]) / "test.json").read_text())
 print("Updated: fixture: 3")
-print("Preserved by sanity guard: test (fixture guard)" if (pathlib.Path(sys.argv[1]) / "guard").exists() else "Preserved by sanity guard: none")
+print("Preserved by sanity guard: guarded (fixture guard)" if (pathlib.Path(sys.argv[1]) / "guard").exists() else "Preserved by sanity guard: none")
 PY
 cat > "$root/bin/date" <<'SH'
 #!/bin/bash
@@ -104,30 +108,42 @@ test "$(git -C "$atlas" rev-list --count "$base2..refs/heads/sync/platforms")" =
 echo 2027-01-10 > "$root/ws/scrape-date"
 export FIXTURE_TODAY=2027-01-11
 set_data weekly
-# Partial Sunday: stage the guarded result but main must stay untouched.
+# A degraded Sunday still lands: failed platform and guard rejection must not
+# veto accepted results from other platforms.
 echo incomplete > "$root/ws/scrape-status"
-if bash "$publish" "$root/ws"; then
-  echo 'Partial weekly landing was accepted' >&2; exit 1
-fi
-test "$(ref refs/heads/main)" = "$base2"
-test "$(read_data refs/heads/sync/platforms)" = weekly
-echo complete > "$root/ws/scrape-status"
+echo "Scrape summary — failed (1): hackenproof" > "$root/ws/scrape-report"
 touch "$root/ws/platforms/guard"
-if bash "$publish" "$root/ws"; then
-  echo 'Weekly landing with rejected data was accepted' >&2; exit 1
-fi
-test "$(ref refs/heads/main)" = "$base2"
-rm "$root/ws/platforms/guard"
 bash "$publish" "$root/ws"
+rm "$root/ws/platforms/guard"
 published=$(ref refs/heads/main)
 test "$published" = "$(ref refs/heads/sync/platforms)"
 test "$(ref "$published^")" = "$base2"
 test "$(read_data "$published")" = weekly
 git -C "$atlas" log -1 --format=%B "$published" | grep -q "2027-01-04 to 2027-01-10"
 git -C "$atlas" log -1 --format=%B "$published" | grep -q "Updated: fixture: 3"
+git -C "$atlas" log -1 --format=%B "$published" | grep -q "Scrape status: incomplete or guarded"
+git -C "$atlas" log -1 --format=%B "$published" | grep -q "failed (1): hackenproof"
+git -C "$atlas" log -1 --format=%B "$published" | grep -q "Preserved by sanity guard: guarded"
 for target in gitlab codeberg; do
   test "$(git -C "$root/$target.git" rev-parse refs/heads/main^{tree})" = "$(ref refs/heads/main^{tree})"
 done
+
+# A complete failure (zero accepted candidates) must not move either ref.
+touch "$root/ws/platforms/all-rejected"
+if bash "$publish" "$root/ws"; then
+  echo 'Zero accepted candidates were published' >&2; exit 1
+fi
+rm "$root/ws/platforms/all-rejected"
+test "$published" = "$(ref refs/heads/main)"
+test "$published" = "$(ref refs/heads/sync/platforms)"
+# A bad accepted candidate must still fail full validation before publication.
+set_data invalid
+if bash "$publish" "$root/ws"; then
+  echo 'Invalid candidate was published' >&2; exit 1
+fi
+test "$published" = "$(ref refs/heads/main)"
+test "$published" = "$(ref refs/heads/sync/platforms)"
+set_data weekly
 
 # Stale workspace cannot move either ref.
 echo 2027-01-04 > "$root/ws/scrape-date"
@@ -140,9 +156,27 @@ echo 2027-01-10 > "$root/ws/scrape-date"
 
 # Sunday rerun with changed data must not produce another weekly commit.
 set_data sunday-retry
+echo complete > "$root/ws/scrape-status"
+echo "Scrape summary — complete (1): fixture" > "$root/ws/scrape-report"
 bash "$publish" "$root/ws"
 test "$published" = "$(ref refs/heads/main)"
 test "$(read_data refs/heads/sync/platforms)" = sunday-retry
+
+# The next complete Sunday follows the same atomic landing behavior.
+echo 2027-01-17 > "$root/ws/scrape-date"
+export FIXTURE_TODAY=2027-01-17
+set_data second-week
+bash "$publish" "$root/ws"
+second_week=$(ref refs/heads/main)
+test "$(ref "$second_week^")" = "$published"
+test "$(ref refs/heads/sync/platforms)" = "$second_week"
+test "$(read_data "$second_week")" = second-week
+published="$second_week"
+# Put a fresh valid daily commit on staging for the rejection tests below.
+echo 2027-01-18 > "$root/ws/scrape-date"
+export FIXTURE_TODAY=2027-01-18
+set_data monday-next
+bash "$publish" "$root/ws"
 
 # A staged tree claiming bot ownership but invalid under the current schema
 # must be rejected even if the fresh scrape would overwrite the invalid data.
@@ -151,7 +185,7 @@ git -C "$root/source" checkout -q --detach FETCH_HEAD
 valid_stage=$(ref refs/heads/sync/platforms)
 echo '{"programs":["invalid"]}' > "$root/source/data/platforms/test.json"
 git -C "$root/source" add data/platforms/test.json
-git -C "$root/source" commit -qm 'chore(platforms): daily staging sync (2027-01-10)' --author='lilac-pony <235009506+lilac-pony@users.noreply.github.com>'
+git -C "$root/source" commit -qm 'chore(platforms): daily staging sync (2027-01-18)' --author='lilac-pony <235009506+lilac-pony@users.noreply.github.com>'
 git -C "$root/source" push -q origin HEAD:refs/heads/sync/platforms
 invalid=$(ref refs/heads/sync/platforms)
 if bash "$publish" "$root/ws"; then
@@ -173,4 +207,4 @@ if bash "$publish" "$root/ws"; then
 fi
 test "$foreign" = "$(ref refs/heads/sync/platforms)"
 test "$published" = "$(ref refs/heads/main)"
-echo 'PASS: daily staging, no-change, midweek human merge, weekly atomic landing, mirror equality, partial Sunday, sanity guard, stale workspace, Sunday replay, invalid staging rejection, foreign staging rejection'
+echo 'PASS: daily staging, no-change, midweek human merge, weekly atomic landing, mirror equality, degraded Sunday with guard results, zero accepted data, full validation, complete Sunday, stale workspace, Sunday replay, invalid staging rejection, foreign staging rejection'
