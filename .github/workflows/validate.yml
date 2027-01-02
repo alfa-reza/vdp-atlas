@@ -25,11 +25,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Reject edits to automated platform datasets
-        run: |
-          if git diff --no-renames --name-only HEAD^1 HEAD | grep -E '^data/platforms/' | grep -qvFx 'data/platforms/README.md'; then
-            echo "Platform datasets are managed by Atlas CircleCI. Submit self-hosted programs under data/self-hosted/."
-            exit 1
-          fi
+        run: python3 scripts/ci/check_platform_edits.py
       - name: Validate, build, and smoke-test
         run: bash scripts/ci/check.sh
       - name: Test publishing against disposable local Git repositories
@@ -38,7 +34,7 @@ jobs:
           bash scripts/ci/test_publish.sh
       - name: Require generated outputs in the PR
         run: |
-          if [ -n "$(git status --porcelain README.md ':(glob)locales/*/README.md' directory/)" ]; then
+          if [ -n "$(git status --porcelain README.md ':(glob)locales/*/README.md' directory/ data/manifest.json)" ]; then
             echo "Run python3 scripts/build.py . and commit the generated files to this PR."
             exit 1
           fi

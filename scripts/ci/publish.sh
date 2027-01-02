@@ -78,6 +78,11 @@ for attempt in 1 2 3; do
       # Carry forward only machine-owned JSON (including scope sidecars), not
       # old schema, README, scripts, or human-curated files.
       git restore --source="$stage" --staged --worktree -- ':(glob)data/platforms/**/*.json'
+      # Carry forward the generated manifest timestamp so an unchanged daily
+      # snapshot stays byte-identical. The build recomputes its contents below.
+      if git cat-file -e "$stage:data/manifest.json" 2>/dev/null; then
+        git restore --source="$stage" --staged --worktree -- data/manifest.json
+      fi
       # Validate the carried-forward dataset with current main's schema before
       # applying fresh data, so a scrape cannot hide invalid staged data.
       env -u GITHUB_TOKEN -u GITLAB_TOKEN -u CODEBERG_TOKEN -u GIT_AUTH_TOKEN python3 scripts/validate_platforms.py data
@@ -88,7 +93,7 @@ for attempt in 1 2 3; do
   sync_report=$(env -u GITHUB_TOKEN -u GITLAB_TOKEN -u CODEBERG_TOKEN -u GIT_AUTH_TOKEN python3 "$workspace/sync_to_atlas.py" "$workspace/platforms" "$PWD")
   printf '%s\n' "$sync_report"
   env -u GITHUB_TOKEN -u GITLAB_TOKEN -u CODEBERG_TOKEN -u GIT_AUTH_TOKEN bash scripts/ci/check.sh
-  git add -A -- data/platforms README.md ':(glob)locales/*/README.md' directory/
+  git add -A -- data/platforms data/manifest.json README.md ':(glob)locales/*/README.md' directory/
   tree=$(git write-tree)
   # sync_to_atlas.py reports per-platform guards even when its exit status is
   # successful (other platforms were accepted). Never land that partial result.

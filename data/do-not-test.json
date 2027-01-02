@@ -23,6 +23,7 @@
     "country_code": "AU",
     "category": "testing_prohibited",
     "summary": "The Australian Prudential Regulation Authority does not authorize external security testing on its systems.",
+    "domains": ["apra.gov.au"],
     "source_url": "https://www.apra.gov.au/security",
     "last_checked": "2026-12-08"
   },

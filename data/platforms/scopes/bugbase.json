@@ -3,7 +3,7 @@
   "platform": "bugbase",
   "synced_at": "2026-12-30",
   "scopes": {
-    "bb-airmeet": {
+    "bugbase-airmeet": {
       "in_scope": [
         {
           "target": "https://www.airmeet.com/",
@@ -153,7 +153,7 @@
         }
       ]
     },
-    "bb-axionray": {
+    "bugbase-axionray": {
       "in_scope": [
         {
           "target": "https://preview.qa.axionray.com",
@@ -190,7 +190,7 @@
       ],
       "out_of_scope": []
     },
-    "bb-boat-lifestyle": {
+    "bugbase-boat-lifestyle": {
       "in_scope": [
         {
           "target": "https://app.boat-lifestyle.com/",
@@ -275,7 +275,7 @@
       ],
       "out_of_scope": []
     },
-    "bb-bugbase": {
+    "bugbase-bugbase": {
       "in_scope": [
         {
           "target": "https://bugbase.ai",
@@ -364,7 +364,7 @@
         }
       ]
     },
-    "bb-cloud-software-group": {
+    "bugbase-cloud-software-group": {
       "in_scope": [
         {
           "target": "http://citrixworkspaceapi.net",
@@ -484,7 +484,7 @@
       ],
       "out_of_scope": []
     },
-    "bb-dekcoai": {
+    "bugbase-dekcoai": {
       "in_scope": [
         {
           "target": "pacs.dekco.ai",
@@ -521,7 +521,7 @@
       ],
       "out_of_scope": []
     },
-    "bb-fourcore": {
+    "bugbase-fourcore": {
       "in_scope": [
         {
           "target": "https://prod.fourcore.io",
@@ -542,7 +542,7 @@
       ],
       "out_of_scope": []
     },
-    "bb-groww": {
+    "bugbase-groww": {
       "in_scope": [
         {
           "target": "*growwmf.in",
@@ -756,7 +756,7 @@
         }
       ]
     },
-    "bb-happynumbers": {
+    "bugbase-happynumbers": {
       "in_scope": [
         {
           "target": "https://happynumbers.com",
@@ -777,7 +777,7 @@
       ],
       "out_of_scope": []
     },
-    "bb-needl-ai": {
+    "bugbase-needl-ai": {
       "in_scope": [
         {
           "target": "https://api.needl.ai",
@@ -1027,7 +1027,7 @@
       ],
       "out_of_scope": []
     },
-    "bb-olx": {
+    "bugbase-olx": {
       "in_scope": [
         {
           "target": "https://*.olx.in",
@@ -1113,7 +1113,7 @@
         }
       ]
     },
-    "bb-razorpay-bugbounty": {
+    "bugbase-razorpay-bugbounty": {
       "in_scope": [
         {
           "target": "https://api.razorpay.com",
@@ -1214,7 +1214,7 @@
       ],
       "out_of_scope": []
     },
-    "bb-shelfmerch": {
+    "bugbase-shelfmerch": {
       "in_scope": [
         {
           "target": "https://shelfmerch.com/",
@@ -1235,7 +1235,7 @@
       ],
       "out_of_scope": []
     },
-    "bb-silvertouch-vdp": {
+    "bugbase-silvertouch-vdp": {
       "in_scope": [
         {
           "target": "http://silverhrms.silvertouch.com",
@@ -1256,7 +1256,7 @@
       ],
       "out_of_scope": []
     },
-    "bb-socialveins-bug-bounty": {
+    "bugbase-socialveins-bug-bounty": {
       "in_scope": [
         {
           "target": "https://api.sociaveins.com",
@@ -1293,7 +1293,7 @@
       ],
       "out_of_scope": []
     },
-    "bb-subspace": {
+    "bugbase-subspace": {
       "in_scope": [
         {
           "target": "https://app.subspace.money",
@@ -1362,7 +1362,7 @@
       ],
       "out_of_scope": []
     },
-    "bb-tatamotors": {
+    "bugbase-tatamotors": {
       "in_scope": [
         {
           "target": "ed.tatamotors.com",
@@ -1543,7 +1543,7 @@
       ],
       "out_of_scope": []
     },
-    "bb-thinkfuturetechnologies": {
+    "bugbase-thinkfuturetechnologies": {
       "in_scope": [
         {
           "target": "www.tftus.com",
@@ -1581,7 +1581,7 @@
         }
       ]
     },
-    "bb-vibinex": {
+    "bugbase-vibinex": {
       "in_scope": [
         {
           "target": "https://github.com/Alokit-Innovations/vibi-dpu",

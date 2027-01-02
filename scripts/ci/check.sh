@@ -7,6 +7,7 @@ python3 scripts/i18n_sync.py --lang all --check --github-summary
 python3 scripts/validate_platforms.py data
 python3 -m unittest scripts/test_validate.py scripts/test_validate_platforms.py scripts/test_i18n.py -v
 python3 scripts/build.py .
+python3 -m unittest scripts/test_manifest.py -v
 python3 scripts/smoke_exports.py "$tmp/dist"
 python3 scripts/export.py --source hosted --format json,sqlite,domains --out "$tmp/dist-hosted"
 python3 - "$tmp/dist-hosted" <<'PY'
