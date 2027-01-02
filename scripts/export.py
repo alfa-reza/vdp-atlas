@@ -234,6 +234,7 @@ def localize_dnt(
                 row[f"summary_{code}"] = (
                     en_summary if code == "en" else (d.get(f"summary_{code}") or en_summary)
                 )
+            row["domains_json"] = json.dumps(d.get("domains", []), ensure_ascii=False)
             row["source_url"] = d["source_url"]
             row["last_checked"] = d["last_checked"]
             return row
@@ -244,6 +245,9 @@ def localize_dnt(
         "country_code": d["country_code"],
         "category": d["category"],
         "summary": d.get(f"summary_{lang}") or en_summary,
+        ("domains_json" if for_sqlite else "domains"): (
+            json.dumps(d.get("domains", []), ensure_ascii=False) if for_sqlite else d.get("domains", [])
+        ),
         "source_url": d["source_url"],
         "last_checked": d["last_checked"],
     }
@@ -312,6 +316,7 @@ def _program_flat_row(
     lang: str,
     for_sqlite: bool = False,
     langs: list[str] | None = None,
+    include_platform_listing: bool = False,
 ) -> dict[str, Any]:
     all_langs = langs or [i18n.BASE_LANG]
     c = cmap.get(p["country_code"], {})
@@ -385,6 +390,12 @@ def _program_flat_row(
                 row[f"notes_{code}"] = (_pick(notes, code) or "") if n_en != "" else ""
     else:
         row["notes"] = _pick(notes, lang) or ""
+    if include_platform_listing:
+        listing = p.get("platform_listing")
+        row["platform_listing_json"] = (
+            json.dumps(listing, ensure_ascii=False, separators=(",", ":"))
+            if listing is not None else (None if for_sqlite else "")
+        )
     return row
 
 
@@ -393,7 +404,8 @@ def export_csv(
 ) -> tuple[pathlib.Path, str]:
     out_path = out_dir / f"programs{_suffix(cfg.lang)}{_source_tag(cfg)}.csv"
     langs = i18n.list_locales(cfg.root)
-    rows = [_program_flat_row(p, cmap, cfg.lang, for_sqlite=False, langs=langs) for p in programs]
+    rows = [_program_flat_row(p, cmap, cfg.lang, for_sqlite=False, langs=langs,
+                              include_platform_listing=cfg.source != "self-hosted") for p in programs]
     with out_path.open("w", encoding="utf-8-sig", newline="") as fh:
         if rows:
             writer = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
@@ -444,6 +456,7 @@ def export_sqlite(
         d_cols = ", ".join(f"{_quote_identifier(f'summary_{code}')} TEXT NOT NULL" for code in langs)
         v_country = ", ".join(f"c.{_quote_identifier(f'name_{code}')} AS {_quote_identifier(f'country_name_{code}')}" for code in langs)
 
+    platform_col = ", platform_listing_json TEXT" if cfg.source != "self-hosted" else ""
     conn = sqlite3.connect(str(out_path))
     cur = conn.cursor()
     cur.executescript(f"""
@@ -456,12 +469,12 @@ def export_sqlite(
             contact_email TEXT, securitytxt_url TEXT, pgp_key_url TEXT, hall_of_fame_url TEXT,
             domains_json TEXT NOT NULL, channels_json TEXT NOT NULL, safe_harbor TEXT NOT NULL,
             safe_harbor_evidence TEXT, recognition_json TEXT NOT NULL, reward TEXT NOT NULL,
-            {p_loc_cols}
+            {p_loc_cols}{platform_col}
         );
         CREATE TABLE do_not_test (
             id TEXT PRIMARY KEY, entity TEXT NOT NULL,
             country_code TEXT NOT NULL REFERENCES countries(country_code),
-            category TEXT NOT NULL, {d_cols}, source_url TEXT NOT NULL, last_checked TEXT NOT NULL
+            category TEXT NOT NULL, {d_cols}, domains_json TEXT NOT NULL, source_url TEXT NOT NULL, last_checked TEXT NOT NULL
         );
         CREATE INDEX idx_programs_country ON programs(country_code);
         CREATE INDEX idx_programs_category ON programs(category);
@@ -488,7 +501,8 @@ def export_sqlite(
         cur, "countries", [localize_country(c, cfg.lang, for_sqlite=True, langs=langs) for c in countries]
     )
     _insert_dicts(
-        cur, "programs", [_program_flat_row(p, cmap, cfg.lang, for_sqlite=True, langs=langs) for p in programs]
+        cur, "programs", [_program_flat_row(p, cmap, cfg.lang, for_sqlite=True, langs=langs,
+                           include_platform_listing=cfg.source != "self-hosted") for p in programs]
     )
     _insert_dicts(cur, "do_not_test", [localize_dnt(d, cfg.lang, for_sqlite=True, langs=langs) for d in dnt])
     conn.commit()
