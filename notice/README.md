@@ -2,7 +2,7 @@
 
 Project content, including the VDP dataset and documentation, is licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. See [LICENSE](../LICENSE).
 
-Scripts in [`scripts/`](../scripts/) are licensed under the **MIT License (MIT)**. See [LICENCE_SCRIPTS](../scripts/LICENCE_SCRIPTS).
+Scripts in [`scripts/`](../scripts/) are licensed under the **MIT License (MIT)**. See [LICENSE_SCRIPTS](../scripts/LICENSE_SCRIPTS).
 
 The following third-party datasets have been incorporated (in whole or in filtered part) with compatible licenses:
 
