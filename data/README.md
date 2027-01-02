@@ -11,7 +11,7 @@ Structured JSON files in `data/` are the canonical English single source of trut
 
 ## Classification and naming migration
 
-Records fall into three classes: **Independent Programs** (published and run by the organisation itself, whatever intake form it uses), **Platform Programs** (run by a bug bounty platform), and **External References** (unverified directory links, kept distinct and never promoted to platform programs merely because they were scraped from a platform directory).
+Records fall into three classes: **Independent Programs** (published and run by the organisation itself, whatever intake form it uses), **Platform Programs** (officially listed and operated through a third-party bug bounty or disclosure platform, which holds the official listing, scope, and submission workflow without necessarily managing triage), and **External References** (unverified directory links, kept distinct and never promoted to platform programs merely because they were scraped from a platform directory).
 
 The previous classification names were renamed without legacy aliases:
 

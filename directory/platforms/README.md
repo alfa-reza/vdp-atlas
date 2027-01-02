@@ -28,7 +28,7 @@
 ## External Directories (Unverified References)
 
 > [!WARNING]
-> External Directory lists **5,583 program and security-contact references** collected automatically from third-party directories. These entries are **not run by HackerOne**, have **not been verified by VDP Atlas**, are **not counted as active VDPs**, and may overlap or duplicate entries in the independent directory or other platforms.
+> External Directory lists **5,583 program and security-contact references** collected automatically from third-party directories. These entries are **not official HackerOne program listings**, have **not been verified by VDP Atlas**, are **not counted as active VDPs**, and may overlap or duplicate entries in the independent directory or other platforms.
 
 | Directory | Reference entries | Last synced |
 |---|---:|---|

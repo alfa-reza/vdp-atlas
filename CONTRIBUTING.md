@@ -36,7 +36,7 @@ If in doubt, choose `unknown`; never guess.
 ## Program classification
 
 - **Independent Programs** are published and run by the organisation itself, whatever form it uses for report intake. They are hand-verified and live in `data/independent/`. An organisation-owned policy that uses a platform solely for report intake remains independent; record that route with the `portal` channel.
-- **Platform Programs** are run by a bug bounty platform, which holds the scope and mediates submission. They are synced automatically into `data/platforms/` and are not accepted as independent entries.
+- **Platform Programs** are officially listed and operated through a third-party bug bounty or disclosure platform, which holds the official program listing, scope, and submission workflow. The platform does not necessarily manage triage. They are synced automatically into `data/platforms/` and are not accepted as independent entries.
 - **External References** are unverified links collected from an external directory. They are kept distinct from both datasets above and are never promoted to platform programs merely because they were scraped from a platform directory.
 
 ## Correct an existing entry

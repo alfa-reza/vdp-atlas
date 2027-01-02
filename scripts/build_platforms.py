@@ -111,7 +111,7 @@ def _render_external_page(name: str, entries: list, synced_at: str, index_stem: 
         nav,
         "",
         f"> [!NOTE]\n> **{fmt_num(len(entries))} external directory references** collected automatically from HackerOne (last synced `{synced_at}`). "
-        "These entries are **not run by HackerOne** and have **not been verified by VDP Atlas**. They are "
+        "These entries are **not official HackerOne program listings** and have **not been verified by VDP Atlas**. They are "
         "**not counted as active VDPs**, and entries may duplicate records in the independent directory or "
         "other platforms. Always verify current policy, scope, submission status, rewards, and eligibility at the official source.",
         "",
@@ -126,7 +126,7 @@ def _render_external_index(name: str, chunks: list[tuple[str, int]], total: int,
     nav = "[Back to Home](../../README.md#browse-directory) · [Guide](../../GUIDE.md) · [Platform Index](README.md)"
     note = (
         f"**{fmt_num(total)} external directory references** (last synced `{synced_at}`), split alphabetically "
-        "to keep each page readable. These entries are **not run by HackerOne**, have **not been verified "
+        "to keep each page readable. These entries are **not official HackerOne program listings**, have **not been verified "
         "by VDP Atlas**, and are **not counted as active VDPs**. They may duplicate independent records."
     )
     rows = [(key, fmt_num(count)) for key, count in chunks]
@@ -258,7 +258,7 @@ def build_platforms(root: pathlib.Path) -> int:
             "## External Directories (Unverified References)",
             "",
             "> [!WARNING]",
-            f"> External Directory lists **{fmt_num(stats['external_total'])} program and security-contact references** collected automatically from third-party directories. These entries are **not run by HackerOne**, have **not been verified by VDP Atlas**, are **not counted as active VDPs**, and may overlap or duplicate entries in the independent directory or other platforms.",
+            f"> External Directory lists **{fmt_num(stats['external_total'])} program and security-contact references** collected automatically from third-party directories. These entries are **not official HackerOne program listings**, have **not been verified by VDP Atlas**, are **not counted as active VDPs**, and may overlap or duplicate entries in the independent directory or other platforms.",
             "",
             "| Directory | Reference entries | Last synced |",
             "|---|---:|---|",
