@@ -6,20 +6,6 @@
     "english_name": "English"
   },
   "number_thousands_sep": ",",
-  "icons": {
-    "coins": "Monetary bounty",
-    "shield": "Safe harbor: stated/partial (as stated, not verified)",
-    "shield-check": "Safe harbor: explicit (verified)",
-    "trophy": "Hall of Fame",
-    "certificate": "Certificate",
-    "award": "Public credit",
-    "mail": "Appreciation letter",
-    "gift": "Swag / token reward",
-    "lock": "Restricted or invite-only (see text)",
-    "inbox": "Passive reporting only, no testing authorization",
-    "badge-check": "CVE credit",
-    "chart-column": "Leaderboard"
-  },
   "recognition": {
     "hall_of_fame": "Hall of Fame",
     "thanks": "Thank-you credit",
@@ -58,8 +44,6 @@
     "closed_channel": "Closed, Paused, Invite-Only, or Non-Institutional Channels"
   },
   "labels": {
-    "icon_legend_title": "Icon legend",
-    "icon_legend_note": "*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*",
     "partial_tag": "(partial)",
     "passive_tag": "(passive)",
     "back_to_home": "Back to Home",
@@ -72,6 +56,40 @@
     "passive_col": "Passive",
     "country_col": "Country",
     "passive_reporting_col": "Passive reporting"
+  },
+  "panel": {
+    "policy_url": "Policy",
+    "contact_url": "Contact",
+    "contact_email": "Email",
+    "securitytxt_url": "security.txt",
+    "pgp_key_url": "PGP key",
+    "hall_of_fame_url": "Hall of Fame",
+    "category": "Category",
+    "program_type": "Type",
+    "type_active": "active",
+    "type_passive": "passive",
+    "domains": "Domains",
+    "channels": "Channels",
+    "languages": "Languages",
+    "safe_harbor": "Safe harbor",
+    "safe_harbor_none": "none",
+    "safe_harbor_unknown": "unknown",
+    "safe_harbor_evidence": "Safe harbor evidence",
+    "reward": "Reward",
+    "reward_none": "none",
+    "reward_details": "Reward details",
+    "recognition": "Recognition",
+    "recognition_none": "none",
+    "restriction": "Restriction",
+    "source": "Source",
+    "notes": "Notes",
+    "yes": "yes",
+    "no": "no",
+    "restricted_tag": "restricted",
+    "summary_safe_harbor": "safe harbor: {state}",
+    "organization_url": "Organization homepage",
+    "program_url": "Program",
+    "provenance": "self-hosted"
   },
   "pages": {
     "do_not_test": {
@@ -87,7 +105,15 @@
       "passive_heading": "Passive reporting channels",
       "passive_warning": "> [!WARNING]\n> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.",
       "empty_message": "No programs or reporting channels currently listed.",
-      "auto_notice": "*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/{cc}.json`](../../../data/self-hosted/{cc}.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*"
+      "auto_notice": "*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/{cc}.json`](../../../data/self-hosted/{cc}.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*",
+      "all_letters": "All letters",
+      "split_headers": {
+        "bucket": "Bucket",
+        "total": "Total",
+        "active": "Active",
+        "passive": "Passive"
+      },
+      "split_note": "**{total} self-hosted programs** ({active} {active_label} · {passive} {passive_label}), split alphabetically to keep each page readable. Passive channels do not grant active testing authorization; always read the official policy."
     },
     "country_index": {
       "title": "Self-hosted programs by country",

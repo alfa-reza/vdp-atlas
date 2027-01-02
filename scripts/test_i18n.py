@@ -50,7 +50,8 @@ class LocaleIntegrationTest(unittest.TestCase):
             ui_path = locale / "ui.json"
             ui = read(ui_path)
             ui["_meta"].update(native_name="Teste de idioma", english_name="Test language")
-            ui["icons"]["coins"] = "Recompensa de teste"
+            ui["panel"]["policy_url"] = "Política de teste"
+            ui["pages"]["country"]["all_letters"] = "Todas as letras"
             ui["recognition"]["thanks"] = "Agradecimento de teste"
             ui["reward"]["paid"] = "Pagamento de teste"
             ui["safe_harbor"]["explicit"] = "Explícito de teste"
@@ -89,7 +90,10 @@ class LocaleIntegrationTest(unittest.TestCase):
             build_directory(root, programs, countries, warnings)
             build_readmes(root, programs, countries, warnings, load_platform_docs(root))
             self.assertEqual(i18n.list_locales(root), i18n.ordered_locales([*initial_langs, lang]))
-            self.assertEqual(render.icon_label("coins", lang, root), "Recompensa de teste")
+            self.assertIn("- Política de teste: https://example.invalid/policy", render.render_self_entry(
+                {"name": "Example", "program_type": "active", "policy_url": "https://example.invalid/policy"},
+                "Example", False, lang, root=root))
+            self.assertIn("Todas as letras", (root / "directory/self-hosted" / lang / "global-a.md").read_text())
             self.assertEqual(render.recognition_label("thanks", lang, root), "Agradecimento de teste")
             self.assertEqual(render.reward_label("paid", lang, root), "Pagamento de teste")
             self.assertEqual(render.safe_harbor_label("explicit", lang, root), "Explícito de teste")
@@ -100,7 +104,9 @@ class LocaleIntegrationTest(unittest.TestCase):
             self.assertIn(other_country["name"], (pages / f"{other_country['slug']}.md").read_text())
             self.assertIn("../../../GUIDE.md", (pages / "README.md").read_text())
             self.assertIn("../../GUIDE.md", (locale / "README.md").read_text())
-            self.assertIn("Restrição de teste", (pages / f"{next(c['slug'] for c in countries if c['country_code'] == entry['country_code'])}.md").read_text())
+            slug = next(c["slug"] for c in countries if c["country_code"] == entry["country_code"])
+            self.assertTrue(any("Restrição de teste" in page.read_text()
+                            for page in (pages / f"{slug}.md", *pages.glob(f"{slug}-*.md"))))
             self.assertIn("Resumo de teste", (root / f"directory/do-not-test-{lang}.md").read_text())
             for code in initial_langs:
                 readme = root / "README.md" if code == "en" else root / "locales" / code / "README.md"

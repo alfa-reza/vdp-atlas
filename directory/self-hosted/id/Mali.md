@@ -2,16 +2,9 @@
 
 [Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Mali.md)
 
-**0 VDP & bounty aktif** · **1 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1)
+**0 VDP & bounty aktif** · **1 kontak pelaporan pasif**
 
-<details>
-<summary><strong>Legenda ikon</strong></summary>
-
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
-
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
-
-</details>
+[Pemerintah pusat (1)](#pemerintah-pusat-1)
 
 ## Pemerintah pusat (1)
 
@@ -20,7 +13,21 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [ML-CERT](mailto:contact@mlcert.ml) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+<details>
+<summary><strong>ML-CERT</strong> · self-hosted · pasif</summary>
+
+- Email: contact@mlcert.ml
+- Situs organisasi: https://www.mlcert.ml/
+
+- Tipe: pasif
+- Kategori: Pemerintah pusat
+- Domain: mlcert.ml
+- Kanal: email, portal
+- Bahasa: FR
+- Catatan: tanpa pengakuan yang dijanjikan; platform pelaporan web diluncurkan Oktober 2026; contact@mlcert.ml; URL resmi perlu diverifikasi langsung di browser; kanal temuan pasif
+- Sumber: vdp-atlas
+
+</details>
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/ml.json`](../../../data/self-hosted/ml.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

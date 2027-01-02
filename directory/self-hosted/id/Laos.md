@@ -2,16 +2,9 @@
 
 [Kembali ke Beranda](../../../locales/id/README.md#browse-directory) · [Panduan](../../../locales/id/GUIDE.md) · [English](../en/Laos.md)
 
-**0 VDP & bounty aktif** · **1 kontak pelaporan pasif** · [Pemerintah pusat (1)](#pemerintah-pusat-1)
+**0 VDP & bounty aktif** · **1 kontak pelaporan pasif**
 
-<details>
-<summary><strong>Legenda ikon</strong></summary>
-
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> Pelaporan pasif saja, tanpa izin pengujian
-
-*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*
-
-</details>
+[Pemerintah pusat (1)](#pemerintah-pusat-1)
 
 ## Pemerintah pusat (1)
 
@@ -20,7 +13,20 @@
 > [!WARNING]
 > **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.
 
-- [LaoCERT / Department of Cybersecurity](https://www.laocert.gov.la/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Pelaporan pasif saja, tanpa izin pengujian" title="Pelaporan pasif saja, tanpa izin pengujian"> (pasif)
+<details>
+<summary><strong>LaoCERT / Department of Cybersecurity</strong> · self-hosted · pasif</summary>
+
+- Kebijakan: https://www.laocert.gov.la/
+- Email: report@laocert.gov.la
+
+- Tipe: pasif
+- Kategori: Pemerintah pusat
+- Domain: laocert.gov.la
+- Kanal: cert, email
+- Catatan: Kanal pelaporan CERT nasional dan departemen siber; kontak respons insiden; mekanisme temuan pasif.
+- Sumber: vdp-atlas
+
+</details>
 
 ---
 *Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/la.json`](../../../data/self-hosted/la.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*

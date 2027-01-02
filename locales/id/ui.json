@@ -6,20 +6,6 @@
     "english_name": "Indonesian"
   },
   "number_thousands_sep": ".",
-  "icons": {
-    "coins": "Bounty berbayar",
-    "shield": "Safe harbor: tertulis/parsial (menurut sumber, belum terverifikasi)",
-    "shield-check": "Safe harbor: eksplisit (terverifikasi)",
-    "trophy": "Hall of Fame",
-    "certificate": "Sertifikat",
-    "award": "Kredit publik",
-    "mail": "Surat apresiasi",
-    "gift": "Suvenir / imbalan token",
-    "lock": "Terbatas atau khusus undangan (lihat teks)",
-    "inbox": "Pelaporan pasif saja, tanpa izin pengujian",
-    "badge-check": "Kredit CVE",
-    "chart-column": "Papan peringkat"
-  },
   "recognition": {
     "hall_of_fame": "Hall of Fame",
     "thanks": "Ucapan terima kasih",
@@ -58,8 +44,6 @@
     "closed_channel": "Ditutup, Dijeda, Khusus Undangan, atau Kanal Bawaan Vendor"
   },
   "labels": {
-    "icon_legend_title": "Legenda ikon",
-    "icon_legend_note": "*Tidak adanya ikon bukan bukti bahwa fitur tersebut tidak tersedia; selalu periksa kebijakan resmi di situs sumber.*",
     "partial_tag": "(parsial)",
     "passive_tag": "(pasif)",
     "back_to_home": "Kembali ke Beranda",
@@ -72,6 +56,40 @@
     "passive_col": "Pasif",
     "country_col": "Negara",
     "passive_reporting_col": "Kontak pasif"
+  },
+  "panel": {
+    "policy_url": "Kebijakan",
+    "contact_url": "Kontak",
+    "contact_email": "Email",
+    "securitytxt_url": "security.txt",
+    "pgp_key_url": "Kunci PGP",
+    "hall_of_fame_url": "Hall of Fame",
+    "category": "Kategori",
+    "program_type": "Tipe",
+    "type_active": "aktif",
+    "type_passive": "pasif",
+    "domains": "Domain",
+    "channels": "Kanal",
+    "languages": "Bahasa",
+    "safe_harbor": "Safe harbor",
+    "safe_harbor_none": "tidak ada",
+    "safe_harbor_unknown": "tidak diketahui",
+    "safe_harbor_evidence": "Bukti safe harbor",
+    "reward": "Imbalan",
+    "reward_none": "tidak ada",
+    "reward_details": "Detail imbalan",
+    "recognition": "Pengakuan",
+    "recognition_none": "tidak ada",
+    "restriction": "Pembatasan",
+    "source": "Sumber",
+    "notes": "Catatan",
+    "yes": "ya",
+    "no": "tidak",
+    "restricted_tag": "terbatas",
+    "summary_safe_harbor": "safe harbor: {state}",
+    "organization_url": "Situs organisasi",
+    "program_url": "Program",
+    "provenance": "self-hosted"
   },
   "pages": {
     "do_not_test": {
@@ -87,7 +105,15 @@
       "passive_heading": "Kontak pelaporan pasif",
       "passive_warning": "> [!WARNING]\n> **Bukan izin pengujian dan tanpa *safe harbor*.** Laporkan hanya temuan yang terlihat secara pasif tanpa pemindaian aktif.",
       "empty_message": "Belum ada program atau kontak pelaporan yang tercatat.",
-      "auto_notice": "*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/{cc}.json`](../../../data/self-hosted/{cc}.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*"
+      "auto_notice": "*Dibuat otomatis dari [`data/`](../../../data/) dan divalidasi dengan sumber utama. Metadata lengkap: [`data/self-hosted/{cc}.json`](../../../data/self-hosted/{cc}.json). Lihat [CONTRIBUTING.md](../../../CONTRIBUTING.md) untuk menyarankan pembaruan.*",
+      "all_letters": "Semua huruf",
+      "split_headers": {
+        "bucket": "Kelompok",
+        "total": "Total",
+        "active": "Aktif",
+        "passive": "Pasif"
+      },
+      "split_note": "**{total} program self-hosted** ({active} {active_label} · {passive} {passive_label}), dibagi per huruf agar setiap halaman mudah dibaca. Kanal pasif tidak memberikan izin pengujian aktif; selalu baca kebijakan resmi."
     },
     "country_index": {
       "title": "Program self-hosted per negara",

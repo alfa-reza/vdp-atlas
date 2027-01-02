@@ -3161,7 +3161,7 @@
       "notes": "Yandex adalah platform internet multinasional dengan portal pelaporan bug bounty."
     },
     "global-yellow-ai": {
-      "notes": "Target konfirmasi 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini."
+      "notes": "Target konfirmasi penerimaan dalam 3 hari. Periksa kebijakan resmi untuk cakupan dan aturan terkini. Halaman kebijakan memuat formulir pelaporan HackerOne."
     },
     "global-yesware": {
       "notes": "Yesware adalah penyedia SaaS keterlibatan penjualan dengan halaman pelaporan keamanan; tercatat di diodb sebagai safe harbor parsial (belum diverifikasi)."
@@ -6376,7 +6376,7 @@
       "notes": "5ad6cdee"
     },
     "global-yellow-ai": {
-      "notes": "5558f091"
+      "notes": "40bc0e94"
     },
     "global-yesware": {
       "notes": "13709e1b"
