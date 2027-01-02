@@ -5,7 +5,7 @@ Thanks for helping keep this directory accurate. Contributions go through [GitHu
 **[Report a new program](https://github.com/alfa-reza/vdp-atlas/issues/new?template=new-vdp.md)** · **[Correct an entry](https://github.com/alfa-reza/vdp-atlas/issues/new?template=correction.md)** · [Submit a pull request](#submit-a-pull-request) · [Translate VDP Atlas](#translate-vdp-atlas) · [Fix a platform listing](#fix-a-platform-listing)
 
 > [!WARNING]
-> **Never hand-edit** `README.md`, `locales/id/README.md`, `directory/`, or `data/platforms/*.json`: they are generated or synced automatically.
+> **Never hand-edit** `README.md`, `locales/<lang>/README.md`, `directory/`, or `data/platforms/*.json`: they are generated or synced automatically.
 
 ## Report a new program
 
@@ -40,8 +40,8 @@ Open the [correction form](https://github.com/alfa-reza/vdp-atlas/issues/new?tem
 ## Submit a pull request
 
 1. Fork and branch.
-2. Edit only `data/self-hosted/<country>.json` (e.g. `nl.json`, `global.json`) or `data/do-not-test.json`.
-3. Validate locally (below) and open the PR; generated pages rebuild after merge.
+2. Edit only `data/self-hosted/<country>.json` (e.g. `nl.json`, `global.json`) or `data/do-not-test.json`; regenerate `data/manifest.json` with the build when the data changes. For do-not-test domains, add only verified lowercase hostnames; leave unknown domains absent rather than infer them from a third-party source URL.
+3. Validate locally (below), run the builder, and commit generated pages together with the source changes before opening the PR. Rebase on current `main` and regenerate if CI reports stale output. Never edit generated output by hand.
 
 **One rule to know before you start:** the `portal` channel only *labels* the reporting route. It never makes a platform URL acceptable. If reports go through HackerOne etc. but the policy page is organisation-owned, record `portal`, yet every URL field, `domains[]`, and the contact-email domain must still be the organisation's own, never a platform host.
 
@@ -64,7 +64,9 @@ python3 scripts/build.py .
   "country_code": "NL",
   "category": "subnational_government",
   "program_type": "active",
-  "official_url": "https://example.nl/security",
+  "organization_url": "https://example.nl/",
+  "policy_url": "https://example.nl/security/policy",
+  "program_url": null,
   "channels": ["email", "security_txt"],
   "safe_harbor": "explicit",
   "safe_harbor_evidence": "We will not pursue legal action against researchers who follow this policy.",
@@ -81,11 +83,15 @@ python3 scripts/build.py .
 <details>
 <summary><strong>Optional fields explained</strong></summary>
 
-- URL fields you may add when they exist: `policy_url`, `contact_url`, `contact_email`, `securitytxt_url`, `pgp_key_url`, `hall_of_fame_url`. Use `null` for ones you don't have.
+- URL fields you may add when they exist: `organization_url`, `policy_url`, `program_url`, `contact_url`, `contact_email`, `securitytxt_url`, `pgp_key_url`, `hall_of_fame_url`. Use `null` for ones you don't have. There is no `official_url` field: record each link under the role it actually serves.
+- `organization_url` is the verified homepage of the organization named by the entry, for example `https://example.nl/`. It is optional and nullable. Never derive it by stripping a subdomain or path without checking that the result resolves and belongs to that organization: a CSIRT, faculty, subsidiary, or shared-hosting tenant may have its homepage on the subdomain itself, while a `security.` or `vdp.` host usually belongs to the parent organization. Leave it `null` when the homepage has not been verified. A homepage is not an authorized testing target; scope still comes only from the live policy.
+- `policy_url` is a direct link to a known disclosure policy or policy document. `null` means no policy URL is recorded, not that it is stored in another field. A security.txt file, homepage, or contact page is not a policy URL merely because it is the only link available.
+- `program_url` is an optional program landing page, only when a separate landing page is useful beside the policy or reporting page. Do not repeat the policy page here when the policy page itself is the program page.
+- `contact_url` is the actual reporting or contact page. It may match `policy_url` only when the same page genuinely serves as both the policy and the reporting page.
+- VDP Atlas is a discovery directory. Listed metadata and links do not replace the live program rules and do not grant permission to test; researchers must read the current policy themselves.
 - `domains`: the organisation's own domains only, never a platform or shared-SaaS host. Leave empty rather than guess.
 - `reward_details`: short English string explaining bounty/token details, or `null` when omitted.
 - `restriction`: `{"type": "<enum>", "description": "<English explanation>"}` when participation is restricted, or `null` otherwise.
-- `featured_beginner`: leave `false` unless the entry is active with explicit safe harbor.
 - `safe_harbor_evidence`: the verbatim quote behind `explicit`/`partial`. Include it even though the validator doesn't check this field, but reviewers require it.
 
 </details>
@@ -111,12 +117,11 @@ Authoritative list: [`schema/self-hosted.schema.json`](schema/self-hosted.schema
 
 The failures reviewers see most often:
 
-- `id` must match `^[a-z0-9-]+$` and be unique everywhere; `official_url` duplicates are detected after lower-casing and stripping `www.`/trailing `/`.
+- `id` must match `^[a-z0-9-]+$` and be unique everywhere. Duplicate detection uses the full link set; a shared organization homepage, policy, or reporting portal alone is not a unique program identifier.
 - Uppercase `country_code` must match the lowercase file name (`nl.json` → `"NL"`) and exist in [`data/countries.json`](data/countries.json).
 - Platform hosts (authoritative list: [`scripts/platforms.py`](scripts/platforms.py)) are rejected in **every** URL field, in `domains[]`, and as the contact-email domain. The `portal` channel does not exempt any of these checks.
-- `official_url` can be `null` only when `contact_email` is present; a present value must be a valid `https?://` URL.
+- Every entry needs at least one direct link: `policy_url`, `program_url`, `contact_url`, `securitytxt_url`, `contact_email`, or `organization_url`. Present URL values must be valid `https?://` URLs. `program_url` must not duplicate `policy_url`, `organization_url`, `contact_url`, or `securitytxt_url`; keep only the more specific field.
 - `recognition` needs at least one value; `languages` items match `^([A-Z]{2,3}|unknown)$`; `source` ∈ `vdp-atlas`, `diodb`, `public-bugbounty-programs`, `lissy93-bug-bounties`, `merged`.
-- `featured_beginner: true` only for `active` entries with `explicit` safe harbor.
 - `restriction.description` and do-not-test `summary` must be non-empty English strings; `notes` must be a string (may be empty `""`). Throughout `data/` JSON, use plain hyphens, never Unicode em-dashes.
 
 </details>
@@ -124,7 +129,7 @@ The failures reviewers see most often:
 <details>
 <summary><strong>Dataset export (optional)</strong></summary>
 
-`python3 scripts/export.py` writes JSON/SQLite/CSV/JSONL/`domains.txt` to `dist/` (gitignored). `--lang all|en|id` selects bilingual (default, hydrated from `locales/`) or single-language output; `--source hosted|external|all` selects platform-hosted listings or external references; the default `self-hosted` output is unchanged, and platform/external records are never exported as active targets.
+`python3 scripts/export.py` writes JSON/SQLite/CSV/JSONL/`domains.txt` to `dist/` (gitignored). `--lang all|<locale>` selects multilingual (default, hydrated from `locales/`) or single-language output; `--source hosted|external|all` selects platform-hosted listings or external references; the default `self-hosted` output is unchanged, and platform/external records are never exported as active targets.
 
 </details>
 
@@ -133,11 +138,11 @@ The failures reviewers see most often:
 Translations live in sharded JSON overlays under `locales/<lang>/` (for example, `locales/id/`). To add or update translations:
 
 1. Run `python3 scripts/i18n_sync.py --lang id --check` to list missing or stale entries (or `--extract worklist.json` to export them).
-2. Edit only the relevant files under `locales/<lang>/` (never hand-edit `locales/id/README.md` or `directory/`).
+2. Edit only the relevant files under `locales/<lang>/` (never hand-edit `locales/<lang>/README.md` or `directory/`).
 3. Run `python3 scripts/i18n_sync.py --lang id --update-hashes` so source hashes match the current English text.
-4. Validate with `python3 scripts/validate.py data` and `python3 scripts/i18n_sync.py --lang id --check`, then open a PR.
+4. Validate with `python3 scripts/validate.py data` and `python3 scripts/i18n_sync.py --lang id --check`, then run `python3 scripts/build.py .`, commit the generated files and open a PR.
 
-See [`locales/README.md`](locales/README.md) for the full overlay format, hash tracking rules, and instructions for starting a new locale.
+See [`locales/README.md`](locales/README.md) for the full overlay format, hash tracking rules, and instructions for starting a new locale. Adding locale files alone enables generated self-hosted pages and exports; hosted platform and external reference Markdown stays English-only.
 
 ## Fix a platform listing
 
@@ -150,3 +155,9 @@ Please don't edit `data/platforms/*.json` here. Those listings stay synced from 
 - Localization: [`locales/README.md`](locales/README.md) · [`scripts/i18n_sync.py`](scripts/i18n_sync.py)
 - Platform hosts: [`scripts/platforms.py`](scripts/platforms.py)
 - Countries: [`data/countries.json`](data/countries.json)
+
+## Automation
+
+See the [automation flow](.circleci/README.md) for the responsibilities of each CI workflow.
+
+Draft pull requests receive validation after they are marked ready for review.

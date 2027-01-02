@@ -2,37 +2,37 @@
   {
     "id": "mm-ceir",
     "name": "Central Equipment Identity Register (CEIR), Myanmar",
+    "country_code": "MM",
     "category": "national_government",
-    "official_url": "https://www.ceir.gov.mm/",
+    "program_type": "passive",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@eastwindmyanmar.com.mm",
     "securitytxt_url": "https://www.ceir.gov.mm/.well-known/security.txt",
+    "pgp_key_url": null,
     "hall_of_fame_url": null,
+    "domains": [
+      "ceir.gov.mm"
+    ],
     "channels": [
       "security_txt",
       "email"
     ],
-    "domains": [
-      "ceir.gov.mm"
-    ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
-    "notes": "Government IMEI registration portal. security.txt is valid until 2027-03-06; its contact is East Wind Myanmar, the CEIR system vendor, not a ceir.gov.mm mailbox. No policy, safe-harbor or reward text is published.",
-    "featured_beginner": false,
-    "country_code": "MM",
-    "pgp_key_url": null,
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "EN"
     ],
+    "restriction": null,
     "source": "vdp-atlas",
-    "program_type": "passive"
+    "notes": "Government IMEI registration portal. security.txt is valid until 2027-03-06; its contact is East Wind Myanmar, the CEIR system vendor, not a ceir.gov.mm mailbox. No policy, safe-harbor or reward text is published."
   },
   {
     "id": "mm-mmcert",
@@ -40,8 +40,9 @@
     "country_code": "MM",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.mmcert.org.mm",
+    "organization_url": null,
     "policy_url": "https://www.mmcert.org.mm",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incident@mmcert.org.mm",
     "securitytxt_url": null,
@@ -65,7 +66,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; incident@mmcert.org.mm; passive findings only; active testing of Myanmar government systems not recommended; official site requires direct browser verification; passive-findings channel"
   },
   {
@@ -74,8 +74,9 @@
     "country_code": "MM",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.wave.com/en/security/responsible_disclosure/index.html",
+    "organization_url": "https://www.wave.com/",
     "policy_url": "https://www.wave.com/en/security/responsible_disclosure/index.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@wave.com",
     "securitytxt_url": null,
@@ -99,42 +100,41 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no Hall of Fame promised; request written acknowledgment; ack ≤3 workdays; anonymous reports + PGP accepted; security@wave.com; Myanmar context; test strictly inside the written scope, minimal PoC, never touch government systems"
   },
   {
     "id": "mm-yoma-bank",
     "name": "Yoma Bank",
+    "country_code": "MM",
     "category": "company",
-    "official_url": "https://www.yomabank.com/",
+    "program_type": "passive",
+    "organization_url": "https://www.yomabank.com/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@yomabank.com",
     "securitytxt_url": "https://www.yomabank.com/.well-known/security.txt",
+    "pgp_key_url": null,
     "hall_of_fame_url": null,
+    "domains": [
+      "yomabank.com"
+    ],
     "channels": [
       "security_txt",
       "email"
     ],
-    "domains": [
-      "yomabank.com"
-    ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
-    "notes": "security.txt invites vulnerability reports to security@yomabank.com and publishes a PGP key; there is no policy, scope, safe-harbor or reward text, and no Expires field (required by RFC 9116).",
-    "featured_beginner": false,
-    "country_code": "MM",
-    "pgp_key_url": null,
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "EN"
     ],
+    "restriction": null,
     "source": "vdp-atlas",
-    "program_type": "passive"
+    "notes": "security.txt invites vulnerability reports to security@yomabank.com and publishes a PGP key; there is no policy, scope, safe-harbor or reward text, and no Expires field (required by RFC 9116)."
   }
 ]

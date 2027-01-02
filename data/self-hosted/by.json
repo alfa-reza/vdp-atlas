@@ -5,8 +5,9 @@
     "country_code": "BY",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://devby.io/",
+    "organization_url": "https://devby.io/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@devby.io",
     "securitytxt_url": "https://devby.io/.well-known/security.txt",
@@ -31,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   }
 ]

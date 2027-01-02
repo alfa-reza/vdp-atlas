@@ -5,8 +5,9 @@
     "country_code": "SG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://kylaconnect.com/vulnerability-disclosure-policy/",
+    "organization_url": "https://www.kylaconnect.com/",
     "policy_url": "https://kylaconnect.com/vulnerability-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@aztech.com",
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Singapore electronics group headquartered in Singapore with a Kyla Connect vulnerability disclosure page."
   },
   {
@@ -39,8 +39,9 @@
     "country_code": "SG",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.changiairport.com/en/vulnerability-disclosure-policy.html",
+    "organization_url": "https://www.changiairport.com/",
     "policy_url": "https://www.changiairport.com/en/vulnerability-disclosure-policy.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -64,47 +65,46 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "⚠️ Testing prohibited; passive/incidental findings only. Official VDP page explicitly prohibits testing or exploitation; no response guarantee; passive reporting channel only."
   },
   {
     "id": "sg-csa-singcert-responsible-vulnerability-disclosure",
     "name": "SingCERT (Cyber Security Agency of Singapore) Responsible Vulnerability Disclosure",
+    "country_code": "SG",
     "category": "national_government",
-    "official_url": "https://www.csa.gov.sg/resources/singcert/csa-as-a-cve-numbering-authority--cna-",
+    "program_type": "passive",
+    "organization_url": "https://www.csa.gov.sg/",
     "policy_url": "https://isomer-user-content.by.gov.sg/36/ceac5c0b-4381-4d20-9d9d-fbad9e92ce45/Responsible%20Vulnerability%20Disclosure%20Policy.pdf",
+    "program_url": "https://www.csa.gov.sg/resources/singcert/csa-as-a-cve-numbering-authority--cna-",
     "contact_url": "https://go.gov.sg/vulnreport",
     "contact_email": "SINGCERT@csa.gov.sg",
     "securitytxt_url": null,
+    "pgp_key_url": null,
     "hall_of_fame_url": null,
+    "domains": [
+      "csa.gov.sg"
+    ],
     "channels": [
       "form",
       "email",
       "cert"
     ],
-    "domains": [
-      "csa.gov.sg"
-    ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
     "recognition": [
       "cve"
+    ],
+    "reward": "none",
+    "reward_details": null,
+    "languages": [
+      "EN"
     ],
     "restriction": {
       "type": "permission_first",
       "description": "Report to the system owner first; SingCERT coordinates only when the owner cannot be reached. Obtain the owner's permission before testing where possible."
     },
-    "notes": "National CSIRT coordination channel for Singapore. SingCERT acknowledges reports within 5 business days and may assign a CVE ID. The policy offers no reward and states it confers no protection from legal liability.",
-    "featured_beginner": false,
-    "country_code": "SG",
-    "pgp_key_url": null,
-    "languages": [
-      "EN"
-    ],
     "source": "vdp-atlas",
-    "program_type": "passive"
+    "notes": "National CSIRT coordination channel for Singapore. SingCERT acknowledges reports within 5 business days and may assign a CVE ID. The policy offers no reward and states it confers no protection from legal liability."
   },
   {
     "id": "sg-dbs-bank",
@@ -112,8 +112,9 @@
     "country_code": "SG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.dbs.com/vdp/default.page?pid=id-bh-group-pweb-footer-vdp",
+    "organization_url": "https://www.dbs.com/",
     "policy_url": "https://www.dbs.com/vdp/default.page?pid=id-bh-group-pweb-footer-vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -138,7 +139,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "DBS is a Singapore-based bank that operates a dedicated vulnerability disclosure programme."
   },
   {
@@ -147,8 +147,9 @@
     "country_code": "SG",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://getblock.io/",
+    "organization_url": "https://getblock.io/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@getblock.io",
     "securitytxt_url": "https://getblock.io/.well-known/security.txt",
@@ -173,7 +174,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -182,8 +182,9 @@
     "country_code": "SG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://docs.ghost.org/security",
+    "organization_url": "https://ghost.org/",
     "policy_url": "https://docs.ghost.org/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ghost.org",
     "securitytxt_url": null,
@@ -207,7 +208,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open source security policy with credit for security commits."
   },
   {
@@ -216,8 +216,9 @@
     "country_code": "SG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.imda.gov.sg/regulations-and-licensing-listing/cyber-security-vulnerability-reporting--csvr--guide",
+    "organization_url": "https://www.imda.gov.sg/",
     "policy_url": "https://www.imda.gov.sg/regulations-and-licensing-listing/cyber-security-vulnerability-reporting--csvr--guide",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ISG_CERT@imda.gov.sg",
     "securitytxt_url": null,
@@ -241,42 +242,41 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "IMDA coordinates vulnerability reports concerning public-facing applications and networks of Singapore telecommunication, broadcast, print and postal service providers. Reports go by email to ISG_CERT@imda.gov.sg with the subject prefix [CSVR], optionally PGP-encrypted with the key on the page. IMDA states it does not provide protection or immunity from civil or criminal liability."
   },
   {
     "id": "sg-m1-vulnerability-disclosure-policy",
     "name": "M1 Vulnerability Disclosure Policy",
+    "country_code": "SG",
     "category": "company",
-    "official_url": "https://www.m1.com.sg/report-vulnerability",
+    "program_type": "passive",
+    "organization_url": "https://www.m1.com.sg/",
     "policy_url": "https://www.m1.com.sg/report-vulnerability",
+    "program_url": null,
     "contact_url": "https://www.m1.com.sg/report-vulnerability",
     "contact_email": null,
     "securitytxt_url": null,
+    "pgp_key_url": null,
     "hall_of_fame_url": null,
-    "channels": [
-      "form"
-    ],
     "domains": [
       "m1.com.sg"
     ],
+    "channels": [
+      "form"
+    ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
-    "notes": "Self-hosted disclosure form on M1's site. The policy explicitly does not authorise any action that may contravene applicable laws, and it offers no reward or recognition.",
-    "featured_beginner": false,
-    "country_code": "SG",
-    "pgp_key_url": null,
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "EN"
     ],
+    "restriction": null,
     "source": "vdp-atlas",
-    "program_type": "passive"
+    "notes": "Self-hosted disclosure form on M1's site. The policy explicitly does not authorise any action that may contravene applicable laws, and it offers no reward or recognition."
   },
   {
     "id": "sg-mpa-oceans-x",
@@ -284,9 +284,10 @@
     "country_code": "SG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://oceans-x.mpa.gov.sg/report-vulnerability",
+    "organization_url": "https://oceans-x.mpa.gov.sg/",
     "policy_url": null,
-    "contact_url": null,
+    "program_url": null,
+    "contact_url": "https://oceans-x.mpa.gov.sg/report-vulnerability",
     "contact_email": "OCEANS-X@mpa.gov.sg",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -309,7 +310,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Report Vulnerability page of MPA's OCEANS-X maritime data service. It thanks researchers for responsible disclosure and asks that vulnerabilities be emailed to OCEANS-X@mpa.gov.sg. No scope, reward or safe-harbor terms are stated."
   },
   {
@@ -318,8 +318,9 @@
     "country_code": "SG",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/",
+    "organization_url": "https://www.ntucenterprise.sg/",
     "policy_url": "https://www.ntucenterprise.sg/contactus/vulnerability-disclosure-programme/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -343,42 +344,41 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "⚠️ Testing prohibited; passive/incidental findings only. Acknowledgement if accepted, no remuneration; initial response ≤3 workdays; 37 assets incl. FairPrice."
   },
   {
     "id": "sg-ocbc-vulnerability-disclosure-policy",
     "name": "OCBC Vulnerability Disclosure Policy",
+    "country_code": "SG",
     "category": "company",
-    "official_url": "https://www.ocbc.com/group/vdp.page",
+    "program_type": "active",
+    "organization_url": "https://www.ocbc.com/",
     "policy_url": "https://www.ocbc.com/group/vdp.page",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
+    "pgp_key_url": null,
     "hall_of_fame_url": null,
-    "channels": [
-      "form"
-    ],
     "domains": [
       "ocbc.com"
     ],
+    "channels": [
+      "form"
+    ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
-    "notes": "Open to the public through a form. Reports are made without expectation of reward, and OCBC assigns ownership of the report. The form is hosted on a YesWeHack-powered VDP portal on OCBC's own domain.",
-    "featured_beginner": false,
-    "country_code": "SG",
-    "pgp_key_url": null,
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "EN"
     ],
+    "restriction": null,
     "source": "vdp-atlas",
-    "program_type": "active"
+    "notes": "Open to the public through a form. Reports are made without expectation of reward, and OCBC assigns ownership of the report. The form is hosted on a YesWeHack-powered VDP portal on OCBC's own domain."
   },
   {
     "id": "sg-opensource-pte-ltd",
@@ -386,8 +386,9 @@
     "country_code": "SG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.opensource.com.sg/vulnerability-disclosure/",
+    "organization_url": "https://www.opensource.com.sg/",
     "policy_url": "https://www.opensource.com.sg/vulnerability-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@opensource.com.sg",
     "securitytxt_url": "https://opensource.com.sg/.well-known/security.txt",
@@ -412,7 +413,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Vulnerability disclosure policy for systems operated by Opensource Pte Ltd, with credit offered and no paid bug bounty."
   },
   {
@@ -421,8 +421,9 @@
     "country_code": "SG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://payboy.biz/security",
+    "organization_url": "https://payboy.biz/",
     "policy_url": "https://payboy.biz/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@payboy.biz",
     "securitytxt_url": null,
@@ -446,7 +447,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Payboy is a Singapore HR software company with a security page. Listed in diodb as partial safe harbor (unverified)."
   },
   {
@@ -455,8 +455,9 @@
     "country_code": "SG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
+    "organization_url": "https://www.redstorm.io/",
     "policy_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
+    "program_url": null,
     "contact_url": "https://www.redstorm.io/researcher/programs/rswebapppltf",
     "contact_email": null,
     "securitytxt_url": null,
@@ -481,7 +482,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Indonesian cybersecurity company with a researcher program portal and bug bounty. Operator: Redstorm Information Security Pte. Ltd. (HQ Singapore, Jakarta operations). Program covers RedStorm own web platform; rewards P1 IDR 2,000,000 to P5 points per indexed program page (direct read pending bot-wall)."
   },
   {
@@ -490,8 +490,9 @@
     "country_code": "SG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.tech.gov.sg/report-vulnerability/",
+    "organization_url": "https://www.tech.gov.sg/",
     "policy_url": "https://www.tech.gov.sg/report-vulnerability/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -515,76 +516,75 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "⚠️ Observe-and-report only: testing/exploiting is prohibited and no safe harbor is stated; recognition may be accorded at GovTech's sole discretion; confirm exact policy terms directly in a browser before acting."
   },
   {
     "id": "sg-trust-bank-vulnerability-disclosure-policy",
     "name": "Trust Bank Vulnerability Disclosure Policy",
+    "country_code": "SG",
     "category": "company",
-    "official_url": "https://trustbank.sg/vulnerability-disclosure-policy",
+    "program_type": "passive",
+    "organization_url": "https://trustbank.sg/",
     "policy_url": "https://trustbank.sg/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
+    "pgp_key_url": null,
     "hall_of_fame_url": null,
-    "channels": [
-      "form"
-    ],
     "domains": [
       "trustbank.sg"
     ],
+    "channels": [
+      "form"
+    ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
-    "notes": "Digital bank VDP. Testing is limited to accounts and services you own, and the policy states Trust Bank provides no protection or immunity from civil or criminal liability and no reward.",
-    "featured_beginner": false,
-    "country_code": "SG",
-    "pgp_key_url": null,
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "EN"
     ],
+    "restriction": null,
     "source": "vdp-atlas",
-    "program_type": "passive"
+    "notes": "Digital bank VDP. Testing is limited to accounts and services you own, and the policy states Trust Bank provides no protection or immunity from civil or criminal liability and no reward."
   },
   {
     "id": "sg-uob-vulnerability-disclosure-programme",
     "name": "UOB Vulnerability Disclosure Programme",
+    "country_code": "SG",
     "category": "company",
-    "official_url": "https://www.uob.com.sg/uobgroup/vdp-eg.page",
+    "program_type": "passive",
+    "organization_url": "https://www.uob.com.sg/",
     "policy_url": "https://www.uob.com.sg/uobgroup/vdp-eg.page",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
+    "pgp_key_url": null,
     "hall_of_fame_url": null,
-    "channels": [
-      "form"
-    ],
     "domains": [
       "uob.com.sg"
     ],
+    "channels": [
+      "form"
+    ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
-    "notes": "Group-wide VDP open to customers, researchers and partners. The policy prohibits exploitation and public disclosure and offers no reward. The report form runs on a YesWeHack-powered VDP portal on UOB's own domain.",
-    "featured_beginner": false,
-    "country_code": "SG",
-    "pgp_key_url": null,
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "EN"
     ],
+    "restriction": null,
     "source": "vdp-atlas",
-    "program_type": "passive"
+    "notes": "Group-wide VDP open to customers, researchers and partners. The policy prohibits exploitation and public disclosure and offers no reward. The report form runs on a YesWeHack-powered VDP portal on UOB's own domain."
   },
   {
     "id": "sg-zinc",
@@ -592,8 +592,9 @@
     "country_code": "SG",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.zinc.sg/disclosure-policy",
+    "organization_url": "https://www.zinc.sg/",
     "policy_url": "https://www.zinc.sg/disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -617,7 +618,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "automated scanners banned; own accounts only"
   }
 ]

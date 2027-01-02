@@ -13,20 +13,21 @@ if _SCRIPTS_DIR not in sys.path:
 import i18n  # noqa: E402
 
 _REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
-_DEFAULT_SEPS = {"en": ",", "id": "."}
-_SEP_CACHE: dict[tuple[str, str, float], str] = {}
+_SEP_CACHE: dict[tuple[str, str, float, float], str] = {}
 
 
 def _thousands_sep(lang: str, root: pathlib.Path | None = None) -> str:
     base = pathlib.Path(root) if root is not None else _REPO_ROOT
     ui_path = base / "locales" / lang / "ui.json"
     mtime = ui_path.stat().st_mtime if ui_path.is_file() else -1.0
-    cache_key = (str(base), lang, mtime)
+    en_path = base / "locales" / i18n.BASE_LANG / "ui.json"
+    en_mtime = en_path.stat().st_mtime if en_path.is_file() else -1.0
+    cache_key = (str(base), lang, mtime, en_mtime)
     if cache_key in _SEP_CACHE:
         return _SEP_CACHE[cache_key]
 
-    sep = _DEFAULT_SEPS.get(lang, ",")
-    if mtime >= 0:
+    sep = ","
+    if (base / "locales" / i18n.BASE_LANG / "ui.json").is_file():
         try:
             ui = i18n.load_ui(base, lang)
             val = ui.get("number_thousands_sep")
@@ -74,7 +75,6 @@ def compute_stats(self_hosted: list[dict], platform_docs: list[dict], countries:
         "self_passive": sum(by_country_passive.values()),
         "self_explicit_safe_harbor": sum(1 for p in self_hosted if p.get("safe_harbor") == "explicit"),
         "self_partial_safe_harbor": sum(1 for p in self_hosted if p.get("safe_harbor") == "partial"),
-        "featured_beginner": sum(1 for p in self_hosted if p.get("featured_beginner")),
         "by_country_active": defaultdict(int, by_country_active),
         "by_country_passive": defaultdict(int, by_country_passive),
         "hosted_total": len(hosted_entries),

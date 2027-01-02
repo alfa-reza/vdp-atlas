@@ -5,8 +5,9 @@
     "country_code": "ET",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://aau.edu.et",
-    "policy_url": "https://aau.edu.et",
+    "organization_url": "https://aau.edu.et/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ict@aau.edu.et",
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "appreciation letter evidenced (24 Aug 2026); ict@aau.edu.et; passive findings only, politely request a letter; passive-findings channel"
   },
   {
@@ -38,8 +38,10 @@
     "name": "Commercial Bank of Ethiopia Vulnerability Disclosure",
     "country_code": "ET",
     "category": "company",
-    "official_url": "https://combanketh.et/",
+    "program_type": "passive",
+    "organization_url": null,
     "policy_url": "https://combanketh.et/Security_Vulnerability_Disclosure_Standard_Procedure.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@cbe.com.et",
     "securitytxt_url": null,
@@ -66,9 +68,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Self-published vulnerability disclosure procedure of Ethiopia's largest state-owned bank, first issued 25 March 2023. Scope covers *.cbe.com.et, *.cbeib.com.et, *.combanketh.et, *.cbebirr.com.et, mobile applications and desktops. Reports go to cybersecurity@cbe.com.et (informationsecurity@cbe.com.et is also listed); researchers are asked to wait at least 120 working days before public disclosure. No rewards or recognition are offered. The policy PDF was unreachable during final verification on 2026-12-10, so the safe-harbor status is recorded as unknown.",
-    "program_type": "passive"
+    "notes": "Self-published vulnerability disclosure procedure of Ethiopia's largest state-owned bank, first issued 25 March 2023. Scope covers *.cbe.com.et, *.cbeib.com.et, *.combanketh.et, *.cbebirr.com.et, mobile applications and desktops. Reports go to cybersecurity@cbe.com.et (informationsecurity@cbe.com.et is also listed); researchers are asked to wait at least 120 working days before public disclosure. No rewards or recognition are offered. The policy PDF was unreachable during final verification on 2026-12-10, so the safe-harbor status is recorded as unknown."
   },
   {
     "id": "et-ethio-cert-insa",
@@ -76,8 +76,9 @@
     "country_code": "ET",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.ethiocert.gov.et/",
-    "policy_url": "https://www.ethiocert.gov.et/",
+    "organization_url": "https://www.ethiocert.gov.et/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ethiocert@insa.gov.et",
     "securitytxt_url": null,
@@ -101,7 +102,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; ethiocert@insa.gov.et; foreign-researcher responsiveness doubtful; passive findings only; passive-findings channel"
   }
 ]

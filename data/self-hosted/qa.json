@@ -5,8 +5,9 @@
     "country_code": "QA",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.noqoody.com/noqoody-responsible-disclosure",
+    "organization_url": "https://noqoody.com/",
     "policy_url": "https://www.noqoody.com/noqoody-responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "acknowledgments credit with consent; exact email subject required; use sandbox/test cards"
   },
   {
@@ -39,8 +39,9 @@
     "country_code": "QA",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://ncsa.gov.qa/",
-    "policy_url": "https://ncsa.gov.qa/",
+    "organization_url": "https://ncsa.gov.qa/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@ncsa.gov.qa",
     "securitytxt_url": null,
@@ -65,7 +66,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "cert@ncsa.gov.qa; passive findings only"
   },
   {
@@ -74,8 +74,9 @@
     "country_code": "QA",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.qatarenergy.qa/en/whoweare/Documents/Responsible%20Disclosure%20-%20English.pdf",
+    "organization_url": "https://www.qatarenergy.qa/",
     "policy_url": "https://www.qatarenergy.qa/en/whoweare/Documents/Responsible%20Disclosure%20-%20English.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "CyberIncidentReport@qatarenergy.qa",
     "securitytxt_url": null,
@@ -103,7 +104,6 @@
       "description": "The policy asks researchers not to disclose a reported vulnerability to others without consulting QatarEnergy analysts, and prohibits automated scanning, denial-of-service testing and social engineering."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "QatarEnergy publishes a Responsible Disclosure Policy for vulnerabilities in its systems and infrastructure. Reports go by email to CyberIncidentReport@qatarenergy.qa; anonymous reports are accepted, but without a name QatarEnergy cannot share follow-up updates. The policy offers no reward or public recognition, asks for confidentiality, and forbids automated scanning and DoS testing."
   }
 ]

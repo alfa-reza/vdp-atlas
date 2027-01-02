@@ -2,16 +2,9 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Guyana.md)
 
-**0 active VDPs/bounties** · **2 passive reporting channels** · [National government (2)](#national-government-2)
+**0 active VDPs/bounties** · **2 passive reporting channels**
 
-<details>
-<summary><strong>Icon legend</strong></summary>
-
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
-
-*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
-
-</details>
+[National government (2)](#national-government-2)
 
 ## National government (2)
 
@@ -20,8 +13,38 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [Board of Industrial Training / BIT](https://bit.gov.gy/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-- [CIRT.GY](https://incidentreporting.cirt.gy/) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
+<details>
+<summary><strong>Board of Industrial Training / BIT</strong> · self-hosted · passive</summary>
+
+- security.txt: https://bit.gov.gy/.well-known/security.txt
+- Email: info@bit.gov.gy
+- Organization homepage: https://bit.gov.gy/
+
+- Type: passive
+- Category: National government
+- Domains: bit.gov.gy
+- Channels: email, security_txt
+- Languages: EN
+- Notes: Open to international researchers. no recognition promised; passive-findings channel; info@bit.gov.gy; processes national ID numbers; extra caution, passive findings only
+- Source: vdp-atlas
+
+</details>
+
+<details>
+<summary><strong>CIRT.GY</strong> · self-hosted · passive</summary>
+
+- Contact: https://incidentreporting.cirt.gy/
+- Organization homepage: https://cirt.gy/
+
+- Type: passive
+- Category: National government
+- Domains: incidentreporting.cirt.gy
+- Channels: portal
+- Languages: EN
+- Notes: no recognition promised; passive-findings channel; national incident-reporting portal, form fields need live check
+- Source: vdp-atlas
+
+</details>
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/gy.json`](../../../data/self-hosted/gy.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

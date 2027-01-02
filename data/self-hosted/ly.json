@@ -5,8 +5,9 @@
     "country_code": "LY",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://nissa.gov.ly/en/",
+    "organization_url": "https://nissa.gov.ly/",
     "policy_url": "https://nissa.gov.ly/en/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; ⚠️ conflict context, no report channel on homepage; weak passive fallback only; passive-findings channel"
   },
   {
@@ -40,8 +40,9 @@
     "country_code": "LY",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://otit.ly/ar/responsible-disclosure/",
+    "organization_url": "https://otit.ly/",
     "policy_url": "https://otit.ly/ar/responsible-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -66,7 +67,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "discretionary thanks only; explicitly no monetary reward; ⚠️ conflict context; get written authorization by email first, minimal PoC"
   }
 ]

@@ -5,8 +5,9 @@
     "country_code": "VU",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cert.gov.vu/",
-    "policy_url": "https://cert.gov.vu/",
+    "organization_url": "https://cert.gov.vu/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incident@cert.gov.vu",
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; incident@cert.gov.vu; most active Pacific CERT (387 advisories by Nov 2026, monthly bulletins, FIRST/APCERT); priority Pacific passive channel; passive-findings channel"
   }
 ]

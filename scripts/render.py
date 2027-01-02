@@ -27,23 +27,6 @@ from dataset import clean_display_name, is_uninformative, present_list, present_
 _REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
 _UI_CACHE: dict[tuple[str, str, float, float], dict[str, Any]] = {}
 
-RECOGNITION_LABEL = {
-    "en": {"hall_of_fame": "Hall of Fame", "thanks": "Thank-you credit", "letter": "Appreciation letter",
-           "certificate": "Certificate", "cve": "CVE credit", "leaderboard": "Leaderboard",
-           "swag": "Swag", "discretionary": "Discretionary recognition"},
-    "id": {"hall_of_fame": "Hall of Fame", "thanks": "Ucapan terima kasih", "letter": "Surat apresiasi",
-           "certificate": "Sertifikat", "cve": "Kredit CVE", "leaderboard": "Papan peringkat",
-           "swag": "Suvenir", "discretionary": "Pengakuan opsional"},
-}
-REWARD_LABEL = {
-    "en": {"paid": "Paid bounty", "token": "Swag / points", "discretionary": "Discretionary reward"},
-    "id": {"paid": "Bounty berbayar", "token": "Suvenir / poin", "discretionary": "Imbalan opsional"},
-}
-SAFE_HARBOR_LABEL = {
-    "en": {"explicit": "Explicit", "partial": "Partial"},
-    "id": {"explicit": "Eksplisit", "partial": "Parsial"},
-}
-STATE_LABEL_EN = {"paused": "paused", "closed": "closed", "invite_only": "invite-only"}
 
 
 def _get_ui(lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> dict[str, Any]:
@@ -57,10 +40,7 @@ def _get_ui(lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, An
     key = (str(base), lang, en_mtime, lang_mtime)
     if key in _UI_CACHE:
         return _UI_CACHE[key]
-    try:
-        loaded = i18n.load_ui(base, lang) if (en_mtime >= 0 or lang_mtime >= 0) else {}
-    except Exception:
-        loaded = {}
+    loaded = i18n.load_ui(base, lang)
     _UI_CACHE[key] = loaded
     return loaded
 
@@ -75,18 +55,15 @@ def _ui_str(ui: dict[str, Any], section: str, key: str, default: str) -> str:
 
 
 def recognition_label(key: str, lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> str:
-    fallback = RECOGNITION_LABEL.get(lang, RECOGNITION_LABEL["en"]).get(key, "")
-    return _ui_str(_get_ui(lang, root, ui), "recognition", key, fallback)
+    return _ui_str(_get_ui(lang, root, ui), "recognition", key, "")
 
 
 def reward_label(key: str, lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> str:
-    fallback = REWARD_LABEL.get(lang, REWARD_LABEL["en"]).get(key, "")
-    return _ui_str(_get_ui(lang, root, ui), "reward", key, fallback)
+    return _ui_str(_get_ui(lang, root, ui), "reward", key, "")
 
 
 def safe_harbor_label(key: str, lang: str = "en", root: pathlib.Path | None = None, ui: dict[str, Any] | None = None) -> str:
-    fallback = SAFE_HARBOR_LABEL.get(lang, SAFE_HARBOR_LABEL["en"]).get(key, "")
-    return _ui_str(_get_ui(lang, root, ui), "safe_harbor", key, fallback)
+    return _ui_str(_get_ui(lang, root, ui), "safe_harbor", key, "")
 
 
 def _restriction_text(p: dict, lang: str = "en") -> str:
@@ -487,6 +464,24 @@ def _fmt_scope_summary(sc_in: Any, sc_out: Any, in_bd: str = "", out_bd: str = "
     return " / ".join(bits)
 
 
+def primary_self_link(p: dict) -> str:
+    """Derive the headline link from the stored URL roles.
+
+    Prefer the live policy, then a separate program landing page, then the
+    reporting/contact page and security.txt. Email-only entries link to the
+    mailbox; the organization homepage is only a last-resort headline and
+    never implies authorized testing scope.
+    """
+    for field in ("policy_url", "program_url", "contact_url", "securitytxt_url"):
+        value = present_str(p.get(field))
+        if value:
+            return value
+    email = present_str(p.get("contact_email"))
+    if email:
+        return f"mailto:{email}"
+    return present_str(p.get("organization_url"))
+
+
 def render_self_entry(
     p: dict,
     country_en: str,
@@ -497,11 +492,10 @@ def render_self_entry(
     root: pathlib.Path | None = None,
     ui: dict[str, Any] | None = None,
 ) -> str:
-    """Collapsible panel for a hand-verified self-hosted entry (EN/ID)."""
+    """Collapsible panel for a hand-verified self-hosted entry in any locale."""
     del icon_base  # kept for backwards-compatible signature
-    is_id = lang == "id"
     ui_doc = _get_ui(lang, root, ui)
-    L = lambda key, en_def, id_def: _ui_str(ui_doc, "panel", key, id_def if is_id else en_def)  # noqa: E731
+    L = ui_doc["panel"].__getitem__
 
     dname = clean_display_name(p["name"], country_en, is_global)
     ptype = present_str(p.get("program_type"))
@@ -512,91 +506,81 @@ def render_self_entry(
     restr_type = present_str((p.get("restriction") or {}).get("type")) if isinstance(p.get("restriction"), dict) else ""
 
     # Summary order: name, provenance, type/status, reward/recognition, safe harbor, restriction.
-    summary = [f"<strong>{_esc_summary(dname)}</strong>", "self-hosted"]
+    summary = [f"<strong>{_esc_summary(dname)}</strong>", _esc_summary(L("provenance"))]
     if ptype == "passive":
-        summary.append(_esc_summary(L("type_passive", "passive", "pasif")))
+        summary.append(_esc_summary(L("type_passive")))
     elif ptype == "active":
-        summary.append(_esc_summary(L("type_active", "active", "aktif")))
+        summary.append(_esc_summary(L("type_active")))
     if reward and reward != "none":
         summary.append(_esc_summary(reward_label(reward, lang, ui=ui_doc) or reward))
     elif recs:
         summary.append(_esc_summary(", ".join(recognition_label(r, lang, ui=ui_doc) or r for r in recs[:2])))
     if sh in ("explicit", "partial"):
         sh_lbl = safe_harbor_label(sh, lang, ui=ui_doc) or sh
-        summary.append(_esc_summary(L("summary_safe_harbor", "safe harbor: {state}", "safe harbor: {state}").format(state=sh_lbl)))
+        summary.append(_esc_summary(L("summary_safe_harbor").format(state=sh_lbl)))
     if restr_text:
-        summary.append(_esc_summary(L("restricted_tag", "restricted", "terbatas")))
+        summary.append(_esc_summary(L("restricted_tag")))
 
     body: list[str] = []
     links: list[str] = []
-    # 1. Links first (one field per row, even when URLs match).
-    for field, key, en_def, id_def in (
-        ("official_url", "official_url", "Official URL", "URL resmi"),
-        ("policy_url", "policy_url", "Policy", "Kebijakan"),
-        ("contact_url", "contact_url", "Contact", "Kontak"),
-        ("securitytxt_url", "securitytxt_url", "security.txt", "security.txt"),
-        ("pgp_key_url", "pgp_key_url", "PGP key", "Kunci PGP"),
-        ("hall_of_fame_url", "hall_of_fame_url", "Hall of Fame", "Hall of Fame"),
-    ):
+    # 1. Links first, ordered by the same roles as primary_self_link.
+    # The summary remains a plain disclosure control, not a nested hyperlink.
+    for field in ("policy_url", "program_url", "contact_url", "securitytxt_url",
+                  "contact_email", "organization_url", "pgp_key_url", "hall_of_fame_url"):
         val = present_str(p.get(field))
         if val:
-            links.append(f"- {L(key, en_def, id_def)}: {esc_text(val)}")
-    email = present_str(p.get("contact_email"))
-    if email:
-        links.append(f"- {L('contact_email', 'Email', 'Email')}: {esc_text(email)}")
+            links.append(f"- {L(field)}: {esc_text(val)}")
     if links:
         body.extend(links)
 
     # 2. Scope, rewards, eligibility, notes.
     details: list[str] = []
     if ptype:
-        pt_lbl = L("type_passive", "passive", "pasif") if ptype == "passive" else L("type_active", "active", "aktif")
-        details.append(f"- {L('program_type', 'Type', 'Tipe')}: {esc_text(pt_lbl)}")
+        pt_lbl = L("type_passive") if ptype == "passive" else L("type_active")
+        details.append(f"- {L('program_type')}: {esc_text(pt_lbl)}")
     cat = present_str(p.get("category"))
     if cat:
         cat_lbl = _ui_str(ui_doc, "categories", cat, cat)
-        details.append(f"- {L('category', 'Category', 'Kategori')}: {esc_text(cat_lbl)}")
+        details.append(f"- {L('category')}: {esc_text(cat_lbl)}")
     domains = present_list(p.get("domains"))
     if domains:
-        details.append(f"- {L('domains', 'Domains', 'Domain')}: {', '.join(esc_text(d) for d in domains)}")
+        details.append(f"- {L('domains')}: {', '.join(esc_text(d) for d in domains)}")
     channels = present_list(p.get("channels"))
     if channels:
-        details.append(f"- {L('channels', 'Channels', 'Kanal')}: {', '.join(esc_text(c) for c in channels)}")
+        details.append(f"- {L('channels')}: {', '.join(esc_text(c) for c in channels)}")
     languages = present_list(p.get("languages"))
     if languages:
-        details.append(f"- {L('languages', 'Languages', 'Bahasa')}: {', '.join(esc_text(l) for l in languages)}")
+        details.append(f"- {L('languages')}: {', '.join(esc_text(l) for l in languages)}")
     if sh:
         if sh in ("explicit", "partial"):
             sh_val = safe_harbor_label(sh, lang, ui=ui_doc) or sh
         elif sh == "none":
-            sh_val = L("safe_harbor_none", "none", "tidak ada")
+            sh_val = L("safe_harbor_none")
         else:
-            sh_val = L("safe_harbor_unknown", "unknown", "tidak diketahui")
-        details.append(f"- {L('safe_harbor', 'Safe harbor', 'Safe harbor')}: {esc_text(sh_val)}")
+            sh_val = L("safe_harbor_unknown")
+        details.append(f"- {L('safe_harbor')}: {esc_text(sh_val)}")
     sh_ev = present_str(p.get("safe_harbor_evidence"))
     if sh_ev:
-        details.append(f"- {L('safe_harbor_evidence', 'Safe harbor evidence', 'Bukti safe harbor')}: {esc_text(sh_ev)}")
+        details.append(f"- {L('safe_harbor_evidence')}: {esc_text(sh_ev)}")
     if reward:
-        rw_val = reward_label(reward, lang, ui=ui_doc) if reward != "none" else L("reward_none", "none", "tidak ada")
-        details.append(f"- {L('reward', 'Reward', 'Imbalan')}: {esc_text(rw_val or reward)}")
+        rw_val = reward_label(reward, lang, ui=ui_doc) if reward != "none" else L("reward_none")
+        details.append(f"- {L('reward')}: {esc_text(rw_val or reward)}")
     rw_details = _loc_text(p.get("reward_details"), lang)
     if rw_details:
-        details.append(f"- {L('reward_details', 'Reward details', 'Detail imbalan')}: {esc_text(rw_details)}")
+        details.append(f"- {L('reward_details')}: {esc_text(rw_details)}")
     if recs:
         rec_str = ", ".join(recognition_label(r, lang, ui=ui_doc) or r for r in recs)
-        details.append(f"- {L('recognition', 'Recognition', 'Pengakuan')}: {esc_text(rec_str)}")
+        details.append(f"- {L('recognition')}: {esc_text(rec_str)}")
     if restr_text:
         rline = f"{restr_type}: {restr_text}" if restr_type else restr_text
-        details.append(f"- {L('restriction', 'Restriction', 'Pembatasan')}: {esc_text(rline)}")
-    if p.get("featured_beginner") is True:
-        details.append(f"- {L('featured_beginner', 'Beginner-friendly', 'Ramah pemula')}: {L('yes', 'yes', 'ya')}")
+        details.append(f"- {L('restriction')}: {esc_text(rline)}")
     notes = _loc_text(p.get("notes"), lang)
     if notes:
-        details.append(f"- {L('notes', 'Notes', 'Catatan')}: {esc_text(notes)}")
+        details.append(f"- {L('notes')}: {esc_text(notes)}")
     # 3. Source metadata last.
     src = present_str(p.get("source"))
     if src:
-        details.append(f"- {L('source', 'Source', 'Sumber')}: {esc_text(src)}")
+        details.append(f"- {L('source')}: {esc_text(src)}")
     if details:
         if body:
             body.append("")
@@ -624,11 +608,11 @@ def render_hosted_entry(
     scope_sidecar_link: str = "",
 ) -> str:
     """Collapsible panel for a hosted platform listing (English)."""
-    del icon_base, root, ui  # kept for backwards-compatible signature
+    del icon_base  # kept for backwards-compatible signature
     name = str(e.get("name", "")).strip()
     pid = present_str(e.get("id"))
     state = present_str(e.get("submission_state"))
-    state_lbl = STATE_LABEL_EN.get(state, state)
+    state_lbl = _ui_str(_get_ui("en", root, ui), "submission_state", state, state)
     reward_sum = _fmt_reward_summary(e)
     sh = present_str(e.get("safe_harbor"))
     sc_in = e.get("scope_in_count")

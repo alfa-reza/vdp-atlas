@@ -5,8 +5,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.1c-bitrix.ru/",
+    "organization_url": "https://www.1c-bitrix.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bugbounty@bitrix.ru",
     "securitytxt_url": "https://1c-bitrix.ru/.well-known/security.txt",
@@ -31,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Russian business software company. Its security.txt lists bugbounty@bitrix.ru. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only."
   },
   {
@@ -40,8 +40,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://1sept.ru/",
+    "organization_url": "https://1sept.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@1sept.ru",
     "securitytxt_url": "https://1sept.ru/.well-known/security.txt",
@@ -67,7 +68,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Russian education publisher. Its security.txt lists webmaster@1sept.ru and expired on 2025-12-31, while the site remains live. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only."
   },
   {
@@ -76,8 +76,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.b17.ru/",
+    "organization_url": "https://www.b17.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@b17.ru",
     "securitytxt_url": "https://www.b17.ru/.well-known/security.txt",
@@ -102,7 +103,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -111,8 +111,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://corporate.baltika.ru/",
+    "organization_url": "https://corporate.baltika.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "itsecurity@baltika.com",
     "securitytxt_url": "http://www.baltika.ru/.well-known/security.txt",
@@ -137,7 +138,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Russian brewing company. Its security.txt lists itsecurity@baltika.com. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only."
   },
   {
@@ -146,8 +146,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://beeline.ru/",
+    "organization_url": "https://beeline.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "securitytxt@beeline.ru",
     "securitytxt_url": "https://beeline.ru/.well-known/security.txt",
@@ -172,7 +173,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Russian mobile and internet operator. Its security.txt lists securitytxt@beeline.ru. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only."
   },
   {
@@ -181,8 +181,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.cian.ru/",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@cian.ru",
     "securitytxt_url": "https://www.cian.ru/.well-known/security.txt",
@@ -208,7 +209,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Russian real estate marketplace. Its security.txt says security issues affecting Cian can be reported to security@cian.ru, in English or Russian. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only."
   },
   {
@@ -217,8 +217,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://cloud.ru/",
+    "organization_url": "https://cloud.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@cloud.ru",
     "securitytxt_url": "https://cloud.ru/.well-known/security.txt",
@@ -244,7 +245,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Russian cloud provider. Its security.txt lists security@cloud.ru as its security address and points its bug bounty programs to external platforms; this entry records only the company's own reporting contact. No disclosure policy, testing permission, safe harbor, reward, or recognition is stated; this is a reporting contact only."
   },
   {
@@ -253,8 +253,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://discours.io/",
+    "organization_url": "https://discours.io/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "services@discours.io",
     "securitytxt_url": "https://discours.io/.well-known/security.txt",
@@ -280,7 +281,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -289,8 +289,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.drweb.ru/",
+    "organization_url": "https://www.drweb.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://support.drweb.ru/new/security/",
     "contact_email": "admin-msk-unix@drweb.com",
     "securitytxt_url": "https://www.drweb.ru/.well-known/security.txt",
@@ -316,7 +317,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Russian antivirus company Doctor Web. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
@@ -325,8 +325,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://drevo-info.ru/",
+    "organization_url": "https://drevo-info.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "kalugaman@gmail.com",
     "securitytxt_url": "https://drevo-info.ru/.well-known/security.txt",
@@ -352,7 +353,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Russian Orthodox encyclopedia project. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
@@ -361,8 +361,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.drive2.ru/",
+    "organization_url": "https://www.drive2.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@drive2.ru",
     "securitytxt_url": "https://www.drive2.ru/.well-known/security.txt",
@@ -387,7 +388,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Russian automotive community platform. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
@@ -396,8 +396,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.farpost.ru/",
+    "organization_url": "https://www.farpost.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@farpost.com",
     "securitytxt_url": "https://farpost.ru/.well-known/security.txt",
@@ -422,7 +423,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Russian classifieds platform. Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
@@ -431,8 +431,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://mykaliningradgid.ru/",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cool_raven@rambler.ru",
     "securitytxt_url": "https://mykaliningradgid.ru/.well-known/security.txt",
@@ -458,7 +459,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists cool_raven@rambler.ru as a reporting contact only; no testing authorization is stated."
   },
   {
@@ -467,8 +467,9 @@
     "country_code": "RU",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.gosuslugi.ru/",
+    "organization_url": "https://www.gosuslugi.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "infosec@gosuslugi.ru",
     "securitytxt_url": "https://www.gosuslugi.ru/.well-known/security.txt",
@@ -493,7 +494,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -502,8 +502,9 @@
     "country_code": "RU",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.mos.ru/",
+    "organization_url": "https://www.mos.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "infosec@mos.ru",
     "securitytxt_url": "https://www.mos.ru/.well-known/security.txt",
@@ -528,7 +529,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists infosec@mos.ru as a reporting contact only; no testing authorization is stated."
   },
   {
@@ -537,8 +537,9 @@
     "country_code": "RU",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.hse.ru/en/",
+    "organization_url": "https://www.hse.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "underground@hse.ru",
     "securitytxt_url": "https://www.hse.ru/.well-known/security.txt",
@@ -566,7 +567,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Russian university (HSE University). Only a security.txt reporting contact is published; no testing authorization is stated."
   },
   {
@@ -575,8 +575,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://ivi.ru/",
+    "organization_url": "https://ivi.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ivi.ru",
     "securitytxt_url": "https://www.ivi.ru/.well-known/security.txt",
@@ -601,7 +602,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists security@ivi.ru as a reporting contact only; no testing authorization is stated."
   },
   {
@@ -610,8 +610,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://security.kontur.ru",
+    "organization_url": "https://kontur.ru/",
     "policy_url": "https://security.kontur.ru",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@kontur.ru",
     "securitytxt_url": "https://kontur.ru/.well-known/security.txt",
@@ -638,7 +639,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official vulnerability program welcomes public research and offers its own report form alongside an external platform."
   },
   {
@@ -647,8 +647,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://kupibilet.ru/",
+    "organization_url": "https://www.kupibilet.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "iib@kupibilet.ru",
     "securitytxt_url": "https://www.kupibilet.ru/.well-known/security.txt",
@@ -673,7 +674,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists iib@kupibilet.ru as a reporting contact only; no testing authorization is stated."
   },
   {
@@ -682,8 +682,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://bugbounty.moysklad.ru",
+    "organization_url": "https://www.moysklad.ru/",
     "policy_url": "https://bugbounty.moysklad.ru",
+    "program_url": null,
     "contact_url": "https://bugbounty.moysklad.ru",
     "contact_email": "security@moysklad.ru",
     "securitytxt_url": null,
@@ -712,7 +713,6 @@
       "description": "Do not test at night or on weekends, do not stress-test systems, and do not disclose found vulnerabilities to third parties or public resources."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Bug bounty page invites finding vulnerabilities in MoySklad services for a monetary reward and accepts reports through its form; no safe harbor statement was found in the evidence."
   },
   {
@@ -721,8 +721,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://nstarikov.ru/",
+    "organization_url": "https://nstarikov.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@nstarikov.ru",
     "securitytxt_url": "https://nstarikov.ru/.well-known/security.txt",
@@ -748,7 +749,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists security@nstarikov.ru as a reporting contact only; no testing authorization is stated."
   },
   {
@@ -757,8 +757,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ozon.ru/",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security-report@ozon.ru",
     "securitytxt_url": "https://www.ozon.ru/.well-known/security.txt",
@@ -784,7 +785,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists an email contact as an alternative reporting channel, while paid bounty reporting runs through external bug bounty platforms. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
@@ -793,8 +793,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.photographer.ru/",
+    "organization_url": "https://www.photographer.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vadim@photographer.ru",
     "securitytxt_url": "https://www.photographer.ru/security.txt",
@@ -819,7 +820,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Photography journal and archive; security.txt lists a direct email contact. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
@@ -828,8 +828,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://privetmir.ru/",
+    "organization_url": "https://privetmir.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sec_alert@nspk.ru",
     "securitytxt_url": "https://privetmir.ru/.well-known/security.txt",
@@ -855,7 +856,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via NSPK; no testing authorization is stated."
   },
   {
@@ -864,8 +864,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.rgs.ru/",
+    "organization_url": "https://www.rgs.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bugbounty@rgs.ru",
     "securitytxt_url": "https://www.rgs.ru/security.txt",
@@ -890,7 +891,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Russian insurer; security.txt lists a bug bounty email contact, with no published policy found in the evidence. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
@@ -899,8 +899,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://saby.ru/",
+    "organization_url": "https://saby.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@tensor.ru",
     "securitytxt_url": "https://saby.ru/.well-known/security.txt",
@@ -927,7 +928,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Business management platform by Tensor, formerly SBIS; security.txt says the bug bounty program is still in development and lists a security email. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
@@ -936,8 +936,9 @@
     "country_code": "RU",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://mednet.ru/",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cniioiz@mednet.ru",
     "securitytxt_url": "https://mednet.ru/.well-known/security.txt",
@@ -963,7 +964,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists cniioiz@mednet.ru as a reporting contact only; no testing authorization is stated."
   },
   {
@@ -972,8 +972,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.tutu.ru/",
+    "organization_url": "https://www.tutu.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@tutu.ru",
     "securitytxt_url": "https://www.tutu.ru/security.txt",
@@ -998,7 +999,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Russian travel booking service; security.txt lists a security email contact. No testing authorization is stated, so report findings only and do not test without permission."
   },
   {
@@ -1007,8 +1007,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.vl.ru/",
+    "organization_url": "https://www.vl.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@vl.ru",
     "securitytxt_url": "https://www.vl.ru/.well-known/security.txt",
@@ -1033,7 +1034,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists security@vl.ru for security reports; no testing authorization is stated."
   },
   {
@@ -1042,8 +1042,9 @@
     "country_code": "RU",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://volsu.ru/",
+    "organization_url": "https://volsu.ru/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "oib@volsu.ru",
     "securitytxt_url": "https://volsu.ru/.well-known/security.txt",
@@ -1068,7 +1069,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists oib@volsu.ru for security reports; no testing authorization is stated."
   },
   {
@@ -1077,8 +1077,9 @@
     "country_code": "RU",
     "category": "company",
     "program_type": "active",
-    "official_url": "http://corp.wamba.com/en/developer/security/#form",
+    "organization_url": "https://corp.wamba.com/",
     "policy_url": "http://corp.wamba.com/en/developer/security/#form",
+    "program_url": null,
     "contact_url": "http://corp.wamba.com/en/developer/security/#form",
     "contact_email": null,
     "securitytxt_url": null,
@@ -1102,7 +1103,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Cross-border dating platform with a developer security disclosure form."
   },
   {
@@ -1111,8 +1111,9 @@
     "country_code": "RU",
     "category": "open_source",
     "program_type": "passive",
-    "official_url": "https://wikiznanie.ru/",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "wzadm@yandex.ru",
     "securitytxt_url": "https://wikiznanie.ru/.well-known/security.txt",
@@ -1138,7 +1139,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   }
 ]

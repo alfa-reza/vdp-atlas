@@ -5,8 +5,9 @@
     "country_code": "KR",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "http://www.kisa.or.kr/1020901",
+    "organization_url": "https://www.kisa.or.kr/",
     "policy_url": "http://www.kisa.or.kr/1020901",
+    "program_url": null,
     "contact_url": "https://knvd.krcert.or.kr",
     "contact_email": null,
     "securitytxt_url": null,
@@ -34,7 +35,6 @@
       "description": "citizens only"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official software vulnerability reward scheme rather than live service testing VDP."
   },
   {
@@ -42,8 +42,10 @@
     "name": "LG U+ Bug Bounty",
     "country_code": "KR",
     "category": "company",
-    "official_url": "https://bugbounty.lguplus.com/",
+    "program_type": "active",
+    "organization_url": null,
     "policy_url": "https://bugbounty.lguplus.com/",
+    "program_url": null,
     "contact_url": "https://knvd.krcert.or.kr/dashboard",
     "contact_email": "bugbounty@lguplus.co.kr",
     "securitytxt_url": null,
@@ -71,17 +73,17 @@
       "description": "Bounty payouts may be limited for residents of some jurisdictions under applicable law; the HackerOne route is by private invitation, while the KISA portal is public."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Self-published bug bounty policy on LG U+'s own domain. Reports are accepted through the KISA vulnerability portal (public) or HackerOne (private invitation).",
-    "program_type": "active"
+    "notes": "Self-published bug bounty policy on LG U+'s own domain. Reports are accepted through the KISA vulnerability portal (public) or HackerOne (private invitation)."
   },
   {
     "id": "kr-naver-bug-bounty",
     "name": "NAVER Bug Bounty",
     "country_code": "KR",
     "category": "company",
-    "official_url": "https://bugbounty.naver.com/",
+    "program_type": "active",
+    "organization_url": "https://www.naver.com/",
     "policy_url": "https://bugbounty.naver.com/contents?type=TERM_OF_SERVICE",
+    "program_url": "https://bugbounty.naver.com/",
     "contact_url": "https://bugbounty.naver.com/ko/",
     "contact_email": "bugbounty@navercorp.com",
     "securitytxt_url": null,
@@ -109,9 +111,7 @@
       "description": "Participants must be 18 or older, be able to communicate in Korean or English, and not reside in sanctioned countries; employees and former employees with less than 2 years since departure are excluded."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "NAVER's own public bug bounty portal covers major NAVER services such as Naver Pay, Blog, Cafe, Shopping, Webtoon and others. It is separate from the existing Naver Whale program.",
-    "program_type": "active"
+    "notes": "NAVER's own public bug bounty portal covers major NAVER services such as Naver Pay, Blog, Cafe, Shopping, Webtoon and others. It is separate from the existing Naver Whale program."
   },
   {
     "id": "kr-naver-whale",
@@ -119,8 +119,9 @@
     "country_code": "KR",
     "category": "company",
     "program_type": "active",
-    "official_url": "http://bugbounty.whale.naver.com",
+    "organization_url": "https://www.naver.com/",
     "policy_url": "http://bugbounty.whale.naver.com",
+    "program_url": null,
     "contact_url": "https://bugbounty.whale.naver.com/en/",
     "contact_email": null,
     "securitytxt_url": null,
@@ -144,44 +145,43 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Naver Whale runs a bug bounty program for its Chromium-based web browser."
   },
   {
+    "id": "kr-postech-cert",
+    "name": "Pohang University of Science and Technology (POSTECH) - POSTECH-CERT",
+    "country_code": "KR",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://postech.ac.kr/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://hemos.postech.ac.kr/InformationSecurity/ReportSecurityBreaches",
+    "contact_email": "hemos@postech.ac.kr",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "postech.ac.kr"
+    ],
     "channels": [
       "email",
       "other"
     ],
-    "contact_email": "hemos@postech.ac.kr",
-    "contact_url": "https://hemos.postech.ac.kr/InformationSecurity/ReportSecurityBreaches",
-    "country_code": "KR",
-    "domains": [
-      "postech.ac.kr"
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "kr-postech-cert",
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "KO",
       "EN"
     ],
-    "name": "Pohang University of Science and Technology (POSTECH) - POSTECH-CERT",
-    "notes": "POSTECH's IT support team runs POSTECH-CERT and a public security-breach report page. It states that personal and system information collected in a report is used only for incident analysis and is not shared with third parties. Contact: hemos@postech.ac.kr, phone 054-279-2513. No safe harbour or reward is stated.",
-    "official_url": "https://hemos.postech.ac.kr/InformationSecurity/ReportSecurityBreaches",
-    "pgp_key_url": null,
-    "policy_url": null,
-    "program_type": "passive",
-    "recognition": [
-      "none"
-    ],
     "restriction": null,
-    "reward": "none",
-    "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": null,
-    "source": "vdp-atlas"
+    "source": "vdp-atlas",
+    "notes": "POSTECH's IT support team runs POSTECH-CERT and a public security-breach report page. It states that personal and system information collected in a report is used only for incident analysis and is not shared with third parties. Contact: hemos@postech.ac.kr, phone 054-279-2513. No safe harbour or reward is stated."
   },
   {
     "id": "kr-samsung",
@@ -189,8 +189,9 @@
     "country_code": "KR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://securityreport.samsung.com",
+    "organization_url": "https://www.samsung.com/",
     "policy_url": "https://securityreport.samsung.com",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@samsung.com",
     "securitytxt_url": null,
@@ -214,7 +215,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Samsung Electronics vulnerability reporting portal covering its products and services."
   },
   {
@@ -223,8 +223,9 @@
     "country_code": "KR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://samsungtvbounty.com/reportVulnerability",
+    "organization_url": "https://samsungtvbounty.com/",
     "policy_url": "https://samsungtvbounty.com/reportVulnerability",
+    "program_url": null,
     "contact_url": "https://samsungtvbounty.com/ReportBug.aspx",
     "contact_email": null,
     "securitytxt_url": null,
@@ -248,7 +249,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Samsung Smart TV bug bounty program with a dedicated reporting site."
   },
   {
@@ -256,8 +256,10 @@
     "name": "SK Telecom Security Center",
     "country_code": "KR",
     "category": "company",
-    "official_url": "https://security.sktelecom.com/",
+    "program_type": "passive",
+    "organization_url": "https://www.sktelecom.com/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://security.sktelecom.com/",
     "contact_email": "securityreport@sktelecom.com",
     "securitytxt_url": null,
@@ -281,9 +283,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "SK Telecom's official security center lists securityreport@sktelecom.com as the channel for reporting security vulnerabilities. The separate SK Telecom Bug Bounty is a closed, invitation-only program that requires an NDA.",
-    "program_type": "passive"
+    "notes": "SK Telecom's official security center lists securityreport@sktelecom.com as the channel for reporting security vulnerabilities. The separate SK Telecom Bug Bounty is a closed, invitation-only program that requires an NDA."
   },
   {
     "id": "kr-skku-sungkyunkwan-university-program",
@@ -291,8 +291,9 @@
     "country_code": "KR",
     "category": "university",
     "program_type": "active",
-    "official_url": "https://bugbounty.skku.edu/bugbounty/intro.do",
+    "organization_url": null,
     "policy_url": "https://bugbounty.skku.edu/bugbounty/intro.do",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "skku.secu@skku.edu",
     "securitytxt_url": null,
@@ -319,7 +320,6 @@
       "description": "SKKU students & staff only"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Periodic competition restricted to university members."
   },
   {
@@ -327,8 +327,10 @@
     "name": "SNUCERT (Seoul National University)",
     "country_code": "KR",
     "category": "university",
-    "official_url": "https://ist.snu.ac.kr/%EC%9B%B9%EC%B7%A8%EC%95%BD%EC%A0%90-%EC%A0%90%EA%B2%80/",
+    "program_type": "passive",
+    "organization_url": "https://www.snu.ac.kr/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://ist.snu.ac.kr/%EC%9B%B9%EC%B7%A8%EC%95%BD%EC%A0%90-%EC%A0%90%EA%B2%80/",
     "contact_email": "snucert@snu.ac.kr",
     "securitytxt_url": null,
@@ -352,9 +354,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Seoul National University's Information Technology Center page lists snucert@snu.ac.kr as a security contact, and the same address appears on the SNUCERT subdomain. No public VDP policy or safe harbor statement was found.",
-    "program_type": "passive"
+    "notes": "Seoul National University's Information Technology Center page lists snucert@snu.ac.kr as a security contact, and the same address appears on the SNUCERT subdomain. No public VDP policy or safe harbor statement was found."
   },
   {
     "id": "kr-wiznet",
@@ -362,8 +362,9 @@
     "country_code": "KR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://wiznet.io/security",
+    "organization_url": "https://wiznet.io/",
     "policy_url": "https://wiznet.io/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@wiznet.io",
     "securitytxt_url": "https://wiznet.io/.well-known/security.txt",
@@ -389,7 +390,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Scope covers WIZnet silicon, modules, official firmware and libraries and wiznet.io; no bug bounty, credit with permission."
   },
   {
@@ -397,8 +397,10 @@
     "name": "Yonsei University Information Security Team",
     "country_code": "KR",
     "category": "university",
-    "official_url": "https://yis.yonsei.ac.kr/ics/service/InfoSecurity.do",
+    "program_type": "passive",
+    "organization_url": "https://yonsei.ac.kr/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://yis.yonsei.ac.kr/ics/service/InfoSecurity.do",
     "contact_email": "security@yonsei.ac.kr",
     "securitytxt_url": null,
@@ -422,8 +424,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Yonsei University's official IT security page lists security@yonsei.ac.kr as the contact of the information security team, which handles security monitoring and intrusion incident response. No public VDP policy or safe harbor statement was found.",
-    "program_type": "passive"
+    "notes": "Yonsei University's official IT security page lists security@yonsei.ac.kr as the contact of the information security team, which handles security monitoring and intrusion incident response. No public VDP policy or safe harbor statement was found."
   }
 ]

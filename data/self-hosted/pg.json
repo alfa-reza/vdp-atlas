@@ -5,9 +5,10 @@
     "country_code": "PG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.ncsc.gov.pg/report-it/",
-    "policy_url": "https://www.ncsc.gov.pg/report-it/",
-    "contact_url": null,
+    "organization_url": "https://www.ncsc.gov.pg/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.ncsc.gov.pg/report-it/",
     "contact_email": "info@ncsc.gov.pg",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -31,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Online incident report form for suspicious emails, account activity, outages, unauthorized changes and data loss; reporters may request confidentiality. Contact info@ncsc.gov.pg, +675 3250171. The NCSC is run under the Department of Information & Communications Technology; PNGCERT is catalogued separately. No VDP terms, safe harbor, HoF or rewards are published."
   },
   {
@@ -40,8 +40,9 @@
     "country_code": "PG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.pngcert.org.pg/",
-    "policy_url": "https://www.pngcert.org.pg/",
+    "organization_url": "https://www.pngcert.org.pg/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "report@pngcert.org.pg",
     "securitytxt_url": null,
@@ -65,7 +66,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; report@pngcert.org.pg; site stale since Feb 2021; low reply expectation; passive-findings channel"
   }
 ]

@@ -5,8 +5,9 @@
     "country_code": "GY",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://bit.gov.gy/.well-known/security.txt",
-    "policy_url": "https://bit.gov.gy/.well-known/security.txt",
+    "organization_url": "https://bit.gov.gy/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@bit.gov.gy",
     "securitytxt_url": "https://bit.gov.gy/.well-known/security.txt",
@@ -31,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. no recognition promised; passive-findings channel; info@bit.gov.gy; processes national ID numbers; extra caution, passive findings only"
   },
   {
@@ -40,9 +40,10 @@
     "country_code": "GY",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://incidentreporting.cirt.gy/",
-    "policy_url": "https://incidentreporting.cirt.gy/",
-    "contact_url": null,
+    "organization_url": "https://cirt.gy/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://incidentreporting.cirt.gy/",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -65,7 +66,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; national incident-reporting portal, form fields need live check"
   }
 ]

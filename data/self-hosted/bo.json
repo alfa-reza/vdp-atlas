@@ -5,8 +5,9 @@
     "country_code": "BO",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.cgii.gob.bo/reportar-incidente",
+    "organization_url": "https://www.cgii.gob.bo/",
     "policy_url": "https://www.cgii.gob.bo/reportar-incidente",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. Official \"Muro de la Fama\" vulnerability mechanism (CGII/AGETIC): the form accepts a \"Vulnerabilidades\" category from external reporters, PoC/verification mechanism required, CGII validates reports and awards points per vulnerability type with a public ranking (alias, avatar, total points/reports); open to all interested persons; no explicit safe harbor stated."
   },
   {
@@ -40,8 +40,9 @@
     "country_code": "BO",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://seguridad.santacruz.gob.bo/alcance",
+    "organization_url": "https://seguridad.santacruz.gob.bo/",
     "policy_url": "https://seguridad.santacruz.gob.bo/alcance",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -66,7 +67,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "GADSC Santa Cruz security portal with defined scope, HoF, and written constancia, but no written safe harbor clause."
   },
   {
@@ -74,8 +74,10 @@
     "name": "SENAMHI (Servicio Nacional de Meteorología e Hidrología)",
     "country_code": "BO",
     "category": "national_government",
-    "official_url": "https://senamhi.gob.bo",
+    "program_type": "passive",
+    "organization_url": "https://senamhi.gob.bo/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "dirmethi@senamhi.gob.bo",
     "securitytxt_url": "https://senamhi.gob.bo/security.txt",
@@ -100,8 +102,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Bolivian national meteorology and hydrology service. Publishes an RFC 9116 security.txt at the site root naming dirmethi@senamhi.gob.bo, but the Policy URL it references (https://www.senamhi.gob.bo/politica-seguridad) returns 404, so no policy or safe-harbor text could be read.",
-    "program_type": "passive"
+    "notes": "Bolivian national meteorology and hydrology service. Publishes an RFC 9116 security.txt at the site root naming dirmethi@senamhi.gob.bo, but the Policy URL it references (https://www.senamhi.gob.bo/politica-seguridad) returns 404, so no policy or safe-harbor text could be read."
   }
 ]

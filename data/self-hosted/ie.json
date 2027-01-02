@@ -5,8 +5,9 @@
     "country_code": "IE",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.ncsc.gov.ie/NCSC_CVD/",
+    "organization_url": "https://www.ncsc.gov.ie/",
     "policy_url": "https://www.ncsc.gov.ie/NCSC_CVD/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cvdreport@ncsc.gov.ie",
     "securitytxt_url": null,
@@ -31,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National Cyber Security Centre CVD contact; reports handled via email / security contact; coordinated disclosure framework; operational guidance for vulnerability reporting."
   },
   {
@@ -40,8 +40,9 @@
     "country_code": "IE",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.ichec.ie/itsecurity/responsible-disclosure",
+    "organization_url": "https://www.ichec.ie/",
     "policy_url": "https://www.ichec.ie/itsecurity/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "responsible-disclosure@ichec.ie",
     "securitytxt_url": null,
@@ -65,7 +66,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "responsible-disclosure@ichec.ie. Explicitly \"not an invitation to actively scan our network\"; no physical-security, third-party, social engineering, DoS, malware or spam testing. 1- and 5-working-day response targets; reports kept anonymous and personal details not passed on without permission. Reporter may be named in the weakness report if desired."
   },
   {
@@ -74,8 +74,9 @@
     "country_code": "IE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://syott.co/en/legal/vulnerability/",
+    "organization_url": "https://syott.co/",
     "policy_url": "https://syott.co/en/legal/vulnerability/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@syott.co",
     "securitytxt_url": "https://syott.co/.well-known/security.txt",
@@ -100,7 +101,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Irish company with a vulnerability disclosure policy inviting good-faith research within scope and an explicit safe harbour."
   },
   {
@@ -109,8 +109,9 @@
     "country_code": "IE",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://tophost.ie/",
+    "organization_url": "https://tophost.ie/",
     "policy_url": "https://tophost.ie/policies",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@tophost.ie",
     "securitytxt_url": null,
@@ -134,7 +135,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; the linked responsible disclosure policy text could not be read, so no testing authorization is claimed."
   }
 ]

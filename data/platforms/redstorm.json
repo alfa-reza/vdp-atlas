@@ -4,7 +4,7 @@
   "synced_at": "2026-12-30",
   "programs": [
     {
-      "id": "rs-rswebapppltf",
+      "id": "redstorm-rswebapppltf",
       "platform": "redstorm",
       "name": "Bug Bounty RedStorm Web Application",
       "program_url": "https://www.redstorm.io/program/rswebapppltf",

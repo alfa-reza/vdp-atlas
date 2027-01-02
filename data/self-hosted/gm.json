@@ -5,8 +5,9 @@
     "country_code": "GM",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://gmcsirt.gm/report-vulnerability/",
+    "organization_url": "https://gmcsirt.gm/",
     "policy_url": "https://gmcsirt.gm/report-vulnerability/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; national CVD coordination channel, FIRST member since Nov 2026; report-vulnerability page requires direct browser verification; passive-findings channel"
   }
 ]

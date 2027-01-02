@@ -5,8 +5,9 @@
     "country_code": "BD",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://aihrbd.com/vulnerability-disclosure",
+    "organization_url": "https://aihrbd.com/",
     "policy_url": "https://aihrbd.com/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -31,44 +32,43 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "HoF + advisory credit; 24h ack; multi-tenant HR auth/billing/API surface"
   },
   {
+    "id": "bd-bangladesh-university",
+    "name": "Bangladesh University",
+    "country_code": "BD",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://bu.edu.bd/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "security@bu.edu.bd",
+    "securitytxt_url": "https://bu.edu.bd/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "bu.edu.bd"
+    ],
     "channels": [
       "email",
       "security_txt"
     ],
-    "contact_email": "security@bu.edu.bd",
-    "contact_url": null,
-    "country_code": "BD",
-    "domains": [
-      "bu.edu.bd"
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "bd-bangladesh-university",
+    "reward": "unknown",
+    "reward_details": null,
     "languages": [
       "BN",
       "EN"
     ],
-    "name": "Bangladesh University",
-    "notes": "Institutional security.txt from Bangladesh University (Dhaka) with a dedicated security mailbox, Bengali and English as preferred languages, and a 2027 expiry. No policy is linked, so safe-harbor and reward terms are not published.",
-    "official_url": "https://bu.edu.bd/",
-    "pgp_key_url": null,
-    "policy_url": null,
-    "program_type": "passive",
-    "recognition": [
-      "unknown"
-    ],
     "restriction": null,
-    "reward": "unknown",
-    "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": "https://bu.edu.bd/.well-known/security.txt",
-    "source": "vdp-atlas"
+    "source": "vdp-atlas",
+    "notes": "Institutional security.txt from Bangladesh University (Dhaka) with a dedicated security mailbox, Bengali and English as preferred languages, and a 2027 expiry. No policy is linked, so safe-harbor and reward terms are not published."
   },
   {
     "id": "bd-bangladeshexport-com",
@@ -76,8 +76,9 @@
     "country_code": "BD",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://bangladeshexport.com/vdp",
+    "organization_url": "https://bangladeshexport.com/",
     "policy_url": "https://bangladeshexport.com/vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -101,7 +102,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "official VDP page: explicit safe harbor (no prosecution of good-faith researchers); ack ≤72 hours, triage & retest; public \"Security Testing Helpers\" recognition (1 name so far: Sh3kaf, reported 2026-10-14, fix confirmed 2026-11-05); explicitly no money (beta platform)"
   },
   {
@@ -110,9 +110,10 @@
     "country_code": "BD",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cirt.gov.bd/report-incident",
-    "policy_url": "https://cirt.gov.bd/report-incident",
-    "contact_url": null,
+    "organization_url": "https://cirt.gov.bd/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://cirt.gov.bd/report-incident",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -136,7 +137,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Online incident form of the Bangladesh Computer Council CIRT with reporter details, affected domain/IP, evidence upload and incident type. No vulnerability disclosure terms, safe harbor, HoF or reward are published."
   },
   {
@@ -145,8 +145,9 @@
     "country_code": "BD",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://civic.bd/legal/vdp",
+    "organization_url": "https://civic.bd/",
     "policy_url": "https://civic.bd/legal/vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@civic.bd",
     "securitytxt_url": null,
@@ -171,7 +172,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "civic.bd is described as a national digital civic operating system that handles citizen complaint data. Scope: civic.bd and *.civic.bd, authenticated and unauthenticated; third-party dependencies and routed agency systems excluded. Reports to security@civic.bd; acknowledgment target within 72 hours. Safe harbor: no legal action for good-faith compliance. No public disclosure before remediation; no HoF or bounty stated."
   },
   {
@@ -180,8 +180,9 @@
     "country_code": "BD",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://gems.gov.bd/.well-known/security.txt",
-    "policy_url": "https://gems.gov.bd/.well-known/security.txt",
+    "organization_url": "https://gems.gov.bd/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://gems.gov.bd/.well-known/security.txt",
@@ -205,7 +206,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; government security.txt, newly recorded; other government sites route via BGD e-GOV CIRT; passive-findings channel"
   },
   {
@@ -213,8 +213,10 @@
     "name": "Grameenphone",
     "country_code": "BD",
     "category": "company",
-    "official_url": "https://www.grameenphone.com/.well-known/security.txt",
+    "program_type": "passive",
+    "organization_url": "https://www.grameenphone.com/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "informationsecurity@grameenphone.com",
     "securitytxt_url": "https://www.grameenphone.com/.well-known/security.txt",
@@ -239,9 +241,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "RFC 9116 security.txt with a dedicated information security contact. The Expires date (2025-12-29) has already passed, so the file is stale, but it is still served live.",
-    "program_type": "passive"
+    "notes": "RFC 9116 security.txt with a dedicated information security contact. The Expires date (2025-12-29) has already passed, so the file is stale, but it is still served live."
   },
   {
     "id": "bd-gsmtel-vdp",
@@ -249,8 +249,9 @@
     "country_code": "BD",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://gsmtel.com.bd/",
+    "organization_url": "https://gsmtel.com.bd/",
     "policy_url": "https://gsmtel.com.bd/security-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@gsmtel.com.bd",
     "securitytxt_url": null,
@@ -274,7 +275,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Report to support@gsmtel.com.bd with subject '[SECURITY DISCLOSURE]'. Test only with accounts you own; no DoS, brute-force, social engineering or bulk scraping."
   },
   {
@@ -283,8 +283,9 @@
     "country_code": "BD",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://land.gov.bd/.well-known/security.txt",
-    "policy_url": "https://land.gov.bd/.well-known/security.txt",
+    "organization_url": "https://land.gov.bd/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://land.gov.bd/.well-known/security.txt",
@@ -309,7 +310,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt expired; ask first"
   },
   {
@@ -318,8 +318,9 @@
     "country_code": "BD",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://ldtax.gov.bd/.well-known/security.txt",
-    "policy_url": "https://ldtax.gov.bd/.well-known/security.txt",
+    "organization_url": "https://ldtax.gov.bd/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://ldtax.gov.bd/.well-known/security.txt",
@@ -344,7 +345,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "land-tax service; developer Gmail contact; passive findings only; citizen data; extra care"
   },
   {
@@ -352,8 +352,10 @@
     "name": "MeetPure Bangladesh",
     "country_code": "BD",
     "category": "company",
-    "official_url": "https://meetpure.com.bd/security",
+    "program_type": "active",
+    "organization_url": "https://meetpure.com.bd/",
     "policy_url": "https://meetpure.com.bd/security",
+    "program_url": null,
     "contact_url": "https://meetpure.com.bd/security",
     "contact_email": "compliance@meetpure.com.bd",
     "securitytxt_url": "https://meetpure.com.bd/.well-known/security.txt",
@@ -378,17 +380,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Security page and RFC 9116 security.txt with a compliance officer contact. The page promises no legal action against good-faith reporters who follow the guidelines and offers credit if the reporter wishes.",
-    "program_type": "active"
+    "notes": "Security page and RFC 9116 security.txt with a compliance officer contact. The page promises no legal action against good-faith reporters who follow the guidelines and offers credit if the reporter wishes."
   },
   {
     "id": "bd-ncsa-cirs",
     "name": "National Cyber Security Agency (NCSA) - Cyber Incident Reporting System (CIRS)",
     "country_code": "BD",
     "category": "national_government",
-    "official_url": "https://ncsa.gov.bd/",
+    "program_type": "passive",
+    "organization_url": "https://ncsa.gov.bd/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://report.ncsa.gov.bd/",
     "contact_email": null,
     "securitytxt_url": null,
@@ -413,17 +415,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "National Cyber Security Agency (successor of the Digital Security Agency) runs the Cyber Incident Reporting System (CIRS) at report.ncsa.gov.bd, launched on 4 August 2026 for reporting cyber incidents. It is an incident-reporting channel, not a vulnerability disclosure or bug bounty program. The agency site blocks some datacenter networks, but the CIRS service is linked from the official NCSA homepage.",
-    "program_type": "passive"
+    "notes": "National Cyber Security Agency (successor of the Digital Security Agency) runs the Cyber Incident Reporting System (CIRS) at report.ncsa.gov.bd, launched on 4 August 2026 for reporting cyber incidents. It is an incident-reporting channel, not a vulnerability disclosure or bug bounty program. The agency site blocks some datacenter networks, but the CIRS service is linked from the official NCSA homepage."
   },
   {
     "id": "bd-north-south-university",
     "name": "North South University",
     "country_code": "BD",
     "category": "university",
-    "official_url": "https://northsouth.edu/.well-known/security.txt",
+    "program_type": "passive",
+    "organization_url": "https://northsouth.edu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "infosec.it@northsouth.edu",
     "securitytxt_url": "https://northsouth.edu/.well-known/security.txt",
@@ -448,9 +450,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "RFC 9116 security.txt published at /.well-known/security.txt with a dedicated infosec contact; no policy, safe harbor, or reward text is published.",
-    "program_type": "passive"
+    "notes": "RFC 9116 security.txt published at /.well-known/security.txt with a dedicated infosec contact; no policy, safe harbor, or reward text is published."
   },
   {
     "id": "bd-nusaifa-it-responsible-disclosure",
@@ -458,8 +458,9 @@
     "country_code": "BD",
     "category": "university",
     "program_type": "active",
-    "official_url": "https://nusaifait.edu.bd/",
+    "organization_url": "https://nusaifait.edu.bd/",
     "policy_url": "https://nusaifait.edu.bd/security.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info.nusaifaitbd@gmail.com",
     "securitytxt_url": null,
@@ -483,7 +484,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Email with subject line SECURITY; credit given to reporters who wish to be named. Do not access or delete institutional data."
   },
   {
@@ -492,8 +492,9 @@
     "country_code": "BD",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://bcsi.gov.bd/nvdp/",
+    "organization_url": "https://bcsi.gov.bd/",
     "policy_url": "https://bcsi.gov.bd/nvdp/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -520,7 +521,6 @@
       "description": "invite-only"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National Vulnerability Disclosure Program portal is invite-only, live page details unverified."
   },
   {
@@ -528,8 +528,10 @@
     "name": "Oi Technologies",
     "country_code": "BD",
     "category": "company",
-    "official_url": "https://oitech.com.bd/vulnerability-disclosure-program/",
+    "program_type": "active",
+    "organization_url": "https://oitech.com.bd/",
     "policy_url": "https://oitech.com.bd/legal/vulnerability-disclosure-policy/",
+    "program_url": null,
     "contact_url": "https://oitech.com.bd/vulnerability-disclosure-program/",
     "contact_email": "support@oitech.com.bd",
     "securitytxt_url": null,
@@ -557,9 +559,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Self-published VDP with a report form, an email contact, and explicit safe harbor. It offers no money, but recognition includes a Hall of Fame, swag, and a certificate or appreciation letter.",
-    "program_type": "active"
+    "notes": "Self-published VDP with a report form, an email contact, and explicit safe harbor. It offers no money, but recognition includes a Hall of Fame, swag, and a certificate or appreciation letter."
   },
   {
     "id": "bd-pathao",
@@ -567,8 +567,9 @@
     "country_code": "BD",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://pathao.com/np/bug-bounty/",
+    "organization_url": "https://pathao.com/",
     "policy_url": "https://pathao.com/np/bug-bounty/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@pathao.com",
     "securitytxt_url": null,
@@ -592,7 +593,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Pathao is a Bangladesh-based ride-sharing and delivery platform with a bug bounty page."
   },
   {
@@ -601,8 +601,9 @@
     "country_code": "BD",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://shopup.com.bd/web/vulnerability-disclosure-policy",
+    "organization_url": "https://shopup.com.bd/",
     "policy_url": "https://shopup.com.bd/web/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@shopup.org",
     "securitytxt_url": null,
@@ -626,7 +627,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Hall of Fame + occasional swag, explicitly no money; confirm safe harbor in writing first (Bangladesh DSA/CSA risk); ack ≤5 workdays; automated scanners banned; public disclosure banned; security@shopup.org"
   },
   {
@@ -634,8 +634,10 @@
     "name": "SOHUB Connect (Solution Hub Technologies)",
     "country_code": "BD",
     "category": "company",
-    "official_url": "https://connect.sohub.com.bd/security",
+    "program_type": "active",
+    "organization_url": "https://connect.sohub.com.bd/",
     "policy_url": "https://connect.sohub.com.bd/security",
+    "program_url": null,
     "contact_url": "https://connect.sohub.com.bd/security",
     "contact_email": "security@sohub.com.bd",
     "securitytxt_url": "https://connect.sohub.com.bd/.well-known/security.txt",
@@ -661,9 +663,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Security page and RFC 9116 security.txt with a dedicated security contact. The page states that good-faith research will not face legal action and offers public acknowledgment with consent.",
-    "program_type": "active"
+    "notes": "Security page and RFC 9116 security.txt with a dedicated security contact. The page states that good-faith research will not face legal action and offers public acknowledgment with consent."
   },
   {
     "id": "bd-syssolution-responsible-disclosure",
@@ -671,8 +671,9 @@
     "country_code": "BD",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://syssolution.com.bd/",
+    "organization_url": "https://syssolution.com.bd/",
     "policy_url": "https://syssolution.com.bd/security-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@syssolution.net",
     "securitytxt_url": null,
@@ -696,7 +697,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security policy includes a responsible-disclosure section: reports acknowledged within 2 business days and coordinated. No paid bug bounty."
   },
   {
@@ -705,8 +705,9 @@
     "country_code": "BD",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://ucare.com.bd/",
+    "organization_url": "https://ucare.com.bd/",
     "policy_url": "https://ucare.com.bd/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it-security@ucare.com",
     "securitytxt_url": null,
@@ -730,7 +731,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "No cash bounty, but a certificate of recognition is offered; Contributors list is published. No explicit safe-harbor statement."
   },
   {
@@ -739,8 +739,9 @@
     "country_code": "BD",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.zerodaytest.com/contact",
+    "organization_url": "https://www.zerodaytest.com/",
     "policy_url": "https://www.zerodaytest.com/contact",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -764,7 +765,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "global Hall of Fame; \"we will not take any legal action\" for policy-compliant reports; scope limited to *.zerodaytest.com; new/niche platform, low competition"
   }
 ]

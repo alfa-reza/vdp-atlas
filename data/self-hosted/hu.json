@@ -5,8 +5,9 @@
     "country_code": "HU",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://balmazujvaros.hu/",
+    "organization_url": "https://balmazujvaros.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bcsaba@balmazujvaros.hu",
     "securitytxt_url": "https://balmazujvaros.hu/.well-known/security.txt",
@@ -32,7 +33,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Municipality of Balmazújváros in Hungary. Its signed security.txt publishes a reporting contact and PGP key; no testing invitation was found, so no testing permission is granted."
   },
   {
@@ -41,8 +41,9 @@
     "country_code": "HU",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://crysys.hu/",
+    "organization_url": "https://crysys.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@crysys.hu",
     "securitytxt_url": "https://crysys.hu/.well-known/security.txt",
@@ -68,7 +69,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Hungarian security research lab. Its security.txt publishes a reporting contact; no testing invitation was found, so no testing permission is granted."
   },
   {
@@ -77,13 +77,19 @@
     "country_code": "HU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.digitalhungary.hu/",
+    "organization_url": "https://www.digitalhungary.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "varga.balazs@eneopt.hu",
     "securitytxt_url": "https://www.digitalhungary.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
     "domains": [
       "digitalhungary.hu"
+    ],
+    "channels": [
+      "email"
     ],
     "safe_harbor": "unknown",
     "safe_harbor_evidence": null,
@@ -97,13 +103,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "notes": "Reporting contact only via a named partner; the security.txt expired in August 2026 and no testing authorization is stated.",
-    "channels": [
-      "email"
-    ],
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "featured_beginner": false
+    "notes": "Reporting contact only via a named partner; the security.txt expired in August 2026 and no testing authorization is stated."
   },
   {
     "id": "hu-galco",
@@ -111,8 +111,9 @@
     "country_code": "HU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://galco.hu/",
+    "organization_url": "https://galco.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "galmariann@galco.hu",
     "securitytxt_url": "https://galco.hu/.well-known/security.txt",
@@ -137,7 +138,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only. No testing authorization is stated."
   },
   {
@@ -146,8 +146,9 @@
     "country_code": "HU",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://heimpalkorhaz.hu/",
+    "organization_url": "https://heimpalkorhaz.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "adatvedelem@heimpalkorhaz.hu",
     "securitytxt_url": "https://heimpalkorhaz.hu/.well-known/security.txt",
@@ -173,7 +174,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists data protection and secretariat contacts; the linked page is a privacy page. No testing authorization is stated."
   },
   {
@@ -182,8 +182,9 @@
     "country_code": "HU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://hetkoznapi.hu/",
+    "organization_url": "https://hetkoznapi.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "st3v3fx@gmail.com",
     "securitytxt_url": "https://hetkoznapi.hu/.well-known/security.txt",
@@ -208,7 +209,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only. No testing authorization is stated."
   },
   {
@@ -217,8 +217,9 @@
     "country_code": "HU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://hup.hu/",
+    "organization_url": "https://hup.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "trey@hup.hu",
     "securitytxt_url": "https://hup.hu/.well-known/security.txt",
@@ -243,7 +244,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only. No testing authorization is stated."
   },
   {
@@ -252,8 +252,9 @@
     "country_code": "HU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://jofogas.hu/",
+    "organization_url": "https://www.jofogas.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@jofogas.hu",
     "securitytxt_url": "https://www.jofogas.hu/.well-known/security.txt",
@@ -280,7 +281,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact for Jófogás, also covering expressz.hu which redirects to jofogas.hu. No testing authorization is stated."
   },
   {
@@ -289,8 +289,9 @@
     "country_code": "HU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://k-monitor.hu/",
+    "organization_url": "https://k-monitor.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@k-monitor.hu",
     "securitytxt_url": "https://k-monitor.hu/.well-known/security.txt",
@@ -316,7 +317,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation is stated, so no testing is authorised."
   },
   {
@@ -325,8 +325,9 @@
     "country_code": "HU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://konyvesmagazin.hu/",
+    "organization_url": "https://konyvesmagazin.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "valuska.laszlo@konyvesmagazin.hu",
     "securitytxt_url": "https://konyvesmagazin.hu/.well-known/security.txt",
@@ -351,7 +352,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation is stated, so no testing is authorised."
   },
   {
@@ -360,8 +360,9 @@
     "country_code": "HU",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://lfze.hu/",
+    "organization_url": "https://lfze.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@netrix.hu",
     "securitytxt_url": "https://lfze.hu/.well-known/security.txt",
@@ -390,7 +391,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt for the Liszt Academy domains; no testing invitation is stated, so no testing is authorised."
   },
   {
@@ -399,8 +399,9 @@
     "country_code": "HU",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://mbvk.hu/",
+    "organization_url": "https://mbvk.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incidens@mbvk.hu",
     "securitytxt_url": "https://mbvk.hu/.well-known/security.txt",
@@ -426,7 +427,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Incident reporting contact published in security.txt; no testing invitation is stated, so no testing is authorised."
   },
   {
@@ -435,8 +435,9 @@
     "country_code": "HU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://media1.hu/",
+    "organization_url": "https://media1.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@media1.hu",
     "securitytxt_url": "https://media1.hu/.well-known/security.txt",
@@ -462,32 +463,22 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Hungarian media news site Media1 publishes a security.txt with a general contact address. No testing is authorized; this is a reporting contact only."
   },
   {
-    "policy_url": "https://www.mountex.hu/security-policy",
-    "contact_url": null,
-    "contact_email": "hello@become.hu",
-    "securitytxt_url": "https://mountex.hu/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
     "id": "hu-mountex",
     "name": "Mountex Kft.",
     "country_code": "HU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://mountex.hu/",
+    "organization_url": "https://mountex.hu/",
+    "policy_url": "https://www.mountex.hu/security-policy",
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "hello@become.hu",
+    "securitytxt_url": "https://mountex.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
     "domains": [
       "mountex.hu"
     ],
@@ -495,10 +486,19 @@
       "email",
       "security_txt"
     ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
     "languages": [
       "EN",
       "HU"
     ],
+    "restriction": null,
+    "source": "vdp-atlas",
     "notes": "Hungarian outdoor retailer Mountex. Its published vulnerability disclosure policy states validity until 31 December 2025, so no current testing authorization is claimed; the security.txt reporting contact remains current."
   },
   {
@@ -507,8 +507,9 @@
     "country_code": "HU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://mozibp.hu/",
+    "organization_url": "https://mozibp.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://mozibp.hu/adatvedelem#impresszum",
     "contact_email": null,
     "securitytxt_url": "https://mozibp.hu/.well-known/security.txt",
@@ -534,7 +535,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Budapest cinema listings site MoziBP, operated by Gráfium Kft., publishes a security.txt pointing to its imprint page. No testing is authorized; this is a reporting contact only."
   },
   {
@@ -543,8 +543,9 @@
     "country_code": "HU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://mszp.hu/",
+    "organization_url": "https://mszp.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "adatvedelem@mszp.hu",
     "securitytxt_url": "https://mszp.hu/.well-known/security.txt",
@@ -569,32 +570,22 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Hungarian Socialist Party (MSZP) publishes a security.txt with its data protection contact address. No testing is authorized; this is a reporting contact only."
   },
   {
-    "policy_url": null,
-    "contact_url": null,
-    "contact_email": "st3v3fx@gmail.com",
-    "securitytxt_url": "https://muosz.hu/.well-known/security.txt",
-    "pgp_key_url": null,
-    "hall_of_fame_url": null,
-    "safe_harbor": "unknown",
-    "safe_harbor_evidence": null,
-    "recognition": [
-      "unknown"
-    ],
-    "reward": "unknown",
-    "reward_details": null,
-    "restriction": null,
-    "source": "vdp-atlas",
-    "featured_beginner": false,
     "id": "hu-muosz",
     "name": "MÚOSZ",
     "country_code": "HU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://muosz.hu/",
+    "organization_url": "https://muosz.hu/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": null,
+    "contact_email": "st3v3fx@gmail.com",
+    "securitytxt_url": "https://muosz.hu/.well-known/security.txt",
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
     "domains": [
       "muosz.hu"
     ],
@@ -602,9 +593,18 @@
       "email",
       "security_txt"
     ],
+    "safe_harbor": "unknown",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "unknown"
+    ],
+    "reward": "unknown",
+    "reward_details": null,
     "languages": [
       "unknown"
     ],
+    "restriction": null,
+    "source": "vdp-atlas",
     "notes": "Hungarian journalists association MÚOSZ. Its security.txt publishes a reporting contact; no testing invitation was found, so no testing permission is granted."
   },
   {
@@ -613,8 +613,9 @@
     "country_code": "HU",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://naih.hu/",
+    "organization_url": "https://naih.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "website@naih.hu",
     "securitytxt_url": "https://naih.hu/.well-known/security.txt",
@@ -640,7 +641,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Hungary's National Authority for Data Protection and Freedom of Information publishes a security.txt with a website contact address. No testing is authorized; this is a reporting contact only."
   },
   {
@@ -648,8 +648,10 @@
     "name": "NBSZ-NKI / Nemzeti Kiberbiztonsági Intézet (National Cyber Security Centre, Hungary)",
     "country_code": "HU",
     "category": "national_government",
-    "official_url": "https://nki.gov.hu/",
+    "program_type": "passive",
+    "organization_url": "https://nki.gov.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "CSIRT@nki.gov.hu",
     "securitytxt_url": null,
@@ -675,9 +677,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "National CSIRT of Hungary (NCSC-HU, operated by the Special Service for National Security). Incidents and vulnerabilities can be reported by email to CSIRT@nki.gov.hu or anonymously to hacker@nki.gov.hu, by phone at +36 1 336 4833, or via the incidens.nki.gov.hu reporting interface.",
-    "program_type": "passive"
+    "notes": "National CSIRT of Hungary (NCSC-HU, operated by the Special Service for National Security). Incidents and vulnerabilities can be reported by email to CSIRT@nki.gov.hu or anonymously to hacker@nki.gov.hu, by phone at +36 1 336 4833, or via the incidens.nki.gov.hu reporting interface."
   },
   {
     "id": "hu-renyi-institute",
@@ -685,8 +685,9 @@
     "country_code": "HU",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.renyi.hu/",
+    "organization_url": "https://www.renyi.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.renyi.hu/en/contact/kapcsolat-es-megkozelites",
     "contact_email": "security@renyi.hu",
     "securitytxt_url": "https://www.renyi.hu/.well-known/security.txt",
@@ -712,7 +713,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The HUN-REN Alfred Renyi Institute of Mathematics in Budapest publishes a security.txt with a security contact address. No testing is authorized; this is a reporting contact only."
   },
   {
@@ -721,8 +721,9 @@
     "country_code": "HU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.rtlplusz.hu/",
+    "organization_url": "https://www.rtlplusz.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "website-security@bedrockstreaming.com",
     "securitytxt_url": "https://www.rtlplusz.hu/.well-known/security.txt",
@@ -748,7 +749,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "RTL+ Hungary publishes a security.txt contact for reporting security issues. This is a reporting channel only and does not authorize security testing."
   },
   {
@@ -757,8 +757,9 @@
     "country_code": "HU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://szeged365.hu/",
+    "organization_url": "https://szeged365.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@sootsoft.hu",
     "securitytxt_url": "https://szeged365.hu/.well-known/security.txt",
@@ -783,7 +784,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Szeged365 publishes a security.txt contact for security reports in English. This is a reporting channel only and does not authorize security testing."
   },
   {
@@ -792,8 +792,9 @@
     "country_code": "HU",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://terebess.hu/",
+    "organization_url": "https://terebess.hu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@terebess.hu",
     "securitytxt_url": "https://terebess.hu/.well-known/security.txt",
@@ -819,7 +820,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Terebess Online publishes a security.txt contact for security reports. This is a reporting channel only and does not authorize security testing."
   },
   {
@@ -828,8 +828,9 @@
     "country_code": "HU",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.websupport.sk/support/kb/nahlasenie-zranitelnosti/",
+    "organization_url": "https://www.websupport.sk/",
     "policy_url": "https://www.websupport.sk/support/kb/nahlasenie-zranitelnosti/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@websupport.sk",
     "securitytxt_url": null,
@@ -854,7 +855,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Slovak hosting provider WebSupport publishes a vulnerability reporting guide in its knowledge base."
   }
 ]

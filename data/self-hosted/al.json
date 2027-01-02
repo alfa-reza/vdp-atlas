@@ -5,8 +5,9 @@
     "country_code": "AL",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.aksk.gov.al",
-    "policy_url": "https://www.aksk.gov.al",
+    "organization_url": "https://aksk.gov.al/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@aksk.gov.al",
     "securitytxt_url": null,
@@ -31,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. National CVD coordinator: accepts vulnerability reports, protects reporter anonymity, coordinates with product/system owners, public disclosure only after mitigation; info@aksk.gov.al (PGP recommended); no safe harbor stated; non-aggressive proof only."
   },
   {
@@ -40,8 +40,9 @@
     "country_code": "AL",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://qarkuelbasan.gov.al",
-    "policy_url": "https://qarkuelbasan.gov.al",
+    "organization_url": "https://qarkuelbasan.gov.al/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -65,7 +66,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "unknown; only Albanian regional government with a security.txt, but the contact is a personal Gmail (vendor pattern); verify ownership via an official council channel before sending details; security.txt requires direct browser verification; passive-findings channel"
   }
 ]

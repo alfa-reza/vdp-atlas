@@ -4,8 +4,10 @@
     "name": "ABIIS (Asocijacija za Bezbjednost i Istraživanje Informacionih Sistema)",
     "country_code": "ME",
     "category": "company",
-    "official_url": "https://abiis.me/",
+    "program_type": "passive",
+    "organization_url": "https://abiis.me/",
     "policy_url": "https://abiis.me/povjerenje-i-bezbjednost",
+    "program_url": null,
     "contact_url": "https://abiis.me/kontakt",
     "contact_email": "security@abiis.me",
     "securitytxt_url": "https://abiis.me/.well-known/security.txt",
@@ -31,9 +33,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Montenegrin non-profit cybersecurity association in Herceg Novi. Publishes security.txt plus a trust page with a vulnerability reporting section; no safe harbor or reward is stated.",
-    "program_type": "passive"
+    "notes": "Montenegrin non-profit cybersecurity association in Herceg Novi. Publishes security.txt plus a trust page with a vulnerability reporting section; no safe harbor or reward is stated."
   },
   {
     "id": "me-cirt-me-government-cirt",
@@ -41,8 +41,9 @@
     "country_code": "ME",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.gov.me/cirt",
+    "organization_url": "https://www.gov.me/",
     "policy_url": "https://www.gov.me/cirt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "kontakt@cirt.me",
     "securitytxt_url": null,
@@ -67,7 +68,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; public incident form + kontakt@cirt.me; government states 170 systems security-checked in the past year; real responsiveness signal; passive-findings channel"
   }
 ]

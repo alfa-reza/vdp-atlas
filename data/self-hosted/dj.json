@@ -5,8 +5,9 @@
     "country_code": "DJ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cert.gouv.dj/Declaration/",
-    "policy_url": "https://cert.gouv.dj/Declaration/",
+    "organization_url": "https://cert.gouv.dj/",
+    "policy_url": null,
+    "program_url": "https://cert.gouv.dj/Declaration/",
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Government CERT of Djibouti under the National Cybersecurity Authority, Presidency. Encourages public bodies and critical infrastructure to declare incidents immediately (malware, phishing, DoS/DDoS, unauthorised access, data disclosure, ransomware). Phone +253 21 44 44 00. No VDP policy, scope, recognition or safe harbor is published; foreign-researcher eligibility is not stated."
   }
 ]

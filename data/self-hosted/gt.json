@@ -4,8 +4,10 @@
     "name": "cert.gt (Devel Group / DSOC-CERT)",
     "country_code": "GT",
     "category": "national_government",
-    "official_url": "https://cert.gt",
+    "program_type": "passive",
+    "organization_url": "https://cert.gt/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://cert.gt/reportar",
     "contact_email": "incidentes@cert.gt",
     "securitytxt_url": null,
@@ -30,8 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Private, community-run CERT for Guatemala operated by Devel Group (its DSOC-CERT has been a FIRST member since 2021). Public incident report form and email, free and without an account. It states it is not the governmental CSIRT-GT. No disclosure policy or safe harbor is published yet.",
-    "program_type": "passive"
+    "notes": "Private, community-run CERT for Guatemala operated by Devel Group (its DSOC-CERT has been a FIRST member since 2021). Public incident report form and email, free and without an account. It states it is not the governmental CSIRT-GT. No disclosure policy or safe harbor is published yet."
   }
 ]

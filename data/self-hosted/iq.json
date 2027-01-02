@@ -5,8 +5,9 @@
     "country_code": "IQ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://book.darculture.gov.iq/.well-known/security.txt",
-    "policy_url": "https://book.darculture.gov.iq/.well-known/security.txt",
+    "organization_url": "https://book.darculture.gov.iq/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tech@darculture.gov.iq",
     "securitytxt_url": "https://book.darculture.gov.iq/.well-known/security.txt",
@@ -31,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; book.darculture.gov.iq security.txt, contact tech@darculture.gov.iq; small cultural-portal surface; file contents unverified; passive first"
   },
   {
@@ -40,8 +40,9 @@
     "country_code": "IQ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://digifort.iq/en/legal/responsible-disclosure/",
+    "organization_url": "https://digifort.iq/",
     "policy_url": "https://digifort.iq/en/legal/responsible-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sales@digifort.iq",
     "securitytxt_url": "https://digifort.iq/.well-known/security.txt",
@@ -67,7 +68,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "DigiFort, a software, AI and cybersecurity company in Baghdad, publishes a responsible disclosure policy for digifort.iq and its subdomains along with an RFC 9116 security.txt. Reports go to sales@digifort.iq with 'Security report' in the subject line. No bounty is paid, and good-faith researchers are promised authorized status and no legal action or authority referral."
   },
   {
@@ -76,8 +76,9 @@
     "country_code": "IQ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://earthlink.iq/en/bug-bounty-program/",
+    "organization_url": "https://earthlink.iq/",
     "policy_url": "https://earthlink.iq/en/bug-bounty-program/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -102,7 +103,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Iraqi ISP. Scope: RCE, SQLi, unrestricted file-system access, auth/authz bypass, XSS, critical-action CSRF, \"any vulnerability affecting users/servers\"; DDoS excluded. No SLA and no safe harbor stated."
   },
   {
@@ -111,8 +111,9 @@
     "country_code": "IQ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://indbk.gov.iq/.well-known/security.txt",
-    "policy_url": "https://indbk.gov.iq/.well-known/security.txt",
+    "organization_url": "https://indbk.gov.iq/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "is@indbk.gov.iq",
     "securitytxt_url": "https://indbk.gov.iq/.well-known/security.txt",
@@ -138,7 +139,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Financial institution security contact; portal vulnerability reporting channel; operational security handling."
   },
   {
@@ -147,8 +147,9 @@
     "country_code": "IQ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://moc.gov.iq/security-policy.txt",
+    "organization_url": "https://moc.gov.iq/",
     "policy_url": "https://moc.gov.iq/security-policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@moc.gov.iq",
     "securitytxt_url": null,
@@ -173,7 +174,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ministry communications channel; official portal security contact; operational reporting mechanism."
   },
   {
@@ -182,8 +182,9 @@
     "country_code": "IQ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://miswag.com/.well-known/security.txt",
-    "policy_url": "https://miswag.com/.well-known/security.txt",
+    "organization_url": "https://miswag.com/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": "https://misw.ag/srt",
     "contact_email": "security@miswag.com",
     "securitytxt_url": "https://miswag.com/.well-known/security.txt",
@@ -211,7 +212,6 @@
       "description": "Reporters must be 18+, participate as individuals, add an X-VDP header, avoid automated scanning, and not disclose publicly before remediation."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Miswag, Iraq's largest online store, publishes an RFC 9116 security.txt containing its full vulnerability disclosure policy. Reports go to security@miswag.com or the HackerOne submission form at misw.ag/srt; scope covers *.miswag.com and the Android and iOS apps. There is no bounty program, though exceptional critical reports may be rewarded, and researchers may be acknowledged on a Hall of Fame page."
   },
   {
@@ -220,8 +220,9 @@
     "country_code": "IQ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.ncc.gov.iq/",
+    "organization_url": "https://www.ncc.gov.iq/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@ncc.gov.iq",
     "securitytxt_url": null,
@@ -246,7 +247,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Iraq's National CyberSecurity Center was established by law published in the Iraqi Gazette (No. 4847 of 10 November 2025) and handles national cyber incident response, risk management and early warning. It publishes info@ncc.gov.iq and +964 0788 393 9400 as contacts and operates an incident reporting center. No public bounty, recognition program or safe-harbor statement was found."
   }
 ]

@@ -4,8 +4,10 @@
     "name": "ExpressCredit Namibia Responsible Vulnerability Disclosure",
     "country_code": "NA",
     "category": "company",
-    "official_url": "https://www.expresscredit.com.na/",
+    "program_type": "passive",
+    "organization_url": null,
     "policy_url": "https://www.expresscredit.com.na/page/responsible-vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@expresscredit.com.na",
     "securitytxt_url": "https://www.expresscredit.com.na/.well-known/security.txt",
@@ -30,9 +32,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "ExpressCredit Namibia publishes the same responsible vulnerability disclosure policy as its Botswana sister company, with intake at security@expresscredit.com.na and a matching security.txt. Reports are acknowledged, no monetary rewards are offered, and no safe harbour is stated.",
-    "program_type": "passive"
+    "notes": "ExpressCredit Namibia publishes the same responsible vulnerability disclosure policy as its Botswana sister company, with intake at security@expresscredit.com.na and a matching security.txt. Reports are acknowledged, no monetary rewards are offered, and no safe harbour is stated."
   },
   {
     "id": "na-nam-csirt",
@@ -40,8 +40,9 @@
     "country_code": "NA",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://nam-csirt.na/wp-content/uploads/2024/12/NAMCSIRT-Disclosure-Policy-2.pdf",
+    "organization_url": "https://nam-csirt.na/",
     "policy_url": "https://nam-csirt.na/wp-content/uploads/2024/12/NAMCSIRT-Disclosure-Policy-2.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@nam-csirt.na",
     "securitytxt_url": null,
@@ -65,7 +66,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. official Vulnerability Coordination and Disclosure Policy (effective 12 Sep 2025): NAM-CSIRT acts as a CVE Numbering Authority, accepts reports from researchers/users/organisations, ack ≤5 workdays, coordinates remediation, publishes advisories with CVE IDs after patch (~120 days); product/vendor coordination, not permission to test government sites"
   },
   {
@@ -73,8 +73,10 @@
     "name": "Technology Warehouse Vulnerability Disclosure",
     "country_code": "NA",
     "category": "company",
-    "official_url": "https://tw.na/",
+    "program_type": "active",
+    "organization_url": "https://tw.na/",
     "policy_url": "https://tw.na/policies/vulnerability-disclosure/",
+    "program_url": null,
     "contact_url": "https://tw.na/contact-us/",
     "contact_email": null,
     "securitytxt_url": null,
@@ -98,8 +100,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Namibian hosting and cloud provider Technology Warehouse publishes a vulnerability disclosure policy covering *.tw.na and *.twna.dev, with an explicit safe harbour and a 90-day remediation target. No dedicated security email is published; the company contact page lists support@tw.na and abuse@tw.na. No monetary rewards are offered.",
-    "program_type": "active"
+    "notes": "Namibian hosting and cloud provider Technology Warehouse publishes a vulnerability disclosure policy covering *.tw.na and *.twna.dev, with an explicit safe harbour and a 90-day remediation target. No dedicated security email is published; the company contact page lists support@tw.na and abuse@tw.na. No monetary rewards are offered."
   }
 ]

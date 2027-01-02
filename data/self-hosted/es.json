@@ -5,8 +5,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://albastar.es/",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "itsecurity@albastar.es",
     "securitytxt_url": "https://albastar.es/.well-known/security.txt",
@@ -32,7 +33,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists itsecurity@albastar.es with a PGP key. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -41,9 +41,10 @@
     "country_code": "ES",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.juntadeandalucia.es/organismos/ada/areas/seguridad-digital/centro-ciberseguridad/centro-operaciones/reporte-incidentes.html",
-    "policy_url": "https://www.juntadeandalucia.es/organismos/ada/areas/seguridad-digital/centro-ciberseguridad/centro-operaciones/reporte-incidentes.html",
-    "contact_url": null,
+    "organization_url": "https://www.juntadeandalucia.es/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.juntadeandalucia.es/organismos/ada/areas/seguridad-digital/centro-ciberseguridad/centro-operaciones/reporte-incidentes.html",
     "contact_email": "incidentes.soc@juntadeandalucia.es",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -66,7 +67,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; regional SOC for Junta systems; incidentes.soc@juntadeandalucia.es; passive-findings channel"
   },
   {
@@ -75,8 +75,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.arsys.es/it-security",
+    "organization_url": "https://www.arsys.es/",
     "policy_url": "https://www.arsys.es/it-security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@arsys.es",
     "securitytxt_url": "https://www.arsys.es/.well-known/security.txt",
@@ -102,7 +103,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Spanish hosting provider in the IONOS group. Its responsible disclosure policy defines scope, encourages ethical researchers to report in-scope findings to security@arsys.es, and recognises relevant findings in the IONOS hall of fame. It states there is no official bug bounty reward program, and that Arsys will not pursue security researchers who report in good faith under the policy."
   },
   {
@@ -111,8 +111,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://athento.zendesk.com/hc/es/articles/360010484720",
+    "organization_url": null,
     "policy_url": "https://athento.zendesk.com/hc/es/articles/360010484720",
+    "program_url": null,
     "contact_url": "https://athento.zendesk.com/hc/es/articles/360023151053",
     "contact_email": null,
     "securitytxt_url": null,
@@ -136,7 +137,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Spanish document management software company headquartered in Madrid with a Zendesk disclosure article."
   },
   {
@@ -145,8 +145,9 @@
     "country_code": "ES",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.adeje.es/",
+    "organization_url": "https://www.adeje.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it@externos.adeje.es",
     "securitytxt_url": "https://adeje.es/.well-known/security.txt",
@@ -171,7 +172,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Municipal security.txt lists it@externos.adeje.es as the contact. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -180,8 +180,9 @@
     "country_code": "ES",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.bde.es/wbe/es/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html",
+    "organization_url": "https://www.bde.es/",
     "policy_url": "https://www.bde.es/wbe/es/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html",
+    "program_url": null,
     "contact_url": "https://www.bde.es/wbe/es/punto-informacion/contenidos/csirt/",
     "contact_email": "csirt@bde.es",
     "securitytxt_url": "https://www.sepaesp.es/.well-known/security.txt",
@@ -209,7 +210,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive reporting channel: the signed security.txt on sepaesp.es points to the Banco de España CSIRT and its coordinated vulnerability disclosure page. No invitation to test was found in the evidence reviewed, so no testing authorization is stated."
   },
   {
@@ -218,8 +218,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://bigmat.es/",
+    "organization_url": "https://www.bigmat.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.bigmat.es/es/contact",
     "contact_email": null,
     "securitytxt_url": "https://bigmat.es/.well-known/security.txt",
@@ -245,7 +246,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists the Spanish contact page as the reporting channel, preferred languages Spanish and Portuguese. no testing authorization is stated."
   },
   {
@@ -254,8 +254,9 @@
     "country_code": "ES",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.gobiernodecanarias.org/administracionespublicas/innovacioncalidad/cartas/cibercentro/unidad.html",
+    "organization_url": "https://www.gobiernodecanarias.org/",
     "policy_url": "https://www.gobiernodecanarias.org/administracionespublicas/innovacioncalidad/cartas/cibercentro/unidad.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cibercentro@gobiernodecanarias.org",
     "securitytxt_url": null,
@@ -279,7 +280,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; shared CSIRT for 95 local entities (cabildos/ayuntamientos), 24/7 operation; cibercentro@gobiernodecanarias.org; passive-findings channel"
   },
   {
@@ -288,8 +288,9 @@
     "country_code": "ES",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.casaasia.es/",
+    "organization_url": "https://www.casaasia.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://casaasia.es/.well-known/security.txt",
@@ -316,7 +317,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Public consortium; security.txt lists only the telephone number +34 93 368 08 36 and links the privacy policy, not a security policy. The file expired 2025-11-05 but is still served. no testing authorization is stated."
   },
   {
@@ -325,9 +325,10 @@
     "country_code": "ES",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://ciberseguretat.gencat.cat/ca/agencia/que-fem/resposta-incidents",
-    "policy_url": "https://ciberseguretat.gencat.cat/ca/agencia/que-fem/resposta-incidents",
-    "contact_url": null,
+    "organization_url": "https://ciberseguretat.gencat.cat/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://ciberseguretat.gencat.cat/ca/agencia/que-fem/resposta-incidents",
     "contact_email": "cert@ciberseguretat.cat",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -350,7 +351,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; Generalitat CSIRT (FIRST member); cert@ciberseguretat.cat; separate controlled-access bug bounty in PAID; passive-findings channel"
   },
   {
@@ -359,8 +359,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.catalunyapress.es/",
+    "organization_url": "https://www.catalunyapress.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soporte@bigpress.net",
     "securitytxt_url": "http://www.catalunyapress.es/.well-known/security.txt",
@@ -387,7 +388,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists the operator support address soporte@bigpress.net as the contact. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -396,8 +396,9 @@
     "country_code": "ES",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.ccn-cert.cni.es/es/sobre-nosotros/rfc2350.html",
+    "organization_url": "https://www.cni.es/",
     "policy_url": "https://www.ccn-cert.cni.es/es/sobre-nosotros/rfc2350.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incidentes@ccncert.cni.es",
     "securitytxt_url": null,
@@ -421,7 +422,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; government CERT for the Spanish public sector/classified systems (vulnerability services are for adhering public bodies; public CVD coordination in Spain sits with INCIBE-CERT); incidentes@ccncert.cni.es; RFC 2350 page body needs live verification; passive-findings channel"
   },
   {
@@ -430,8 +430,9 @@
     "country_code": "ES",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.madrid.es/.well-known/vulnerability-disclosure-policy-es",
+    "organization_url": "https://www.madrid.es/",
     "policy_url": "https://www.madrid.es/.well-known/vulnerability-disclosure-policy-es",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -455,7 +456,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Municipal VDP with explicit safe harbor and hall of fame."
   },
   {
@@ -464,8 +464,9 @@
     "country_code": "ES",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.comunidad.madrid/noticias/2025/10/14/comunidad-madrid-presenta-su-plan-estrategico-agencia-ciberseguridad-reforzar-proteccion-digital-servicios-publicos",
+    "organization_url": "https://www.comunidad.madrid/",
     "policy_url": null,
+    "program_url": "https://www.comunidad.madrid/noticias/2025/10/14/comunidad-madrid-presenta-su-plan-estrategico-agencia-ciberseguridad-reforzar-proteccion-digital-servicios-publicos",
     "contact_url": null,
     "contact_email": "agencia@cibermad.com",
     "securitytxt_url": null,
@@ -495,7 +496,6 @@
       "description": "The CSIRT and coordination services of the Agencia de Ciberseguridad de la Comunidad de Madrid are directed at the public administrations and local entities of the Comunidad de Madrid."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Regional cyber agency and CSIRT of the Comunidad de Madrid, created by Ley 14/2023. The Agencia de Ciberseguridad coordinates regional cybersecurity and runs a CSIRT for public administrations and support to local entities. Incident and cybersecurity contact: agencia@cibermad.com. The public page does not publish testing rules or safe harbor."
   },
   {
@@ -504,8 +504,9 @@
     "country_code": "ES",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.formentera.es/",
+    "organization_url": "https://www.formentera.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "marianomayans@formentera.es",
     "securitytxt_url": "https://www.formentera.es/.well-known/security.txt",
@@ -532,7 +533,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Consell Insular de Formentera tourism platform security.txt asks anyone who found a security flaw on its sites to write in. There is no testing permission stated, so this is a reporting contact only."
   },
   {
@@ -541,8 +541,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.crazytime.es/",
+    "organization_url": "https://www.crazytime.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@crazytime.es",
     "securitytxt_url": "https://www.crazytime.es/.well-known/security.txt",
@@ -568,7 +569,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists info@crazytime.es for security reports. No vulnerability disclosure policy was found and there is no testing permission, so this is a reporting contact only."
   },
   {
@@ -577,8 +577,9 @@
     "country_code": "ES",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://amtega.xunta.gal/gl/tematica/ciberseguridade",
+    "organization_url": "https://amtega.xunta.gal/",
     "policy_url": "https://amtega.xunta.gal/gl/tematica/ciberseguridade",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "012@xunta.gal",
     "securitytxt_url": null,
@@ -603,7 +604,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; Galician CSIRT covering local administration; no direct researcher email found; use 012@xunta.gal with a clear CSIRT.gal subject; passive-findings channel"
   },
   {
@@ -612,8 +612,9 @@
     "country_code": "ES",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://ciberseguridad.euskadi.eus/cert/divulgacion-vulnerabilidades/",
+    "organization_url": "https://ciberseguridad.euskadi.eus/",
     "policy_url": "https://ciberseguridad.euskadi.eus/cert/divulgacion-vulnerabilidades/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -637,7 +638,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Regional cybersecurity agency disclosure policy with acknowledgements."
   },
   {
@@ -646,8 +646,9 @@
     "country_code": "ES",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://dicoruna.es/",
+    "organization_url": "https://dacoruna.gal/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "seguridade@dacoruna.gal",
     "securitytxt_url": "https://dicoruna.es/.well-known/security.txt",
@@ -673,7 +674,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists seguridade@dacoruna.gal and sistemas@dacoruna.gal as security contacts. No disclosure policy was found and there is no testing permission, so this is a reporting contact only."
   },
   {
@@ -682,8 +682,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://devuego.es/",
+    "organization_url": "https://www.devuego.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@devuego.es",
     "securitytxt_url": "https://devuego.es/security.txt",
@@ -708,7 +709,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Spanish video game database. Its security.txt lists admin@devuego.es as the contact. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -717,8 +717,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://didit.me/trust/vulnerability-disclosure/",
+    "organization_url": "https://didit.me/",
     "policy_url": "https://didit.me/trust/vulnerability-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@didit.me",
     "securitytxt_url": "https://didit.me/.well-known/security.txt",
@@ -747,7 +748,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Placed in Spain based on the Barcelona founders and English or Spanish reporting, despite the .me domain. Test only with accounts and data you created."
   },
   {
@@ -756,8 +756,9 @@
     "country_code": "ES",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://ecam.es/",
+    "organization_url": "https://ecam.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "informatica@ecam.es",
     "securitytxt_url": "https://ecam.es/.well-known/security.txt",
@@ -783,7 +784,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Film school security.txt lists informatica@ecam.es for security reports. No disclosure policy was found and there is no testing permission, so this is a reporting contact only."
   },
   {
@@ -792,8 +792,9 @@
     "country_code": "ES",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.educa2.madrid.org/.well-known/halloffame.html",
+    "organization_url": null,
     "policy_url": "https://www.educa2.madrid.org/.well-known/halloffame.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -817,7 +818,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Educational platform vulnerability reporting with hall of fame."
   },
   {
@@ -826,8 +826,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://flanks.io/",
+    "organization_url": "https://www.flanks.io/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@flanks.io",
     "securitytxt_url": "https://flanks.io/.well-known/security.txt",
@@ -853,7 +854,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -862,8 +862,9 @@
     "country_code": "ES",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://caib.es/webgoib/es/web/guest/w/agencia-balear-digitalitzacion-ciberseguridad-y-telecomunicaciones",
+    "organization_url": "https://caib.es/",
     "policy_url": "https://caib.es/webgoib/es/web/guest/w/agencia-balear-digitalitzacion-ciberseguridad-y-telecomunicaciones",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -888,7 +889,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; new Balearic cybersecurity strategy (€20.5M, Jun 2026); phase 2 extends services to local administrations; no researcher contact yet, watch 2027; Consell de Mallorca hosts 37 municipal sites; passive-findings channel"
   },
   {
@@ -897,8 +897,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.immedicohospitalario.es/",
+    "organization_url": "https://www.immedicohospitalario.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "oscar@publimasdigital.com",
     "securitytxt_url": "https://immedicohospitalario.es/security.txt",
@@ -923,7 +924,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Publimas Digital publishes a security.txt reporting contact for IM Médico; the linked policy page covers data protection only. No testing authorization is stated."
   },
   {
@@ -932,8 +932,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.laliga.com/informacion-legal/laliga-cvd",
+    "organization_url": "https://www.laliga.com/",
     "policy_url": "https://www.laliga.com/informacion-legal/laliga-cvd",
+    "program_url": null,
     "contact_url": "https://www.laliga.com/informacion-legal/laliga-cvd",
     "contact_email": null,
     "securitytxt_url": "https://www.laliga.com/.well-known/security.txt",
@@ -960,7 +961,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "LALIGA publishes a vulnerability reporting policy for its web and mobile applications and appreciates responsible notification by security researchers; no testing authorization is stated in the policy text read."
   },
   {
@@ -969,8 +969,9 @@
     "country_code": "ES",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://www.malaga.eu/webs-tematicas/area-innovacion/notificacion-responsable-de-vulnerabilidad/",
+    "organization_url": "https://www.malaga.eu/",
     "policy_url": "https://www.malaga.eu/webs-tematicas/area-innovacion/notificacion-responsable-de-vulnerabilidad/",
+    "program_url": null,
     "contact_url": "https://www.malaga.eu/webs-tematicas/area-innovacion/notificacion-responsable/",
     "contact_email": null,
     "securitytxt_url": null,
@@ -994,7 +995,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "thin CVD page"
   },
   {
@@ -1003,8 +1003,9 @@
     "country_code": "ES",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.navcc.es",
+    "organization_url": "https://www.navcc.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.navcc.es/es/contacto",
     "contact_email": "info@navcc.es",
     "securitytxt_url": null,
@@ -1029,7 +1030,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Cybersecurity center of the Government of Navarra, run by its Telecommunications, Infrastructure and Cybersecurity service. The contact page publishes info@navcc.es. No vulnerability disclosure policy, testing rules or safe harbor are published."
   },
   {
@@ -1038,8 +1038,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://objetivocastillalamancha.es/",
+    "organization_url": "https://objetivocastillalamancha.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@compacmedia.net",
     "securitytxt_url": "https://objetivocastillalamancha.es/.well-known/security.txt",
@@ -1064,7 +1065,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive reporting channel: the security.txt of this Castilla-La Mancha news site lists a webmaster contact. No policy inviting testing was found in the evidence reviewed, so no testing authorization is stated."
   },
   {
@@ -1073,8 +1073,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.pccomponentes.pt/",
+    "organization_url": "https://www.pccomponentes.pt/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@pccomponentes.com",
     "securitytxt_url": "https://www.pccomponentes.pt/.well-known/security.txt",
@@ -1100,7 +1101,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt for the Spanish PcComponentes organisation, seen on its Portuguese storefront; no testing permission is stated."
   },
   {
@@ -1109,8 +1109,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.plexicus.ai/legal/vulnerability-disclosure/",
+    "organization_url": "https://www.plexicus.ai/",
     "policy_url": "https://www.plexicus.ai/legal/vulnerability-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@plexicus.ai",
     "securitytxt_url": "https://www.plexicus.ai/.well-known/security.txt",
@@ -1139,7 +1140,6 @@
       "description": "Staging may be tested only with prior written permission from security@plexicus.ai; production is never authorised for testing. Self-installed copies may be tested."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Coordinated disclosure policy for installable software under the EU Cyber Resilience Act; staging requires written permission and production testing is never authorised."
   },
   {
@@ -1148,8 +1148,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.pressdigital.es/",
+    "organization_url": "https://www.pressdigital.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soporte@bigpress.net",
     "securitytxt_url": "http://www.pressdigital.es/.well-known/security.txt",
@@ -1176,7 +1177,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Spanish digital newspaper. Its security.txt lists the operator support address soporte@bigpress.net as the contact, the same operator contact as CatalunyaPress. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -1185,8 +1185,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://rae.es/",
+    "organization_url": "https://www.rae.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "seguridad@rae.es",
     "securitytxt_url": "https://rae.es/.well-known/security.txt",
@@ -1212,7 +1213,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive reporting channel: the security.txt of the Spanish language academy lists a security contact. No policy inviting testing was found in the evidence reviewed, so no testing authorization is stated."
   },
   {
@@ -1221,8 +1221,9 @@
     "country_code": "ES",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy",
+    "organization_url": "https://www.incibe.es/",
     "policy_url": "https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -1249,7 +1250,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "⚠️ Scope is Spanish organisations/researchers and Spanish ICS/IT/IoT (foreign reports on Spanish systems are not explicitly addressed). Spain's Root CNA: coordinates and publishes CVEs, CVE-program Hall of Fame; explicitly no financial reward and no safe harbor stated."
   },
   {
@@ -1258,9 +1258,10 @@
     "country_code": "ES",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://talaia.gva.es/es/contacte-csirt",
-    "policy_url": "https://talaia.gva.es/es/contacte-csirt",
-    "contact_url": null,
+    "organization_url": "https://talaia.gva.es/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://talaia.gva.es/es/contacte-csirt",
     "contact_email": "csirtcv@gva.es",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -1284,7 +1285,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; Valencian regional CSIRT; csirtcv@gva.es; passive-findings channel"
   },
   {
@@ -1293,8 +1293,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.teatroreal.es/",
+    "organization_url": "https://www.teatroreal.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "seguridad@teatroreal.es",
     "securitytxt_url": "https://www.teatroreal.es/.well-known/security.txt",
@@ -1320,7 +1321,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive reporting channel: the security.txt of the Madrid opera house lists a security contact. No policy inviting testing was found in the evidence reviewed, so no testing authorization is stated."
   },
   {
@@ -1329,8 +1329,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.tombola.es/",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@tombola.com",
     "securitytxt_url": "https://tombola.es/.well-known/security.txt",
@@ -1355,7 +1356,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The tombola.es security.txt lists security@tombola.com as the contact, with English as the preferred language. No testing permission is stated; treat this as a reporting channel only."
   },
   {
@@ -1364,8 +1364,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.trovit.es/",
+    "organization_url": "https://www.trovit.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bugbounty@lifullconnect.com",
     "securitytxt_url": "https://www.trovit.es/.well-known/security.txt",
@@ -1392,7 +1393,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The trovit.es security.txt lists bugbounty@lifullconnect.com, the parent company contact, for reports. No policy text was published in the evidence. No testing permission is stated; treat this as a reporting channel only."
   },
   {
@@ -1401,8 +1401,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ultimahora.es/",
+    "organization_url": "https://www.ultimahora.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tomeu@ultimahora.es",
     "securitytxt_url": "https://www.ultimahora.es/.well-known/security.txt",
@@ -1429,7 +1430,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Balearic newspaper group covering Última Hora and Periódico de Ibiza; both domains publish identical security.txt files listing tomeu@ultimahora.es and a Gmail address. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -1438,8 +1438,9 @@
     "country_code": "ES",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.usj.es/",
+    "organization_url": "https://www.usj.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.usj.es/conocenos/calidad/buzon-sugerencias",
     "contact_email": null,
     "securitytxt_url": "https://usj.es/.well-known/security.txt",
@@ -1464,7 +1465,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The usj.es security.txt points to the university suggestion box form; the file expiry date was 2025-08-31, so confirm the channel before reporting. No testing permission is stated; treat this as a reporting channel only."
   },
   {
@@ -1473,8 +1473,9 @@
     "country_code": "ES",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.upv.es",
+    "organization_url": "https://www.upv.es/",
     "policy_url": "https://www.upv.es/.well-known/policy.txt",
+    "program_url": null,
     "contact_url": "https://cau.upv.es/",
     "contact_email": "direccion.ciberseguridad@upv.es",
     "securitytxt_url": "https://www.upv.es/.well-known/security.txt",
@@ -1505,48 +1506,47 @@
       "description": "Vulnerability testing on UPV systems requires prior express authorisation; only incidental findings, without security testing, are accepted."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The UPV security.txt lists direccion.ciberseguridad@upv.es and the CAU service desk for members, with a policy link. The policy states that UPV does not authorise any vulnerability scanning without prior express authorisation and asks for incidental reports only, without any security testing, on the isolated *.webs.upv.es domains. It offers public acknowledgement but no reward, since Spanish public administrations cannot run reward programmes."
   },
   {
+    "id": "es-upc-escert",
+    "name": "esCERT-UPC (Universitat Politècnica de Catalunya)",
+    "country_code": "ES",
     "category": "university",
+    "program_type": "passive",
+    "organization_url": "https://escert.upc.edu/",
+    "policy_url": "https://escert.upc.edu/en/qui-som/rfc-2350",
+    "program_url": null,
+    "contact_url": "https://escert.upc.edu/en/contact",
+    "contact_email": "cert@escert.upc.edu",
+    "securitytxt_url": null,
+    "pgp_key_url": null,
+    "hall_of_fame_url": null,
+    "domains": [
+      "upc.edu"
+    ],
     "channels": [
       "cert",
       "email",
       "form"
     ],
-    "contact_email": "cert@escert.upc.edu",
-    "contact_url": "https://escert.upc.edu/en/contact",
-    "country_code": "ES",
-    "domains": [
-      "upc.edu"
+    "safe_harbor": "none",
+    "safe_harbor_evidence": null,
+    "recognition": [
+      "none"
     ],
-    "featured_beginner": false,
-    "hall_of_fame_url": null,
-    "id": "es-upc-escert",
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "ES",
       "EN"
-    ],
-    "name": "esCERT-UPC (Universitat Politècnica de Catalunya)",
-    "notes": "RFC 2350 profile gives cert@escert.upc.edu as the contact, PGP supported, and an incident form on the contact page. No testing authorization is stated.",
-    "official_url": "https://escert.upc.edu/",
-    "pgp_key_url": null,
-    "policy_url": "https://escert.upc.edu/en/qui-som/rfc-2350",
-    "program_type": "passive",
-    "recognition": [
-      "none"
     ],
     "restriction": {
       "type": "other",
       "description": "The constituency is the UPC University community, with partial support to the Spanish Internet community; resolution services only for on-site UPC systems."
     },
-    "reward": "none",
-    "reward_details": null,
-    "safe_harbor": "none",
-    "safe_harbor_evidence": null,
-    "securitytxt_url": null,
-    "source": "vdp-atlas"
+    "source": "vdp-atlas",
+    "notes": "RFC 2350 profile gives cert@escert.upc.edu as the contact, PGP supported, and an incident form on the contact page. No testing authorization is stated."
   },
   {
     "id": "es-vademecum",
@@ -1554,8 +1554,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.vademecum.es/",
+    "organization_url": "https://www.vademecum.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soporte@vademecum.com",
     "securitytxt_url": "https://www.vademecum.es/.well-known/security.txt",
@@ -1582,7 +1583,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The vademecum.es security.txt lists soporte@vademecum.com as the contact, with Spanish, English and French as preferred languages. No testing permission is stated; treat this as a reporting channel only."
   },
   {
@@ -1591,8 +1591,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://vilaviniteca.es/",
+    "organization_url": "https://www.vilaviniteca.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "stecnic@vilaviniteca.es",
     "securitytxt_url": "https://vilaviniteca.es/.well-known/security.txt",
@@ -1617,7 +1618,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The vilaviniteca.es security.txt lists stecnic@vilaviniteca.es as the contact, with Spanish as the preferred language. No testing permission is stated; treat this as a reporting channel only."
   },
   {
@@ -1626,8 +1626,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.werstreamt.es/",
+    "organization_url": "https://www.werstreamt.es/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "service@werstreamt.es",
     "securitytxt_url": "https://www.werstreamt.es/.well-known/security.txt",
@@ -1653,7 +1654,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Spanish streaming guide site. Its security.txt lists service@werstreamt.es as the contact. Reporting channel only; no testing authorization is stated."
   },
   {
@@ -1662,8 +1662,9 @@
     "country_code": "ES",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://xygeni.io/security/",
+    "organization_url": "https://xygeni.io/",
     "policy_url": "https://xygeni.io/security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@xygeni.io",
     "securitytxt_url": null,
@@ -1687,7 +1688,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Application security company headquartered in Spain. Its security page asks vulnerabilities to be reported privately by email with reproduction details. Reporting contact only, with no testing authorization stated."
   }
 ]

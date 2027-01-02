@@ -5,8 +5,9 @@
     "country_code": "TL",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.tic.gov.tl",
-    "policy_url": "https://www.tic.gov.tl",
+    "organization_url": "https://www.tic.gov.tl/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@tic.gov.tl",
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "No recognition promised; info@tic.gov.tl; runs government network/data center with a cybersecurity unit; official site requires direct browser verification; passive-findings channel."
   }
 ]

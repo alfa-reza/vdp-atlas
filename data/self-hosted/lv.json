@@ -4,8 +4,10 @@
     "name": "airBaltic",
     "country_code": "LV",
     "category": "company",
-    "official_url": "https://www.airbaltic.com/",
+    "program_type": "active",
+    "organization_url": "https://www.airbaltic.com/",
     "policy_url": "https://www.airbaltic.com/en/rules-and-regulations/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": "https://cvd.cert.lv/",
     "contact_email": "itsec@airbaltic.com",
     "securitytxt_url": "https://www.airbaltic.com/.well-known/security.txt",
@@ -33,9 +35,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": true,
-    "notes": "Latvian airline headquartered in Riga. The VDP covers its mobile app and airbaltic domains; reports by email to itsec@airbaltic.com or through the CERT.lv CVD platform. Explicit safe harbor for good-faith researchers. PGP key on the policy page. No paid bounty.",
-    "program_type": "active"
+    "notes": "Latvian airline headquartered in Riga. The VDP covers its mobile app and airbaltic domains; reports by email to itsec@airbaltic.com or through the CERT.lv CVD platform. Explicit safe harbor for good-faith researchers. PGP key on the policy page. No paid bounty."
   },
   {
     "id": "lv-andele-mandele",
@@ -43,8 +43,9 @@
     "country_code": "LV",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.andelemandele.lv/",
+    "organization_url": "https://www.andelemandele.lv/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@andelemandele.lv",
     "securitytxt_url": "https://andelemandele.lv/.well-known/security.txt",
@@ -70,7 +71,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Latvian online marketplace. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -79,8 +79,9 @@
     "country_code": "LV",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://cvd.cert.lv/registration",
+    "organization_url": "https://cert.lv/",
     "policy_url": "https://cvd.cert.lv/registration",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -106,7 +107,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National CERT coordinated vulnerability disclosure platform; official reporting channel; structured vulnerability management."
   },
   {
@@ -115,8 +115,9 @@
     "country_code": "LV",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.cloudhosting.lv/",
+    "organization_url": "https://www.cloudhosting.lv/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@cloudhosting.lv",
     "securitytxt_url": "https://www.cloudhosting.lv/.well-known/security.txt",
@@ -143,7 +144,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Latvian hosting provider publishing a security.txt with a general contact mailbox. Reporting contact only; no testing permission is stated."
   },
   {
@@ -152,8 +152,9 @@
     "country_code": "LV",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cvk.lv/",
+    "organization_url": "https://cvk.lv/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cvk@cvk.lv",
     "securitytxt_url": "https://cvk.lv/.well-known/security.txt",
@@ -179,7 +180,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Latvia's Central Election Commission publishes a security.txt with a general contact mailbox; the policy page it references returned 404 when checked. Reporting contact only; no testing permission is stated."
   },
   {
@@ -188,8 +188,9 @@
     "country_code": "LV",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://failiem.lv/",
+    "organization_url": "https://failiem.lv/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@files.fm",
     "securitytxt_url": "https://failiem.lv/.well-known/security.txt",
@@ -215,7 +216,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Latvian file storage service whose failiem.lv security.txt points to the group security mailbox and PGP key at files.fm and references an NIS2 compliance page that was not readable in the cached evidence. Reporting contact only; no testing permission is stated."
   },
   {
@@ -224,8 +224,9 @@
     "country_code": "LV",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://healthchecks.io/faq/#bug-bounty",
+    "organization_url": "https://healthchecks.io/",
     "policy_url": "https://healthchecks.io/faq/#bug-bounty",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@healthchecks.io",
     "securitytxt_url": "https://healthchecks.io/.well-known/security.txt",
@@ -250,7 +251,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt with FAQ policy link. Reporting channel only. No permission for security testing is stated."
   },
   {
@@ -259,8 +259,9 @@
     "country_code": "LV",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://cvd.cert.lv/programs/view/11",
+    "organization_url": null,
     "policy_url": "https://cvd.cert.lv/programs/view/11",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -284,7 +285,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official cvd.cert.lv program for Jūrmala's public websites, information systems and e-services. Testing is limited to the listed scope (e.g. karte-test.jurmala.lv, karte-admin-test.jurmala.lv). No financial reward offered; rules prohibit public disclosure before remediation, data misuse, DoS and social engineering."
   },
   {
@@ -293,8 +293,9 @@
     "country_code": "LV",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://kalkulatori.lv/",
+    "organization_url": "https://kalkulatori.lv/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://kalkulatori.lv/en/contacts",
     "contact_email": "info@kalkulatori.lv",
     "securitytxt_url": "https://kalkulatori.lv/.well-known/security.txt",
@@ -321,7 +322,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt states it is intended for security vulnerability reports and asks for reproduction steps; the linked policy page returns 404 and no testing authorization is stated."
   },
   {
@@ -330,8 +330,9 @@
     "country_code": "LV",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.bank.lv/en/vulnerability-disclosure-policy",
+    "organization_url": "https://www.bank.lv/",
     "policy_url": "https://www.bank.lv/en/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cyber.web@bank.lv",
     "securitytxt_url": null,
@@ -357,7 +358,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Central bank security contact; vulnerability reporting channel; operational financial system protection."
   },
   {
@@ -366,8 +366,9 @@
     "country_code": "LV",
     "category": "university",
     "program_type": "active",
-    "official_url": "https://cvd.cert.lv/programs/view/117",
+    "organization_url": null,
     "policy_url": "https://cvd.cert.lv/programs/view/117",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -394,7 +395,6 @@
       "description": "Participation requires prior registration on the CERT.LV CVD platform and compliance with the program rules"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Registered on CERT.LV's official national CVD platform (cvd.cert.lv). Scope: publicly available LU web resources, public LUIS functionality and e-studies systems. Rules permit identifying and verifying vulnerabilities and non-invasive testing of in-scope resources. Stated: \"Ja pētnieks ir rīkojies atbilstoši šiem noteikumiem, LU neuzskatīs šādas darbības par ļaunprātīgu piekļuvi vai neatļautu sistēmu izmantošanu.\" No bug bounty; public thanks possible with consent."
   },
   {
@@ -403,8 +403,9 @@
     "country_code": "LV",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.lvm.lv/",
+    "organization_url": "https://www.lvm.lv/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "drosiba@lvm.lv",
     "securitytxt_url": "https://lvm.lv/.well-known/security.txt",
@@ -432,7 +433,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt for Latvijas valsts meži, covering lvm.lv and mammadaba.lv; no testing authorization is stated."
   },
   {
@@ -441,8 +441,9 @@
     "country_code": "LV",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://cvd.cert.lv/programs/view/18",
+    "organization_url": null,
     "policy_url": "https://cvd.cert.lv/programs/view/18",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it@liepaja.lv",
     "securitytxt_url": null,
@@ -467,7 +468,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official cvd.cert.lv program. Any registered or unregistered researcher may test only the municipality's listed resources while the program is active. Report via platform or it@liepaja.lv. \"Finansiāla atlīdzība par atrastu ievainojamību netiek piedāvāta.\" Rules forbid access beyond proof, data modification/deletion, DoS and social engineering; testing is authorized but no explicit legal-waiver sentence is shown."
   },
   {
@@ -476,8 +476,9 @@
     "country_code": "LV",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.lnso.lv/",
+    "organization_url": "https://www.lnso.lv/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "aigars.kalnins@lnso.lv",
     "securitytxt_url": "https://www.lnso.lv/.well-known/security.txt",
@@ -503,7 +504,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt for the Latvian National Symphony Orchestra; no testing authorization is stated."
   },
   {
@@ -512,8 +512,9 @@
     "country_code": "LV",
     "category": "university",
     "program_type": "active",
-    "official_url": "https://cvd.cert.lv/programs/view/113",
+    "organization_url": null,
     "policy_url": "https://cvd.cert.lv/programs/view/113",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@cert.lv",
     "securitytxt_url": null,
@@ -538,7 +539,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official cvd.cert.lv program; any registered or unregistered researcher may test the listed scope (sigmanet.lv, *.lumii.lv) while active. Reports via platform or cert@cert.lv. No reward or recognition stated; standard prohibitions (no data misuse, DoS, social engineering, public disclosure before remediation)."
   },
   {
@@ -547,8 +547,9 @@
     "country_code": "LV",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://mikrotik.com/supportsec",
+    "organization_url": "https://mikrotik.com/",
     "policy_url": "https://mikrotik.com/supportsec",
+    "program_url": null,
     "contact_url": "https://mikrotik.com/support",
     "contact_email": null,
     "securitytxt_url": null,
@@ -572,7 +573,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "MikroTik's support page serves as a passive contact channel for the Latvian networking equipment maker."
   },
   {
@@ -581,8 +581,9 @@
     "country_code": "LV",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.nic.lv/en/nic-vulnerability-reporting-procedure",
+    "organization_url": "https://www.nic.lv/",
     "policy_url": "https://www.nic.lv/en/nic-vulnerability-reporting-procedure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@nic.lv",
     "securitytxt_url": null,
@@ -606,7 +607,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Domain registry security contact; vulnerability reporting channel; operational infrastructure protection."
   },
   {
@@ -615,8 +615,9 @@
     "country_code": "LV",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://cvd.cert.lv/programs/view/23",
+    "organization_url": null,
     "policy_url": "https://cvd.cert.lv/programs/view/23",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -640,7 +641,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official cvd.cert.lv program covering ropazi.lv, the \"Ropažu novads\" mobile app, Ulbroka secondary school site and other municipal resources. \"Finansiāla atlīdzība ... šobrīd netiek piedāvāta.\" Positive publicity/support after remediation may be provided on request."
   },
   {
@@ -648,8 +648,10 @@
     "name": "SEB banka",
     "country_code": "LV",
     "category": "company",
-    "official_url": "https://www.seb.lv/en/vulnerability-reporting",
+    "program_type": "passive",
+    "organization_url": null,
     "policy_url": "https://www.seb.lv/en/vulnerability-reporting",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability.reporting@seb.lv",
     "securitytxt_url": null,
@@ -674,8 +676,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "SEB banka's vulnerability reporting page accepts reports by email with an optional PGP key and allows anonymous reports. The page states that discovering vulnerabilities does not excuse unlawful activity and that SEB pays no financial reward. No safe-harbor statement is given; a Latvian-language version of the page is also published.",
-    "program_type": "passive"
+    "notes": "SEB banka's vulnerability reporting page accepts reports by email with an optional PGP key and allows anonymous reports. The page states that discovering vulnerabilities does not excuse unlawful activity and that SEB pays no financial reward. No safe-harbor statement is given; a Latvian-language version of the page is also published."
   }
 ]

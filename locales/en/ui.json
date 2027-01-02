@@ -25,6 +25,11 @@
     "explicit": "Explicit",
     "partial": "Partial"
   },
+  "submission_state": {
+    "paused": "paused",
+    "closed": "closed",
+    "invite_only": "invite-only"
+  },
   "categories": {
     "national_government": "National government",
     "subnational_government": "Subnational governments",
@@ -45,7 +50,6 @@
     "back_to_home_lang": "Back to Home (EN)",
     "guide": "Guide",
     "researcher_guide": "Researcher Guide",
-    "other_language": "Bahasa Indonesia",
     "active": "active",
     "passive": "passive",
     "active_col": "Active",
@@ -54,7 +58,6 @@
     "passive_reporting_col": "Passive reporting"
   },
   "panel": {
-    "official_url": "Official URL",
     "policy_url": "Policy",
     "contact_url": "Contact",
     "contact_email": "Email",
@@ -78,13 +81,15 @@
     "recognition": "Recognition",
     "recognition_none": "none",
     "restriction": "Restriction",
-    "featured_beginner": "Beginner-friendly",
     "source": "Source",
     "notes": "Notes",
     "yes": "yes",
     "no": "no",
     "restricted_tag": "restricted",
-    "summary_safe_harbor": "safe harbor: {state}"
+    "summary_safe_harbor": "safe harbor: {state}",
+    "organization_url": "Organization homepage",
+    "program_url": "Program",
+    "provenance": "self-hosted"
   },
   "pages": {
     "do_not_test": {
@@ -100,7 +105,15 @@
       "passive_heading": "Passive reporting channels",
       "passive_warning": "> [!WARNING]\n> **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.",
       "empty_message": "No programs or reporting channels currently listed.",
-      "auto_notice": "*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/{cc}.json`](../../../data/self-hosted/{cc}.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*"
+      "auto_notice": "*Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/{cc}.json`](../../../data/self-hosted/{cc}.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*",
+      "all_letters": "All letters",
+      "split_headers": {
+        "bucket": "Bucket",
+        "total": "Total",
+        "active": "Active",
+        "passive": "Passive"
+      },
+      "split_note": "**{total} self-hosted programs** ({active} {active_label} · {passive} {passive_label}), split alphabetically to keep each page readable. Passive channels do not grant active testing authorization; always read the official policy."
     },
     "country_index": {
       "title": "Self-hosted programs by country",
@@ -129,7 +142,8 @@
       "link_json_data": "JSON data",
       "link_schema": "Schema",
       "link_export_docs": "Export documentation",
-      "latest_platform_sync": "Latest platform sync: `{date}`",
+      "latest_platform_sync": "Latest platform data sync in this snapshot: `{date}`",
+      "platform_sync_cadence": "Platform data on `main` is updated weekly. For daily updates, browse the [platform directory](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/directory/platforms) or [raw JSON data](https://github.com/alfa-reza/vdp-atlas/tree/sync/platforms/data/platforms) on `sync/platforms`.",
       "resources_heading": "Resources",
       "link_contributing": "Contributing",
       "caution_body": "Being listed here does not grant permission to test. Always read the live official policy, stay within scope, and stop if in doubt.",

@@ -5,8 +5,9 @@
     "country_code": "KG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": null,
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@cert.gov.kg",
     "securitytxt_url": null,
@@ -28,7 +29,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; info@cert.gov.kg; under the State Committee for National Security (GKNB); passive findings only; passive-findings channel"
   }
 ]

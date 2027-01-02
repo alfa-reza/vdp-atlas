@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Builder for platform pages (directory/platforms/), using the shared renderer.
 
-Hosted listings and external references stay separate. Any platform
+Hosted listings and external references intentionally remain English-only
+and stay separate. Any platform
 dataset over SPLIT_THRESHOLD records is split alphabetically: the legacy
 page (e.g. ``hackerone-external.md``) becomes an index linking to
 ``<stem>-<letter>.md`` chunks, so old links keep working and no record is

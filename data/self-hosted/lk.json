@@ -4,8 +4,10 @@
     "name": "Aitken Spence",
     "country_code": "LK",
     "category": "company",
-    "official_url": "https://www.aitkenspence.com",
+    "program_type": "passive",
+    "organization_url": "https://www.aitkenspence.com/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "itmanager@aitkenspence.lk",
     "securitytxt_url": "https://www.aitkenspence.com/.well-known/security.txt",
@@ -30,17 +32,17 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Sri Lankan group whose businesses include hotel operations. Its security.txt lists itmanager@aitkenspence.lk as the security contact and expires in 2030; no policy page, reward or safe-harbor statement is published.",
-    "program_type": "passive"
+    "notes": "Sri Lankan group whose businesses include hotel operations. Its security.txt lists itmanager@aitkenspence.lk as the security contact and expires in 2030; no policy page, reward or safe-harbor statement is published."
   },
   {
     "id": "lk-anybanq",
     "name": "AnyBanQ",
     "country_code": "LK",
     "category": "company",
-    "official_url": "https://anybanq.lk/",
+    "program_type": "active",
+    "organization_url": "https://anybanq.lk/",
     "policy_url": "https://anybanq.lk/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@anybanq.lk",
     "securitytxt_url": "https://anybanq.lk/.well-known/security.txt",
@@ -65,9 +67,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Security and responsible disclosure page of the Sri Lankan bank rate comparison service operated by Clobe (Private) Limited, plus a security.txt. Reports go to info@anybanq.lk with 'Security report' in the subject. No safe harbor statement and no reward; researchers can be credited.",
-    "program_type": "active"
+    "notes": "Security and responsible disclosure page of the Sri Lankan bank rate comparison service operated by Clobe (Private) Limited, plus a security.txt. Reports go to info@anybanq.lk with 'Security report' in the subject. No safe harbor statement and no reward; researchers can be credited."
   },
   {
     "id": "lk-arimac-vulnerability-disclosure-policy",
@@ -75,8 +75,9 @@
     "country_code": "LK",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://arimac.digital/vulnerability-disclosure-policy/",
+    "organization_url": "https://arimac.digital/",
     "policy_url": "https://arimac.digital/vulnerability-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@arimaclanka.com",
     "securitytxt_url": null,
@@ -100,7 +101,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reports to soc@arimaclanka.com. Guidelines exclude social engineering, physical testing, DoS/DDoS, spam and attacks on third-party services. Safe harbor: no legal action for good-faith research that complies with the policy. Acknowledgment \"as soon as reasonably possible\"; no HoF, bounty or fixed SLA."
   },
   {
@@ -109,8 +109,9 @@
     "country_code": "LK",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.asyntax.com/security",
+    "organization_url": "https://www.asyntax.com/",
     "policy_url": "https://www.asyntax.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@asyntax.com",
     "securitytxt_url": null,
@@ -134,7 +135,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "credit on request after fix; ack ≤3 workdays; scope: asyntax.com + public APIs; info@asyntax.com; small software/AI firm, low competition"
   },
   {
@@ -143,8 +143,9 @@
     "country_code": "LK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://cozyhub.lk/",
+    "organization_url": "https://cozyhub.lk/",
     "policy_url": "https://cozyhub.lk/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@cozyhub.lk",
     "securitytxt_url": null,
@@ -168,7 +169,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Short responsible-disclosure section on the security page; no scope, rules or safe-harbor wording."
   },
   {
@@ -177,8 +177,9 @@
     "country_code": "LK",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://portal.digitaltrust.lk/policies/vulnerability-disclosure",
+    "organization_url": "https://digitaltrust.lk/",
     "policy_url": "https://portal.digitaltrust.lk/policies/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "privacy@digitaltrust.lk",
     "securitytxt_url": null,
@@ -202,7 +203,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reports to privacy@digitaltrust.lk. Scope: the portal website and APIs on its domains, plus published mobile apps; third-party services, DoS/load testing, social engineering and physical attacks are out of scope. Response targets: receipt within 5 business days, reproduction/severity within 10, updates every 30 days, disclosure normally within 90 days. No cash rewards; valid reports are credited publicly with permission."
   },
   {
@@ -211,8 +211,9 @@
     "country_code": "LK",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://websitesdemo.invorg.com/security",
+    "organization_url": "https://invorg.com/",
     "policy_url": "https://websitesdemo.invorg.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@invorg.com",
     "securitytxt_url": null,
@@ -236,7 +237,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; security@invorg.com; demo subdomain; verify legitimacy as a production page first; passive-findings channel"
   },
   {
@@ -244,8 +244,10 @@
     "name": "Kapruka",
     "country_code": "LK",
     "category": "company",
-    "official_url": "https://www.kapruka.com",
+    "program_type": "passive",
+    "organization_url": "https://www.kapruka.com/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "gayathri@kapruka.com",
     "securitytxt_url": "https://www.kapruka.com/.well-known/security.txt",
@@ -270,9 +272,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Sri Lankan e-commerce retailer. Its security.txt lists two named contacts (gayathri@kapruka.com and madushanka@kapruka.com) and asks for private disclosure until the issue is remediated; no policy page, reward or safe harbor is mentioned.",
-    "program_type": "passive"
+    "notes": "Sri Lankan e-commerce retailer. Its security.txt lists two named contacts (gayathri@kapruka.com and madushanka@kapruka.com) and asks for private disclosure until the issue is remediated; no policy page, reward or safe harbor is mentioned."
   },
   {
     "id": "lk-lyceum-international-school-vdp",
@@ -280,8 +280,9 @@
     "country_code": "LK",
     "category": "university",
     "program_type": "active",
-    "official_url": "https://www.lyceum.lk/",
+    "organization_url": "https://www.lyceum.lk/",
     "policy_url": "https://www.lyceum.lk/legal/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "web@zuse.lk",
     "securitytxt_url": "https://www.lyceum.lk/.well-known/security.txt",
@@ -306,7 +307,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Website maintained by Zuse Technologies, which receives reports at web@zuse.lk; scope is lyceum.lk only."
   },
   {
@@ -314,8 +314,10 @@
     "name": "Moneta (FinTech Hive)",
     "country_code": "LK",
     "category": "company",
-    "official_url": "https://moneta.lk/",
+    "program_type": "passive",
+    "organization_url": "https://moneta.lk/",
     "policy_url": "https://www.moneta.lk/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@moneta.lk",
     "securitytxt_url": null,
@@ -339,9 +341,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Responsible disclosure section on the security page of the Sri Lankan fintech. Reports go to security@moneta.lk, and the page asks researchers not to disclose publicly. No safe harbor statement and no reward is mentioned.",
-    "program_type": "passive"
+    "notes": "Responsible disclosure section on the security page of the Sri Lankan fintech. Reports go to security@moneta.lk, and the page asks researchers not to disclose publicly. No safe harbor statement and no reward is mentioned."
   },
   {
     "id": "lk-pdasl",
@@ -349,9 +349,10 @@
     "country_code": "LK",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://pdasl.gov.lk/contact",
-    "policy_url": "https://pdasl.gov.lk/contact",
-    "contact_url": null,
+    "organization_url": "https://pdasl.gov.lk/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://pdasl.gov.lk/contact",
     "contact_email": "exploresrilanka@pdasl.gov.lk",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -374,7 +375,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; exploresrilanka@pdasl.gov.lk; passive-findings channel"
   },
   {
@@ -383,8 +383,9 @@
     "country_code": "LK",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.presidentsfund.gov.lk/.well-known/security.txt",
-    "policy_url": "https://www.presidentsfund.gov.lk/.well-known/security.txt",
+    "organization_url": "https://www.presidentsfund.gov.lk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@presidentfund.gov.lk",
     "securitytxt_url": "https://www.presidentsfund.gov.lk/.well-known/security.txt",
@@ -409,7 +410,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; security.txt contact security@presidentfund.gov.lk; passive-findings channel"
   },
   {
@@ -418,8 +418,9 @@
     "country_code": "LK",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://pmd.gov.lk",
-    "policy_url": "https://pmd.gov.lk",
+    "organization_url": "https://www.pmd.gov.lk/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "news@pmd.gov.lk",
     "securitytxt_url": null,
@@ -443,7 +444,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; pmd.gov.lk; no public security page found; the previously listed info@pmd.gov.lk is unconfirmed"
   },
   {
@@ -452,8 +452,9 @@
     "country_code": "LK",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.pmoffice.gov.lk/divisions/8",
+    "organization_url": "https://www.pmoffice.gov.lk/",
     "policy_url": "https://www.pmoffice.gov.lk/divisions/8",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@pmoffice.gov.lk",
     "securitytxt_url": null,
@@ -477,7 +478,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel (also secpm@pmoffice.gov.lk). Identity correction: pmd.gov.lk is the President's Media Division, not the Prime Minister's Division; this entry previously conflated the two; the PM Office is pmoffice.gov.lk"
   },
   {
@@ -486,8 +486,9 @@
     "country_code": "LK",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.cert.gov.lk/faqs",
+    "organization_url": "https://www.cert.gov.lk/",
     "policy_url": "https://www.cert.gov.lk/faqs",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "report@cert.gov.lk",
     "securitytxt_url": null,
@@ -511,7 +512,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; national CERT pathway for campus findings (report@cert.gov.lk); LK Domain Registry at Moratuwa has no VDP"
   },
   {
@@ -520,8 +520,9 @@
     "country_code": "LK",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://dt.srilankan.com/en_uk/corporate/vulnerability-disclosure",
+    "organization_url": null,
     "policy_url": "https://dt.srilankan.com/en_uk/corporate/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@srilankan.com",
     "securitytxt_url": null,
@@ -545,7 +546,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no Hall of Fame promised; request written acknowledgment; good-faith protection provided data access stays minimal; cybersecurity@srilankan.com; passenger data sensitive; minimal PoC"
   },
   {
@@ -554,8 +554,9 @@
     "country_code": "LK",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://docs.sunlicense.com/legal/vulnerability-disclosure",
+    "organization_url": "https://sunlicense.com/",
     "policy_url": "https://docs.sunlicense.com/legal/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "hello@sundevs.net",
     "securitytxt_url": "https://sunlicense.com/.well-known/security.txt",
@@ -580,7 +581,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Sri Lankan software vendor SunDevs publishing a vulnerability disclosure policy. Listed in diodb as full safe harbor (unverified)."
   },
   {
@@ -588,8 +588,10 @@
     "name": "Tryso",
     "country_code": "LK",
     "category": "company",
-    "official_url": "https://tryso.lk/",
+    "program_type": "active",
+    "organization_url": "https://tryso.lk/",
     "policy_url": "https://tryso.lk/legal/lk/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@tryso.lk",
     "securitytxt_url": null,
@@ -616,9 +618,7 @@
       "description": "Testing is limited to your own account and organization, or a test organization you create."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Self-published security and vulnerability disclosure policy for the Sri Lankan business software company. Email intake at security@tryso.lk. The page says it will not pursue legal action against researchers who follow its rules, but testing is limited to your own account or a test organization. No paid bounty, credit offered.",
-    "program_type": "active"
+    "notes": "Self-published security and vulnerability disclosure policy for the Sri Lankan business software company. Email intake at security@tryso.lk. The page says it will not pursue legal action against researchers who follow its rules, but testing is limited to your own account or a test organization. No paid bounty, credit offered."
   },
   {
     "id": "lk-wincore-responsible-disclosure",
@@ -626,8 +626,9 @@
     "country_code": "LK",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://wincore.lk/",
+    "organization_url": "https://wincore.lk/",
     "policy_url": "https://wincore.lk/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@wincore.lk",
     "securitytxt_url": null,
@@ -651,7 +652,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Responsible disclosure section with testing rules; emergency hotline +94 77 747 0904. Page states it does not offer payment for reports."
   }
 ]

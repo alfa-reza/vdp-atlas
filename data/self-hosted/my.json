@@ -5,8 +5,9 @@
     "country_code": "MY",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://aces.bnm.gov.my/.well-known/security.txt",
-    "policy_url": "https://aces.bnm.gov.my/.well-known/security.txt",
+    "organization_url": "https://aces.bnm.gov.my/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csdstu@bnm.gov.my",
     "securitytxt_url": "https://aces.bnm.gov.my/.well-known/security.txt",
@@ -31,42 +32,41 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; dozens of bnm.gov.my subdomains, csdstu@bnm.gov.my (representative URL, aggregator-sourced; verify live); central bank = critical financial infrastructure, passive findings only; passive-findings channel"
   },
   {
     "id": "my-cybersarawak-incident-report",
     "name": "CyberSarawak Helpdesk incident reporting",
+    "country_code": "MY",
     "category": "subnational_government",
-    "official_url": "https://www.cybersarawak.gov.my/web/subpage/online_form/1",
+    "program_type": "passive",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.cybersarawak.gov.my/web/subpage/online_form/1",
     "contact_email": "cybersecurity@sma.gov.my",
     "securitytxt_url": null,
+    "pgp_key_url": null,
     "hall_of_fame_url": null,
-    "channels": [
-      "form"
-    ],
     "domains": [
       "cybersarawak.gov.my"
     ],
+    "channels": [
+      "form"
+    ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
-    "notes": "CyberSarawak Helpdesk incident report form run by the Sarawak Multimedia Authority (SMA) Cyber Security Unit under the Sarawak state government; the form includes 'Vulnerabilities Report' among the incident types. No safe-harbour or testing authorisation is stated.",
-    "featured_beginner": false,
-    "country_code": "MY",
-    "pgp_key_url": null,
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "EN"
     ],
+    "restriction": null,
     "source": "vdp-atlas",
-    "program_type": "passive"
+    "notes": "CyberSarawak Helpdesk incident report form run by the Sarawak Multimedia Authority (SMA) Cyber Security Unit under the Sarawak state government; the form includes 'Vulnerabilities Report' among the incident types. No safe-harbour or testing authorisation is stated."
   },
   {
     "id": "my-department-of-fisheries",
@@ -74,8 +74,9 @@
     "country_code": "MY",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://dof.gov.my/.well-known/security.txt",
-    "policy_url": "https://dof.gov.my/.well-known/security.txt",
+    "organization_url": "https://www.dof.gov.my/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@dof.gov.my",
     "securitytxt_url": "https://dof.gov.my/.well-known/security.txt",
@@ -100,7 +101,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; security.txt contact webmaster@dof.gov.my; passive-findings channel"
   },
   {
@@ -109,8 +109,9 @@
     "country_code": "MY",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://fundingsocieties.com.my/vdp",
+    "organization_url": null,
     "policy_url": "https://fundingsocieties.com.my/vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -134,7 +135,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Hall of Fame for substantial contributors; sibling of Modalku Indonesia."
   },
   {
@@ -143,8 +143,9 @@
     "country_code": "MY",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://idataraya.com/responsible-disclosure/",
+    "organization_url": "https://idataraya.com/",
     "policy_url": "https://idataraya.com/responsible-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -168,7 +169,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Discretionary recognition only; partial safe harbor stated in policy (read live policy for scope and third-party terms); ack ≤5 workdays; production payment infrastructure out of scope; confirm the reporting email live."
   },
   {
@@ -177,8 +177,9 @@
     "country_code": "MY",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.integraxor.com/integraxor-hmi-scada-bug-bounty-program/",
+    "organization_url": "https://www.integraxor.com/",
     "policy_url": "https://www.integraxor.com/integraxor-hmi-scada-bug-bounty-program/",
+    "program_url": null,
     "contact_url": "http://integraxor.com/support.htm",
     "contact_email": null,
     "securitytxt_url": null,
@@ -202,7 +203,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "IntegraXor, a SCADA product from Malaysia-based Ecava, publishes a dedicated bug bounty program page."
   },
   {
@@ -211,8 +211,9 @@
     "country_code": "MY",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://jakoa.gov.my/.well-known/security.txt",
-    "policy_url": "https://jakoa.gov.my/.well-known/security.txt",
+    "organization_url": "https://www.jakoa.gov.my/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@jakoa.gov.my",
     "securitytxt_url": "https://jakoa.gov.my/.well-known/security.txt",
@@ -237,7 +238,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; security.txt contact webmaster@jakoa.gov.my; passive-findings channel"
   },
   {
@@ -246,8 +246,9 @@
     "country_code": "MY",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.jmg.gov.my/en/csirt.html",
+    "organization_url": "https://www.jmg.gov.my/",
     "policy_url": "https://www.jmg.gov.my/en/csirt.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "helpdesk@jmg.gov.my",
     "securitytxt_url": null,
@@ -272,7 +273,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Incidents involving JMG systems, accounts, websites and apps are reported to helpdesk@jmg.gov.my. No vulnerability disclosure terms, safe harbor, HoF or reward are stated; this is an incident-response contact."
   },
   {
@@ -281,8 +281,9 @@
     "country_code": "MY",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.prismlumos.com/responsible-disclosure.html",
+    "organization_url": "https://www.prismlumos.com/",
     "policy_url": "https://www.prismlumos.com/responsible-disclosure.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@srkk.com",
     "securitytxt_url": null,
@@ -306,7 +307,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. security acknowledgements \"planned for GA\"; first-name opportunity; AI-safety vulnerability classes explicitly in scope (prompt injection, output-validation bypass, Atlas grounding bypass); explicitly not a paid bounty; anonymous reports accepted (no credit); security@srkk.com"
   },
   {
@@ -315,8 +315,9 @@
     "country_code": "MY",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.mycert.org.my/portal/full?id=6ccc6fe0-f16e-4979-8bd4-17a25205ee1c",
+    "organization_url": "https://www.mycert.org.my/",
     "policy_url": "https://www.mycert.org.my/portal/full?id=6ccc6fe0-f16e-4979-8bd4-17a25205ee1c",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cvd@cybersecurity.my",
     "securitytxt_url": null,
@@ -340,76 +341,75 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National CERT (CyberSecurity Malaysia) coordinated disclosure. Reports go to cvd@cybersecurity.my with product/vendor details and an optional PGP key. No bounty, no safe-harbor statement and no HoF are published on this page; reporters may opt in or out of being named."
   },
   {
     "id": "my-nacsa-incident-reporting",
     "name": "NACSA (National Cyber Security Agency) cyber security incident reporting",
+    "country_code": "MY",
     "category": "national_government",
-    "official_url": "https://www.nacsa.gov.my/incident_report_csirt.php",
+    "program_type": "passive",
+    "organization_url": "https://www.nacsa.gov.my/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.nacsa.gov.my/incident_report_csirt.php",
     "contact_email": null,
     "securitytxt_url": null,
+    "pgp_key_url": null,
     "hall_of_fame_url": null,
-    "channels": [
-      "form"
-    ],
     "domains": [
       "nacsa.gov.my"
     ],
+    "channels": [
+      "form"
+    ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
-    "notes": "Official incident report form of Malaysia's National Cyber Security Agency (NACSA) for non-NCII agencies; NCII agencies must report through the NC4 Portal. The site Security Policy states that attempts to break into or hack the portal are prohibited and an offence under the Computer Crimes Act 1997, so no testing authorisation is claimed.",
-    "featured_beginner": false,
-    "country_code": "MY",
-    "pgp_key_url": null,
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "EN"
     ],
+    "restriction": null,
     "source": "vdp-atlas",
-    "program_type": "passive"
+    "notes": "Official incident report form of Malaysia's National Cyber Security Agency (NACSA) for non-NCII agencies; NCII agencies must report through the NC4 Portal. The site Security Policy states that attempts to break into or hack the portal are prohibited and an offence under the Computer Crimes Act 1997, so no testing authorisation is claimed."
   },
   {
     "id": "my-ocbc-bank-malaysia-vulnerability-disclosure-policy",
     "name": "OCBC Bank (Malaysia) Vulnerability Disclosure Policy",
+    "country_code": "MY",
     "category": "company",
-    "official_url": "https://www.ocbc.com.my/group/vdp",
+    "program_type": "active",
+    "organization_url": "https://www.ocbc.com.my/",
     "policy_url": "https://www.ocbc.com.my/group/vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
+    "pgp_key_url": null,
     "hall_of_fame_url": null,
-    "channels": [
-      "form"
-    ],
     "domains": [
       "ocbc.com.my"
     ],
+    "channels": [
+      "form"
+    ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
-    "notes": "Policy published on OCBC Bank (Malaysia) Berhad's own site and covering OCBC Bank (Malaysia) Berhad and OCBC Al-Amin Bank Berhad; the report form redirects to the Bank's appointed vendor at vdp.ocbc.com. The policy lists restricted actions and states reports are made without expectation of reward.",
-    "featured_beginner": false,
-    "country_code": "MY",
-    "pgp_key_url": null,
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "EN"
     ],
+    "restriction": null,
     "source": "vdp-atlas",
-    "program_type": "active"
+    "notes": "Policy published on OCBC Bank (Malaysia) Berhad's own site and covering OCBC Bank (Malaysia) Berhad and OCBC Al-Amin Bank Berhad; the report form redirects to the Bank's appointed vendor at vdp.ocbc.com. The policy lists restricted actions and states reports are made without expectation of reward."
   },
   {
     "id": "my-pahang-csirt",
@@ -417,8 +417,9 @@
     "country_code": "MY",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.pahang.gov.my/sukpahang.php/pages/view/398",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": "https://www.pahang.gov.my/sukpahang.php/pages/view/398",
     "contact_url": null,
     "contact_email": "csirt@pahang.gov.my",
     "securitytxt_url": null,
@@ -442,7 +443,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Cyber Security Incident Response Team of the Pahang state government. Incident reports are emailed to csirt@pahang.gov.my and recorded in the state ICT security system at cert.pahang.gov.my. No vulnerability disclosure policy or safe-harbor statement is published."
   },
   {
@@ -451,8 +451,9 @@
     "country_code": "MY",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.peripamo.com/vulnerability-disclosure/",
+    "organization_url": "https://www.peripamo.com/",
     "policy_url": "https://www.peripamo.com/vulnerability-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -476,7 +477,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "\"Hall of thanks: to be populated\"; still empty, credit at fix release; ack ≤3 workdays, triage ≤10 workdays; scanner-only reports without exploitable impact are out of scope; confirm the reporting email directly on the live page"
   },
   {
@@ -485,8 +485,9 @@
     "country_code": "MY",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://exim.davetsa.sabah.gov.my/.well-known/security.txt",
-    "policy_url": "https://exim.davetsa.sabah.gov.my/.well-known/security.txt",
+    "organization_url": "https://exim.davetsa.sabah.gov.my/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "dvsskie@sabah.gov.my",
     "securitytxt_url": "https://exim.davetsa.sabah.gov.my/.well-known/security.txt",
@@ -512,7 +513,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "dvsskie@sabah.gov.my; passive findings only"
   },
   {
@@ -521,8 +521,9 @@
     "country_code": "MY",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://sgcsirt.org/?view=about",
-    "policy_url": "https://sgcsirt.org/?view=about",
+    "organization_url": "https://sgcsirt.org/",
+    "policy_url": null,
+    "program_url": "https://sgcsirt.org/?view=about",
     "contact_url": null,
     "contact_email": "Keselamatan.JTDI@sabah.gov.my",
     "securitytxt_url": null,
@@ -547,7 +548,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Sabah state CSIRT under the Sabah Digital Technology and Innovation Department; handles incidents, vulnerabilities and artifacts for the state public sector. Reports to Keselamatan.JTDI@sabah.gov.my or +06 088 368890. No public VDP policy, safe harbor, HoF or reward."
   },
   {
@@ -556,8 +556,9 @@
     "country_code": "MY",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.tvh.com/en-my/responsible-disclosure",
+    "organization_url": "https://www.tvh.com/",
     "policy_url": "https://www.tvh.com/en-my/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -579,7 +580,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "TVH Malaysia publishes a public responsible disclosure policy that asks researchers to email findings directly, promises not to take legal action when the rules are followed, and offers Hall of Fame recognition."
   },
   {
@@ -588,8 +588,9 @@
     "country_code": "MY",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.u.com.my/en/about-us/our-company/corporate-governance/policy-statement-on-anti-corruption-policy1",
+    "organization_url": null,
     "policy_url": "https://www.u.com.my/en/about-us/our-company/corporate-governance/policy-statement-on-anti-corruption-policy1",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "Bugreport@u.com.my",
     "securitytxt_url": null,
@@ -613,75 +614,74 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; ⚠️ weak class: report rights assigned and even disclosing that you reported is banned; response not guaranteed; passive findings only in practice; Bugreport@u.com.my (official URL slug is misleading; page content verified as the VDP)"
   },
   {
     "id": "my-um-umcert-incident-reporting",
     "name": "UMCert (University of Malaya) ICT security incident reporting",
+    "country_code": "MY",
     "category": "university",
-    "official_url": "https://it.um.edu.my/how-to-report",
+    "program_type": "passive",
+    "organization_url": "https://it.um.edu.my/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://it.um.edu.my/how-to-report",
     "contact_email": "ictsecurity@um.edu.my",
     "securitytxt_url": null,
+    "pgp_key_url": null,
     "hall_of_fame_url": null,
-    "channels": [
-      "email"
-    ],
     "domains": [
       "um.edu.my"
     ],
+    "channels": [
+      "email"
+    ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
-    "notes": "UMCert reporting channel from University of Malaya's Department of Digital Technology: ICT security incidents must be reported by email to ictsecurity@um.edu.my with details of the incident. No VDP, reward or safe-harbour statement.",
-    "featured_beginner": false,
-    "country_code": "MY",
-    "pgp_key_url": null,
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "EN"
     ],
+    "restriction": null,
     "source": "vdp-atlas",
-    "program_type": "passive"
+    "notes": "UMCert reporting channel from University of Malaya's Department of Digital Technology: ICT security incidents must be reported by email to ictsecurity@um.edu.my with details of the incident. No VDP, reward or safe-harbour statement."
   },
   {
     "id": "my-utm-security-txt",
     "name": "Universiti Teknologi Malaysia security.txt",
+    "country_code": "MY",
     "category": "university",
-    "official_url": "https://www.utm.my",
+    "program_type": "passive",
+    "organization_url": "https://www.utm.my/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.utm.my/.well-known/security.txt",
     "contact_email": "webmaster@utm.my",
     "securitytxt_url": "https://www.utm.my/.well-known/security.txt",
+    "pgp_key_url": null,
     "hall_of_fame_url": null,
-    "channels": [
-      "security_txt"
-    ],
     "domains": [
       "utm.my"
     ],
+    "channels": [
+      "security_txt"
+    ],
     "safe_harbor": "none",
     "safe_harbor_evidence": null,
-    "reward": "none",
-    "reward_details": null,
     "recognition": [
       "none"
     ],
-    "restriction": null,
-    "notes": "RFC 9116 security.txt with Contact mailto:webmaster@utm.my, Expires 2027-11-01, Preferred-Languages en, ms and Canonical https://www.utm.my/.well-known/security.txt. No Policy field and no safe-harbour statement; the contact is a general webmaster mailbox.",
-    "featured_beginner": false,
-    "country_code": "MY",
-    "pgp_key_url": null,
+    "reward": "none",
+    "reward_details": null,
     "languages": [
       "EN"
     ],
+    "restriction": null,
     "source": "vdp-atlas",
-    "program_type": "passive"
+    "notes": "RFC 9116 security.txt with Contact mailto:webmaster@utm.my, Expires 2027-11-01, Preferred-Languages en, ms and Canonical https://www.utm.my/.well-known/security.txt. No Policy field and no safe-harbour statement; the contact is a general webmaster mailbox."
   }
 ]

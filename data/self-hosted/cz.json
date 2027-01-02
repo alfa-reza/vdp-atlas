@@ -5,8 +5,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.100mega.cz/",
+    "organization_url": "https://www.100mega.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@100mega.cz",
     "securitytxt_url": "https://100mega.cz/.well-known/security.txt",
@@ -32,7 +33,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -41,8 +41,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://1url.cz/.well-known/policy.txt",
+    "organization_url": "https://1url.cz/",
     "policy_url": "https://1url.cz/.well-known/policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@1url.cz",
     "securitytxt_url": "https://1url.cz/.well-known/security.txt",
@@ -69,7 +70,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Policy asks for security advice and states no monetary compensation; no testing authorization is stated."
   },
   {
@@ -78,8 +78,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD",
+    "organization_url": "https://active24.com/",
     "policy_url": "https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@active24.cz",
     "securitytxt_url": null,
@@ -105,7 +106,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Czech hosting provider publishing a security vulnerability reporting FAQ."
   },
   {
@@ -114,8 +114,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.affilbox.cz/",
+    "organization_url": "https://www.affilbox.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@affilbox.cz",
     "securitytxt_url": "https://affilbox.cz/security.txt",
@@ -141,7 +142,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -150,8 +150,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.agel.cz/index.html",
+    "organization_url": "https://www.agel.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bezpecnost@agel.sk",
     "securitytxt_url": "https://www.agel.cz/.well-known/security.txt",
@@ -179,7 +180,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only and expired in 2023; no testing authorization is stated."
   },
   {
@@ -188,8 +188,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.aiken.cz/section/hlavni-stranka",
+    "organization_url": "https://www.aiken.cz/",
     "policy_url": null,
+    "program_url": "https://www.aiken.cz/section/hlavni-stranka",
     "contact_url": null,
     "contact_email": "security@aiken.cz",
     "securitytxt_url": "https://www.aiken.cz/.well-known/security.txt",
@@ -216,7 +217,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -225,8 +225,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.airbank.cz/",
+    "organization_url": "https://www.airbank.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "web@airbank.cz",
     "securitytxt_url": "https://www.airbank.cz/.well-known/security.txt",
@@ -253,7 +254,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -262,8 +262,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://aktin.cz/",
+    "organization_url": "https://aktin.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@aktin.cz",
     "securitytxt_url": "https://aktin.cz/.well-known/security.txt",
@@ -290,7 +291,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -299,8 +299,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.allwyn.cz/.well-known/responsible_disclosure_policy.pdf",
+    "organization_url": "https://www.allwyn.cz/",
     "policy_url": "https://www.allwyn.cz/.well-known/responsible_disclosure_policy.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@allwyn.cz",
     "securitytxt_url": "https://www.allwyn.cz/.well-known/security.txt",
@@ -327,7 +328,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Responsible disclosure policy welcomes vulnerability reports by email with proof of concept; no testing invitation or safe harbor stated, and no rewards are offered."
   },
   {
@@ -336,8 +336,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://atlaso.cz/",
+    "organization_url": "https://www.atlaso.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@atlaso.cz",
     "securitytxt_url": "https://atlaso.cz/security.txt",
@@ -363,7 +364,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -372,8 +372,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.autorevue.cz/",
+    "organization_url": "https://www.autorevue.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.cncenter.cz/kontakt",
     "contact_email": "info@cncenter.cz",
     "securitytxt_url": "https://www.autorevue.cz/.well-known/security.txt",
@@ -402,7 +403,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -411,8 +411,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.bellarose.cz/",
+    "organization_url": "https://www.bellarose.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "web@foldina.cz",
     "securitytxt_url": "https://www.bellarose.cz/.well-known/security.txt",
@@ -437,7 +438,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -446,8 +446,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://betano-kasino.cz/",
+    "organization_url": "https://betano-kasino.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@betano-kasino.cz",
     "securitytxt_url": "https://betano-kasino.cz/.well-known/security.txt",
@@ -478,7 +479,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -487,8 +487,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://bezpecnyinternet.cz/cs/",
+    "organization_url": "https://bezpecnyinternet.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@nic.cz",
     "securitytxt_url": "https://bezpecnyinternet.cz/.well-known/security.txt",
@@ -513,7 +514,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -522,8 +522,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://biano.cz/",
+    "organization_url": "https://www.biano.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it@biano.com",
     "securitytxt_url": "https://www.biano.cz/.well-known/security.txt",
@@ -549,7 +550,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -558,8 +558,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.byznysweb.cz/",
+    "organization_url": "https://www.byznysweb.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@floxcloud.net",
     "securitytxt_url": "https://www.byznysweb.cz/security.txt",
@@ -588,7 +589,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -597,8 +597,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.casd.cz/",
+    "organization_url": "https://www.casd.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "adam@laita.cz",
     "securitytxt_url": "https://www.casd.cz/.well-known/security.txt",
@@ -624,7 +625,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -633,8 +633,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://casopisstavebnictvi.cz/",
+    "organization_url": "https://www.casopisstavebnictvi.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@ic-ckait.cz",
     "securitytxt_url": "https://www.casopisstavebnictvi.cz/.well-known/security.txt",
@@ -660,7 +661,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -669,8 +669,9 @@
     "country_code": "CZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cdv.gov.cz/",
+    "organization_url": "https://cdv.gov.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@cdv.gov.cz",
     "securitytxt_url": "https://cdv.gov.cz/.well-known/security.txt",
@@ -696,7 +697,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -705,8 +705,9 @@
     "country_code": "CZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://celnisprava.cz/",
+    "organization_url": "https://celnisprava.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.alef.com/csirt",
     "contact_email": "csirt@alef.com",
     "securitytxt_url": "https://celnisprava.gov.cz/security.txt",
@@ -733,7 +734,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -742,8 +742,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.postsignum.cz/",
+    "organization_url": "https://www.postsignum.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@cpost.cz",
     "securitytxt_url": "https://www.postsignum.cz/.well-known/security.txt",
@@ -771,7 +772,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact for Česká pošta; linked policy page was blocked in evidence, so no testing authorization is verified."
   },
   {
@@ -779,8 +779,10 @@
     "name": "Česká spořitelna",
     "country_code": "CZ",
     "category": "company",
-    "official_url": "https://www.csas.cz/",
+    "program_type": "passive",
+    "organization_url": "https://www.csas.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cdc@csas.cz",
     "securitytxt_url": "https://www.csas.cz/.well-known/security.txt",
@@ -806,9 +808,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "security.txt only (Contact cdc@csas.cz, Expires 2099-12-31) with no policy link; recorded as a passive channel to the bank's cyber defence centre.",
-    "program_type": "passive"
+    "notes": "security.txt only (Contact cdc@csas.cz, Expires 2099-12-31) with no policy link; recorded as a passive channel to the bank's cyber defence centre."
   },
   {
     "id": "cz-ceskatelevize",
@@ -816,8 +816,9 @@
     "country_code": "CZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.ceskatelevize.cz/",
+    "organization_url": "https://www.ceskatelevize.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@ceskatelevize.cz",
     "securitytxt_url": "https://www.ceskatelevize.cz/.well-known/security.txt",
@@ -845,7 +846,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt appreciates responsible disclosure and states no financial compensation; no testing authorization is stated."
   },
   {
@@ -854,8 +854,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ceskestavby.cz/",
+    "organization_url": "https://www.ceskestavby.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://twitter.com/ivostejskal",
     "contact_email": "ivo.stejskal@ci.cz",
     "securitytxt_url": "https://www.ceskestavby.cz/.well-known/security.txt",
@@ -880,7 +881,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -889,8 +889,9 @@
     "country_code": "CZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://portal.rozhlas.cz/",
+    "organization_url": "https://rozhlas.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "internet@rozhlas.cz",
     "securitytxt_url": "https://www.rozhlas.cz/.well-known/security.txt",
@@ -917,7 +918,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -926,8 +926,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://csirt.cesnet.cz/en/vulnerability_report",
+    "organization_url": "https://csirt.cesnet.cz/",
     "policy_url": "https://csirt.cesnet.cz/en/vulnerability_report",
+    "program_url": null,
     "contact_url": "https://csirt.cesnet.cz/en/contact",
     "contact_email": null,
     "securitytxt_url": null,
@@ -951,7 +952,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "CSIRT CESNET is the security team of the Czech academic research network and it publishes a vulnerability reporting procedure."
   },
   {
@@ -960,8 +960,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.cestolino.cz/",
+    "organization_url": "https://www.cestolino.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.cestolino.cz/kontakt/",
     "contact_email": "security@cestolino.cz",
     "securitytxt_url": "https://www.cestolino.cz/.well-known/security.txt",
@@ -986,7 +987,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -995,8 +995,9 @@
     "country_code": "CZ",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://cuni.cz/.well-known/security.txt",
-    "policy_url": "https://cuni.cz/.well-known/security.txt",
+    "organization_url": "https://cuni.cz/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@cuni.cz",
     "securitytxt_url": "https://cuni.cz/.well-known/security.txt",
@@ -1022,7 +1023,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "researcher recognition evidenced (security.txt program); passive-findings channel; ⚠️ SENSITIVE: Nov 2026 SIS incident under investigation; do not active-test; abuse@cuni.cz; official policy page unverified"
   },
   {
@@ -1031,8 +1031,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.comgate.eu/cs",
+    "organization_url": "https://www.comgate.eu/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "dohled@comgate.cz",
     "securitytxt_url": "https://comgate.cz/.well-known/security.txt",
@@ -1058,7 +1059,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1067,8 +1067,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://crew.cz/",
+    "organization_url": "https://crew.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "petr@vavrik.com",
     "securitytxt_url": "https://crew.cz/.well-known/security.txt",
@@ -1093,7 +1094,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1102,8 +1102,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.csfd.cz/vyvojari/",
+    "organization_url": "https://www.csfd.cz/",
     "policy_url": "https://www.csfd.cz/vyvojari/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@csfd.cz",
     "securitytxt_url": null,
@@ -1128,7 +1129,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Czech film database whose developer page carries security contact information for researchers."
   },
   {
@@ -1136,8 +1136,10 @@
     "name": "CSIRT.CZ / Národní CSIRT České republiky",
     "country_code": "CZ",
     "category": "company",
-    "official_url": "https://csirt.cz/",
+    "program_type": "passive",
+    "organization_url": "https://csirt.cz/",
     "policy_url": "https://csirt.cz/cs/hlaseni-incidentu/",
+    "program_url": null,
     "contact_url": "https://csirt.cz/cs/hlaseni-incidentu/formular-na-hlaseni/",
     "contact_email": null,
     "securitytxt_url": "https://csirt.cz/.well-known/security.txt",
@@ -1164,9 +1166,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "National CSIRT of the Czech Republic, operated by CZ.NIC. It accepts incident reports from the public and unregulated entities through a public form and publishes a security.txt (contact abuse@nic.cz).",
-    "program_type": "passive"
+    "notes": "National CSIRT of the Czech Republic, operated by CZ.NIC. It accepts incident reports from the public and unregulated entities through a public form and publishes a security.txt (contact abuse@nic.cz)."
   },
   {
     "id": "cz-csob",
@@ -1174,8 +1174,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.csob.cz/",
+    "organization_url": "https://www.csob.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "websecurity@csob.cz",
     "securitytxt_url": "https://www.csob.cz/.well-known/security.txt",
@@ -1200,7 +1201,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1209,8 +1209,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.csobhypotecni.cz/",
+    "organization_url": "https://www.csobhypotecni.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "websecurity@csobhypotecni.cz",
     "securitytxt_url": "https://www.csobhypotecni.cz/.well-known/security.txt",
@@ -1236,7 +1237,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech mortgage bank ČSOB Hypoteční banka. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1245,8 +1245,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.csobpoj.cz/",
+    "organization_url": "https://www.csobpoj.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "websecurity@csobpoj.cz",
     "securitytxt_url": "https://csobpoj.cz/.well-known/security.txt",
@@ -1271,7 +1272,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1280,8 +1280,9 @@
     "country_code": "CZ",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.czu.cz/cs",
+    "organization_url": "https://www.czu.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.oikt.czu.cz/cs/r-12085-kontakt",
     "contact_email": "abuse@czu.cz",
     "securitytxt_url": "https://www.czu.cz/.well-known/security.txt",
@@ -1307,7 +1308,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1316,8 +1316,9 @@
     "country_code": "CZ",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.datovka.gov.cz/.well-known/security-policy.txt",
+    "organization_url": "https://www.datovka.gov.cz/",
     "policy_url": "https://www.datovka.gov.cz/.well-known/security-policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "isds.soc@cpost.cz",
     "securitytxt_url": "https://mojedatovaschranka.cz/.well-known/security.txt",
@@ -1345,7 +1346,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech data box information system, migrated from mojedatovaschranka.cz to datovka.gov.cz; reports by email to the address in security.txt, PGP encouraged."
   },
   {
@@ -1354,8 +1354,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://denikn.cz/",
+    "organization_url": "https://denikn.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@dennikn.sk",
     "securitytxt_url": "https://denikn.cz/.well-known/security.txt",
@@ -1382,7 +1383,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1391,8 +1391,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://donio.cz/",
+    "organization_url": "https://donio.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "dev@donio.cz",
     "securitytxt_url": "https://donio.cz/.well-known/security.txt",
@@ -1418,7 +1419,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech crowdfunding platform Donio. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1427,8 +1427,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.doubleshot.cz/",
+    "organization_url": "https://www.doubleshot.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.doubleshot.cz/contact/",
     "contact_email": null,
     "securitytxt_url": "https://www.doubleshot.cz/security.txt",
@@ -1453,7 +1454,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech specialty coffee roaster doubleshot; security.txt points to its contact pages. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1462,8 +1462,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.easit.cz/well-known/EASIT_Responsible_Disclosure_Policy.pdf",
+    "organization_url": "https://etipos.sk/",
     "policy_url": "https://www.easit.cz/well-known/EASIT_Responsible_Disclosure_Policy.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability@easit.cz",
     "securitytxt_url": "https://www.etipos.sk/.well-known/security.txt",
@@ -1490,7 +1491,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Responsible disclosure policy of Czech operator EASIT, linked from the eTIPOS security.txt, invites vulnerability reports with conditional legal protection."
   },
   {
@@ -1499,8 +1499,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://eberry.cz/",
+    "organization_url": "https://www.eberry.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@skymedia.cz",
     "securitytxt_url": "https://www.eberry.cz/.well-known/security.txt",
@@ -1526,7 +1527,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -1535,8 +1535,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://ecn.cz/",
+    "organization_url": "https://ecn.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@ecn.cz",
     "securitytxt_url": "https://ecn.cz/.well-known/security.txt",
@@ -1562,7 +1563,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech site ecn.cz. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1571,8 +1571,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://emkei.cz/",
+    "organization_url": "https://emkei.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "emkei@soom.cz",
     "securitytxt_url": "https://emkei.cz/.well-known/security.txt",
@@ -1597,7 +1598,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Emkei fake mailer site. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1606,8 +1606,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://energozrouti.cz/",
+    "organization_url": "https://energozrouti.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "jsme@energozrouti.cz",
     "securitytxt_url": "https://energozrouti.cz/security.txt",
@@ -1633,7 +1634,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech energy, mobility, and technology site EnergoZrouti.cz. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1642,8 +1642,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://eshop-rychle.cz/",
+    "organization_url": "https://www.eshop-rychle.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@eshop-rychle.cz",
     "securitytxt_url": "https://www.eshop-rychle.cz/.well-known/security.txt",
@@ -1670,7 +1671,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -1679,8 +1679,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.eta.cz/product-security/",
+    "organization_url": "https://www.eta.cz/",
     "policy_url": "https://www.eta.cz/product-security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "psirt@eta.cz",
     "securitytxt_url": "https://www.eta.cz/.well-known/security.txt",
@@ -1707,7 +1708,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "ETA coordinated vulnerability disclosure policy covers its products with digital elements, firmware, apps, and connected cloud services, with reporting timelines and coordinated disclosure; it is a reporting channel and no testing authorization is stated."
   },
   {
@@ -1716,8 +1716,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.etnetera.cz/",
+    "organization_url": "https://www.etnetera.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@etnetera.cz",
     "securitytxt_url": "https://security.etnetera.cz/.well-known/security.txt",
@@ -1743,7 +1744,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech software company Etnetera. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1752,8 +1752,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.faceup.com/cs",
+    "organization_url": "https://www.faceup.com/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@faceup.com",
     "securitytxt_url": "https://nntb.cz/.well-known/security.txt",
@@ -1780,7 +1781,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only (file expired 2026-09-01); no testing authorization is stated."
   },
   {
@@ -1789,8 +1789,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://farmarsketrziste.cz/",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "petr@bydzovsky.cz",
     "securitytxt_url": "https://farmarsketrziste.cz/.well-known/security.txt",
@@ -1815,7 +1816,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech farmers market site Farmářské tržiště. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1824,8 +1824,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.fg.cz/",
+    "organization_url": "https://www.fg.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@fg.cz",
     "securitytxt_url": "https://www.fg.cz/.well-known/security.txt",
@@ -1852,7 +1853,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech digital agency FG Forrest. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1861,8 +1861,9 @@
     "country_code": "CZ",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.fnusa.cz/",
+    "organization_url": "https://www.fnusa.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@fnusa.cz",
     "securitytxt_url": "https://www.fnusa.cz/.well-known/security.txt",
@@ -1888,7 +1889,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "St. Anne's University Hospital in Brno. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1897,8 +1897,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://footshop.cz/",
+    "organization_url": "https://www.footshop.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@footshop.cz",
     "securitytxt_url": "https://www.footshop.cz/.well-known/security.txt",
@@ -1927,7 +1928,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -1936,8 +1936,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.forendors.cz/",
+    "organization_url": "https://www.forendors.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "david@forendors.cz",
     "securitytxt_url": "https://www.forendors.cz/.well-known/security.txt",
@@ -1963,7 +1964,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech creator platform Forendors. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -1972,8 +1972,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://fortuna-bonus.cz/",
+    "organization_url": "https://fortuna-bonus.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@fortuna-bonus.cz",
     "securitytxt_url": "https://fortuna-bonus.cz/.well-known/security.txt",
@@ -2003,7 +2004,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Independent Czech review sites about Fortuna Casino sharing one operator and security.txt template; not operated by Fortuna Game. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -2012,8 +2012,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.freelo.io/en",
+    "organization_url": "https://www.freelo.io/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.freelo.io/en/contact",
     "contact_email": null,
     "securitytxt_url": "https://www.freelo.io/security.txt",
@@ -2040,7 +2041,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech task management app Freelo; security.txt points to its contact page. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -2049,8 +2049,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://glami.cz/",
+    "organization_url": "https://www.glami.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "devel@glami.cz",
     "securitytxt_url": "https://www.glami.cz/security.txt",
@@ -2079,7 +2080,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2088,8 +2088,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://global-wines.cz/",
+    "organization_url": "https://www.global-wines.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "janouch@g-w-s.cz",
     "securitytxt_url": "https://www.global-wines.cz/.well-known/security.txt",
@@ -2114,7 +2115,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech wine merchant Global Wines; security.txt also lists its web agency. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -2123,8 +2123,9 @@
     "country_code": "CZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://portal.gov.cz/",
+    "organization_url": "https://portal.gov.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@gov.cz",
     "securitytxt_url": "https://gov.cz/.well-known/security.txt",
@@ -2151,7 +2152,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech public administration portal gov.cz. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -2160,8 +2160,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://grizly.cz/",
+    "organization_url": "https://www.grizly.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "servery@programia.cz",
     "securitytxt_url": "https://www.grizly.cz/.well-known/security.txt",
@@ -2187,7 +2188,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2196,8 +2196,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.herni-kupony.cz/",
+    "organization_url": "https://www.herni-kupony.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it@egit.cz",
     "securitytxt_url": "https://www.herni-kupony.cz/.well-known/security.txt",
@@ -2223,7 +2224,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech game voucher shop Herní-kupony.cz. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -2232,8 +2232,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://hudy.cz/",
+    "organization_url": "https://www.hudy.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@peckadesign.cz",
     "securitytxt_url": "https://www.hudy.cz/.well-known/security.txt",
@@ -2259,7 +2260,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2268,8 +2268,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://ifortuna.cz/",
+    "organization_url": "https://www.ifortuna.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "fegpubsec@feg.eu",
     "securitytxt_url": "https://ifortuna.cz/.well-known/security.txt",
@@ -2295,7 +2296,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2304,8 +2304,9 @@
     "country_code": "CZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://iir.cz/",
+    "organization_url": "https://www.iir.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@blueghost.cz",
     "securitytxt_url": "https://www.iir.cz/.well-known/security.txt",
@@ -2330,7 +2331,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2339,8 +2339,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.imago.cz/",
+    "organization_url": "https://www.imago.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@imago.cz",
     "securitytxt_url": "https://www.imago.cz/.well-known/security.txt",
@@ -2367,7 +2368,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech fantasy and sci-fi shop imago. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -2376,8 +2376,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://indian-tv.cz/",
+    "organization_url": "https://indian-tv.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "kontakt@fiolasoft.cz",
     "securitytxt_url": "https://indian-tv.cz/.well-known/security.txt",
@@ -2403,7 +2404,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech games magazine INDIAN, operated by FiolaSoft. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -2412,8 +2412,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://innogy.cz/nahlaseni-zranitelnosti/",
+    "organization_url": "https://www.innogy.cz/",
     "policy_url": "https://innogy.cz/nahlaseni-zranitelnosti/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability@innogy.cz",
     "securitytxt_url": "https://innogy.cz/.well-known/security.txt",
@@ -2439,7 +2440,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "innogy Czech reporting page asks researchers to respect user privacy, avoid accessing user data and disrupting services, and allow time to verify and fix before disclosure; if those rules are followed it promises no legal steps."
   },
   {
@@ -2448,8 +2448,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.lupa.cz/",
+    "organization_url": "https://www.lupa.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@iinfo.cz",
     "securitytxt_url": "https://www.lupa.cz/.well-known/security.txt",
@@ -2480,7 +2481,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Operator Internet Info; one entry covers Lupa.cz and Měšec.cz. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -2489,8 +2489,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.iprima.cz/",
+    "organization_url": "https://www.iprima.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "podpora@iprima.cz",
     "securitytxt_url": "https://www.iprima.cz/security.txt",
@@ -2516,7 +2517,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech broadcaster Prima streaming site. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -2525,8 +2525,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.ittrade.cz/",
+    "organization_url": "https://www.ittrade.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "servisit@ittrade.cz",
     "securitytxt_url": "https://ittrade.cz/.well-known/security.txt",
@@ -2551,7 +2552,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -2560,8 +2560,9 @@
     "country_code": "CZ",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.mestojablonec.cz/",
+    "organization_url": "https://www.mestojablonec.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "programatori@giant.cz",
     "securitytxt_url": "https://www.mestojablonec.cz/.well-known/security.txt",
@@ -2587,7 +2588,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "City website; contact mailbox is at the site vendor. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -2596,8 +2596,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://jenprace.cz/",
+    "organization_url": "https://www.jenprace.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cto@coweo.cz",
     "securitytxt_url": "https://www.jenprace.cz/security.txt",
@@ -2623,7 +2624,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2632,8 +2632,9 @@
     "country_code": "CZ",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.kr-karlovarsky.cz/",
+    "organization_url": "https://www.kr-karlovarsky.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.kr-karlovarsky.cz/",
     "contact_email": "security@kr-karlovarsky.cz",
     "securitytxt_url": "https://www.kr-karlovarsky.cz/.well-known/security.txt",
@@ -2658,7 +2659,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Regional authority website. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -2667,8 +2667,9 @@
     "country_code": "CZ",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.karlovyvary.cz/",
+    "organization_url": "https://www.karlovyvary.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@proofreason.com",
     "securitytxt_url": "https://www.karlovyvary.cz/.well-known/security.txt",
@@ -2694,7 +2695,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "City website; homepage was bot-blocked in evidence. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -2703,8 +2703,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://kasarnakarlin.cz/",
+    "organization_url": "https://kasarnakarlin.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@krutihlav.cz",
     "securitytxt_url": "https://kasarnakarlin.cz/.well-known/security.txt",
@@ -2730,7 +2731,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -2739,8 +2739,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.kiwi.com/.well-known/security.txt",
-    "policy_url": "https://www.kiwi.com/.well-known/security.txt",
+    "organization_url": "https://www.kiwi.com/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.kiwi.com/.well-known/security.txt",
@@ -2764,7 +2765,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech online travel agency. Secondary paid target; HackerOne payout requires account and tax/payment data (payout abroad may apply). No participant limit stated. Additional official link: (policy link: https://www.kiwi.com/us/pages/security)"
   },
   {
@@ -2773,8 +2773,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.knihydobrovsky.cz/",
+    "organization_url": "https://www.knihydobrovsky.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "dobrovsky@rtsoft.cz",
     "securitytxt_url": "https://www.knihydobrovsky.cz/.well-known/security.txt",
@@ -2799,7 +2800,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Dedicated mailbox at the site vendor. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -2807,8 +2807,10 @@
     "name": "Komerční banka",
     "country_code": "CZ",
     "category": "company",
-    "official_url": "https://www.kb.cz/",
+    "program_type": "passive",
+    "organization_url": "https://www.kb.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "itsoc@kb.cz",
     "securitytxt_url": "https://www.kb.cz/.well-known/security.txt",
@@ -2834,9 +2836,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "security.txt only (Contact itsoc@kb.cz, Expires 2030-12-31) with no policy link; recorded as a passive channel to the bank's IT security operations centre.",
-    "program_type": "passive"
+    "notes": "security.txt only (Contact itsoc@kb.cz, Expires 2030-12-31) with no policy link; recorded as a passive channel to the bank's IT security operations centre."
   },
   {
     "id": "cz-konverzky",
@@ -2844,8 +2844,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.konverzky.cz/",
+    "organization_url": "https://www.konverzky.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "dev@konverzky.cz",
     "securitytxt_url": "https://konverzky.cz/.well-known/security.txt",
@@ -2872,7 +2873,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -2881,8 +2881,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.korado.cz/",
+    "organization_url": "https://www.korado.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.blueghost.cz/kontakty/?preFill=Objevil%20jsem%20bezpe%C4%8Dnostn%C3%AD%20chybu%20na%20webu%20",
     "contact_email": "security@blueghost.cz",
     "securitytxt_url": "https://www.korado.cz/.well-known/security.txt",
@@ -2908,7 +2909,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Vendor contact form is prefilled for reporting a website security bug. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -2917,8 +2917,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.kosik.cz/",
+    "organization_url": "https://www.kosik.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ict@kosik.cz",
     "securitytxt_url": "https://www.kosik.cz/security.txt",
@@ -2944,7 +2945,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The Policy field in security.txt points to a privacy page, not a security policy. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -2953,8 +2953,9 @@
     "country_code": "CZ",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.mestokralupy.cz/",
+    "organization_url": "https://www.mestokralupy.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.mestokralupy.cz/mestsky-urad/kontakty/2-david-korinek/",
     "contact_email": "david.korinek@mestokralupy.cz",
     "securitytxt_url": "https://www.mestokralupy.cz/.well-known/security.txt",
@@ -2980,7 +2981,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "City website with an acknowledgments page linked from security.txt. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -2989,8 +2989,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://krimi-plzen.cz/",
+    "organization_url": "https://krimi-plzen.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "dev.inpojisteni@gmail.com",
     "securitytxt_url": "https://krimi-plzen.cz/security.txt",
@@ -3015,7 +3016,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Contact is the site developer mailbox. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -3024,8 +3024,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://letakomat.cz/",
+    "organization_url": "https://www.letakomat.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@hyperia.sk",
     "securitytxt_url": "https://www.letakomat.cz/.well-known/security.txt",
@@ -3050,7 +3051,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3059,8 +3059,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.letuska.cz/",
+    "organization_url": "https://www.letuska.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.letuska.cz/kontakty",
     "contact_email": "security@asiana.cz",
     "securitytxt_url": "https://www.letuska.cz/.well-known/security.txt",
@@ -3086,7 +3087,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Operator Asiana; the policy page linked from security.txt returned 404 in evidence. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -3095,8 +3095,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://bugbounty.livesport.eu/",
+    "organization_url": "https://livesport.eu/",
     "policy_url": "https://bugbounty.livesport.eu/",
+    "program_url": null,
     "contact_url": "https://www.livesport.eu/en/contacts",
     "contact_email": null,
     "securitytxt_url": "https://www.efotbal.cz/.well-known/security.txt",
@@ -3126,7 +3127,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Livesport bug bounty rules cover Flashscore and local sites such as eFotbal.cz, specialized projects, the 24 Sport network, and mobile apps, with points, cash rewards, and a hall of fame. Check the official rules for scope and exclusions."
   },
   {
@@ -3135,8 +3135,9 @@
     "country_code": "CZ",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.luzanky.cz/",
+    "organization_url": "https://www.luzanky.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@luzanky.cz",
     "securitytxt_url": "https://www.luzanky.cz/security.txt",
@@ -3163,7 +3164,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Municipal leisure centre in Brno. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -3172,8 +3172,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.magistra.cz/",
+    "organization_url": "https://www.magistra.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@dmpublishing.cz",
     "securitytxt_url": "https://magistra.cz/.well-known/security.txt",
@@ -3199,7 +3200,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -3208,8 +3208,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://manboxeo.cz/",
+    "organization_url": "https://manboxeo.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@rewild.cz",
     "securitytxt_url": "https://manboxeo.cz/.well-known/security.txt",
@@ -3235,7 +3236,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -3244,9 +3244,10 @@
     "country_code": "CZ",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://it.muni.cz/en/services/security-incidents-reporting",
-    "policy_url": "https://it.muni.cz/en/services/security-incidents-reporting",
-    "contact_url": null,
+    "organization_url": "https://it.muni.cz/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://it.muni.cz/en/services/security-incidents-reporting",
     "contact_email": "csirt@muni.cz",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -3271,7 +3272,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "practically community-limited; confirm foreign eligibility"
   },
   {
@@ -3280,8 +3280,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.prolekare.cz/",
+    "organization_url": "https://www.prolekare.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@meditorial.cz",
     "securitytxt_url": "https://www.prolekare.cz/security.txt",
@@ -3309,7 +3310,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -3318,8 +3318,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://megapixel.cz/",
+    "organization_url": "https://www.megapixel.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@peckadesign.cz",
     "securitytxt_url": "https://www.megapixel.cz/.well-known/security.txt",
@@ -3344,7 +3345,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3353,8 +3353,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://metroweb.cz/",
+    "organization_url": "https://metroweb.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "danny@danysek.cz",
     "securitytxt_url": "https://metroweb.cz/.well-known/security.txt",
@@ -3379,7 +3380,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Prague metro enthusiast site. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -3388,8 +3388,9 @@
     "country_code": "CZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://dotaceeu.cz/",
+    "organization_url": "https://dotaceeu.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "mkb@mmr.gov.cz",
     "securitytxt_url": "https://dotaceeu.cz/security.txt",
@@ -3419,7 +3420,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Czech Ministry of Regional Development portals share one security contact; security.txt also links a reporting form. security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -3428,8 +3428,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.mioweb.cz/",
+    "organization_url": "https://www.mioweb.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "dev@mioweb.cz",
     "securitytxt_url": "https://mioweb.cz/security.txt",
@@ -3455,7 +3456,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -3464,8 +3464,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.mironet.cz/",
+    "organization_url": "https://www.mironet.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vyvoj@mironet.cz",
     "securitytxt_url": "https://www.mironet.cz/.well-known/security.txt",
@@ -3491,7 +3492,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt expired on 2025-12-31 but was still readable in evidence. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -3500,8 +3500,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.mp.cz/",
+    "organization_url": "https://www.mp.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "petr.prikryl@olc.cz",
     "securitytxt_url": "https://www.mp.cz/static/security.0bd17b136660.txt",
@@ -3527,7 +3528,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Operator contacts at olc.cz are listed in security.txt. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -3536,8 +3536,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://modio.cz/",
+    "organization_url": "https://www.modio.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tech@modio.cz",
     "securitytxt_url": "http://www.modio.cz/.well-known/security.txt",
@@ -3562,7 +3563,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3571,8 +3571,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.mojeid.cz/cs/",
+    "organization_url": "https://www.mojeid.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@nic.cz",
     "securitytxt_url": "https://mojeid.cz/.well-known/security.txt",
@@ -3597,7 +3598,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Operator CZ.NIC. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -3606,8 +3606,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.moneta.cz/bug-bounty",
+    "organization_url": "https://www.moneta.cz/",
     "policy_url": "https://www.moneta.cz/bug-bounty",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bugbounty@moneta.cz",
     "securitytxt_url": null,
@@ -3634,7 +3635,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Published payouts up to EUR 2,000. Policy page returned bot protection during checks; verify current rules on the official page."
   },
   {
@@ -3643,8 +3643,9 @@
     "country_code": "CZ",
     "category": "open_source",
     "program_type": "passive",
-    "official_url": "https://mozilla.cz/",
+    "organization_url": "https://www.mozilla.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@openalt.org",
     "securitytxt_url": "https://mozilla.cz/.well-known/security.txt",
@@ -3671,7 +3672,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -3680,8 +3680,9 @@
     "country_code": "CZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://msmt.gov.cz/",
+    "organization_url": "https://msmt.gov.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@msmt.cz",
     "securitytxt_url": "https://archiv.msmt.gov.cz/.well-known/security.txt",
@@ -3708,7 +3709,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Ministry entry covering msmt.gov.cz and msmt.cz. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -3717,8 +3717,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.mydreams.cz/cz/",
+    "organization_url": "https://www.mydreams.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.mydreams.cz/cz/kontakt.html",
     "contact_email": "security@mydreams.cz",
     "securitytxt_url": "https://www.mydreams.cz/.well-known/security.txt",
@@ -3744,7 +3745,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -3753,8 +3753,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.nakluky.cz/",
+    "organization_url": "https://www.nakluky.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vecera@nakluky.cz",
     "securitytxt_url": "https://www.nakluky.cz/.well-known/security.txt",
@@ -3779,7 +3780,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -3788,8 +3788,9 @@
     "country_code": "CZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://techlib.cz/",
+    "organization_url": "https://www.techlib.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "administrator@techlib.cz",
     "securitytxt_url": "https://techlib.cz/.well-known/security.txt",
@@ -3815,7 +3816,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Národní technická knihovna; no invitation or permission for security testing is stated."
   },
   {
@@ -3824,8 +3824,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://navolnenoze.cz/",
+    "organization_url": "https://navolnenoze.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "robert@vla.ch",
     "securitytxt_url": "https://navolnenoze.cz/security.txt",
@@ -3850,7 +3851,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "The Policy field in security.txt points to a privacy page, not a security policy. Reporting contact only via security.txt; no testing authorization is stated."
   },
   {
@@ -3859,8 +3859,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://nethost.cz/.well-known/security.txt",
-    "policy_url": "https://nethost.cz/.well-known/security.txt",
+    "organization_url": "https://www.nethost.cz/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@nethost.cz",
     "securitytxt_url": "https://nethost.cz/.well-known/security.txt",
@@ -3888,7 +3889,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt policy invites good-faith research on Nethost operated domains, states authorized research and no legal action, and offers bounty, public credit and a recommendation letter. Customer servers are out of scope."
   },
   {
@@ -3897,8 +3897,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.notino.com/vulnerability-disclosure/",
+    "organization_url": "https://www.notino.com/",
     "policy_url": "https://www.notino.com/vulnerability-disclosure/",
+    "program_url": null,
     "contact_url": "https://www.notino.com/contact/",
     "contact_email": "bugbounty@notino.com",
     "securitytxt_url": "https://www.notino.se/.well-known/security.txt",
@@ -3936,7 +3937,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Active vulnerability disclosure program with testing rules and acknowledgements; report by email."
   },
   {
@@ -3945,8 +3945,9 @@
     "country_code": "CZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.npi.cz/.well-known/security.txt",
-    "policy_url": "https://www.npi.cz/.well-known/security.txt",
+    "organization_url": "https://www.npi.cz/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@npi.cz",
     "securitytxt_url": "https://www.npi.cz/.well-known/security.txt",
@@ -3972,7 +3973,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "RFC 9116 file: \"Security contact for the NPI / mojeedu platform... Report suspected vulnerabilities to the address below.\" Contact security@npi.cz; expires 2027-06-11. No policy or testing permission."
   },
   {
@@ -3981,8 +3981,9 @@
     "country_code": "CZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://nppodyji.cz/",
+    "organization_url": "https://nppodyji.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tech@qcm.cz",
     "securitytxt_url": "https://nppodyji.cz/.well-known/security.txt",
@@ -4007,7 +4008,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -4015,8 +4015,10 @@
     "name": "NÚKIB / Národní úřad pro kybernetickou a informační bezpečnost",
     "country_code": "CZ",
     "category": "national_government",
-    "official_url": "https://nukib.gov.cz/",
+    "program_type": "active",
+    "organization_url": "https://nukib.gov.cz/",
     "policy_url": "https://nukib.gov.cz/cs/kontakty/cvd-politika/",
+    "program_url": null,
     "contact_url": "https://portal.nukib.gov.cz/chci-vyridit/hlaseni-zranitelnosti",
     "contact_email": "cvd@nukib.gov.cz",
     "securitytxt_url": null,
@@ -4047,9 +4049,7 @@
       "description": "The CVD policy's testing authorization covers the nukib.gov.cz website; vulnerabilities in other systems can be reported to the national CVD coordinator."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "National cyber security authority and home of the governmental CERT, which is the national coordinator for coordinated vulnerability disclosure. The CVD policy for nukib.gov.cz offers a safe harbor; the public portal form and cvd@nukib.gov.cz accept vulnerability reports for any affected system, even anonymously.",
-    "program_type": "active"
+    "notes": "National cyber security authority and home of the governmental CERT, which is the national coordinator for coordinated vulnerability disclosure. The CVD policy for nukib.gov.cz offers a safe harbor; the public portal form and cvd@nukib.gov.cz accept vulnerability reports for any affected system, even anonymously."
   },
   {
     "id": "cz-nuov",
@@ -4057,8 +4057,9 @@
     "country_code": "CZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://nuov.cz/",
+    "organization_url": "https://nuov.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tech@qcm.cz",
     "securitytxt_url": "https://nuov.cz/.well-known/security.txt",
@@ -4083,7 +4084,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -4091,8 +4091,10 @@
     "name": "O2 Czech Republic CERT",
     "country_code": "CZ",
     "category": "company",
-    "official_url": "https://www.o2.cz/soukromi/cert",
+    "program_type": "passive",
+    "organization_url": "https://www.o2.cz/",
     "policy_url": "https://www.o2.cz/-a174899?field=data&field=data",
+    "program_url": null,
     "contact_url": "https://www.o2.cz/soukromi/cert",
     "contact_email": "cert@o2.cz",
     "securitytxt_url": null,
@@ -4118,9 +4120,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Telecom operator's CERT, accredited by Trusted Introducer since 2013. Incident reports go to abuse@o2.cz, routing issues to router@o2.cz and other security communication to cert@o2.cz (PGP supported); an RFC 2350 team description is published. The separate O2 bug bounty runs on HackerOne and is not listed here.",
-    "program_type": "passive"
+    "notes": "Telecom operator's CERT, accredited by Trusted Introducer since 2013. Incident reports go to abuse@o2.cz, routing issues to router@o2.cz and other security communication to cert@o2.cz (PGP supported); an RFC 2350 team description is published. The separate O2 bug bounty runs on HackerOne and is not listed here."
   },
   {
     "id": "cz-onlineshop",
@@ -4128,8 +4128,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://onlineshop.cz/",
+    "organization_url": "https://www.onlineshop.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "honza@onlineshop.cz",
     "securitytxt_url": "https://www.onlineshop.cz/.well-known/security.txt",
@@ -4154,7 +4155,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -4163,8 +4163,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.osa.cz/",
+    "organization_url": "https://www.osa.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@osa.cz",
     "securitytxt_url": "https://www.osa.cz/.well-known/security.txt",
@@ -4189,7 +4190,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -4198,8 +4198,9 @@
     "country_code": "CZ",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.osu.cz/",
+    "organization_url": "https://www.osu.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@osu.cz",
     "securitytxt_url": "https://osu.cz/.well-known/security.txt",
@@ -4225,7 +4226,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -4234,8 +4234,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.paladix.cz/",
+    "organization_url": "https://www.paladix.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.michalkrause.com/kontakt/",
     "contact_email": null,
     "securitytxt_url": "https://www.paladix.cz/.well-known/security.txt",
@@ -4260,7 +4261,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -4269,8 +4269,9 @@
     "country_code": "CZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://pamatkovykatalog.cz/",
+    "organization_url": "https://pamatkovykatalog.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@npu.cz",
     "securitytxt_url": "https://iispp.npu.cz/.well-known/security.txt",
@@ -4297,7 +4298,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -4306,8 +4306,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.patria.cz/",
+    "organization_url": "https://www.patria.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "websecurity@patria.cz",
     "securitytxt_url": "https://www.patria.cz/.well-known/security.txt",
@@ -4332,7 +4333,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -4341,8 +4341,9 @@
     "country_code": "CZ",
     "category": "open_source",
     "program_type": "passive",
-    "official_url": "https://github.com/PhocaCz/PhocaCz/blob/main/SECURITY.md",
+    "organization_url": "https://www.phoca.cz/",
     "policy_url": "https://github.com/PhocaCz/PhocaCz/blob/main/SECURITY.md",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "phoca.security@gmail.com",
     "securitytxt_url": "https://www.phoca.cz/.well-known/security.txt",
@@ -4366,7 +4367,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Volunteer FOSS project security policy asks for vulnerability reports by email; no testing authorization is stated."
   },
   {
@@ -4375,8 +4375,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://pilulka.cz/",
+    "organization_url": "https://www.pilulka.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vyvojari@pilulka.cz",
     "securitytxt_url": "https://www.pilulka.cz/.well-known/security.txt",
@@ -4404,7 +4405,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -4413,8 +4413,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.pse.cz/",
+    "organization_url": "https://www.pse.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@pse.cz",
     "securitytxt_url": "https://pse.cz/.well-known/security.txt",
@@ -4440,7 +4441,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -4449,8 +4449,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://profimodel.cz/",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "petr@bydzovsky.cz",
     "securitytxt_url": "https://profimodel.cz/.well-known/security.txt",
@@ -4475,7 +4476,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -4483,8 +4483,10 @@
     "name": "Raiffeisenbank a.s. (Czech Republic)",
     "country_code": "CZ",
     "category": "company",
-    "official_url": "https://www.rb.cz/",
+    "program_type": "active",
+    "organization_url": "https://www.rb.cz/",
     "policy_url": "https://www.rb.cz/cvd-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@rb.cz",
     "securitytxt_url": "https://www.rb.cz/.well-known/security.txt",
@@ -4513,9 +4515,7 @@
       "description": "Testing is limited to the bank's own mobile applications and their APIs; third-party and cloud systems are out of scope."
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Coordinated Vulnerability Disclosure policy of the Czech Raiffeisenbank. Reports by email to the CSIRT address in security.txt. Acknowledgement within 8 business days and assessment within 30 business days are promised; NUKIB is named as CVD coordinator. No bug bounty.",
-    "program_type": "active"
+    "notes": "Coordinated Vulnerability Disclosure policy of the Czech Raiffeisenbank. Reports by email to the CSIRT address in security.txt. Acknowledgement within 8 business days and assessment within 30 business days are promised; NUKIB is named as CVD coordinator. No bug bounty."
   },
   {
     "id": "cz-railsformers",
@@ -4523,8 +4523,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://security.rails.cz/vulnerability-disclosure.html",
+    "organization_url": "https://rails.cz/",
     "policy_url": "https://security.rails.cz/vulnerability-disclosure.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@railsformers.com",
     "securitytxt_url": "https://security.rails.cz/.well-known/security.txt",
@@ -4556,7 +4557,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Operator Railsformers policy reached via konstrukce.cz security.txt; scope lists Reservatic, Hedurio, Sucto, Per-rollam, and Rainbow Tours services; acknowledgment within 7 days, hall of fame credit, not a paid bug bounty."
   },
   {
@@ -4565,8 +4565,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://raynet.cz/",
+    "organization_url": "https://raynet.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ops@raynet.cz",
     "securitytxt_url": "https://raynet.cz/.well-known/security.txt",
@@ -4592,7 +4593,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -4601,8 +4601,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.recenzer.cz/",
+    "organization_url": "https://www.recenzer.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@recenzer.cz",
     "securitytxt_url": "https://www.recenzer.cz/.well-known/security.txt",
@@ -4628,7 +4629,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -4637,8 +4637,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.simpleshop.cz/",
+    "organization_url": "https://www.simpleshop.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@redbit.cz",
     "securitytxt_url": "https://simpleshop.cz/.well-known/security.txt",
@@ -4665,7 +4666,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -4674,8 +4674,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://rlp.cz/",
+    "organization_url": "https://rlp.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersec@ans.cz",
     "securitytxt_url": "https://rlp.cz/.well-known/security.txt",
@@ -4703,7 +4704,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -4712,8 +4712,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://rohlik.cz/",
+    "organization_url": "https://www.rohlik.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@rohlik.cz",
     "securitytxt_url": "https://www.rohlik.cz/.well-known/security.txt",
@@ -4741,7 +4742,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -4750,8 +4750,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.stopnasili.cz/",
+    "organization_url": "https://www.stopnasili.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@rosacentrum.cz",
     "securitytxt_url": "https://stopnasili.cz/.well-known/security.txt",
@@ -4776,7 +4777,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to ROSA centrum; no invitation or permission for security testing is stated."
   },
   {
@@ -4785,8 +4785,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://sazka-promo.cz/",
+    "organization_url": "https://sazka-promo.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@sazka-promo.cz",
     "securitytxt_url": "https://sazka-promo.cz/.well-known/security.txt",
@@ -4815,7 +4816,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Independent promo and review sites with a shared security.txt reporting contact template; no testing authorization is stated."
   },
   {
@@ -4824,8 +4824,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.seznam.cz/.well-known/security-policy.html",
+    "organization_url": "https://www.seznam.cz/",
     "policy_url": "https://www.seznam.cz/.well-known/security-policy.html",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@firma.seznam.cz",
     "securitytxt_url": "https://www.seznam.cz/.well-known/security.txt",
@@ -4853,7 +4854,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Application-level findings may be sent to bug.bounty@firma.seznam.cz; other reports go to the security.txt address. Scope covers domains registered by Seznam.cz, a.s. and IP ranges 2a02:0598::/32 and 77.75.72.0/20."
   },
   {
@@ -4862,8 +4862,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.shoptet.cz/",
+    "organization_url": "https://www.shoptet.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@shoptet.cz",
     "securitytxt_url": "https://www.shoptet.cz/.well-known/security.txt",
@@ -4889,7 +4890,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -4898,8 +4898,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://skippay.cz/",
+    "organization_url": "https://skippay.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "developers@skippay.cz",
     "securitytxt_url": "https://skippay.cz/.well-known/security.txt",
@@ -4924,7 +4925,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only; no testing authorization is stated."
   },
   {
@@ -4933,8 +4933,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://slevomat.cz/",
+    "organization_url": "https://www.slevomat.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@slevomat.cz",
     "securitytxt_url": "https://www.slevomat.cz/.well-known/security.txt",
@@ -4959,7 +4960,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -4968,8 +4968,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.spa.cz/",
+    "organization_url": "https://www.spa.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@spa.cz",
     "securitytxt_url": "https://spa.cz/.well-known/security.txt",
@@ -4995,7 +4996,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Spa.cz; no invitation or permission for security testing is stated."
   },
   {
@@ -5004,8 +5004,9 @@
     "country_code": "CZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.spravazeleznic.cz/",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@spravazeleznic.cz",
     "securitytxt_url": "https://www.spravazeleznic.cz/.well-known/security.txt",
@@ -5032,7 +5033,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -5041,8 +5041,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.srovnejto.cz/security-policy.txt",
+    "organization_url": "https://www.srovnejto.cz/",
     "policy_url": "https://www.srovnejto.cz/security-policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@srovnejto.cz",
     "securitytxt_url": "https://www.srovnejto.cz/security.txt",
@@ -5072,7 +5073,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Official policy says no bug bounty program or vulnerability disclosure policy is offered; reports may be sent to the security contact, with no permission for security testing."
   },
   {
@@ -5081,8 +5081,9 @@
     "country_code": "CZ",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.brno.cz/.well-known/security.txt",
-    "policy_url": "https://www.brno.cz/.well-known/security.txt",
+    "organization_url": "https://www.brno.cz/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "kybez@brno.cz",
     "securitytxt_url": "https://www.brno.cz/.well-known/security.txt",
@@ -5108,7 +5109,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Contact kybez@brno.cz (city cyber-security unit); the file is expired, so treat the contact as best-effort. No policy or testing permission."
   },
   {
@@ -5117,8 +5117,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.stormware.cz/",
+    "organization_url": "https://www.stormware.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "TeamDEV-IntApp@stormware.cz",
     "securitytxt_url": "https://www.stormware.cz/.well-known/security.txt",
@@ -5146,7 +5147,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to STORMWARE; no invitation or permission for security testing is stated."
   },
   {
@@ -5155,8 +5155,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://subreg.cz/cz/",
+    "organization_url": "https://subreg.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "dev@subreg.cz",
     "securitytxt_url": "https://subreg.cz/security.txt",
@@ -5182,7 +5183,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Subreg.CZ; no invitation or permission for security testing is stated."
   },
   {
@@ -5191,8 +5191,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.synotinteractive.com/well-known/SYNOT_INTERACTIVE_Responsible_Disclosure_Policy.pdf",
+    "organization_url": "https://www.synottip.sk/",
     "policy_url": "https://www.synotinteractive.com/well-known/SYNOT_INTERACTIVE_Responsible_Disclosure_Policy.pdf",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulnerability@easit.cz",
     "securitytxt_url": "https://www.synottip.cz/.well-known/security.txt",
@@ -5219,7 +5220,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "SYNOT Interactive responsible disclosure policy actively encourages vulnerability reports with proof of concept and explicit safe harbor for compliant reporters."
   },
   {
@@ -5228,8 +5228,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.t-mobile.cz/bug-bounty",
+    "organization_url": "https://www.t-mobile.cz/",
     "policy_url": "https://www.t-mobile.cz/bug-bounty",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -5253,7 +5254,6 @@
     ],
     "restriction": null,
     "source": "public-bugbounty-programs",
-    "featured_beginner": false,
     "notes": "T-Mobile Czech Republic's Czech bug bounty covers www.t-mobile.cz and muj.t-mobile.cz, pays up to CZK 40,000 for exploitable SQL injection or RCE and up to CZK 20,000 for authenticated CSRF, with reports by email and a hall of fame."
   },
   {
@@ -5262,8 +5262,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://techmania.cz/",
+    "organization_url": "https://techmania.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@b-m.cz",
     "securitytxt_url": "https://techmania.cz/security.txt",
@@ -5288,7 +5289,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -5297,8 +5297,9 @@
     "country_code": "CZ",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.tul.cz/",
+    "organization_url": "https://www.tul.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "web@tul.cz",
     "securitytxt_url": "https://www.tul.cz/.well-known/security.txt",
@@ -5324,7 +5325,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": ""
   },
   {
@@ -5333,8 +5333,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://tipsport-bonus.cz/",
+    "organization_url": "https://tipsport-bonus.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@tipsport-bonus.cz",
     "securitytxt_url": "https://tipsport-bonus.cz/.well-known/security.txt",
@@ -5365,7 +5366,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published across related independent gambling overview sites for reporting issues; these are not the gambling operator sites and no permission for security testing is stated."
   },
   {
@@ -5374,8 +5374,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.toprecepty.cz/",
+    "organization_url": "https://www.toprecepty.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.toprecepty.cz/kontakt.php",
     "contact_email": "security@toprecepty.cz",
     "securitytxt_url": "https://www.toprecepty.cz/.well-known/security.txt",
@@ -5401,7 +5402,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Toprecepty.cz; no invitation or permission for security testing is stated."
   },
   {
@@ -5410,8 +5410,9 @@
     "country_code": "CZ",
     "category": "open_source",
     "program_type": "passive",
-    "official_url": "https://www.turris.cz/cs/",
+    "organization_url": "https://www.turris.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@turris.cz",
     "securitytxt_url": "https://www.turris.cz/.well-known/security.txt",
@@ -5438,7 +5439,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Turris; no invitation or permission for security testing is stated."
   },
   {
@@ -5447,8 +5447,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://app.ulekare.cz/",
+    "organization_url": "https://ulekare.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@ulekare.cz",
     "securitytxt_url": "https://www.ulekare.cz/.well-known/security.txt",
@@ -5474,7 +5475,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to uLékaře.cz; no invitation or permission for security testing is stated."
   },
   {
@@ -5483,8 +5483,9 @@
     "country_code": "CZ",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.umprum.cz/",
+    "organization_url": "https://www.umprum.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "helpdesk@umprum.cz",
     "securitytxt_url": "https://www.umprum.cz/security.txt",
@@ -5510,7 +5511,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Vysoká škola uměleckoprůmyslová v Praze; no invitation or permission for security testing is stated."
   },
   {
@@ -5519,8 +5519,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.usetreno.cz/",
+    "organization_url": "https://www.usetreno.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@usetreno.cz",
     "securitytxt_url": "https://www.usetreno.cz/.well-known/security.txt",
@@ -5548,7 +5549,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Ušetřeno.cz; no invitation or permission for security testing is stated."
   },
   {
@@ -5557,8 +5557,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.prg.aero/en/vulnerability-disclosure-policy",
+    "organization_url": "https://www.prg.aero/",
     "policy_url": "https://www.prg.aero/en/vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -5583,7 +5584,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Airport operator (CSOC LKPR). Reports only in PDF; response within one working day; scope = all systems owned/operated by the company. 24/7 team, PGP key published. No participant limit stated."
   },
   {
@@ -5592,8 +5592,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.vas-hosting.cz/",
+    "organization_url": "https://www.vas-hosting.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@vas-hosting.cz",
     "securitytxt_url": "https://www.vas-hosting.cz/.well-known/security.txt",
@@ -5620,7 +5621,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Váš-Hosting; no invitation or permission for security testing is stated."
   },
   {
@@ -5629,8 +5629,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://vedos.cz/",
+    "organization_url": "https://vedos.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://vedos.cz/kontakty/",
     "contact_email": null,
     "securitytxt_url": "https://vedos.cz/.well-known/security.txt",
@@ -5656,7 +5657,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to VEDOS; no invitation or permission for security testing is stated."
   },
   {
@@ -5665,8 +5665,9 @@
     "country_code": "CZ",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://velkemezirici.cz/",
+    "organization_url": "https://www.velkemezirici.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@xart.cz",
     "securitytxt_url": "https://www.velkemezirici.cz/.well-known/security.txt",
@@ -5691,7 +5692,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -5700,8 +5700,9 @@
     "country_code": "CZ",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.vse.cz/",
+    "organization_url": "https://www.vse.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@vse.cz",
     "securitytxt_url": "https://www.vse.cz/security.txt",
@@ -5727,7 +5728,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Vysoká škola ekonomická v Praze; no invitation or permission for security testing is stated."
   },
   {
@@ -5736,8 +5736,9 @@
     "country_code": "CZ",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.vspj.cz/cs/",
+    "organization_url": "https://www.vspj.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sit@vspj.cz",
     "securitytxt_url": "https://www.vspj.cz/.well-known/security.txt",
@@ -5762,7 +5763,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Vysoká škola polytechnická Jihlava; no invitation or permission for security testing is stated."
   },
   {
@@ -5771,8 +5771,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://vyplnto.cz/",
+    "organization_url": "https://www.vyplnto.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "podpora@vyplnto.cz",
     "securitytxt_url": "https://vyplnto.cz/.well-known/security.txt",
@@ -5799,7 +5800,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; no testing invitation in evidence, so no testing is authorised."
   },
   {
@@ -5808,8 +5808,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.web4u.cz/",
+    "organization_url": "https://www.web4u.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@web4u.cz",
     "securitytxt_url": "https://web4u.cz/.well-known/security.txt",
@@ -5835,7 +5836,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Web4U; no invitation or permission for security testing is stated."
   },
   {
@@ -5844,8 +5844,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.webareal.cz/",
+    "organization_url": "https://www.webareal.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "error@bohemiasoft.com",
     "securitytxt_url": "https://www.webareal.cz/security.txt",
@@ -5871,7 +5872,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Webareal; no invitation or permission for security testing is stated."
   },
   {
@@ -5880,8 +5880,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.wikyhracky.cz/",
+    "organization_url": "https://www.wikyhracky.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "eshop@wikyhracky.cz",
     "securitytxt_url": "https://www.wikyhracky.cz/.well-known/security.txt",
@@ -5906,7 +5907,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to WikyHračky; no invitation or permission for security testing is stated."
   },
   {
@@ -5915,8 +5915,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.xzone.cz/",
+    "organization_url": "https://www.xzone.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@xzone.cz",
     "securitytxt_url": "https://www.xzone.cz/.well-known/security.txt",
@@ -5943,7 +5944,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Xzone.cz; no invitation or permission for security testing is stated."
   },
   {
@@ -5952,8 +5952,9 @@
     "country_code": "CZ",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://zcu.cz/",
+    "organization_url": "https://zcu.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://wirt.zcu.cz",
     "contact_email": "abuse@zcu.cz",
     "securitytxt_url": "https://zcu.cz/.well-known/security.txt",
@@ -5978,7 +5979,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": ""
   },
   {
@@ -5987,8 +5987,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://zdrojak.cz/",
+    "organization_url": "https://zdrojak.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "redakce@zdrojak.cz",
     "securitytxt_url": "https://zdrojak.cz/.well-known/security.txt",
@@ -6013,7 +6014,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Zdroják.cz; no invitation or permission for security testing is stated."
   },
   {
@@ -6022,8 +6022,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://zlataky.cz/",
+    "organization_url": "https://zlataky.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ondrej.zalud@zlataky.cz",
     "securitytxt_url": "https://zlataky.cz/security.txt",
@@ -6048,7 +6049,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Zlaťáky; no invitation or permission for security testing is stated."
   },
   {
@@ -6057,8 +6057,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://znamost.cz/seznamka.php",
+    "organization_url": "https://znamost.cz/",
     "policy_url": null,
+    "program_url": "https://znamost.cz/seznamka.php",
     "contact_url": "https://znamost.cz/seznamka.php?s=6",
     "contact_email": null,
     "securitytxt_url": "https://znamost.cz/.well-known/security.txt",
@@ -6084,7 +6085,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security contact published in security.txt for reporting issues to Známost; no invitation or permission for security testing is stated."
   },
   {
@@ -6093,8 +6093,9 @@
     "country_code": "CZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.regzone.cz/",
+    "organization_url": "https://www.regzone.cz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@zoner.com",
     "securitytxt_url": "https://www.regzone.cz/.well-known/security.txt",
@@ -6125,7 +6126,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt reporting contact only (file expired 2025-03-30); no testing authorization is stated."
   }
 ]

@@ -5,8 +5,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://ademicon.com.br/",
+    "organization_url": "https://www.ademicon.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ti@ademicon.com.br",
     "securitytxt_url": "https://ademicon.com.br/.well-known/security.txt",
@@ -31,7 +32,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt. No testing authorization is stated."
   },
   {
@@ -40,8 +40,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://aegro.com.br/",
+    "organization_url": "https://aegro.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://aegro.com.br/contato",
     "contact_email": "security@aegro.com.br",
     "securitytxt_url": "https://aegro.com.br/.well-known/security.txt",
@@ -67,7 +68,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; the linked security policy page returned 404 and the security.txt expiry date has passed. No testing authorization is stated."
   },
   {
@@ -76,8 +76,9 @@
     "country_code": "BR",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://security.afya.com.br/vdp/",
+    "organization_url": "https://afya.com.br/",
     "policy_url": "https://security.afya.com.br/vdp/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -104,7 +105,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "public recognition with consent; policy updated Aug 2026"
   },
   {
@@ -113,8 +113,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://costanorte.com.br/",
+    "organization_url": "https://costanorte.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@amdb.com.br",
     "securitytxt_url": "https://costanorte.com.br/.well-known/security.txt",
@@ -145,7 +146,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Shared AMDB media-group security intake published in security.txt across the listed news portals; passive reporting channel, no testing authorization stated."
   },
   {
@@ -154,9 +154,10 @@
     "country_code": "BR",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.ati.pe.gov.br/areas-de-atuacao/governanca-da-seguranca-informacao/incidentes-pe-gov",
-    "policy_url": "https://www.ati.pe.gov.br/areas-de-atuacao/governanca-da-seguranca-informacao/incidentes-pe-gov",
-    "contact_url": null,
+    "organization_url": "https://www.ati.pe.gov.br/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.ati.pe.gov.br/areas-de-atuacao/governanca-da-seguranca-informacao/incidentes-pe-gov",
     "contact_email": "abuse@ati.pe.gov.br",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -179,7 +180,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "abuse@ati.pe.gov.br; \"any citizen may notify\"; permission-first channel"
   },
   {
@@ -188,8 +188,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://b3.com.br/",
+    "organization_url": "https://b3.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incidente.seguranca@b3.com.br",
     "securitytxt_url": "https://b3.com.br/.well-known/security.txt",
@@ -214,7 +215,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security incident contact published in security.txt. No testing authorization is stated."
   },
   {
@@ -223,8 +223,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://bancobs2.com.br/",
+    "organization_url": "https://bancobs2.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "psirt@bancobs2.com.br",
     "securitytxt_url": "https://bancobs2.com.br/.well-known/security.txt",
@@ -249,7 +250,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "PSIRT contact for vulnerabilities and CSIRT contact for incidents published in security.txt; the security.txt expiry date has passed. No testing authorization is stated."
   },
   {
@@ -257,8 +257,10 @@
     "name": "Banco Central do Brasil",
     "country_code": "BR",
     "category": "national_government",
-    "official_url": "https://www.bcb.gov.br/",
+    "program_type": "passive",
+    "organization_url": "https://www.bcb.gov.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@bcb.gov.br",
     "securitytxt_url": "https://www.bcb.gov.br/.well-known/security.txt",
@@ -283,9 +285,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Institutional RFC 9116 security.txt of Brazil's central bank, listing security@bcb.gov.br as the contact for vulnerability reports; the file also points to an OpenBugBounty profile. No policy or safe-harbor text is included.",
-    "program_type": "passive"
+    "notes": "Institutional RFC 9116 security.txt of Brazil's central bank, listing security@bcb.gov.br as the contact for vulnerability reports; the file also points to an OpenBugBounty profile. No policy or safe-harbor text is included."
   },
   {
     "id": "br-cais-rnp",
@@ -293,8 +293,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://plataforma.rnp.br/cais/rfc2350",
+    "organization_url": "https://www.rnp.br/",
     "policy_url": "https://plataforma.rnp.br/cais/rfc2350",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cais@cais.rnp.br",
     "securitytxt_url": null,
@@ -318,7 +319,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; cais@cais.rnp.br, national academic-network coordinator; referral route for Brazilian universities without their own channel"
   },
   {
@@ -326,8 +326,10 @@
     "name": "CSIRT CAIXA (Caixa Econômica Federal)",
     "country_code": "BR",
     "category": "company",
-    "official_url": "https://ri.caixa.gov.br/aviso-de-privacidade/",
+    "program_type": "passive",
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://ri.caixa.gov.br/aviso-de-privacidade/",
     "contact_email": "abuse@caixa.gov.br",
     "securitytxt_url": null,
@@ -351,9 +353,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Caixa's official privacy notice directs anyone who suspects a fake email, message or call in Caixa's name to abuse@caixa.gov.br; the CSIRT CAIXA team is also registered with CERT.br under the same address. No vulnerability disclosure policy or safe-harbor statement is published.",
-    "program_type": "passive"
+    "notes": "Caixa's official privacy notice directs anyone who suspects a fake email, message or call in Caixa's name to abuse@caixa.gov.br; the CSIRT CAIXA team is also registered with CERT.br under the same address. No vulnerability disclosure policy or safe-harbor statement is published."
   },
   {
     "id": "br-cakto",
@@ -361,8 +361,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.cakto.com.br/",
+    "organization_url": "https://www.cakto.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contato@cakto.com.br",
     "securitytxt_url": "https://www.cakto.com.br/.well-known/security.txt",
@@ -387,7 +388,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; the linked policy is a privacy policy. No testing authorization is stated."
   },
   {
@@ -396,8 +396,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.canalmeio.com.br/",
+    "organization_url": "https://www.canalmeio.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@canalmeio.com.br",
     "securitytxt_url": "https://canalmeio.com.br/.well-known/security.txt",
@@ -422,7 +423,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; the security.txt expiry date has passed and the linked policy is terms of use and privacy. No testing authorization is stated."
   },
   {
@@ -431,8 +431,9 @@
     "country_code": "BR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.gov.br/cbpf/pt-br",
+    "organization_url": "https://www.gov.br/cbpf/",
     "policy_url": null,
+    "program_url": "https://www.gov.br/cbpf/pt-br",
     "contact_url": null,
     "contact_email": "web@cbpf.br",
     "securitytxt_url": "https://cbpf.br/.well-known/security.txt",
@@ -458,7 +459,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt. No testing authorization is stated."
   },
   {
@@ -467,8 +467,9 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://chamados.cefet-rj.br/open.php",
+    "organization_url": "https://www.cefet-rj.br/",
     "policy_url": "https://chamados.cefet-rj.br/open.php",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -492,7 +493,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "ETIR ticket system; permission first"
   },
   {
@@ -501,8 +501,9 @@
     "country_code": "BR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://cert.br/",
+    "organization_url": "https://cert.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@cert.br",
     "securitytxt_url": "https://cert.br/.well-known/security.txt",
@@ -529,7 +530,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National CSIRT reporting contact published in security.txt; the dedupe hit br-usp-csirt is a different organization. No testing authorization is stated."
   },
   {
@@ -537,8 +537,10 @@
     "name": "Claro Brasil CSIRT",
     "country_code": "BR",
     "category": "company",
-    "official_url": "https://www.claro.com.br/seguranca",
+    "program_type": "passive",
+    "organization_url": "https://www.claro.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.claro.com.br/seguranca",
     "contact_email": "csirt@claro.com.br",
     "securitytxt_url": null,
@@ -563,9 +565,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Claro's security page offers a CSIRT form for reporting suspicious communications sent in Claro's name or compromised devices, and its privacy policy and supplier security rules publish csirt@claro.com.br as the incident contact. No vulnerability disclosure policy or safe-harbor statement is published.",
-    "program_type": "passive"
+    "notes": "Claro's security page offers a CSIRT form for reporting suspicious communications sent in Claro's name or compromised devices, and its privacy policy and supplier security rules publish csirt@claro.com.br as the incident contact. No vulnerability disclosure policy or safe-harbor statement is published."
   },
   {
     "id": "br-cnj-etir-cnj",
@@ -573,9 +573,10 @@
     "country_code": "BR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/seguranca-da-informacao/normativos/",
-    "policy_url": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/seguranca-da-informacao/normativos/",
-    "contact_url": null,
+    "organization_url": "https://www.cnj.jus.br/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.cnj.jus.br/tecnologia-da-informacao-e-comunicacao/seguranca-da-informacao/normativos/",
     "contact_email": "cptric@cnj.jus.br",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -598,7 +599,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. no recognition promised; passive-findings channel; cptric@cnj.jus.br; ETIR-CNJ also accepts reports from \"qualquer pessoa\" via abuse@cnj.jus.br per official FAQ"
   },
   {
@@ -607,8 +607,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.controlid.com.br/",
+    "organization_url": "https://www.controlid.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@controlid.com.br",
     "securitytxt_url": "https://www.controlid.com.br/.well-known/security.txt",
@@ -634,7 +635,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -643,8 +643,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": null,
+    "organization_url": null,
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@sp.gov.br",
     "securitytxt_url": null,
@@ -666,7 +667,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "csirt@sp.gov.br; permission-first channel"
   },
   {
@@ -675,8 +675,9 @@
     "country_code": "BR",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.sfp.sp.gov.br/sefaz/servicos/csirt",
+    "organization_url": "https://www.sfp.sp.gov.br/",
     "policy_url": "https://www.sfp.sp.gov.br/sefaz/servicos/csirt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@fazenda.sp.gov.br",
     "securitytxt_url": null,
@@ -700,7 +701,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "csirt@fazenda.sp.gov.br; email reply ≤2 workdays; permission-first channel"
   },
   {
@@ -709,9 +709,10 @@
     "country_code": "BR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.gov.br/ctir/pt-br/canais_atendimento/comunicacao-de-incidentes-de-rede/comunicacao-de-ocorrencia-de-incidentes-de-redes",
-    "policy_url": "https://www.gov.br/ctir/pt-br/canais_atendimento/comunicacao-de-incidentes-de-rede/comunicacao-de-ocorrencia-de-incidentes-de-redes",
-    "contact_url": null,
+    "organization_url": "https://www.gov.br/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.gov.br/ctir/pt-br/canais_atendimento/comunicacao-de-incidentes-de-rede/comunicacao-de-ocorrencia-de-incidentes-de-redes",
     "contact_email": "ctir@ctir.gov.br",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -734,7 +735,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; ctir@ctir.gov.br; report to the asset-owning ETIR first, CTIR as coordinator/fallback"
   },
   {
@@ -743,8 +743,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://cuponeria.com.br/",
+    "organization_url": "https://cuponeria.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@loyalme.com.br",
     "securitytxt_url": "https://cuponeria.com.br/.well-known/security.txt",
@@ -771,7 +772,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt to the Loyalme security team; no testing authorization stated."
   },
   {
@@ -780,8 +780,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://cvcrm.com.br/",
+    "organization_url": "https://cvcrm.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@cvcrm.com.br",
     "securitytxt_url": "https://cvcrm.com.br/.well-known/security.txt",
@@ -806,7 +807,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -815,8 +815,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://digitalatibaia.com.br/",
+    "organization_url": "https://digitalatibaia.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sandepro0@gmail.com",
     "securitytxt_url": "https://digitalatibaia.com.br/.well-known/security.txt",
@@ -842,7 +843,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -851,8 +851,9 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://portal.ufgd.edu.br/coordenadoria/coin/etir",
+    "organization_url": "https://ufgd.edu.br/",
     "policy_url": "https://portal.ufgd.edu.br/coordenadoria/coin/etir",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -876,7 +877,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "University incident team created by Resolution 12/2023. Its duties include \"tratamento de vulnerabilidades\". Internal and external agents can report through email, the page, phone (67) 3410-2505 or the COIN service desk. No VDP terms, safe harbor or recognition are published."
   },
   {
@@ -885,8 +885,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.fabapp.ai/pt",
+    "organization_url": "https://www.fabapp.ai/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@fabapp.com",
     "securitytxt_url": "https://www.fabapp.ai/.well-known/security.txt",
@@ -914,7 +915,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt asks anyone who found a vulnerability to report it by email before publishing; passive reporting channel, no testing authorization stated."
   },
   {
@@ -923,8 +923,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.freefiremania.com.br/",
+    "organization_url": "https://www.freefiremania.com.br/",
     "policy_url": "https://www.freefiremania.com.br/politica-de-privacidade.html",
+    "program_url": null,
     "contact_url": "https://www.freefiremania.com.br/contato.html",
     "contact_email": "admin@freefiremania.com.br",
     "securitytxt_url": "https://www.freefiremania.com.br/.well-known/security.txt",
@@ -949,7 +950,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Independent Brazilian Free Fire fan site, not operated by Garena. Its security.txt lists admin@freefiremania.com.br and a contact page; the linked policy is a privacy policy, so this is a reporting contact only with no testing authorization."
   },
   {
@@ -958,8 +958,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://fundacaodorina.org.br/",
+    "organization_url": "https://fundacaodorina.org.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "rtcosta7@msn.com",
     "securitytxt_url": "https://fundacaodorina.org.br/.well-known/security.txt",
@@ -984,7 +985,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -993,8 +993,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.geekhunter.com/pt",
+    "organization_url": "https://www.geekhunter.com/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@geekhunter.com",
     "securitytxt_url": "https://www.geekhunter.com.br/.well-known/security.txt",
@@ -1021,7 +1022,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt with PGP key and hall of fame acknowledgments listed; no testing authorization stated."
   },
   {
@@ -1030,8 +1030,9 @@
     "country_code": "BR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.gov.br/governodigital/pt-br/estrategia-de-governanca-digital/do-eletronico-ao-digital",
+    "organization_url": "https://www.gov.br/",
     "policy_url": null,
+    "program_url": "https://www.gov.br/governodigital/pt-br/estrategia-de-governanca-digital/do-eletronico-ao-digital",
     "contact_url": null,
     "contact_email": "cgplt.sgd@gestao.gov.br",
     "securitytxt_url": "https://governoeletronico.gov.br/.well-known/security.txt",
@@ -1060,7 +1061,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Shared Secretaria de Governo Digital security contact published in security.txt across the listed gov.br services; passive reporting channel, no testing authorization stated."
   },
   {
@@ -1069,8 +1069,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://grancursosonline.com.br/",
+    "organization_url": "https://www.grancursosonline.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@gran.com",
     "securitytxt_url": "https://grancursosonline.com.br/.well-known/security.txt",
@@ -1096,7 +1097,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists cybersecurity@gran.com for vulnerability reports. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
@@ -1105,8 +1105,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://granado.com.br/",
+    "organization_url": "https://www.granado.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "administrator@granado.com.br",
     "securitytxt_url": "https://granado.com.br/.well-known/security.txt",
@@ -1132,7 +1133,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -1141,8 +1141,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://guiadopc.com.br/",
+    "organization_url": "https://guiadopc.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@guiadopc.com.br",
     "securitytxt_url": "https://guiadopc.com.br/.well-known/security.txt",
@@ -1168,7 +1169,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists admin@guiadopc.com.br for vulnerability reports. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
@@ -1177,8 +1177,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://gupy.io/",
+    "organization_url": "https://gupy.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "securitymanager@gupy.com.br",
     "securitytxt_url": "https://gupy.io/.well-known/security.txt",
@@ -1206,7 +1207,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1215,8 +1215,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://hallbook.com.br/",
+    "organization_url": "https://hallbook.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "juniorhallak@gmail.com",
     "securitytxt_url": "https://hallbook.com.br/.well-known/security.txt",
@@ -1242,7 +1243,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists juniorhallak@gmail.com for vulnerability reports. The file also links an acknowledgments page and an encryption key, and its expiry date of 2026-12-05 has passed. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
@@ -1251,8 +1251,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://hilab.com.br/",
+    "organization_url": "https://hilab.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@hilab.com.br",
     "securitytxt_url": "https://hilab.com.br/.well-known/security.txt",
@@ -1278,7 +1279,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists cybersecurity@hilab.com.br for vulnerability reports. The file links a PGP key, and its expiry date of 2025-07-07 has passed. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
@@ -1287,8 +1287,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://hubsoft.io/",
+    "organization_url": "https://hubsoft.io/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@hubsoft.com.br",
     "securitytxt_url": "https://hubsoft.io/.well-known/security.txt",
@@ -1316,7 +1317,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists security@hubsoft.com.br for vulnerability reports. The linked policy is a privacy policy, not a disclosure policy. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
@@ -1325,8 +1325,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://idinheiro.com.br/",
+    "organization_url": "https://idinheiro.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "time@idinheiro.com.br",
     "securitytxt_url": "https://www.idinheiro.com.br/.well-known/security.txt",
@@ -1352,7 +1353,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists time@idinheiro.com.br for vulnerability reports. A second contact, contato@idinheiro.com.br, is also listed, and the linked policy is a privacy policy. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
@@ -1361,9 +1361,10 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://ifap.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/",
-    "policy_url": "https://ifap.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/",
-    "contact_url": null,
+    "organization_url": "https://ifap.edu.br/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://ifap.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -1386,7 +1387,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "permission first"
   },
   {
@@ -1395,9 +1395,10 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://portal.ifrn.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/",
-    "policy_url": "https://portal.ifrn.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/",
-    "contact_url": null,
+    "organization_url": "https://ifrn.edu.br/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://portal.ifrn.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -1420,7 +1421,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "permission first"
   },
   {
@@ -1429,8 +1429,9 @@
     "country_code": "BR",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://igesdf.org.br/",
+    "organization_url": "https://igesdf.org.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@igesdf.org.br",
     "securitytxt_url": "https://igesdf.org.br/.well-known/security.txt",
@@ -1455,7 +1456,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists abuse@igesdf.org.br for vulnerability reports. The signed file expiry date of 2025-08-05 has passed. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
@@ -1464,8 +1464,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://iob.com.br/",
+    "organization_url": "https://iob.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "privacidade@iob.com.br",
     "securitytxt_url": "https://iob.com.br/.well-known/security.txt",
@@ -1491,7 +1492,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists privacidade@iob.com.br for vulnerability reports. The listed contact is the privacy team and the linked policy is a privacy notice. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
@@ -1500,8 +1500,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.itaipuparquetec.org.br/",
+    "organization_url": "https://www.itaipuparquetec.org.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "segurancadainformacao@itaipuparquetec.org.br",
     "securitytxt_url": "https://itaipuparquetec.org.br/.well-known/security.txt",
@@ -1526,7 +1527,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists segurancadainformacao@itaipuparquetec.org.br for vulnerability reports. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
@@ -1535,8 +1535,9 @@
     "country_code": "BR",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": null,
+    "organization_url": "https://www.itanhaem.sp.gov.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tecnologia@itanhaem.sp.gov.br",
     "securitytxt_url": null,
@@ -1558,7 +1559,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; tecnologia@itanhaem.sp.gov.br, municipal-level find"
   },
   {
@@ -1567,8 +1567,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://averdade.org.br/",
+    "organization_url": "https://averdade.org.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://averdade.org.br/contato/",
     "contact_email": null,
     "securitytxt_url": "https://averdade.org.br/.well-known/security.txt",
@@ -1594,7 +1595,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Contact page published in security.txt. No testing authorization is stated."
   },
   {
@@ -1603,8 +1603,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://jusbrasil.com.br/",
+    "organization_url": "https://www.jusbrasil.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@jusbrasil.com.br",
     "securitytxt_url": "https://www.jusbrasil.com.br/.well-known/security.txt",
@@ -1630,7 +1631,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt, read via Firecrawl after the direct fetch was blocked. No testing authorization is stated."
   },
   {
@@ -1639,8 +1639,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://kiwify.com.br/",
+    "organization_url": "https://kiwify.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@kiwify.com.br",
     "securitytxt_url": "https://kiwify.com.br/.well-known/security.txt",
@@ -1665,7 +1666,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists security@kiwify.com.br for vulnerability reports. The linked policy is a privacy policy, not a disclosure policy. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
@@ -1674,8 +1674,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.lexxen.com/pt-br/security",
+    "organization_url": "https://www.lexxen.com/",
     "policy_url": "https://www.lexxen.com/pt-br/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -1700,7 +1701,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": true,
     "notes": "Lexxen security policy offering explicit safe harbor."
   },
   {
@@ -1709,8 +1709,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://loft.com.br/",
+    "organization_url": "https://loft.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@loft.com.br",
     "securitytxt_url": "https://loft.com.br/.well-known/security.txt",
@@ -1736,7 +1737,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt directs reports of flaws in Loft systems to the security contact and separates fraud and privacy reports. No testing authorization is stated."
   },
   {
@@ -1745,9 +1745,10 @@
     "country_code": "BR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.gov.br/agricultura/pt-br/acesso-a-informacao/tecnologia-da-informacao/seguranca-da-informacao/relatar-incidentes",
-    "policy_url": "https://www.gov.br/agricultura/pt-br/acesso-a-informacao/tecnologia-da-informacao/seguranca-da-informacao/relatar-incidentes",
-    "contact_url": null,
+    "organization_url": "https://www.gov.br/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.gov.br/agricultura/pt-br/acesso-a-informacao/tecnologia-da-informacao/seguranca-da-informacao/relatar-incidentes",
     "contact_email": "etir@agro.gov.br",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -1773,7 +1774,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; etir@agro.gov.br, structured email report format"
   },
   {
@@ -1782,8 +1782,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://maringapost.com.br/",
+    "organization_url": "https://maringapost.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "comercial@maringapost.com.br",
     "securitytxt_url": "https://maringapost.com.br/.well-known/security.txt",
@@ -1808,7 +1809,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists comercial@maringapost.com.br for vulnerability reports. A second contact, editorchefe@maringapost.com.br, is also listed; both are general newsroom contacts. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
@@ -1817,8 +1817,9 @@
     "country_code": "BR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.marinha.mil.br/",
+    "organization_url": "https://www.marinha.mil.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@marinha.mil.br",
     "securitytxt_url": "https://marinha.mil.br/.well-known/security.txt",
@@ -1846,7 +1847,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists abuse@marinha.mil.br for vulnerability reports. The file links a CTIR public key for encrypted reports. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
@@ -1855,8 +1855,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.meutimao.com.br/",
+    "organization_url": "https://www.meutimao.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.meutimao.com.br/contato",
     "contact_email": "contato@meutimao.com.br",
     "securitytxt_url": "https://www.meutimao.com.br/.well-known/security.txt",
@@ -1882,7 +1883,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists contato@meutimao.com.br for vulnerability reports. A contact page is also listed, and the linked policy is a privacy policy. No testing authorization is stated, so treat this as a passive reporting channel only."
   },
   {
@@ -1891,9 +1891,10 @@
     "country_code": "BR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.gov.br/mdr/pt-br/canais_atendimento/seguranca-da-informacao/etir-incidente-cibernetico",
-    "policy_url": "https://www.gov.br/mdr/pt-br/canais_atendimento/seguranca-da-informacao/etir-incidente-cibernetico",
-    "contact_url": null,
+    "organization_url": "https://www.gov.br/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.gov.br/mdr/pt-br/canais_atendimento/seguranca-da-informacao/etir-incidente-cibernetico",
     "contact_email": "etir@mdr.gov.br",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -1916,7 +1917,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; etir@mdr.gov.br + PGP"
   },
   {
@@ -1925,8 +1925,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://mst.org.br/",
+    "organization_url": "https://mst.org.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@mst.org.br",
     "securitytxt_url": "https://mst.org.br/.well-known/security.txt",
@@ -1951,7 +1952,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists security@mst.org.br for vulnerability reports. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1960,8 +1960,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://natalluzdegramado.com.br/",
+    "organization_url": "https://natalluzdegramado.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sac@natalluzdegramado.com.br",
     "securitytxt_url": "https://natalluzdegramado.com.br/.well-known/security.txt",
@@ -1987,7 +1988,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists sac@natalluzdegramado.com.br as the contact. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -1996,8 +1996,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://neon.com.br/",
+    "organization_url": "https://neon.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@neon.com.br",
     "securitytxt_url": "https://neon.com.br/.well-known/security.txt",
@@ -2023,7 +2024,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; its expiry date of 2026-01-01 has passed. No testing authorization is stated."
   },
   {
@@ -2032,8 +2032,9 @@
     "country_code": "BR",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://network.education/seguranca",
+    "organization_url": "https://network.education/",
     "policy_url": "https://network.education/seguranca",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -2057,7 +2058,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "recognition promised; ack ≤5 workdays; verify security.txt live"
   },
   {
@@ -2066,8 +2066,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://noticiasautomotivas.com.br/",
+    "organization_url": "https://www.noticiasautomotivas.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contato@noticiasautomotivas.com.br",
     "securitytxt_url": "https://noticiasautomotivas.com.br/.well-known/security.txt",
@@ -2092,7 +2093,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists contato@noticiasautomotivas.com.br as the contact. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2101,8 +2101,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://novatec.com.br/",
+    "organization_url": "https://novatec.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "webmaster@novatec.com.br",
     "securitytxt_url": "https://novatec.com.br/.well-known/security.txt",
@@ -2128,7 +2129,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists webmaster@novatec.com.br as the contact. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2136,8 +2136,10 @@
     "name": "Nubank",
     "country_code": "BR",
     "category": "company",
-    "official_url": "https://nubank.com.br/",
+    "program_type": "passive",
+    "organization_url": "https://nubank.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@nubank.com.br",
     "securitytxt_url": "https://nubank.com.br/.well-known/security.txt",
@@ -2163,9 +2165,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Nubank publishes a PGP-signed security.txt on its own domain with security@nubank.com.br as the contact; the same file points to a Bugcrowd-hosted VDP mailbox and bug bounty. The self-hosted file contains no safe-harbor text.",
-    "program_type": "passive"
+    "notes": "Nubank publishes a PGP-signed security.txt on its own domain with security@nubank.com.br as the contact; the same file points to a Bugcrowd-hosted VDP mailbox and bug bounty. The self-hosted file contains no safe-harbor text."
   },
   {
     "id": "br-nuuvem",
@@ -2173,8 +2173,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.nuuvem.com/us-en/security",
+    "organization_url": "https://www.nuuvem.com/",
     "policy_url": "https://www.nuuvem.com/us-en/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@nuuvem.com",
     "securitytxt_url": null,
@@ -2206,7 +2207,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Published payouts up to USD 5,000. Policy page returned bot protection during checks; verify current rules on the official page."
   },
   {
@@ -2215,8 +2215,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://nuvemshop.com.br/",
+    "organization_url": "https://www.nuvemshop.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security.report@tiendanube.com",
     "securitytxt_url": "https://nuvemshop.com.br/.well-known/security.txt",
@@ -2244,7 +2245,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Operator security.txt lists security.report@tiendanube.com; the same file is served on client store domains grouped here. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2253,8 +2253,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.omelhordopari.com.br/",
+    "organization_url": "https://www.omelhordopari.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "woedelstein@gmail.com",
     "securitytxt_url": "https://omelhordopari.com.br/.well-known/security.txt",
@@ -2279,7 +2280,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists woedelstein@gmail.com as the contact. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2288,8 +2288,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://oabsp.org.br/",
+    "organization_url": "https://oabsp.org.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://srs.s4e.io/oabsp.org.br/report",
     "contact_email": null,
     "securitytxt_url": "https://oabsp.org.br/security.txt",
@@ -2314,7 +2315,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt points to a dedicated vulnerability disclosure report form with an acknowledgments page. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2323,8 +2323,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://planton.eco.br/es/seguridad",
+    "organization_url": "https://planton.eco.br/",
     "policy_url": "https://planton.eco.br/es/seguridad",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -2349,7 +2350,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no HoF promised; request written credit / agreed publication date; ack ≤1 workday, English reports accepted; multi-tenant emissions-inventory SaaS"
   },
   {
@@ -2358,8 +2358,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://premierpet.com.br/",
+    "organization_url": "https://premierpet.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://prmr.pet/fale-conosco",
     "contact_email": "security@premierpet.com.br",
     "securitytxt_url": "https://premierpet.com.br/.well-known/security.txt",
@@ -2385,7 +2386,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists security@premierpet.com.br and a contact page; the linked policy is a privacy page. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2394,8 +2394,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://primeirahora.com.br/",
+    "organization_url": "https://primeirahora.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contato@primeirahora.com.br",
     "securitytxt_url": "https://primeirahora.com.br/.well-known/security.txt",
@@ -2420,7 +2421,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists contato@primeirahora.com.br as the contact. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2429,8 +2429,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.printi.com.br/",
+    "organization_url": "https://www.printi.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "printi-bugbounty@cimpress.com",
     "securitytxt_url": "https://www.printi.com.br/.well-known/security.txt",
@@ -2456,7 +2457,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt invites reporting a security issue to printi-bugbounty@cimpress.com; the linked policy is a privacy policy. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2465,9 +2465,10 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.prefeitura.poa.br/procempa/lgpd-e-seguranca-da-informacao",
-    "policy_url": "https://www.prefeitura.poa.br/procempa/lgpd-e-seguranca-da-informacao",
-    "contact_url": null,
+    "organization_url": "https://www.prefeitura.poa.br/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.prefeitura.poa.br/procempa/lgpd-e-seguranca-da-informacao",
     "contact_email": "seguranca@procempa.com.br",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -2490,7 +2491,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "seguranca@procempa.com.br; permission-first channel"
   },
   {
@@ -2499,9 +2499,10 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://prodam.am.gov.br/fale-conosco/comunicacao-de-incidentes-de-rede/",
-    "policy_url": "https://prodam.am.gov.br/fale-conosco/comunicacao-de-incidentes-de-rede/",
-    "contact_url": null,
+    "organization_url": "https://prodam.am.gov.br/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://prodam.am.gov.br/fale-conosco/comunicacao-de-incidentes-de-rede/",
     "contact_email": "abuse@prodam.am.gov.br",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -2524,7 +2525,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "abuse@prodam.am.gov.br; permission-first channel"
   },
   {
@@ -2533,8 +2533,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.profixdigital.com.br/",
+    "organization_url": "https://www.profixdigital.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contato@gsmti.com.br",
     "securitytxt_url": "https://profixdigital.com.br/.well-known/security.txt",
@@ -2559,7 +2560,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt designates contato@gsmti.com.br, an external IT support contact. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2568,8 +2568,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://psol50.org.br/",
+    "organization_url": "https://psol50.org.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "suporte@leverage.inf.br",
     "securitytxt_url": "https://psol50.org.br/.well-known/security.txt",
@@ -2595,7 +2596,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt designates suporte@leverage.inf.br, an external IT support contact. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2604,8 +2604,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://reclameaqui.com.br/.well-known/security.txt",
-    "policy_url": "https://reclameaqui.com.br/.well-known/security.txt",
+    "organization_url": "https://www.reclameaqui.com.br/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@reclameaqui.com.br",
     "securitytxt_url": "https://reclameaqui.com.br/.well-known/security.txt",
@@ -2631,7 +2632,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Check the official policy for current scope and rules."
   },
   {
@@ -2640,8 +2640,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://registro.br/",
+    "organization_url": "https://registro.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@registro.br",
     "securitytxt_url": "https://registro.br/.well-known/security.txt",
@@ -2667,7 +2668,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Signed security.txt lists security@registro.br for reporting vulnerabilities, with a PGP key. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2676,8 +2676,9 @@
     "country_code": "BR",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://anna-ia.santanadeparnaiba.sp.gov.br/seguranca-informacao",
+    "organization_url": null,
     "policy_url": "https://anna-ia.santanadeparnaiba.sp.gov.br/seguranca-informacao",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -2701,7 +2702,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Municipal AI assistant. The security page (v1.1, June/July 2026) states that responsible disclosure reports are welcome through the institutional channels of the Municipal Secretariat of Digital Services / AI Department, and that good-faith vulnerability reporters face no retaliation. No dedicated security email, scope, SLA or formal legal authorization is published. Municipal target with a rare written no-retaliation statement."
   },
   {
@@ -2710,8 +2710,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://sentinelhub.com.br/pt-br/divulgacao-responsavel",
+    "organization_url": "https://sentinelhub.com.br/",
     "policy_url": "https://sentinelhub.com.br/pt-br/divulgacao-responsavel",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -2735,7 +2736,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "discretionary public recognition; confirm SLA details directly on the live policy page"
   },
   {
@@ -2744,8 +2744,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://seoservices.com.br/",
+    "organization_url": "https://seoservices.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@seoservices.com.br",
     "securitytxt_url": "https://seoservices.com.br/.well-known/security.txt",
@@ -2771,7 +2772,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists security@seoservices.com.br as the contact. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2780,8 +2780,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.sescpr.com.br/",
+    "organization_url": "https://www.sescpr.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.sescpr.com.br/fale-conosco",
     "contact_email": null,
     "securitytxt_url": "https://sescpr.com.br/.well-known/security.txt",
@@ -2807,7 +2808,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists a contact form and phone number; the linked policy is a privacy policy. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2816,8 +2816,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://fiepr.org.br/",
+    "organization_url": "https://fiepr.org.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "ti.arquitetura@sistemafiep.org.br",
     "securitytxt_url": "https://fiepr.org.br/.well-known/security.txt",
@@ -2844,7 +2845,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Shared Sistema Fiep security contact published in security.txt across the listed domains; passive reporting channel, no testing authorization stated."
   },
   {
@@ -2853,8 +2853,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.softplan.com.br/",
+    "organization_url": "https://www.softplan.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.softplan.com.br/compliance/",
     "contact_email": "security@softplan.com.br",
     "securitytxt_url": "https://www.softplan.com.br/.well-known/security.txt",
@@ -2881,7 +2882,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt explicitly states there is no bug bounty program. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2890,8 +2890,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://tche.br/",
+    "organization_url": "https://tche.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "suporte@tche.br",
     "securitytxt_url": "https://tche.br/.well-known/security.txt",
@@ -2917,7 +2918,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; its expiry date of 2026-05-18 has passed. No testing authorization is stated."
   },
   {
@@ -2926,8 +2926,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://tecnofit.com.br/",
-    "policy_url": "https://tecnofit.com.br/.well-known/security.txt",
+    "organization_url": "https://www.tecnofit.com.br/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@tecnofit.com.br",
     "securitytxt_url": "https://tecnofit.com.br/.well-known/security.txt",
@@ -2953,7 +2954,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt titled Security Vulnerability Disclosure welcomes good-faith reports and sets testing limits, including not accessing third-party data or degrading the service. No safe harbor promise is stated."
   },
   {
@@ -2962,8 +2962,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://tesourodireto.com.br/",
+    "organization_url": "https://www.tesourodireto.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incidente.seguranca@b3.com.br",
     "securitytxt_url": "https://tesourodireto.com.br/.well-known/security.txt",
@@ -2988,7 +2989,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists the B3 security incident contact. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2997,8 +2997,9 @@
     "country_code": "BR",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.tjdft.jus.br/.well-known/security.txt",
-    "policy_url": "https://www.tjdft.jus.br/.well-known/security.txt",
+    "organization_url": "https://www.tjdft.jus.br/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@tjdft.jus.br",
     "securitytxt_url": "https://www.tjdft.jus.br/.well-known/security.txt",
@@ -3024,7 +3025,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; csirt@tjdft.jus.br, federal judiciary security.txt cluster; read the live security.txt before use"
   },
   {
@@ -3033,9 +3033,10 @@
     "country_code": "BR",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao",
-    "policy_url": "https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao",
-    "contact_url": null,
+    "organization_url": "https://www.tjgo.jus.br/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.tjgo.jus.br/index.php/organizacao/seguranca-da-informacao/nucleo-de-seguranca-da-informacao",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -3058,7 +3059,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; state judiciary security.txt/ETIR; verify public ETIR email directly on the live page"
   },
   {
@@ -3067,8 +3067,9 @@
     "country_code": "BR",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.tjrj.jus.br/web/guest/noticias/noticia/-/visualizar-conteudo/10136/401967506",
+    "organization_url": "https://www.tjrj.jus.br/",
     "policy_url": "https://www.tjrj.jus.br/web/guest/noticias/noticia/-/visualizar-conteudo/10136/401967506",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "deseg.atendimento@tjrj.jus.br",
     "securitytxt_url": null,
@@ -3092,7 +3093,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "deseg.atendimento@tjrj.jus.br; weakest, internally oriented; permission-first channel"
   },
   {
@@ -3101,8 +3101,9 @@
     "country_code": "BR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": null,
+    "organization_url": "https://trf1.jus.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "clri@trf1.jus.br",
     "securitytxt_url": null,
@@ -3124,7 +3125,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; clri@trf1.jus.br"
   },
   {
@@ -3133,9 +3133,10 @@
     "country_code": "BR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.trf3.jus.br/seti/seguranca-da-informacao/comissao-local-de-resposta-a-incidentes-clri-trf3/",
-    "policy_url": "https://www.trf3.jus.br/seti/seguranca-da-informacao/comissao-local-de-resposta-a-incidentes-clri-trf3/",
-    "contact_url": null,
+    "organization_url": "https://www.trf3.jus.br/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.trf3.jus.br/seti/seguranca-da-informacao/comissao-local-de-resposta-a-incidentes-clri-trf3/",
     "contact_email": "security@trf3.jus.br",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -3158,7 +3159,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; security@trf3.jus.br, CERT.br-registered"
   },
   {
@@ -3167,8 +3167,9 @@
     "country_code": "BR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://trt16.jus.br/ouvidoria/carta-de-servico-ao-cidadao/item/12744",
+    "organization_url": "https://trt16.jus.br/",
     "policy_url": "https://trt16.jus.br/ouvidoria/carta-de-servico-ao-cidadao/item/12744",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sic@trt16.jus.br",
     "securitytxt_url": null,
@@ -3192,7 +3193,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; sic@trt16.jus.br"
   },
   {
@@ -3201,8 +3201,9 @@
     "country_code": "BR",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": null,
+    "organization_url": "https://www.tst.jus.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "nssc@tst.jus.br",
     "securitytxt_url": null,
@@ -3224,7 +3225,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; nssc@tst.jus.br"
   },
   {
@@ -3233,8 +3233,9 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.ucs.br/site",
+    "organization_url": "https://www.ucs.br/",
     "policy_url": null,
+    "program_url": "https://www.ucs.br/site",
     "contact_url": null,
     "contact_email": "security@ucs.br",
     "securitytxt_url": "https://www.ucs.br/.well-known/security.txt",
@@ -3260,7 +3261,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "University security.txt lists a security contact email. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -3269,9 +3269,10 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/orgaos-suplementares/dti/seguranca-da-informacao/equipe-de-prevencao-tratamento-e-resposta-a-incidentes-ciberneticos-etir/",
-    "policy_url": "https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/orgaos-suplementares/dti/seguranca-da-informacao/equipe-de-prevencao-tratamento-e-resposta-a-incidentes-ciberneticos-etir/",
-    "contact_url": null,
+    "organization_url": "https://www.ufca.edu.br/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/orgaos-suplementares/dti/seguranca-da-informacao/equipe-de-prevencao-tratamento-e-resposta-a-incidentes-ciberneticos-etir/",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -3294,7 +3295,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "UFCA ETIR incident response page supporting passive reporting without testing permission or safe harbor."
   },
   {
@@ -3303,8 +3303,9 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://protic.ufg.br/p/etir",
+    "organization_url": "https://ufg.br/",
     "policy_url": "https://protic.ufg.br/p/etir",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -3328,7 +3329,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "ETIR channel; permission first"
   },
   {
@@ -3336,8 +3336,10 @@
     "name": "ETIR-UFMG (Universidade Federal de Minas Gerais)",
     "country_code": "BR",
     "category": "university",
-    "official_url": "https://www.ufmg.br/dti/servicos/incidente-de-seguranca-tratamento-e-mitigacao/",
+    "program_type": "passive",
+    "organization_url": "https://www.ufmg.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.ufmg.br/dti/servicos/incidente-de-seguranca-tratamento-e-mitigacao/",
     "contact_email": "etir@ufmg.br",
     "securitytxt_url": null,
@@ -3361,9 +3363,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "ETIR-UFMG is the university's cyber incident prevention, treatment and response team. Security incidents on the UFMG network are reported by email to etir@ufmg.br; the service runs on business days from 8:00 to 18:00 with a response deadline of two business days.",
-    "program_type": "passive"
+    "notes": "ETIR-UFMG is the university's cyber incident prevention, treatment and response team. Security incidents on the UFMG network are reported by email to etir@ufmg.br; the service runs on business days from 8:00 to 18:00 with a response deadline of two business days."
   },
   {
     "id": "br-ufms",
@@ -3371,8 +3371,9 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.ufms.br/",
+    "organization_url": "https://www.ufms.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "etir@ufms.br",
     "securitytxt_url": "https://ufms.br/.well-known/security.txt",
@@ -3399,7 +3400,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Signed security.txt lists the university incident response team. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -3408,8 +3408,9 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://ufob.edu.br",
-    "policy_url": "https://ufob.edu.br",
+    "organization_url": "https://www.ufob.edu.br/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -3433,7 +3434,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "UFOB institutional portal with passive reporting channel and no safe harbor or recognition policy."
   },
   {
@@ -3442,9 +3442,10 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.ufrgs.br/tri/reportar-incidente/",
-    "policy_url": "https://www.ufrgs.br/tri/reportar-incidente/",
-    "contact_url": null,
+    "organization_url": "https://www.ufrgs.br/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.ufrgs.br/tri/reportar-incidente/",
     "contact_email": "tri@ufrgs.br",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -3467,7 +3468,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. no recognition promised; passive-findings channel; incident-notification service explicitly open to the general public; tri@ufrgs.br"
   },
   {
@@ -3475,8 +3475,10 @@
     "name": "UFRJ SegTIC / TROTI (Universidade Federal do Rio de Janeiro)",
     "country_code": "BR",
     "category": "university",
-    "official_url": "https://seguranca.tic.ufrj.br/denuncie-um-incidente/",
+    "program_type": "passive",
+    "organization_url": "https://seguranca.tic.ufrj.br/",
     "policy_url": null,
+    "program_url": "https://seguranca.tic.ufrj.br/denuncie-um-incidente/",
     "contact_url": "https://www.seguranca.tic.ufrj.br/formulario-para-denuncia-de-incidentes-de-seguranca-da-informacao/",
     "contact_email": "incidentes@tic.ufrj.br",
     "securitytxt_url": null,
@@ -3501,9 +3503,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "UFRJ's DivSEG/TROTI incident response team accepts information security incident reports through an online form or by email to incidentes@tic.ufrj.br. The university service catalog says the service is open to any citizen, can be anonymous through the form, and has a 7-business-day deadline.",
-    "program_type": "passive"
+    "notes": "UFRJ's DivSEG/TROTI incident response team accepts information security incident reports through an online form or by email to incidentes@tic.ufrj.br. The university service catalog says the service is open to any citizen, can be anonymous through the form, and has a 7-business-day deadline."
   },
   {
     "id": "br-ufscar-security-txt-universidade-federal-de-s-o-carlos",
@@ -3511,8 +3511,9 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.ufscar.br/.well-known/security.txt",
-    "policy_url": "https://www.ufscar.br/.well-known/security.txt",
+    "organization_url": "https://www.ufscar.br/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://www.ufscar.br/.well-known/security.txt",
@@ -3537,7 +3538,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "RFC 9116 file on the university's own domain, signed with PGP and valid until 2027-06-26. Policy points to https://www.sin.ufscar.br/governanca/politicas-e-normas; PGP key at https://www.sin.ufscar.br/chave-pgp.asc. No safe harbor, reward or recognition is stated in the file."
   },
   {
@@ -3546,8 +3546,9 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://etir.unb.br/quem-somos/",
+    "organization_url": "https://etir.unb.br/",
     "policy_url": "https://etir.unb.br/quem-somos/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -3571,7 +3572,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "ETIR central contact; permission first"
   },
   {
@@ -3580,8 +3580,9 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://unesp.br/",
+    "organization_url": "https://unesp.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@unesp.br",
     "securitytxt_url": "https://www2.unesp.br/.well-known/security.txt",
@@ -3608,7 +3609,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact published in security.txt; its expiry date of 2026-09-01 has passed. No testing authorization is stated."
   },
   {
@@ -3616,8 +3616,10 @@
     "name": "CSIRT Unicamp (Universidade Estadual de Campinas)",
     "country_code": "BR",
     "category": "university",
-    "official_url": "https://www.security.unicamp.br/contato/",
+    "program_type": "passive",
+    "organization_url": "https://www.unicamp.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.security.unicamp.br/contato/",
     "contact_email": "security@unicamp.br",
     "securitytxt_url": null,
@@ -3641,9 +3643,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "CSIRT Unicamp handles security incidents on the university network. Reports go by email to security@unicamp.br or abuse@unicamp.br, by phone (19) 3521-2289 or 3521-2290, or through the PGP key published on the contact page. The incident service is open to the internal and external community on business days.",
-    "program_type": "passive"
+    "notes": "CSIRT Unicamp handles security incidents on the university network. Reports go by email to security@unicamp.br or abuse@unicamp.br, by phone (19) 3521-2289 or 3521-2290, or through the PGP key published on the contact page. The incident service is open to the internal and external community on business days."
   },
   {
     "id": "br-unifal-mg",
@@ -3651,8 +3651,9 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.unifal-mg.edu.br/portal/index/",
+    "organization_url": "https://www.unifal-mg.edu.br/",
     "policy_url": null,
+    "program_url": "https://www.unifal-mg.edu.br/portal/index/",
     "contact_url": null,
     "contact_email": "etir@unifal-mg.edu.br",
     "securitytxt_url": "https://unifal-mg.edu.br/.well-known/security.txt",
@@ -3679,7 +3680,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Signed security.txt lists the university incident response team. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -3688,9 +3688,10 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://unifor.br/documents/d/guest/formulario-comunicacao-incidente-de-seguranca-e-de-dados-pessoais-unifor",
-    "policy_url": "https://unifor.br/documents/d/guest/formulario-comunicacao-incidente-de-seguranca-e-de-dados-pessoais-unifor",
-    "contact_url": null,
+    "organization_url": "https://unifor.br/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://unifor.br/documents/d/guest/formulario-comunicacao-incidente-de-seguranca-e-de-dados-pessoais-unifor",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -3713,7 +3714,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. no recognition promised; passive-findings channel; security/data incident form open to anyone"
   },
   {
@@ -3722,8 +3722,9 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://unochapeco.edu.br/",
+    "organization_url": "https://uno.edu.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "soc@unochapeco.edu.br",
     "securitytxt_url": "https://uno.edu.br/security.txt",
@@ -3750,7 +3751,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists the university security operations contact. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -3759,8 +3759,9 @@
     "country_code": "BR",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://CERT.br/csirts/brazil/",
+    "organization_url": "https://cert.br/",
     "policy_url": "https://CERT.br/csirts/brazil/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@usp.br",
     "securitytxt_url": null,
@@ -3784,7 +3785,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; security@usp.br per CERT.br directory; verify the university's own page live before reporting"
   },
   {
@@ -3793,8 +3793,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://viva.com.br/",
+    "organization_url": "https://viva.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@mercantil.com.br",
     "securitytxt_url": "https://viva.com.br/.well-known/security.txt",
@@ -3821,7 +3822,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Security.txt lists the Banco Mercantil operator security contact. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -3829,8 +3829,10 @@
     "name": "CSIRT Vivo (Telefônica Brasil)",
     "country_code": "BR",
     "category": "company",
-    "official_url": "https://www.telefonica.com.br/a-telefonica/centro-de-privacidade/seguranca",
+    "program_type": "passive",
+    "organization_url": "https://www.telefonica.com.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.telefonica.com.br/a-telefonica/centro-de-privacidade/seguranca",
     "contact_email": "csirt.br@telefonica.com",
     "securitytxt_url": null,
@@ -3855,9 +3857,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Telefônica Brasil (Vivo) publishes csirt.br@telefonica.com for vulnerability or threat reports affecting Vivo infrastructure. The CSIRT Telefônica/Vivo team is also listed in the CERT.br Brazilian CSIRT registry, with abuse.br@telefonica.com for 24x7 contact. The official page returned HTTP 403 to our fetcher, so safe-harbor status could not be verified.",
-    "program_type": "passive"
+    "notes": "Telefônica Brasil (Vivo) publishes csirt.br@telefonica.com for vulnerability or threat reports affecting Vivo infrastructure. The CSIRT Telefônica/Vivo team is also listed in the CERT.br Brazilian CSIRT registry, with abuse.br@telefonica.com for 24x7 contact. The official page returned HTTP 403 to our fetcher, so safe-harbor status could not be verified."
   },
   {
     "id": "br-vtex",
@@ -3865,8 +3865,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.vtex.com/.well-known/security-disclosure-policy.txt",
+    "organization_url": "https://www.vtex.com/",
     "policy_url": "https://www.vtex.com/.well-known/security-disclosure-policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -3891,7 +3892,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "discretionary public recognition + CVE coordination; ⚠️ no active pentest permission; passive findings or ask first; manual validation of scanner findings required"
   },
   {
@@ -3900,8 +3900,9 @@
     "country_code": "BR",
     "category": "open_source",
     "program_type": "passive",
-    "official_url": "https://w3c.br/",
+    "organization_url": "https://w3c.br/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sec.devsys@nic.br",
     "securitytxt_url": "https://w3c.br/.well-known/security.txt",
@@ -3928,7 +3929,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Signed security.txt is the NIC.br operator template with a shared security contact. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -3937,8 +3937,9 @@
     "country_code": "BR",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.yampi.com.br/",
+    "organization_url": "https://www.yampi.com.br/",
     "policy_url": "https://yampi.com.br/.well-known/security.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@yampi.com.br",
     "securitytxt_url": "https://www.yampi.com.br/security.txt",
@@ -3964,7 +3965,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Disclosure policy in security.txt defines scope as Yampi subdomains and Yampi-owned services, with good-faith expectations and prohibitions including accessing customer data without explicit written permission. No safe harbor promise is stated."
   }
 ]

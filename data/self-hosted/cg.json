@@ -4,8 +4,10 @@
     "name": "ANSSI Congo (Agence Nationale de la Sécurité des Systèmes d'Information)",
     "country_code": "CG",
     "category": "national_government",
-    "official_url": "https://anssi.cg/",
+    "program_type": "passive",
+    "organization_url": "https://anssi.cg/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://anssi.cg/agence/contact",
     "contact_email": "contact@anssi.cg",
     "securitytxt_url": null,
@@ -29,9 +31,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "National cybersecurity authority of the Republic of Congo. Its official contact page accepts cybersecurity incident reports by email or phone; it publishes no safe harbor or reward terms.",
-    "program_type": "passive"
+    "notes": "National cybersecurity authority of the Republic of Congo. Its official contact page accepts cybersecurity incident reports by email or phone; it publishes no safe harbor or reward terms."
   },
   {
     "id": "cg-minist-re-du-d-veloppement-durable-security-txt-republic-of-congo",
@@ -39,8 +39,9 @@
     "country_code": "CG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://developpement-durable.gouv.cg/.well-known/security.txt",
-    "policy_url": "https://developpement-durable.gouv.cg/.well-known/security.txt",
+    "organization_url": "https://developpement-durable.gouv.cg/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://developpement-durable.gouv.cg/.well-known/security.txt",
@@ -64,7 +65,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; local contact, no policy; passive-findings channel"
   },
   {
@@ -73,8 +73,9 @@
     "country_code": "CG",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://pssn.cg/declaration",
+    "organization_url": null,
     "policy_url": "https://pssn.cg/declaration",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -98,7 +99,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "PSSN (Plateforme de Sensibilisation sur la Sécurité Numérique) is the national awareness/reporting platform; its footer names CIRAS (Centre d'Informatique et de Recherche de l'Armée et de la Sécurité, ciras.cg). The digital ministry describes a national SOC and CERT (numerique.gouv.cg), and ANSSI Congo (anssi.cg) is the national cybersecurity authority. The vulnerability form asks for reporter identity/contact and details, and promises confidentiality of identity and report. No scope, SLA, safe harbor or reward is published."
   }
 ]

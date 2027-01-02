@@ -5,8 +5,9 @@
     "country_code": "EC",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.investigacionsalud.gob.ec/socializacion-de-servicios/",
+    "organization_url": "https://www.investigacionsalud.gob.ec/",
     "policy_url": "https://www.investigacionsalud.gob.ec/socializacion-de-servicios/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; university-network CSIRT for member institutions; coordination referral only, with asset-owner permission"
   },
   {
@@ -38,8 +38,10 @@
     "name": "CERT Radical (Grupo Radical)",
     "country_code": "EC",
     "category": "company",
-    "official_url": "https://www.gruporadical.com/servicios/cert",
+    "program_type": "passive",
+    "organization_url": "https://www.gruporadical.com/",
     "policy_url": "https://www.gruporadical.com/RFC-2350-espanol.pdf",
+    "program_url": "https://www.gruporadical.com/servicios/cert",
     "contact_url": "https://www.gruporadical.com/reporte-incidentes",
     "contact_email": "info@gruporadical.com",
     "securitytxt_url": null,
@@ -66,9 +68,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Ecuadorian cybersecurity company headquartered in Quito. CERT Radical publishes an RFC 2350 policy, a PGP key and a public incident report form. Its community is described as commercial, public and private institutions, government agencies, critical infrastructure and SMEs, nationally and internationally. No testing authorization or reward is stated.",
-    "program_type": "passive"
+    "notes": "Ecuadorian cybersecurity company headquartered in Quito. CERT Radical publishes an RFC 2350 policy, a PGP key and a public incident report form. Its community is described as commercial, public and private institutions, government agencies, critical infrastructure and SMEs, nationally and internationally. No testing authorization or reward is stated."
   },
   {
     "id": "ec-ecucert",
@@ -76,8 +76,9 @@
     "country_code": "EC",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "http://www.ecucert.gob.ec/rfc2350/",
+    "organization_url": "https://www.ecucert.gob.ec/",
     "policy_url": "http://www.ecucert.gob.ec/rfc2350/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "incidente@ecucert.gob.ec",
     "securitytxt_url": null,
@@ -102,7 +103,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; passive-findings channel; incidente@ecucert.gob.ec; cybersecurity guidelines require explicit consent for testing; permission-first absolute"
   },
   {
@@ -111,8 +111,9 @@
     "country_code": "EC",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.miboleto.ec/uso-aceptable",
+    "organization_url": "https://www.miboleto.ec/",
     "policy_url": "https://www.miboleto.ec/uso-aceptable",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -136,7 +137,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; narrow conditional protection; permission-first; digital security guidelines require explicit consent for testing"
   },
   {
@@ -144,8 +144,10 @@
     "name": "Prendy (VENDLY S.A.S.)",
     "country_code": "EC",
     "category": "company",
-    "official_url": "https://prendy.ec/es/security",
+    "program_type": "active",
+    "organization_url": "https://prendy.ec/",
     "policy_url": "https://prendy.ec/es/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@prendy.ec",
     "securitytxt_url": "https://prendy.ec/.well-known/security.txt",
@@ -171,9 +173,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": true,
-    "notes": "Ecuadorian online fashion retailer operated by VENDLY S.A.S. Publishes a responsible disclosure program (scope: prendy.ec and subdomains, public /api/* endpoints, mobile apps) and an RFC 9116 security.txt. Contact is security@prendy.ec. No rewards or hall of fame, but an explicit no-legal-action commitment for researchers who follow the rules.",
-    "program_type": "active"
+    "notes": "Ecuadorian online fashion retailer operated by VENDLY S.A.S. Publishes a responsible disclosure program (scope: prendy.ec and subdomains, public /api/* endpoints, mobile apps) and an RFC 9116 security.txt. Contact is security@prendy.ec. No rewards or hall of fame, but an explicit no-legal-action commitment for researchers who follow the rules."
   },
   {
     "id": "ec-uta",
@@ -181,9 +181,10 @@
     "country_code": "EC",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://uta.edu.ec/seguridad-de-la-informacion/",
-    "policy_url": "https://uta.edu.ec/seguridad-de-la-informacion/",
-    "contact_url": null,
+    "organization_url": "https://uta.edu.ec/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://uta.edu.ec/seguridad-de-la-informacion/",
     "contact_email": null,
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -206,7 +207,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "⚠️ digital security guidelines require explicit consent; ask first"
   },
   {
@@ -215,8 +215,9 @@
     "country_code": "EC",
     "category": "subnational_government",
     "program_type": "active",
-    "official_url": "https://csirt.utpl.edu.ec/vulnerabilidades",
+    "organization_url": "https://csirt.utpl.edu.ec/",
     "policy_url": "https://csirt.utpl.edu.ec/vulnerabilidades",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -240,7 +241,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "UTPL CSIRT vulnerability disclosure page requiring prior authorization for active testing."
   }
 ]

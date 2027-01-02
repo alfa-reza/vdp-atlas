@@ -35,8 +35,9 @@ class TestRenderPanels(unittest.TestCase):
             "country_code": "ID",
             "category": "company",
             "program_type": "active",
-            "official_url": "https://example.id/security",
+            "organization_url": "https://example.id/",
             "policy_url": "https://example.id/security/",
+            "program_url": "https://example.id/security",
             "contact_url": "https://example.id/contact",
             "contact_email": "security@example.id",
             "securitytxt_url": "https://example.id/.well-known/security.txt",
@@ -51,7 +52,6 @@ class TestRenderPanels(unittest.TestCase):
             "reward_details": {"en": "Up to $500", "id": "Hingga $500"},
             "recognition": ["hall_of_fame", "certificate"],
             "restriction": {"type": "other", "en": "NDA required", "id": "Wajib NDA"},
-            "featured_beginner": False,
             "source": "vdp-atlas",
             "notes": {"en": "Response in 5 days.", "id": "Respons dalam 5 hari."},
         }
@@ -62,13 +62,15 @@ class TestRenderPanels(unittest.TestCase):
         self._assert_panel_structure(id_)
         self.assertEqual(_body_bullet_count(en), _body_bullet_count(id_))
 
-        # Identical official_url and policy_url remain separate rows.
-        self.assertIn("- Official URL: https://example.id/security\n", en)
+        # All explicit URL roles are preserved, including policy/contact overlap.
+        self.assertIn("- Organization homepage: https://example.id/\n", en)
+        self.assertIn("- Program: https://example.id/security\n", en)
         self.assertIn("- Policy: https://example.id/security/\n", en)
-        self.assertNotIn("Official URL / Policy", en)
-        self.assertIn("- URL resmi: https://example.id/security\n", id_)
+        self.assertIn("- Situs organisasi: https://example.id/\n", id_)
+        self.assertIn("- Program: https://example.id/security\n", id_)
         self.assertIn("- Kebijakan: https://example.id/security/\n", id_)
-        self.assertNotIn("URL resmi / Kebijakan", id_)
+        self.assertLess(en.index("- Policy:"), en.index("- Program:"))
+        self.assertNotIn("Official URL", en)
 
         # Summary carries provenance + escaped HTML + localized text labels.
         en_summary = en.splitlines()[1]
@@ -92,7 +94,7 @@ class TestRenderPanels(unittest.TestCase):
             "name": "Example CSIRT",
             "category": "national_government",
             "program_type": "passive",
-            "official_url": "https://csirt.example.id",
+            "policy_url": "https://csirt.example.id",
             "channels": ["email"],
             "languages": ["ID"],
             "safe_harbor": "none",
@@ -324,7 +326,7 @@ class TestAlphaIndexAndBuilder(unittest.TestCase):
                     "country_code": "ID",
                     "category": "company",
                     "program_type": "active",
-                    "official_url": "https://acme.id/security",
+                    "policy_url": "https://acme.id/security",
                     "channels": ["email"],
                     "languages": ["ID"],
                     "safe_harbor": "none",
@@ -339,7 +341,7 @@ class TestAlphaIndexAndBuilder(unittest.TestCase):
                     "country_code": "GLOBAL",
                     "category": "company",
                     "program_type": "active",
-                    "official_url": "https://alpha.example/security",
+                    "policy_url": "https://alpha.example/security",
                     "channels": ["email"],
                     "languages": ["EN"],
                     "safe_harbor": "none",
@@ -354,7 +356,7 @@ class TestAlphaIndexAndBuilder(unittest.TestCase):
                     "country_code": "GLOBAL",
                     "category": "open_source",
                     "program_type": "passive",
-                    "official_url": "https://apache.example/security",
+                    "policy_url": "https://apache.example/security",
                     "channels": ["email"],
                     "languages": ["EN"],
                     "safe_harbor": "none",
@@ -369,7 +371,7 @@ class TestAlphaIndexAndBuilder(unittest.TestCase):
                     "country_code": "GLOBAL",
                     "category": "company",
                     "program_type": "active",
-                    "official_url": "https://1p.example/security",
+                    "policy_url": "https://1p.example/security",
                     "channels": ["email"],
                     "languages": ["EN"],
                     "safe_harbor": "none",

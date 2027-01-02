@@ -5,8 +5,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.a-lehdet.fi/",
+    "organization_url": "https://www.a-lehdet.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "it-security@a-lehdet.fi",
     "securitytxt_url": "https://www.a-lehdet.fi/.well-known/security.txt",
@@ -37,7 +38,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Finnish media group; security.txt gives a contact for reporting possible vulnerabilities on its listed sites. Reporting channel only; no permission to test is stated."
   },
   {
@@ -46,8 +46,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.aktia.fi/security.txt",
+    "organization_url": "https://www.aktia.fi/",
     "policy_url": "https://www.aktia.fi/security.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -72,7 +73,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Finnish bank/asset manager/insurer. SLA: first response 2 business days, triage 2 business days. Duplicates: first fully reproducible report wins. No participant limit."
   },
   {
@@ -81,8 +81,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.avesnetsec.com/security",
+    "organization_url": "https://www.avesnetsec.com/",
     "policy_url": "https://www.avesnetsec.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@avesnetsec.com",
     "securitytxt_url": null,
@@ -106,7 +107,6 @@
     ],
     "restriction": null,
     "source": "diodb",
-    "featured_beginner": false,
     "notes": "Finnish cybersecurity company headquartered in Espoo with a security page. Listed in diodb as full safe harbor (unverified)."
   },
   {
@@ -115,8 +115,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://casambi.us/vulnerability-disclosure-policy/",
+    "organization_url": "https://casambi.us/",
     "policy_url": "https://casambi.us/vulnerability-disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "casambisecurity@us.casambi-e6.seravo.io",
     "securitytxt_url": null,
@@ -141,7 +142,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Policy of Casambi Technologies Oy, placed in Finland rather than the United States. Scope covers listed casambi.com services and apps, not the marketing or support sites."
   },
   {
@@ -150,8 +150,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.castren.fi/security-policy.txt",
+    "organization_url": "https://www.castren.fi/",
     "policy_url": "https://www.castren.fi/security-policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "websitesupport@miltton.com",
     "securitytxt_url": "https://www.castren.fi/.well-known/security.txt",
@@ -177,7 +178,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Finnish law firm; its own policy text welcomes security reports, states there is no bug bounty program, and asks reporters not to do potentially destructive testing. Reporting channel only; no permission to test is stated."
   },
   {
@@ -186,8 +186,9 @@
     "country_code": "FI",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.hel.fi/fi",
+    "organization_url": "https://www.hel.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "csirt@hel.fi",
     "securitytxt_url": "https://hel.fi/.well-known/security.txt",
@@ -218,7 +219,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt for the City of Helsinki and its services; no testing authorization stated."
   },
   {
@@ -227,8 +227,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.coronaria.fi/",
+    "organization_url": "https://www.coronaria.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@coronaria.fi",
     "securitytxt_url": "https://www.coronaria.fi/security.txt",
@@ -253,7 +254,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Finnish health and rehabilitation services provider; security.txt lists a security contact. Reporting channel only; no permission to test is stated."
   },
   {
@@ -262,8 +262,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://csc.fi/",
+    "organization_url": "https://csc.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@csc.fi",
     "securitytxt_url": "https://csc.fi/.well-known/security.txt",
@@ -290,7 +291,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Finnish research and education IT provider owned by the Finnish Government and higher education institutions; security.txt lists a security contact, and the linked page is a corporate security policy rather than a disclosure invitation. Reporting channel only; no permission to test is stated."
   },
   {
@@ -299,8 +299,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://handbook.dude.fi/security-policy",
+    "organization_url": "https://handbook.dude.fi/",
     "policy_url": "https://handbook.dude.fi/security-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@dude.fi",
     "securitytxt_url": "https://caravan-lehti.fi/.well-known/security.txt",
@@ -333,7 +334,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Finnish hosting provider; its handbook policy asks that security issues on client sites be reported directly to Dude, with a discretionary bounty. Reporting channel only; no permission to test is stated."
   },
   {
@@ -342,8 +342,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.dna.fi/",
+    "organization_url": "https://www.dna.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@dnaip.fi",
     "securitytxt_url": "https://www.dna.fi/.well-known/security.txt",
@@ -369,7 +370,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Finnish telecom operator; security.txt lists a security contact email only. Reporting channel only; no permission to test is stated."
   },
   {
@@ -378,8 +378,9 @@
     "country_code": "FI",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://doria.fi/",
+    "organization_url": "https://www.doria.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@natlib.fi",
     "securitytxt_url": "https://doria.fi/.well-known/security.txt",
@@ -405,7 +406,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National Library of Finland repository service; security.txt lists the library security contact. Reporting channel only; no permission to test is stated."
   },
   {
@@ -414,8 +414,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.elenia.fi/",
+    "organization_url": "https://www.elenia.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tietoturva@elenia.fi",
     "securitytxt_url": "https://www.elenia.fi/.well-known/security.txt",
@@ -441,7 +442,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Finnish electricity network company; security.txt lists an information security contact. Reporting channel only; no permission to test is stated."
   },
   {
@@ -450,8 +450,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://elisa.fi/",
+    "organization_url": "https://elisa.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://elisa.fi/vulnerabilities/",
     "contact_email": "abuse@elisa.fi",
     "securitytxt_url": "https://elisa.fi/.well-known/security.txt",
@@ -478,7 +479,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Finnish telecom operator; security.txt points to a vulnerabilities contact page and an abuse email, with no testing invitation in the evidence. Reporting channel only; no permission to test is stated."
   },
   {
@@ -487,8 +487,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.fennia.fi/",
+    "organization_url": "https://www.fennia.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@fennia.fi",
     "securitytxt_url": "https://www.fennia.fi/security.txt",
@@ -514,7 +515,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Finnish insurance group; security.txt lists a security contact. Reporting channel only; no permission to test is stated."
   },
   {
@@ -523,8 +523,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.finavia.fi/",
+    "organization_url": "https://www.finavia.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://securemail.finavia.fi",
     "contact_email": null,
     "securitytxt_url": "https://www.finavia.fi/.well-known/security.txt",
@@ -550,7 +551,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Finnish airport operator; security.txt points to a secure mail contact form only. Reporting channel only; no permission to test is stated."
   },
   {
@@ -559,8 +559,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.finhockey.fi/",
+    "organization_url": "https://www.finhockey.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "jere.lahti@finhockey.fi",
     "securitytxt_url": "https://www.finhockey.fi/.well-known/security.txt",
@@ -587,7 +588,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Finnish ice hockey federation; finhockey.fi and leijonat.fi publish security.txt files with the same contact email. Reporting channel only; no permission to test is stated."
   },
   {
@@ -596,8 +596,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.fortum.com/se/el",
+    "organization_url": "https://www.fortum.com/",
     "policy_url": null,
+    "program_url": "https://www.fortum.com/se/el",
     "contact_url": null,
     "contact_email": "security.alert@fortum.com",
     "securitytxt_url": "https://www.fortum.com/.well-known/security.txt",
@@ -625,7 +626,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt for Fortum; no testing authorization stated."
   },
   {
@@ -634,8 +634,9 @@
     "country_code": "FI",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": null,
+    "organization_url": "https://www.hel.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "kaskotietoturvatilanne@hel.fi",
     "securitytxt_url": null,
@@ -658,7 +659,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. contact-only; passive findings. The previously listed csirt@hel.fi could not be confirmed on hel.fi; the city's official information-security situation address is kaskotietoturvatilanne@hel.fi (data-protection: tietosuoja@hel.fi). https://www.hel.fi/data-breach serves breach victims, not researchers; no public researcher security page found"
   },
   {
@@ -667,8 +667,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://hintaopas.fi/",
+    "organization_url": "https://hintaopas.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@hintaopas.fi",
     "securitytxt_url": "https://hintaopas.fi/.well-known/security.txt",
@@ -693,7 +694,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -702,8 +702,9 @@
     "country_code": "FI",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.huoltovarmuuskeskus.fi/",
+    "organization_url": "https://www.huoltovarmuuskeskus.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tietoturva@nesa.fi",
     "securitytxt_url": "https://www.huoltovarmuuskeskus.fi/.well-known/security.txt",
@@ -728,7 +729,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; the file shows an expiry date in 2025 but is still published. No testing authorization stated."
   },
   {
@@ -737,8 +737,9 @@
     "country_code": "FI",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.hus.fi/",
+    "organization_url": "https://www.hus.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tietoturva@hus.fi",
     "securitytxt_url": "https://www.hus.fi/.well-known/security.txt",
@@ -765,7 +766,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": ""
   },
   {
@@ -774,8 +774,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://kapsi.fi/",
+    "organization_url": "https://kapsi.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "yllapito@tuki.kapsi.fi",
     "securitytxt_url": "https://kapsi.fi/.well-known/security.txt",
@@ -801,7 +802,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing authorization is stated."
   },
   {
@@ -810,8 +810,9 @@
     "country_code": "FI",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.kela.fi/",
+    "organization_url": "https://www.kela.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tilannekuvakeskus@kela.fi",
     "securitytxt_url": "https://www.kela.fi/.well-known/security.txt",
@@ -838,7 +839,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Kela situation centre contact covering kela.fi and the Kanta services domain kanta.fi. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -847,8 +847,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://k-bygg.se/",
+    "organization_url": "https://www.kesko.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@kesko.fi",
     "securitytxt_url": "https://k-bygg.se/.well-known/security.txt",
@@ -881,7 +882,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -890,8 +890,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.kone.com/global/en/company/cybersecurity/coordinated-vulnerability-disclosure-policy.html",
+    "organization_url": "https://www.kone.com/",
     "policy_url": "https://www.kone.com/global/en/company/cybersecurity/coordinated-vulnerability-disclosure-policy.html",
+    "program_url": null,
     "contact_url": "https://www.kone.com/global/en/contact-us.html",
     "contact_email": "security@kone.com",
     "securitytxt_url": null,
@@ -915,7 +916,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Finland-based lift and escalator company. Its official CVD policy accepts anonymous reports to security@kone.com and provides conditional legal safe harbor for good-faith research; reporter credit may appear in advisories. KONE says its bounty program is separate and is not required for CVD reporting."
   },
   {
@@ -924,8 +924,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.kuntarahoitus.fi/",
+    "organization_url": "https://www.kuntarahoitus.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@kuntarahoitus.fi",
     "securitytxt_url": "https://www.kuntarahoitus.fi/security.txt",
@@ -951,7 +952,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing authorization is stated."
   },
   {
@@ -960,8 +960,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.lahitapiola.fi/",
+    "organization_url": "https://www.lahitapiola.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@lahitapiola.fi",
     "securitytxt_url": "https://www.lahitapiola.fi/.well-known/security.txt",
@@ -986,7 +987,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing authorization is stated."
   },
   {
@@ -995,8 +995,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://liquidium.fi/",
+    "organization_url": "https://liquidium.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@liquidium.fi",
     "securitytxt_url": "https://liquidium.fi/.well-known/security.txt",
@@ -1021,7 +1022,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing authorization is stated."
   },
   {
@@ -1030,8 +1030,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://lynex.fi/",
+    "organization_url": "https://lynex.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@defizoo.fi",
     "securitytxt_url": "https://lynex.fi/.well-known/security.txt",
@@ -1056,7 +1057,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing authorization is stated."
   },
   {
@@ -1065,8 +1065,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.lyyti.com/fi/",
+    "organization_url": "https://www.lyyti.com/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@lyyti.com",
     "securitytxt_url": "https://www.lyyti.fi/.well-known/security.txt",
@@ -1093,7 +1094,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing authorization is stated."
   },
   {
@@ -1102,8 +1102,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://docs.mnx.fi/security/bug-bounty",
+    "organization_url": "https://mnx.fi/",
     "policy_url": "https://docs.mnx.fi/security/bug-bounty",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bounty@mnx.fi",
     "securitytxt_url": "https://docs.mnx.fi/.well-known/security.txt",
@@ -1128,7 +1129,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Paid bug bounty for vulnerabilities in mainnet smart contracts and MNX-controlled systems that can lose or freeze funds or grant unauthorized production access. Check the official policy for current scope and rules."
   },
   {
@@ -1137,8 +1137,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.motonet.fi/",
+    "organization_url": "https://www.motonet.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@motonet.fi",
     "securitytxt_url": "https://www.motonet.fi/.well-known/security.txt",
@@ -1164,7 +1165,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Reporting contact only via security.txt. No testing authorization is stated."
   },
   {
@@ -1173,8 +1173,9 @@
     "country_code": "FI",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.kyberturvallisuuskeskus.fi/en/instructions-and-guides/instructions-and-manuals-cyber-security-professionals/how-report-vulnerability",
+    "organization_url": "https://www.kyberturvallisuuskeskus.fi/",
     "policy_url": "https://www.kyberturvallisuuskeskus.fi/en/instructions-and-guides/instructions-and-manuals-cyber-security-professionals/how-report-vulnerability",
+    "program_url": null,
     "contact_url": "https://www.kyberturvallisuuskeskus.fi/en/contact-us/e-services/report-vulnerabilities",
     "contact_email": "VulnCoord@traficom.fi",
     "securitytxt_url": null,
@@ -1200,7 +1201,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. formal vulnerability-coordination service (Traficom/NCSC-FI): report here when the service owner has no channel, does not respond, or you want anonymity; NCSC-FI helps find the right contacts and coordinates handling; free e-service \"Report vulnerabilities\"; VulnCoord@traficom.fi (PGP); no safe harbor; stop testing once a vulnerability is confirmed and follow the target organisation's own program"
   },
   {
@@ -1209,8 +1209,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.omasp.fi/",
+    "organization_url": "https://www.omasp.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@generaxion.fi",
     "securitytxt_url": "https://www.omasp.fi/.well-known/security.txt",
@@ -1235,7 +1236,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists security@generaxion.fi as the reporting contact. Reporting channel only; no testing authorization is published."
   },
   {
@@ -1244,8 +1244,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.palloliitto.fi/",
+    "organization_url": "https://www.palloliitto.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "abuse@palloliitto.fi",
     "securitytxt_url": "https://web2.palloliitto.fi/.well-known/security.txt",
@@ -1272,7 +1273,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists abuse@palloliitto.fi as the reporting contact. Reporting channel only; no testing authorization is published."
   },
   {
@@ -1281,8 +1281,9 @@
     "country_code": "FI",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.pori.fi/",
+    "organization_url": "https://www.pori.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@pori.fi",
     "securitytxt_url": "https://www.pori.fi/security.txt",
@@ -1309,7 +1310,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "City of Pori security.txt, also published on the Pori Art Museum domain, lists security@pori.fi. Reporting channel only; no testing authorization is published."
   },
   {
@@ -1318,8 +1318,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://bittiraha.fi/",
+    "organization_url": "https://bittiraha.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://coinmotion.com/contact/",
     "contact_email": null,
     "securitytxt_url": "https://bittiraha.fi/.well-known/security.txt",
@@ -1348,7 +1349,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Finnish crypto group; the shared security.txt lists canonical domains for the group and points to the Coinmotion contact page. Reporting channel only; no permission to test is stated."
   },
   {
@@ -1357,8 +1357,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.proagria.fi/",
+    "organization_url": "https://www.proagria.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "services@agencyleroy.com",
     "securitytxt_url": "https://www.proagria.fi/.well-known/security.txt",
@@ -1385,7 +1386,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists services@agencyleroy.com as the reporting contact; the linked policy page returned 404 when checked. Reporting channel only; no testing authorization is published."
   },
   {
@@ -1394,8 +1394,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.rakennustieto.fi/",
+    "organization_url": "https://www.rakennustieto.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "asiakaspalvelu@rakennustieto.fi",
     "securitytxt_url": "https://www.rakennustieto.fi/.well-known/security.txt",
@@ -1421,7 +1422,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists asiakaspalvelu@rakennustieto.fi as the reporting contact. Reporting channel only; no testing authorization is published."
   },
   {
@@ -1430,8 +1430,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://rakentaja.fi/",
+    "organization_url": "https://rakentaja.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tekniikka@rakentaja.fi",
     "securitytxt_url": "https://rakentaja.fi/.well-known/security.txt",
@@ -1457,7 +1458,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists tekniikka@rakentaja.fi as the reporting contact. Reporting channel only; no testing authorization is published."
   },
   {
@@ -1466,8 +1466,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.sanoma.com/en/responsible-disclosure-statement/",
+    "organization_url": "https://www.sanoma.com/",
     "policy_url": "https://www.sanoma.com/en/responsible-disclosure-statement/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cert@sanoma.com",
     "securitytxt_url": null,
@@ -1506,7 +1507,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Acknowledgement target 3 days. Check the official policy for current scope and rules."
   },
   {
@@ -1515,8 +1515,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://seravo.com/fi/",
+    "organization_url": "https://seravo.com/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@seravo.com",
     "securitytxt_url": "https://seravo.fi/.well-known/security.txt",
@@ -1542,7 +1543,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists security@seravo.com as the reporting contact, with a PGP key. Reporting channel only; no testing authorization is published."
   },
   {
@@ -1551,8 +1551,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.solita.fi/security-policy.txt",
+    "organization_url": "https://www.solita.fi/",
     "policy_url": "https://www.solita.fi/security-policy.txt",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@solita.fi",
     "securitytxt_url": "https://solita.fi/.well-known/security.txt",
@@ -1577,7 +1578,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Policy text says there is no bug bounty program but security reports are welcome by email. Reporting channel only; no testing authorization is published."
   },
   {
@@ -1586,8 +1586,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.summarum.fi/",
+    "organization_url": "https://www.summarum.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "anssi.hautaviita@summarum.fi",
     "securitytxt_url": "https://summarum.fi/.well-known/security.txt",
@@ -1613,7 +1614,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "security.txt lists anssi.hautaviita@summarum.fi and asiakaspalvelu@summarum.fi as reporting contacts. Reporting channel only; no testing authorization is published."
   },
   {
@@ -1622,8 +1622,9 @@
     "country_code": "FI",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.suomi.fi/",
+    "organization_url": "https://www.suomi.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "turvallisuus@dvv.fi",
     "securitytxt_url": "https://www.suomi.fi/.well-known/security.txt",
@@ -1649,7 +1650,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Suomi.fi security.txt lists turvallisuus@dvv.fi, the Digital and Population Data Services Agency, as the reporting contact. Reporting channel only; no testing authorization is published."
   },
   {
@@ -1658,8 +1658,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://supercell.com/.well-known/security.txt",
-    "policy_url": "https://supercell.com/.well-known/security.txt",
+    "organization_url": "https://supercell.com/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "vulncoord@supercell.com",
     "securitytxt_url": "https://supercell.com/.well-known/security.txt",
@@ -1684,7 +1685,6 @@
     ],
     "restriction": null,
     "source": "lissy93-bug-bounties",
-    "featured_beginner": false,
     "notes": "Vulnerability coordination contact published in security.txt."
   },
   {
@@ -1693,8 +1693,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://svenskateatern.fi/",
+    "organization_url": "https://svenskateatern.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@svenskateatern.fi",
     "securitytxt_url": "https://svenskateatern.fi/.well-known/security.txt",
@@ -1721,7 +1722,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -1730,8 +1730,9 @@
     "country_code": "FI",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.tuni.fi/.well-known/security.txt",
-    "policy_url": "https://www.tuni.fi/.well-known/security.txt",
+    "organization_url": "https://www.tuni.fi/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "sec-report@tuni.fi",
     "securitytxt_url": "https://www.tuni.fi/.well-known/security.txt",
@@ -1758,7 +1759,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Contact sec-report@tuni.fi with PGP key; the file's Expires date has passed, so the contact may be stale. No policy or testing permission in the file."
   },
   {
@@ -1767,8 +1767,9 @@
     "country_code": "FI",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.traficom.fi/",
+    "organization_url": "https://www.traficom.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tietoturva@traficom.fi",
     "securitytxt_url": "https://www.traficom.fi/.well-known/security.txt",
@@ -1795,7 +1796,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": ""
   },
   {
@@ -1804,8 +1804,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.turva.fi/",
+    "organization_url": "https://www.turva.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@lahitapiola.fi",
     "securitytxt_url": "https://www.turva.fi/.well-known/security.txt",
@@ -1830,7 +1831,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt on turva.fi, with the contact at lahitapiola.fi; no testing authorization stated."
   },
   {
@@ -1839,8 +1839,9 @@
     "country_code": "FI",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://um.fi/",
+    "organization_url": "https://um.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tietoturva.um@gov.fi",
     "securitytxt_url": "https://um.fi/opendata/.well-known/security.txt",
@@ -1867,7 +1868,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -1876,9 +1876,10 @@
     "country_code": "FI",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.helsinki.fi/en/center-information-technology/it-security-university/information-security-and-data-protection/instructions-exceptional-situations",
-    "policy_url": "https://www.helsinki.fi/en/center-information-technology/it-security-university/information-security-and-data-protection/instructions-exceptional-situations",
-    "contact_url": null,
+    "organization_url": "https://www.helsinki.fi/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://www.helsinki.fi/en/center-information-technology/it-security-university/information-security-and-data-protection/instructions-exceptional-situations",
     "contact_email": "tietoturva@helsinki.fi",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -1902,7 +1903,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Open to international researchers. no recognition promised; passive-findings channel; outsiders explicitly expected to report security deviations (tietoturva@helsinki.fi)"
   },
   {
@@ -1911,8 +1911,9 @@
     "country_code": "FI",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://www.oulu.fi/",
+    "organization_url": "https://www.oulu.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@oulu.fi",
     "securitytxt_url": "https://www.oulu.fi/.well-known/security.txt",
@@ -1938,7 +1939,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": ""
   },
   {
@@ -1947,8 +1947,9 @@
     "country_code": "FI",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://security.utu.fi/",
+    "organization_url": null,
     "policy_url": "https://security.utu.fi/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@utu.fi",
     "securitytxt_url": null,
@@ -1973,7 +1974,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "\"General cybersecurity contact and vulnerability reports: security@utu.fi\". Public acknowledgements page (https://security.utu.fi/acknowledgements.html) credits researchers by year (2023-2025), so recognition exists in practice, but no testing rules or legal safe-harbor text are published."
   },
   {
@@ -1982,8 +1982,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.avaruus.fi/",
+    "organization_url": "https://www.avaruus.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@ursa.fi",
     "securitytxt_url": "https://www.avaruus.fi/.well-known/security.txt",
@@ -2009,7 +2010,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Astronomy association Ursa publishes the Tähdet ja avaruus site; security.txt lists its admin contact. Reporting channel only; no permission to test is stated."
   },
   {
@@ -2018,8 +2018,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.valio.fi/",
+    "organization_url": "https://www.valio.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@valio.fi",
     "securitytxt_url": "https://www.valio.fi/.well-known/security.txt",
@@ -2044,7 +2045,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -2053,8 +2053,9 @@
     "country_code": "FI",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://valtiolle.fi/",
+    "organization_url": "https://valtiolle.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "tietosuojavastaava@palkeet.fi",
     "securitytxt_url": "https://valtiolle.fi/.well-known/security.txt",
@@ -2081,7 +2082,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt, with the contact at palkeet.fi; no testing authorization stated."
   },
   {
@@ -2090,8 +2090,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.veikkausgroup.com/en/veikkaus-vulnerability-disclosure-policy-vdp",
+    "organization_url": "https://www.veikkausgroup.com/",
     "policy_url": "https://www.veikkausgroup.com/en/veikkaus-vulnerability-disclosure-policy-vdp",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "haavoittuvuudet@veikkaus.fi",
     "securitytxt_url": "https://www.veikkaus.fi/.well-known/security.txt",
@@ -2117,7 +2118,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Active vulnerability disclosure policy authorising good-faith security research under its rules; stop testing and notify Veikkaus if personal data or disruption risk is encountered. No financial reward."
   },
   {
@@ -2126,8 +2126,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.verisure.fi/responsible-disclosure-policy",
+    "organization_url": "https://www.verisure.fi/",
     "policy_url": "https://www.verisure.fi/responsible-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -2152,7 +2153,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Home-alarm/monitoring company operating in several European countries. No participant limit stated."
   },
   {
@@ -2161,8 +2161,9 @@
     "country_code": "FI",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://www.vero.fi/",
+    "organization_url": "https://www.vero.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://vdp.vero.fi",
     "contact_email": null,
     "securitytxt_url": "https://www.vero.fi/.well-known/security.txt",
@@ -2189,7 +2190,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt pointing to the vdp.vero.fi portal; no testing authorization stated in the evidence read."
   },
   {
@@ -2198,8 +2198,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.koneviesti.fi/",
+    "organization_url": "https://www.koneviesti.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "kehitys@viestimedia.fi",
     "securitytxt_url": "https://www.koneviesti.fi/.well-known/security.txt",
@@ -2226,7 +2227,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Viestimedia Oy security contact covering koneviesti.fi and maaseuduntulevaisuus.fi. Reporting contact only; no testing authorization is stated."
   },
   {
@@ -2235,8 +2235,9 @@
     "country_code": "FI",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://www.visitpori.fi/",
+    "organization_url": "https://www.visitpori.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@pori.fi",
     "securitytxt_url": "https://www.visitpori.fi/security.txt",
@@ -2264,7 +2265,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt, with the City of Pori contact security@pori.fi; no testing authorization stated."
   },
   {
@@ -2273,8 +2273,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.vr.fi/",
+    "organization_url": "https://www.vr.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@vr.fi",
     "securitytxt_url": "https://www.vr.fi/.well-known/security.txt",
@@ -2301,7 +2302,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -2310,8 +2310,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://yle.fi/",
+    "organization_url": "https://yle.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "netsec@yle.fi",
     "securitytxt_url": "https://yle.fi/.well-known/security.txt",
@@ -2339,7 +2340,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive group security reporting channel via security.txt on Yle domains; no testing authorization stated."
   },
   {
@@ -2348,8 +2348,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.zef.fi/",
+    "organization_url": "https://www.zef.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "support@zef.fi",
     "securitytxt_url": "https://www.zef.fi/.well-known/security.txt",
@@ -2375,7 +2376,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Passive security reporting channel via security.txt; no testing authorization stated."
   },
   {
@@ -2384,8 +2384,9 @@
     "country_code": "FI",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.speedzone.fi/",
+    "organization_url": "https://www.speedzone.fi/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@zone.ee",
     "securitytxt_url": "https://www.speedzone.fi/.well-known/security.txt",
@@ -2412,7 +2413,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Finnish hosting provider Zone Media Oy; security.txt lists an obfuscated security contact at zone.ee with a PGP fingerprint. Reporting channel only; no permission to test, safe harbor, or expiry is stated."
   }
 ]

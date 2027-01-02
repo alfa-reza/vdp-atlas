@@ -5,8 +5,9 @@
     "country_code": "LS",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://comcsirt.ls/",
-    "policy_url": "https://comcsirt.ls/",
+    "organization_url": "https://comcsirt.ls/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; interim national CSIRT launched Jul 2026, FIRST member, same/next-day advisories; passive-findings channel"
   },
   {
@@ -39,8 +39,9 @@
     "country_code": "LS",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.vodacom.co.ls/terms-conditions/mpesa-bug-bounty-policy/",
+    "organization_url": "https://www.vodacom.co.ls/",
     "policy_url": "https://www.vodacom.co.ls/terms-conditions/mpesa-bug-bounty-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bugbounty@m-pesa.africa",
     "securitytxt_url": null,
@@ -68,7 +69,6 @@
       "description": "Employees/contractors, and former ones within 3 years, of Safaricom, Vodacom and Vodafone markets are not eligible"
     },
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Covers M-PESA products/services. Out-of-scope subdomains: Uat, Oat, Mat, Dev, Jenkins, Sandpit, Nonprodss, Test. Public disclosure is not permitted. Reports go by email first; strong HackerOne reputation may earn a private-program invite. International payout is via HackerOne (subject to its sanctions/eligibility checks), not directly by Vodacom Lesotho."
   }
 ]

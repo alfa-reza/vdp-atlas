@@ -5,8 +5,9 @@
     "country_code": "BJ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.beventt.com/security",
+    "organization_url": "https://www.beventt.com/",
     "policy_url": "https://www.beventt.com/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "contact@beventt.com",
     "securitytxt_url": null,
@@ -30,7 +31,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; one-line security page, contact@beventt.com; passive-findings channel"
   },
   {
@@ -39,9 +39,10 @@
     "country_code": "BJ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://csirt.bj/report",
-    "policy_url": "https://csirt.bj/report",
-    "contact_url": null,
+    "organization_url": "https://csirt.bj/",
+    "policy_url": null,
+    "program_url": null,
+    "contact_url": "https://csirt.bj/report",
     "contact_email": "bjcsirt@asin.bj",
     "securitytxt_url": null,
     "pgp_key_url": null,
@@ -64,7 +65,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no recognition promised; 24/7, bjcsirt@asin.bj, PGP available; passive-findings channel"
   },
   {
@@ -72,8 +72,10 @@
     "name": "Iservices CSIRT (Iservices Systems SAS)",
     "country_code": "BJ",
     "category": "company",
-    "official_url": "https://iservices.africa/csirt",
+    "program_type": "passive",
+    "organization_url": "https://iservices.africa/",
     "policy_url": "https://iservices.africa/csirt-rfc2350",
+    "program_url": "https://iservices.africa/csirt",
     "contact_url": "https://iservices.africa/csirt/incident-report",
     "contact_email": "csirt@iservices.africa",
     "securitytxt_url": null,
@@ -99,8 +101,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "CSIRT of Iservices Systems SAS, a cybersecurity company in Cotonou, listed by AfricaCERT. It publishes an RFC 2350 mandate, a 24/7 contact (csirt@iservices.africa, incident@iservices.africa, phone) and an online incident form that includes a 'Vulnerability discovered' type. No safe harbor statement or reward is published.",
-    "program_type": "passive"
+    "notes": "CSIRT of Iservices Systems SAS, a cybersecurity company in Cotonou, listed by AfricaCERT. It publishes an RFC 2350 mandate, a 24/7 contact (csirt@iservices.africa, incident@iservices.africa, phone) and an online incident form that includes a 'Vulnerability discovered' type. No safe harbor statement or reward is published."
   }
 ]

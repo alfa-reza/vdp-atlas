@@ -4,8 +4,10 @@
     "name": "Diamond Trust Bank Responsible Disclosure",
     "country_code": "KE",
     "category": "company",
-    "official_url": "https://dtbafrica.com/.well-known/security.txt",
+    "program_type": "passive",
+    "organization_url": "https://dtbafrica.com/",
     "policy_url": "https://security.diamondtrustbank.co.ke/disclosure-policy/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "InternalSOC@dtbafrica.com",
     "securitytxt_url": "https://dtbafrica.com/.well-known/security.txt",
@@ -32,9 +34,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "RFC 9116 security.txt on DTB Africa (group site, Kenya HQ) names the security contact InternalSOC@dtbafrica.com, a PGP key, a hall-of-fame page and a disclosure policy, with en and sw as preferred languages. The policy portal security.diamondtrustbank.co.ke is fronted by Cloudflare Access login, so the policy text could not be read: safe harbor, rewards and scope are unknown until DTB publishes an open policy page.",
-    "program_type": "passive"
+    "notes": "RFC 9116 security.txt on DTB Africa (group site, Kenya HQ) names the security contact InternalSOC@dtbafrica.com, a PGP key, a hall-of-fame page and a disclosure policy, with en and sw as preferred languages. The policy portal security.diamondtrustbank.co.ke is fronted by Cloudflare Access login, so the policy text could not be read: safe harbor, rewards and scope are unknown until DTB publishes an open policy page."
   },
   {
     "id": "ke-ke-cirt-report-a-vulnerability",
@@ -42,8 +42,9 @@
     "country_code": "KE",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://ke-cirt.go.ke/report-a-vulnerability/",
+    "organization_url": null,
     "policy_url": "https://ke-cirt.go.ke/report-a-vulnerability/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -67,7 +68,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Kenya Communications Authority national CIRT. Form accepts incident/vulnerability details; anonymous submission allowed (name \"Anonymous\", email Anonymous@anonymous) though then no follow-up is possible. Hotlines +254-703-042700 / +254-730-172700. No published policy or safe harbor, so counted as passive."
   },
   {
@@ -76,8 +76,9 @@
     "country_code": "KE",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://www.kenet.or.ke/node/106",
+    "organization_url": "https://www.kenet.or.ke/",
     "policy_url": "https://www.kenet.or.ke/node/106",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@kenet.or.ke",
     "securitytxt_url": null,
@@ -101,7 +102,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "education-network coordination channel (not open testing); portal https://cert.kenet.or.ke/; incidents reported via email/support portal/helpdesk; passive-findings channel"
   },
   {
@@ -110,8 +110,9 @@
     "country_code": "KE",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://www.ncsa.go.ke/cvd",
+    "organization_url": "https://www.ncsa.go.ke/",
     "policy_url": "https://www.ncsa.go.ke/cvd",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -135,7 +136,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Kenya's autonomous regulatory and technical cybersecurity body (NCSA). Form collects researcher identity, affected asset, reproduction steps, impact. Reporter must accept a non-disclosure agreement; NCSA may contact the researcher. No participant restriction stated. This is a national CVD intake, not a paid program."
   },
   {
@@ -144,8 +144,9 @@
     "country_code": "KE",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://ku.ac.ke/.well-known/security.txt",
-    "policy_url": "https://ku.ac.ke/.well-known/security.txt",
+    "organization_url": "https://www.ku.ac.ke/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://ku.ac.ke/.well-known/security.txt",
@@ -169,7 +170,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "permission first"
   },
   {
@@ -178,8 +178,9 @@
     "country_code": "KE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://kvuc.ac.ke/security/report",
+    "organization_url": "https://kvuc.ac.ke/",
     "policy_url": "https://kvuc.ac.ke/security/report",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -203,7 +204,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "opt-in credit; ack SLA ≤5 workdays (unproven); institution & program brand-new in 2026"
   },
   {
@@ -212,8 +212,9 @@
     "country_code": "KE",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://kwale.go.ke/.well-known/security.txt",
-    "policy_url": "https://kwale.go.ke/.well-known/security.txt",
+    "organization_url": "https://kwale.go.ke/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://kwale.go.ke/.well-known/security.txt",
@@ -237,7 +238,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "county contact"
   },
   {
@@ -246,8 +246,9 @@
     "country_code": "KE",
     "category": "national_government",
     "program_type": "active",
-    "official_url": "https://nc4.go.ke/get-involved/cvd",
+    "organization_url": "https://nc4.go.ke/",
     "policy_url": "https://nc4.go.ke/get-involved/cvd",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@nc4.go.ke",
     "securitytxt_url": null,
@@ -272,7 +273,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "National Computer and Cybercrimes Coordination Committee. Published CVD process: factual, reproducible submissions; valid reports are acknowledged and routed to coordination workflows. Hotline +254 716 148 341, info@nc4.go.ke. No geographic limit stated."
   },
   {
@@ -281,8 +281,9 @@
     "country_code": "KE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.neurobyte.co.ke/security",
+    "organization_url": "https://www.neurobyte.co.ke/",
     "policy_url": "https://www.neurobyte.co.ke/security",
+    "program_url": null,
     "contact_url": "https://www.neurobyte.co.ke/contact",
     "contact_email": "security@neurobyte.co.ke",
     "securitytxt_url": "https://www.neurobyte.co.ke/.well-known/security.txt",
@@ -309,7 +310,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Responsible disclosure section welcomes good faith research, offers credit for valid reports, and lists researcher acknowledgements."
   },
   {
@@ -318,8 +318,9 @@
     "country_code": "KE",
     "category": "subnational_government",
     "program_type": "passive",
-    "official_url": "https://likoni.cdf.go.ke/.well-known/security.txt",
-    "policy_url": "https://likoni.cdf.go.ke/.well-known/security.txt",
+    "organization_url": "https://likoni.cdf.go.ke/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "admin@likoni.cdf.go.ke",
     "securitytxt_url": "https://likoni.cdf.go.ke/.well-known/security.txt",
@@ -344,7 +345,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "admin@likoni.cdf.go.ke; constituency development fund channel; passive findings only"
   },
   {
@@ -353,8 +353,9 @@
     "country_code": "KE",
     "category": "university",
     "program_type": "passive",
-    "official_url": "https://ouk.ac.ke/.well-known/security.txt",
-    "policy_url": "https://ouk.ac.ke/.well-known/security.txt",
+    "organization_url": "https://ouk.ac.ke/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": "https://ouk.ac.ke/.well-known/security.txt",
@@ -378,7 +379,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "permission first"
   },
   {
@@ -387,8 +387,9 @@
     "country_code": "KE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.safaricom.co.ke/responsible-disclosure/",
+    "organization_url": "https://www.safaricom.co.ke/",
     "policy_url": "https://www.safaricom.co.ke/responsible-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "bugbounty@safaricom.co.ke",
     "securitytxt_url": null,
@@ -412,7 +413,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "VDP covers \"products and services\". The disclosure form explicitly does NOT qualify for bounty rewards; bounty requires onboarding via bugbounty@safaricom.co.ke with a Bugcrowd profile/CV, then a private program invite. HackerOne policy forbids public disclosure and bars rewards to sanctions-listed individuals. No geographic restriction stated; international researchers appear eligible."
   },
   {
@@ -420,8 +420,10 @@
     "name": "TESPOK iCSIRT - Reporting a Security Breach/Incident",
     "country_code": "KE",
     "category": "company",
-    "official_url": "https://www.tespok.co.ke/?page_id=6575",
+    "program_type": "passive",
+    "organization_url": "https://www.tespok.co.ke/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": "https://www.tespok.co.ke/?page_id=6575",
     "contact_email": "icsirt@tespok.co.ke",
     "securitytxt_url": null,
@@ -446,9 +448,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Industry Computer Security Incident Response Team (iCSIRT) of TESPOK, the Kenyan technology service providers association. Security breaches are reported by email to icsirt@tespok.co.ke; the iCSIRT also offers vulnerability management, threat intelligence, information sharing and network monitoring. Services are framed around TESPOK members, and no safe harbor or payment is stated on the page.",
-    "program_type": "passive"
+    "notes": "Industry Computer Security Incident Response Team (iCSIRT) of TESPOK, the Kenyan technology service providers association. Security breaches are reported by email to icsirt@tespok.co.ke; the iCSIRT also offers vulnerability management, threat intelligence, information sharing and network monitoring. Services are framed around TESPOK members, and no safe harbor or payment is stated on the page."
   },
   {
     "id": "ke-workpay",
@@ -456,8 +456,9 @@
     "country_code": "KE",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.myworkpay.com/workpay-vulnerability-disclosure-policy",
+    "organization_url": "https://www.myworkpay.com/",
     "policy_url": "https://www.myworkpay.com/workpay-vulnerability-disclosure-policy",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -481,7 +482,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Hall of Fame (2 entries); SLA ack 2 workdays, resolution 30-60 days"
   }
 ]

@@ -2,17 +2,9 @@
 
 [Back to Home](../../../README.md#browse-directory) · [Guide](../../../GUIDE.md) · [Bahasa Indonesia](../id/Sierra-Leone.md)
 
-**0 active VDPs/bounties** · **2 passive reporting channels** · [National government (2)](#national-government-2)
+**0 active VDPs/bounties** · **2 passive reporting channels**
 
-<details>
-<summary><strong>Icon legend</strong></summary>
-
-- <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> Public credit
-- <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> Passive reporting only, no testing authorization
-
-*Absence of an icon does not prove a feature is unavailable; always check the official policy at the source.*
-
-</details>
+[National government (2)](#national-government-2)
 
 ## National government (2)
 
@@ -21,8 +13,36 @@
 > [!WARNING]
 > **No testing authorization or safe harbor.** Report only issues observed passively without scanning or probing.
 
-- [NC3 / SL-CSIRT](https://www.nccc.gov.sl) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> (passive)
-- [WanGov](https://citizens.wan.gov.sl/.well-known/security.txt) <img src="../../../assets/icons/inbox.svg" width="16" height="16" alt="Passive reporting only, no testing authorization" title="Passive reporting only, no testing authorization"> <img src="../../../assets/icons/award.svg" width="16" height="16" alt="Public credit" title="Public credit"> (passive)
+<details>
+<summary><strong>NC3 / SL-CSIRT</strong> · self-hosted · passive</summary>
+
+- Policy: https://www.nccc.gov.sl
+
+- Type: passive
+- Category: National government
+- Domains: nccc.gov.sl
+- Languages: EN
+- Notes: no recognition promised; verify reporting email on official page (two variants in press); passive-findings channel
+- Source: vdp-atlas
+
+</details>
+
+<details>
+<summary><strong>WanGov</strong> · self-hosted · passive · Thank-you credit</summary>
+
+- security.txt: https://citizens.wan.gov.sl/.well-known/security.txt
+- Organization homepage: https://citizens.wan.gov.sl/
+
+- Type: passive
+- Category: National government
+- Domains: citizens.wan.gov.sl
+- Channels: security_txt
+- Languages: EN
+- Recognition: Thank-you credit
+- Notes: acknowledgments page exists, activity unverified; government services portal; open the policy page directly in a browser before acting; do not test actively until safe harbor is confirmed; passive-findings channel
+- Source: vdp-atlas
+
+</details>
 
 ---
 *Auto-generated from [`data/`](../../../data/) and validated against primary sources. Full metadata: [`data/self-hosted/sl.json`](../../../data/self-hosted/sl.json). See [CONTRIBUTING.md](../../../CONTRIBUTING.md) to suggest updates.*

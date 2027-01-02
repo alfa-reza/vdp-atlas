@@ -4,8 +4,10 @@
     "name": "Beeline Uzbekistan (LLC Unitel)",
     "country_code": "UZ",
     "category": "company",
-    "official_url": "https://beeline.uz/",
+    "program_type": "passive",
+    "organization_url": "https://beeline.uz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "cybersecurity@beeline.uz",
     "securitytxt_url": "https://beeline.uz/.well-known/security.txt",
@@ -32,9 +34,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "LLC Unitel publishes an RFC 9116 security.txt for beeline.uz with the contact cybersecurity@beeline.uz and preferred languages ru, uz and en. No separate policy page, reward or recognition scheme is published.",
-    "program_type": "passive"
+    "notes": "LLC Unitel publishes an RFC 9116 security.txt for beeline.uz with the contact cybersecurity@beeline.uz and preferred languages ru, uz and en. No separate policy page, reward or recognition scheme is published."
   },
   {
     "id": "uz-birinchi-shop",
@@ -42,8 +42,9 @@
     "country_code": "UZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://birinchishop.uz/en/vulnerability-disclosure",
+    "organization_url": "https://birinchishop.uz/",
     "policy_url": "https://birinchishop.uz/en/vulnerability-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -69,7 +70,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "no Hall of Fame promised; the written SLA response is the evidence; ack ≤3 days, assessment ≤10 days; scope: web, /api/v1, MCP server, OAuth, Android app, Telegram bot (@birinchishop_support); explicitly no paid bounty; ⚠️ never place real orders (the call center phones real people)"
   },
   {
@@ -78,8 +78,9 @@
     "country_code": "UZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://www.cdctf.uz/security",
+    "organization_url": null,
     "policy_url": "https://www.cdctf.uz/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": null,
     "securitytxt_url": null,
@@ -104,7 +105,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Recognition unconfirmed; explicit safe harbor stated in policy; triage 24-48h; reward unconfirmed; confirm before testing."
   },
   {
@@ -112,8 +112,10 @@
     "name": "CERT-CBU (Cybersecurity Center of the Central Bank of Uzbekistan)",
     "country_code": "UZ",
     "category": "national_government",
-    "official_url": "https://cbu.uz/en/cert/about/",
+    "program_type": "passive",
+    "organization_url": "https://cbu.uz/",
     "policy_url": null,
+    "program_url": "https://cbu.uz/en/cert/about/",
     "contact_url": "https://cert.cbu.uz/report",
     "contact_email": null,
     "securitytxt_url": null,
@@ -141,9 +143,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "CERT-CBU was founded in July 2021 under the Central Bank of Uzbekistan to handle cybersecurity for payment system operators, credit and payment organizations. UZCERT's official Q&A lists its report form at cert.cbu.uz/report and phone +998 (71) 232-10-13; the report form could not be opened from this network (connection reset), so safe harbor is unknown. The Central Bank page gives the CERT phone 71-212-60-88.",
-    "program_type": "passive"
+    "notes": "CERT-CBU was founded in July 2021 under the Central Bank of Uzbekistan to handle cybersecurity for payment system operators, credit and payment organizations. UZCERT's official Q&A lists its report form at cert.cbu.uz/report and phone +998 (71) 232-10-13; the report form could not be opened from this network (connection reset), so safe harbor is unknown. The Central Bank page gives the CERT phone 71-212-60-88."
   },
   {
     "id": "uz-clary-responsible-disclosure",
@@ -151,8 +151,9 @@
     "country_code": "UZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://clary.uz/",
+    "organization_url": "https://clary.uz/",
     "policy_url": "https://clary.uz/legal/security/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "clarysupport@gmail.com",
     "securitytxt_url": null,
@@ -177,7 +178,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Short notice only: security reports to clarysupport@gmail.com or Telegram. No scope, rules or safe-harbor wording are published."
   },
   {
@@ -186,8 +186,9 @@
     "country_code": "UZ",
     "category": "company",
     "program_type": "passive",
-    "official_url": "https://cybernode.uz/",
+    "organization_url": "https://cybernode.uz/",
     "policy_url": "https://cybernode.uz/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@cybernode.uz",
     "securitytxt_url": "https://cybernode.uz/.well-known/security.txt",
@@ -214,7 +215,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Policy page renders only with JavaScript and could not be read; security.txt itself lists policy, PGP key and hall of fame."
   },
   {
@@ -223,8 +223,9 @@
     "country_code": "UZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://eywa.uz/legal/responsible-disclosure",
+    "organization_url": "https://eywa.uz/",
     "policy_url": "https://eywa.uz/legal/responsible-disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@eywa.uz",
     "securitytxt_url": null,
@@ -251,7 +252,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Policy edition 2026-04-01. Scope: eywa.uz and owned subdomains, web app, public APIs, mobile and Telegram clients, inference infrastructure; third-party integrations and customer systems excluded. Reports to security@eywa.uz. Safe harbor in section 8: no civil or other legal action for good-faith compliance, with exclusions for illegal acts, excess personal-data handling, extortion, DoS and premature public disclosure. Discretionary rewards only until a public bounty launches."
   },
   {
@@ -259,8 +259,10 @@
     "name": "Payme",
     "country_code": "UZ",
     "category": "company",
-    "official_url": "https://payme.uz/",
+    "program_type": "passive",
+    "organization_url": "https://payme.uz/",
     "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@payme.uz",
     "securitytxt_url": "https://payme.uz/security.txt",
@@ -285,9 +287,7 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
-    "notes": "Payme publishes a short security.txt at /security.txt (not the standard well-known path) asking researchers to report security issues to info@payme.uz. The file has no Expires field, so it is not fully RFC 9116 compliant. No policy, reward or recognition scheme is published.",
-    "program_type": "passive"
+    "notes": "Payme publishes a short security.txt at /security.txt (not the standard well-known path) asking researchers to report security issues to info@payme.uz. The file has no Expires field, so it is not fully RFC 9116 compliant. No policy, reward or recognition scheme is published."
   },
   {
     "id": "uz-rdc-responsible-disclosure",
@@ -295,8 +295,9 @@
     "country_code": "UZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://rdc.uz/",
+    "organization_url": "https://rdc.uz/",
     "policy_url": "https://rdc.uz/legal/responsible-disclosure/",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@rdc.uz",
     "securitytxt_url": null,
@@ -320,7 +321,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Policy commits to acknowledge and investigate reports and asks for reasonable time before public disclosure, but makes no safe-harbor or no-legal-action statement."
   },
   {
@@ -329,8 +329,9 @@
     "country_code": "UZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://timurid.uz/",
+    "organization_url": "https://timurid.uz/",
     "policy_url": "https://timurid.uz/security",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "amir@timurid.uz",
     "securitytxt_url": null,
@@ -355,7 +356,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Page states it is not a public bug bounty programme and promises no reward ('Bu sahifa ommaviy bug bounty dasturi emas va mukofot va'da qilmaydi'). Testing only on accounts and devices you own."
   },
   {
@@ -364,8 +364,9 @@
     "country_code": "UZ",
     "category": "company",
     "program_type": "active",
-    "official_url": "https://cve.turansec.uz/disclosure",
+    "organization_url": "https://www.turansec.uz/",
     "policy_url": "https://cve.turansec.uz/disclosure",
+    "program_url": null,
     "contact_url": null,
     "contact_email": "security@turansec.uz",
     "securitytxt_url": null,
@@ -390,7 +391,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "Research CNA operating under the CVE Program (CNA Rules v4.1). Reports to security@turansec.uz or the form https://cve.turansec.uz/submit; PGP key published. Scope is limited to vulnerabilities from TuranSec's own independent research. Assigns CVE IDs and publishes advisories at https://cve.turansec.uz/cve. No reward or safe-harbor statement was found."
   },
   {
@@ -399,8 +399,9 @@
     "country_code": "UZ",
     "category": "national_government",
     "program_type": "passive",
-    "official_url": "https://uzcert.uz/",
-    "policy_url": "https://uzcert.uz/",
+    "organization_url": "https://uzcert.uz/",
+    "policy_url": null,
+    "program_url": null,
     "contact_url": null,
     "contact_email": "info@uzcert.uz",
     "securitytxt_url": null,
@@ -424,7 +425,6 @@
     ],
     "restriction": null,
     "source": "vdp-atlas",
-    "featured_beginner": false,
     "notes": "No recognition promised; info@uzcert.uz; passive-findings channel only."
   }
 ]
