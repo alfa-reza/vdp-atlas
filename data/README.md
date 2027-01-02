@@ -74,4 +74,4 @@ python3 scripts/export.py --source external # external references only
 python3 scripts/export.py --source all      # self-hosted + hosted + external
 ```
 
-`domains.txt` is generated only from self-hosted active programs; platform-hosted domains and external references are never exported as active targets.
+`domains.txt` is generated only from self-hosted active programs; platform-hosted domains and external references are never exported as active targets. DNT domain associations are preserved in every JSON language variant and in SQLite `do_not_test.domains_json`. Hosted/external records retain their original listing (including `platform_data`) as `platform_listing` in JSON/JSONL and `platform_listing_json` in CSV/SQLite; mixed exports leave that column empty or null for self-hosted rows. Scope asset sidecars remain separate.
