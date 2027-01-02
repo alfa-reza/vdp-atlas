@@ -287,14 +287,13 @@ def validate_all(data_dir: pathlib.Path) -> list[str]:
         seen_dnt.add(did)
         if d.get("category") not in VALID_DNT_CATS:
             errors.append(f"do-not-test[{did}]: invalid category {d.get('category')}")
-        if "domains" in d:
-            domains = d["domains"]
-            if not isinstance(domains, list) or any(
-                not isinstance(host, str) or not re.fullmatch(
-                    r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)+", host
-                ) or len(host) > 253 for host in domains
-            ) or len(domains) != len(set(domains)):
-                errors.append(f"do-not-test[{did}]: domains must be unique lowercase hostnames")
+        domains = d.get("domains")
+        if not isinstance(domains, list) or any(
+            not isinstance(host, str) or not re.fullmatch(
+                r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)+", host
+            ) or len(host) > 253 for host in domains
+        ) or len(domains) != len(set(domains)):
+            errors.append(f"do-not-test[{did}]: domains must be an explicit array of unique lowercase hostnames (empty if unknown)")
         if not URL_RE.match(d.get("source_url", "")):
             errors.append(f"do-not-test[{did}]: invalid source_url")
         if not DATE_RE.match(d.get("last_checked", "")):

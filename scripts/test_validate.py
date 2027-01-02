@@ -46,7 +46,7 @@ def _program(**overrides):
     return program
 
 
-def _validate(programs):
+def _validate(programs, dnt=None):
     if isinstance(programs, dict):
         programs = [programs]
     with tempfile.TemporaryDirectory() as tmp:
@@ -55,7 +55,7 @@ def _validate(programs):
         (data / "countries.json").write_text(json.dumps([
             {"country_code": "GLOBAL", "slug": "global", "name": "Global"}
         ]), encoding="utf-8")
-        (data / "do-not-test.json").write_text("[]", encoding="utf-8")
+        (data / "do-not-test.json").write_text(json.dumps(dnt or []), encoding="utf-8")
         (data / "self-hosted" / "global.json").write_text(
             json.dumps(programs), encoding="utf-8")
         return validate_all(data)
@@ -131,6 +131,41 @@ class UrlFieldSemanticsTest(unittest.TestCase):
         self.assertNotEqual(
             normalize_url_for_equality("https://example.com/cert#contact"),
             normalize_url_for_equality("https://example.com/cert#policy"))
+
+
+class DoNotTestDomainsTest(unittest.TestCase):
+    def warning(self, **overrides):
+        record = {
+            "id": "global-example-warning",
+            "entity": "Example",
+            "country_code": "GLOBAL",
+            "category": "no_safe_harbor",
+            "summary": "No public testing authorization.",
+            "source_url": "https://hackerone.com/example",
+            "domains": ["example.com"],
+            "last_checked": "2026-12-08",
+        }
+        record.update(overrides)
+        return record
+
+    def test_domain_and_evidence_host_may_differ(self):
+        self.assertEqual(_validate([], [self.warning()]), [])
+
+    def test_empty_array_is_valid_for_unknown_coverage(self):
+        self.assertEqual(_validate([], [self.warning(domains=[])]), [])
+
+    def test_missing_array_is_rejected(self):
+        record = self.warning()
+        del record["domains"]
+        errors = _validate([], [record])
+        self.assertTrue(any("domains must be an explicit array" in e for e in errors), errors)
+
+    def test_invalid_domain_values_are_rejected(self):
+        for domains in [None, "example.com", ["https://example.com"], ["*.example.com"],
+                        ["Example.com"], ["example.com", "example.com"], [123]]:
+            with self.subTest(domains=domains):
+                errors = _validate([], [self.warning(domains=domains)])
+                self.assertTrue(any("domains must be an explicit array" in e for e in errors), errors)
 
 
 class PrimarySelfLinkTest(unittest.TestCase):
