@@ -17,7 +17,7 @@ Route a self-hosted ID using its country-code prefix and `countries[].path`; rou
 
 Statistics count raw records, including external references: `by_category` uses self-hosted `category` or platform `org_type`; `by_program_type` uses self-hosted `program_type` or platform source kind; `by_reward` uses self-hosted `reward` or hosted `offers_bounties` (`bounty`, `none`, or `unknown`). `by_safe_harbor` preserves the source values. Unknown and missing values are counted as `unknown`. These summaries do not imply permission to test.
 
-Do-not-test `domains` is optional and contains verified lowercase hostnames associated with a warning. Missing or empty domains mean coverage is incomplete, not that a target is safe. A `source_url` is evidence, not necessarily a domain covered by the warning; do not infer coverage from its hostname. Always read the original source and current policy.
+Do-not-test `domains` is a required array of lowercase hostnames associated with a warning, based on recorded evidence. Use an empty array if no domain is supported by the evidence. Empty domains mean coverage is incomplete, not that a target is safe. A `source_url` is evidence, not necessarily a domain covered by the warning; do not infer coverage from its hostname. A domain association is not a complete scope statement, and does not establish that every subdomain is covered. Always read the original source and current policy.
 
 ## Canonical English Schema & Breaking Changes
 
